@@ -18,4 +18,4 @@ Resource server dùng JWKS. Service lấy question qua API contract/config `QUES
 
 ## 5. Chạy/test
 
-Port `8084`; Question URL localhost khi dev, Docker service name. Root `mvn clean verify` PASS. Export/download và live generation cần kiểm thử infrastructure riêng nếu deployment bật.
+Port `8084`; Question URL localhost khi dev, Docker service name. Export/download và live generation cần kiểm thử infrastructure riêng nếu deployment bật.

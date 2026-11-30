@@ -1,6 +1,6 @@
 package com.aiservice.presentation.controller;
 import com.aiservice.application.service.ChatService; import com.aiservice.domain.model.*; import com.aiservice.presentation.response.ApiResponse; import jakarta.validation.Valid; import jakarta.validation.constraints.*; import java.time.Instant; import java.util.*; import org.springframework.security.core.annotation.AuthenticationPrincipal; import org.springframework.security.oauth2.jwt.Jwt; import org.springframework.web.bind.annotation.*;
-@RestController @RequestMapping("/api/v1/ai/chat") public class AiChatController {
+@RestController @RequestMapping("/api/v1/ai/chat") @org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')") public class AiChatController {
  private final ChatService service; public AiChatController(ChatService s){service=s;} private UUID user(Jwt j){return UUID.fromString(j.getSubject());}
  public record ConversationView(UUID id,String title,Instant createdAt,Instant updatedAt){static ConversationView of(ChatConversation c){return new ConversationView(c.id(),c.title(),c.createdAt(),c.updatedAt());}}
  public record MessageView(UUID id,String role,String content,String status,Instant createdAt){static MessageView of(ChatMessage m){return new MessageView(m.id(),m.role().name(),m.content(),m.status(),m.createdAt());}}

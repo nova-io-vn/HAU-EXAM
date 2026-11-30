@@ -1,28 +1,23 @@
-> **Vị trí đặt file:** `backend/notification-service/docs/DATABASE.md`
+# Cơ sở dữ liệu Notification Service
 
-# Notification Service --- Database
+Notification Service lưu thông báo, lịch gửi, đăng ký thiết bị, liên hệ, SMTP, chat và Telegram. Tệp đính kèm được tham chiếu qua URL. Mật khẩu SMTP và token bot được mã hóa.
 
-Database: `notification_db`.
+PostgreSQL `notification_db` có 13 bảng theo migration hiện tại.
 
-Entity: - Notification - ScheduledNotification - optional
-DeliveryAttempt
+| Bảng | Migration tạo bảng |
+|---|---|
+| `notifications` | V2 |
+| `scheduled_notifications` | V2 |
+| `processed_events` | V2 |
+| `device_tokens` | V3 |
+| `contact_requests` | V4 |
+| `email_settings` | V5 |
+| `support_conversations` | V6 |
+| `support_messages` | V6 |
+| `support_attachments` | V6 |
+| `telegram_bot_settings` | V9 |
+| `telegram_connections` | V9 |
+| `telegram_link_tokens` | V9 |
+| `telegram_preferences` | V9 |
 
-Notification: id, userId, type, title, content, referenceId,
-referenceType, isRead, readAt, createdAt.
-
-Scheduled: targetRole/targetFaculty, scheduledAt, status, creator,
-timestamps.
-
-Implemented tables: `notifications`, `scheduled_notifications`, and the durable consumer inbox `processed_events`.
-
-`device_tokens` stores authenticated user device registrations: `user_id`,
-`token`, `platform`, optional `device_identifier`, `active`, `created_at`, and
-`updated_at`. Tokens are unique and invalid provider tokens are deactivated.
-
-`email_settings` stores the runtime SMTP host, port, username, encrypted
-password, sender identity, security mode, enabled flag, and timestamps. The
-password is encrypted with AES-GCM using `EMAIL_SETTINGS_ENCRYPTION_KEY`; the
-plaintext value is never returned by the API.
-
-`contact_requests` stores public support requests, status, optional reply, and
-reply timestamps.
+Xem [migration](../src/main/resources/db/migration/) để tra cứu cột, khóa, chỉ mục và thay đổi lược đồ. Định danh xuyên dịch vụ là tham chiếu logic.

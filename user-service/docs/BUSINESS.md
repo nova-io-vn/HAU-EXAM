@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/user-service/docs/BUSINESS.md`
-
 # User Service --- Business
 
 ## Actors

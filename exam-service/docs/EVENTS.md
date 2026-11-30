@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/exam-service/docs/EVENTS.md`
-
 # Exam Service --- Events
 
 No event is published in this implementation because generation is synchronous

@@ -8,7 +8,7 @@
 ├── auth-service/ user-service/ question-service/
 ├── exam-service/ ai-service/ notification-service/
 ├── hau-exam/               # React Web
-├── mobile/                 # React Native/Expo
+├── hau-exam-app/           # React Native/Expo
 ├── docker-compose.yml
 └── docs/
 ```

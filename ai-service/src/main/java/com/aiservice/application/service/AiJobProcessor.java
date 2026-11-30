@@ -22,9 +22,15 @@ public class AiJobProcessor {
     private final ProcessedEventRepository inbox;
     private final AiEventPublisher events;
     private final StructuredOutputValidator validator;
+    private final GenerationContextService generationContexts;
+    private final GenerationTraceRepository generationTraces;
+    private final AiRuntimeMetadataPort runtimeMetadata;
     private final Clock clock;
 
-    public AiJobProcessor(AiJobRepository j, DocumentRepository d, StoragePort s, TextExtractor x, AiProvider p, AiResultRepository r, ProcessedEventRepository i, AiEventPublisher e, StructuredOutputValidator v, Clock c) {
+    public AiJobProcessor(AiJobRepository j, DocumentRepository d, StoragePort s, TextExtractor x, AiProvider p,
+                          AiResultRepository r, ProcessedEventRepository i, AiEventPublisher e,
+                          StructuredOutputValidator v, GenerationContextService generationContexts,
+                          GenerationTraceRepository generationTraces, AiRuntimeMetadataPort runtimeMetadata, Clock c) {
         jobs = j;
         docs = d;
         storage = s;
@@ -34,6 +40,9 @@ public class AiJobProcessor {
         inbox = i;
         events = e;
         validator = v;
+        this.generationContexts = generationContexts;
+        this.generationTraces = generationTraces;
+        this.runtimeMetadata = runtimeMetadata;
         clock = c;
     }
 
@@ -58,19 +67,45 @@ public class AiJobProcessor {
                 source = extractor.extract(d.contentType(), storage.read(d.storageKey()));
             }
             var requestNode = new tools.jackson.databind.ObjectMapper().readTree(job.requestJson());
-            if (requestNode != null && requestNode.has("description") && requestNode.get("description").isTextual()) source = source + "\nDESCRIPTION:\n" + requestNode.get("description").asText();
+            if (job.type() == JobType.QUESTION_GENERATION) {
+                var runtime = runtimeMetadata.current();
+                var prepared = generationContexts.prepare(job.id(), source, job.requestJson(),
+                        runtime.provider(), runtime.model(), Instant.now(clock));
+                source = prepared.sourceText();
+                generationTraces.save(prepared.trace());
+            } else if (requestNode != null && requestNode.has("description") && requestNode.get("description").isTextual()) {
+                source = source + "\nDESCRIPTION:\n" + requestNode.get("description").asText();
+            }
+        } catch (IllegalArgumentException e) {
+            fail(job, "INVALID_GENERATION_CONTEXT", e.getMessage(), correlation);
+            inbox.record(eventId, "AI_GENERATION_REQUESTED");
+            return;
+        } catch (NotFoundException e) {
+            fail(job, "DOCUMENT_NOT_FOUND", "Không tìm thấy tài liệu nguồn.", correlation);
+            inbox.record(eventId, "AI_GENERATION_REQUESTED");
+            return;
         } catch (RuntimeException e) {
+            log.warn("Document processing failed; jobId={} correlationId={} errorType={}",
+                    job.id(), correlation, e.getClass().getSimpleName());
             fail(job, "DOCUMENT_PROCESSING_FAILED", "Không thể trích xuất tài liệu nguồn.", correlation);
             inbox.record(eventId, "AI_GENERATION_REQUESTED");
             return;
         }
         try {
             String raw = switch (job.type()) {
-                case QUESTION_GENERATION -> provider.generateQuestions(source, job.requestJson());
+                case QUESTION_GENERATION -> provider.generateQuestions(
+                        source, evidenceMode(job.requestJson())
+                            ? job.requestJson() + "\n" + EvidenceContract.INSTRUCTIONS : job.requestJson());
                 case ANALYSIS -> provider.analyze(source, job.requestJson());
                 case CHAT -> provider.chat(source, job.requestJson());
             };
             String valid = job.type() == JobType.QUESTION_GENERATION ? validator.validateQuestions(raw) : validateTextJson(raw);
+            if (job.type() == JobType.QUESTION_GENERATION && evidenceMode(job.requestJson())) {
+                EvidenceContract.validate(valid, source, new tools.jackson.databind.ObjectMapper());
+                if (auditMode(job.requestJson())) {
+                    valid = EvidenceProbe.audit(valid, source, provider, new tools.jackson.databind.ObjectMapper());
+                }
+            }
             String ref = results.save(job.id(), valid);
             job.complete(ref, Instant.now(clock));
             jobs.save(job);
@@ -103,6 +138,18 @@ public class AiJobProcessor {
         j.fail(c, m, Instant.now(clock));
         jobs.save(j);
         events.failed(j, correlation);
+    }
+
+    private boolean evidenceMode(String request) {
+        try {
+            return Set.of("EVIDENCE_RAG", "AUDITED_RAG").contains(new tools.jackson.databind.ObjectMapper()
+                    .readTree(request).path("contextMode").asText(""));
+        } catch (RuntimeException e) { throw new IllegalArgumentException("Invalid generation request", e); }
+    }
+
+    private boolean auditMode(String request) {
+        return "AUDITED_RAG".equals(new tools.jackson.databind.ObjectMapper()
+                .readTree(request).path("contextMode").asText(""));
     }
 
     private String validateTextJson(String raw) {

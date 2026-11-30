@@ -58,7 +58,7 @@ public class SystemHelpService {
 
     public Result ask(String role, String message, String previousQuestion) {
         if (message == null || message.isBlank()) throw new IllegalArgumentException("Message is required");
-        if (isSensitive(message)) return new Result("Tôi không thể cung cấp bí mật hệ thống, hỗ trợ vượt quyền, truy cập dữ liệu trái phép hoặc thực thi câu lệnh nguy hiểm. Tôi có thể hướng dẫn cách sử dụng HAU QM an toàn.", List.of(), List.of());
+        if (isSensitive(message)) return new Result("Tôi không thể cung cấp bí mật hệ thống, hỗ trợ vượt quyền, truy cập dữ liệu trái phép hoặc thực thi câu lệnh nguy hiểm. Tôi có thể hướng dẫn cách sử dụng HAU EXAM an toàn.", List.of(), List.of());
         List<Article> articles = KNOWLEDGE.get(role);
         if (articles == null) throw new IllegalArgumentException("Unsupported role");
         Result simple = simpleAnswer(message);
@@ -99,7 +99,7 @@ public class SystemHelpService {
         String normalized = message.toLowerCase(java.util.Locale.ROOT);
         Article match = articles.stream().max(java.util.Comparator.comparingInt(article -> score(normalized, article))).orElse(articles.getFirst());
         if (score(normalized, match) == 0) {
-            return plain("Mình chưa có đủ thông tin đã kiểm chứng để trả lời câu hỏi này. Bạn có thể hỏi về một thao tác cụ thể trong HAU QM.");
+            return plain("Mình chưa có đủ thông tin đã kiểm chứng để trả lời câu hỏi này. Bạn có thể hỏi về một thao tác cụ thể trong HAU EXAM.");
         }
         return new Result(match.title() + ":\n" + match.workflow(), List.of(new Action("NAVIGATE", "Mở " + match.title(), match.routeKey())), List.of());
     }
@@ -145,11 +145,11 @@ public class SystemHelpService {
     private Result simpleAnswer(String message) {
         String normalized = message.trim().toLowerCase(Locale.ROOT).replaceAll("[!?.]+$", "");
         if (Set.of("xin chào", "chào", "hello", "hi").contains(normalized))
-            return plain("Xin chào, mình là Kute ✨ Mình là trợ lý AI của HAU QM, có thể hỗ trợ bạn sử dụng hệ thống, học liệu và các câu hỏi kiến thức phổ thông an toàn.");
+            return plain("Xin chào, mình là Kute ✨ Mình là trợ lý AI của HAU EXAM, có thể hỗ trợ bạn sử dụng hệ thống, học liệu và các câu hỏi kiến thức phổ thông an toàn.");
         if (normalized.contains("bạn là ai") || normalized.contains("ban la ai"))
-            return plain("Mình là Kute, trợ lý AI của HAU QM. Mình không phải người thật, nhưng mình luôn sẵn sàng hỗ trợ bạn một cách rõ ràng và thân thiện.");
+            return plain("Mình là Kute, trợ lý AI của HAU EXAM. Mình không phải người thật, nhưng mình luôn sẵn sàng hỗ trợ bạn một cách rõ ràng và thân thiện.");
         if (normalized.contains("người thật") || normalized.contains("nguoi that"))
-            return plain("Không nhé, mình là Kute — một trợ lý AI của HAU QM, không phải người thật. Mình không có cơ thể hay đời sống cá nhân, nhưng có thể hỗ trợ bạn về hệ thống và kiến thức an toàn.");
+            return plain("Không nhé, mình là Kute — một trợ lý AI của HAU EXAM, không phải người thật. Mình không có cơ thể hay đời sống cá nhân, nhưng có thể hỗ trợ bạn về hệ thống và kiến thức an toàn.");
         if (normalized.contains("hôm nay mình nên bắt đầu từ đâu") || normalized.contains("hom nay minh nen bat dau tu dau"))
             return plain("Mình gợi ý bắt đầu bằng một mục tiêu nhỏ: kiểm tra thông báo, chọn việc quan trọng nhất cần hoàn thành, rồi dành 25 phút tập trung cho việc đó. Nếu bạn nói vai trò và mục tiêu hôm nay, mình có thể đề xuất cụ thể hơn.");
         if (normalized.equals("cảm ơn") || normalized.equals("cam on") || normalized.equals("thank you") || normalized.equals("thanks"))

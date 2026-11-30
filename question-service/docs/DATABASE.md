@@ -1,27 +1,21 @@
-> **Vị trí đặt file:** `backend/question-service/docs/DATABASE.md`
+# Cơ sở dữ liệu Question Service
 
-# Question Service --- Database
+Question Service lưu cây kiến thức, phân công, câu hỏi và lịch sử xử lý. Độ phủ được tính khi truy vấn từ câu hỏi đã duyệt.
 
-Flyway migration `V1__init_question_schema.sql` owns tables `subjects`,
-`chapters`, `topics`, `questions`, `question_options`,
-`question_review_history`, and `processed_events`. `faculty_id`, `created_by`,
-and `reviewer_id` are logical references without cross-service foreign keys.
-Media is stored only as `image_url` and `storage_key`.
+PostgreSQL `question_db` có 11 bảng theo migration hiện tại.
 
-Database: `question_db` PostgreSQL.
+| Bảng | Migration tạo bảng |
+|---|---|
+| `subjects` | V2 |
+| `chapters` | V2 |
+| `topics` | V2 |
+| `questions` | V2 |
+| `question_options` | V2 |
+| `question_review_history` | V2 |
+| `processed_events` | V2 |
+| `subject_lecturer_assignments` | V3 |
+| `subject_faculty_scopes` | V4 |
+| `knowledge_items` | V5 |
+| `question_assignments` | V6 |
 
-Entity dự kiến: - Subject - Chapter - Topic - Question -
-QuestionOption - QuestionReviewHistory - optional OutboxEvent
-
-Ảnh/file: lưu URL/storage key, không lưu binary trực tiếp trong bảng
-question.
-
-Index cần cân nhắc theo filter: faculty, subject, status, difficulty,
-creator, createdAt.
-
-`V4__support_shared_subject_faculty_scopes.sql` renames the legacy
-`subjects.faculty_id` column to `managing_faculty_id`, creates
-`subject_faculty_scopes(subject_id, faculty_id, active)`, and backfills one
-active scope from every existing Subject owner. Lecturer assignments remain
-external User Service UUID references and intentionally have no cross-service
-foreign key.
+Xem [migration](../src/main/resources/db/migration/) để tra cứu cột, khóa, chỉ mục và thay đổi lược đồ. Định danh xuyên dịch vụ là tham chiếu logic.

@@ -30,7 +30,7 @@ class EventNotificationServiceTest {
         var repository = mock(NotificationRepository.class); var tokens = mock(DeviceTokenRepository.class); var inbox = mock(ProcessedEventStore.class); var ws = mock(RealtimeNotifier.class); var push = mock(PushProvider.class); var mail = mock(EmailSender.class); var contacts = mock(UserContactResolver.class);
         UUID id = UUID.randomUUID(); var service = new EventNotificationService(repository, tokens, inbox, ws, push, mail, Clock.systemUTC(), contacts);
         var event = new IncomingEvent(id, "PASSWORD_RESET_OTP_REQUESTED", UUID.randomUUID(), Map.of("email", "u@hau.edu.vn", "otp", "123456"));
-        assertThat(service.handle(event)).isTrue(); verify(mail).send(eq("u@hau.edu.vn"), startsWith("[HAU QM]"), contains("123456")); verifyNoInteractions(repository, tokens, ws, push);
+        assertThat(service.handle(event)).isTrue(); verify(mail).send(eq("u@hau.edu.vn"), startsWith("[HAU EXAM]"), contains("123456")); verifyNoInteractions(repository, tokens, ws, push);
         when(inbox.exists(id)).thenReturn(true); assertThat(service.handle(event)).isFalse(); verify(mail, times(1)).send(any(), any(), any());
     }
 

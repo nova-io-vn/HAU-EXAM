@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/notification-service/docs/API.md`
-
 # Notification Service --- API
 
 REST: - `GET /api/v1/notifications` -

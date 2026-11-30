@@ -3,6 +3,7 @@ package com.aiservice.presentation.advice;
 import com.aiservice.domain.exception.*;
 import com.aiservice.presentation.response.ApiResponse;
 import org.springframework.http.*;
+import org.springframework.security.access.AccessDeniedException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.*;
 import org.slf4j.Logger;
@@ -20,6 +21,10 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(ForbiddenException.class)
     @ResponseStatus(HttpStatus.FORBIDDEN)
     ApiResponse<Void> forbidden(ForbiddenException e) { return err(e.code(), e.getMessage()); }
+
+    @ExceptionHandler(AccessDeniedException.class)
+    @ResponseStatus(HttpStatus.FORBIDDEN)
+    ApiResponse<Void> accessDenied() { return err("FORBIDDEN", "This operation is not allowed"); }
 
     @ExceptionHandler({UnsupportedDocumentException.class, InvalidAiOutputException.class, IllegalArgumentException.class, MethodArgumentNotValidException.class})
     @ResponseStatus(HttpStatus.BAD_REQUEST)

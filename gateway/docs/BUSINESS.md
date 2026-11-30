@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/api-gateway/docs/BUSINESS.md`
-
 # API Gateway --- Business/Infrastructure
 
 Gateway không có domain nghiệp vụ độc lập. Nó là ingress: routing, JWT

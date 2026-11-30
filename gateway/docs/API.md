@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/api-gateway/docs/API.md`
-
 # API Gateway --- Routes
 
 | Route | Downstream |

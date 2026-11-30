@@ -1,21 +1,17 @@
-> **Vị trí đặt file:** `backend/user-service/docs/DATABASE.md`
+# Cơ sở dữ liệu User Service
 
-# User Service --- Database
+User Service sở hữu hồ sơ, khoa và vai trò. Vai trò nằm trực tiếp trên hồ sơ. Mã khoa được tham chiếu qua `user_profiles.faculty_id`.
 
-Database: `user_db`.
+PostgreSQL `user_db` có 7 bảng theo migration hiện tại.
 
-Entity dự kiến: - `UserProfile` - `Faculty` nếu User Service là master
-faculty catalog - optional `OutboxEvent`
+| Bảng | Migration tạo bảng |
+|---|---|
+| `user_profiles` | V2 |
+| `processed_events` | V2 |
+| `faculties` | V3 |
+| `user_onboarding_states` | V6 |
+| `cloudinary_settings` | V7 |
+| `vercel_analytics_settings` | V8 |
+| `system_branding` | V9 |
 
-UserProfile chính: `id`, `lecturerCode`, `fullName`, `dateOfBirth`,
-`phone`, `email`, `address`, `avatar`, `facultyId`, `role`, `status`,
-timestamps.
-
-Không lưu password.
-
-## Schema implemented
-
-- `user_profiles`: profile aggregate, unique `lecturer_code` and `email`, optimistic `version`.
-- `processed_events`: durable consumer inbox keyed by `event_id`.
-
-`faculty_id` is currently a logical reference. A Faculty catalog/entity is not introduced until ownership of the faculty master catalog is explicitly decided.
+Xem [migration](../src/main/resources/db/migration/) để tra cứu cột, khóa, chỉ mục và thay đổi lược đồ. Định danh xuyên dịch vụ là tham chiếu logic.

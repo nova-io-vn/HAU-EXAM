@@ -25,7 +25,7 @@ import org.springframework.web.bind.annotation.*;
 @PreAuthorize("hasRole('SYSTEM_ADMIN')")
 public class AiSettingsController {
     private static final Map<String, List<String>> SUPPORTED_MODELS = Map.of(
-            "GEMINI", List.of("gemini-2.5-flash", "gemini-2.5-pro"),
+            "GEMINI", List.of("gemini-3.1-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-pro"),
             "OPENAI", List.of("gpt-4.1-mini", "gpt-4.1"),
             "MISTRAL", List.of("mistral-small-latest", "mistral-large-latest"));
     private final AiSettingsRepository repo;

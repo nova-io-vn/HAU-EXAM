@@ -1,18 +1,22 @@
-> **Vị trí đặt file:** `backend/ai-service/docs/DATABASE.md`
+# Cơ sở dữ liệu Ai Service
 
-# AI Service --- Database
+AI Service lưu metadata học liệu, tác vụ, kết quả JSON, hội thoại, cơ sở tri thức và trace tạo sinh. Cột `ai_knowledge_chunks.embedding` có kiểu TEXT.
 
-Flyway V1 creates `documents`, `ai_jobs`, `ai_results`, and
-`processed_events`. File bytes remain in storage; PostgreSQL contains metadata,
-durable job state, validated result JSON, and the idempotency inbox.
+PostgreSQL `ai_db` có 12 bảng theo migration hiện tại.
 
-Database: `ai_db`.
+| Bảng | Migration tạo bảng |
+|---|---|
+| `documents` | V2 |
+| `ai_jobs` | V2 |
+| `ai_results` | V2 |
+| `processed_events` | V2 |
+| `ai_chat_conversations` | V4 |
+| `ai_chat_messages` | V4 |
+| `ai_chat_attachments` | V4 |
+| `ai_settings` | V5 |
+| `ai_knowledge_documents` | V6 |
+| `ai_knowledge_chunks` | V6 |
+| `textbook_structure_drafts` | V10 |
+| `ai_generation_traces` | V12 |
 
-Entity dự kiến: - DocumentMetadata - AiJob - AiResult/ResultReference -
-optional ChatSession/ChatMessage nếu cần persistence - optional
-OutboxEvent
-
-File lưu object/local storage. DB giữ storage key, MIME type, metadata.
-
-Redis có thể giữ temporary job progress, nhưng DB là durable source cho
-trạng thái business quan trọng.
+Xem [migration](../src/main/resources/db/migration/) để tra cứu cột, khóa, chỉ mục và thay đổi lược đồ. Định danh xuyên dịch vụ là tham chiếu logic.

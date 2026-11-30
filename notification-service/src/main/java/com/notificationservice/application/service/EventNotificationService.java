@@ -62,8 +62,8 @@ public class EventNotificationService implements EventNotificationUseCase {
             return true;
         }
         if (type == NotificationType.PASSWORD_RESET_OTP) {
-            email.send(required(payload,"email"), "[HAU QM] Mã xác thực đặt lại mật khẩu",
-                    renderer.render(string(payload,"fullName"), "Đặt lại mật khẩu", otpBody(payload), "Mở HAU QM", website()));
+            email.send(required(payload,"email"), "[HAU EXAM] Mã xác thực đặt lại mật khẩu",
+                    renderer.render(string(payload,"fullName"), "Đặt lại mật khẩu", otpBody(payload), "Mở HAU EXAM", website()));
             inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
             return true;
         }
@@ -78,7 +78,7 @@ public class EventNotificationService implements EventNotificationUseCase {
         UUID recipient = recipient(type, payload);
         deliver(recipient, type, payload);
         if ((type == NotificationType.USER_APPROVED || type == NotificationType.USER_REJECTED) && payload.get("email") != null) {
-            email.send(string(payload,"email"), title(type), renderer.render(string(payload,"fullName"), title(type), content(type,payload), "Đăng nhập HAU QM", website()+"/login"));
+            email.send(string(payload,"email"), title(type), renderer.render(string(payload,"fullName"), title(type), content(type,payload), "Đăng nhập HAU EXAM", website()+"/login"));
         }
         if (isQuestionEmail(type) && contacts != null) {
             UserContact contact = contacts.resolve(recipient);
@@ -96,7 +96,7 @@ public class EventNotificationService implements EventNotificationUseCase {
         if (audience != null) {
             for (Recipient r : audience.resolve(role, faculty)) {
                 deliver(r.userId(), type, p);
-                if (r.email() != null && !r.email().isBlank()) email.send(r.email(), title(type), renderer.render(string(p,"fullName"), title(type), content(type,p), "Mở HAU QM", website()));
+                if (r.email() != null && !r.email().isBlank()) email.send(r.email(), title(type), renderer.render(string(p,"fullName"), title(type), content(type,p), "Mở HAU EXAM", website()));
             }
         }
         if (type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
@@ -163,22 +163,22 @@ public class EventNotificationService implements EventNotificationUseCase {
     private String title(NotificationType t) { return switch (t) {
         case NEW_USER_REGISTERED -> "Người dùng mới đăng ký";
         case USER_LOGIN_SUCCESS -> "Đăng nhập mới";
-        case USER_APPROVED -> "[HAU QM] Tài khoản của bạn đã được phê duyệt";
-        case USER_REJECTED -> "[HAU QM] Thông báo đăng ký tài khoản";
+        case USER_APPROVED -> "[HAU EXAM] Tài khoản của bạn đã được phê duyệt";
+        case USER_REJECTED -> "[HAU EXAM] Thông báo đăng ký tài khoản";
         case USER_ROLE_CHANGED -> "Vai trò tài khoản đã được cập nhật";
         case USER_FACULTY_CHANGED -> "Khoa của tài khoản đã được cập nhật";
         case USER_STATUS_CHANGED -> "Trạng thái tài khoản đã được cập nhật";
         case QUESTION_SUBMITTED -> "Câu hỏi mới đang chờ phê duyệt";
-        case QUESTION_APPROVED -> "[HAU QM] Câu hỏi của bạn đã được phê duyệt";
-        case QUESTION_REJECTED -> "[HAU QM] Câu hỏi của bạn đã bị từ chối";
-        case QUESTION_REVISION_REQUESTED -> "[HAU QM] Câu hỏi cần chỉnh sửa";
+        case QUESTION_APPROVED -> "[HAU EXAM] Câu hỏi của bạn đã được phê duyệt";
+        case QUESTION_REJECTED -> "[HAU EXAM] Câu hỏi của bạn đã bị từ chối";
+        case QUESTION_REVISION_REQUESTED -> "[HAU EXAM] Câu hỏi cần chỉnh sửa";
         case QUESTION_ASSIGNMENT_CREATED -> "Công việc biên soạn mới";
         case AI_JOB_CREATED -> "Tiến trình AI mới";
         case AI_JOB_PROCESSING -> "Tiến trình AI đang xử lý";
         case AI_GENERATION_COMPLETED -> "Tiến trình AI đã hoàn tất";
         case AI_GENERATION_FAILED -> "Tiến trình AI thất bại";
-        case PASSWORD_RESET_OTP -> "[HAU QM] Mã xác thực đặt lại mật khẩu";
-        default -> "HAU QM - Thông báo hệ thống";
+        case PASSWORD_RESET_OTP -> "[HAU EXAM] Mã xác thực đặt lại mật khẩu";
+        default -> "HAU EXAM - Thông báo hệ thống";
     };}
     private String content(NotificationType t, Map<String,Object> p) { String name=displayName(p), code=string(p,"lecturerCode"); return switch(t) {
         case NEW_USER_REGISTERED -> (name==null?"Người dùng":name)+" ("+code+") đã đăng ký tài khoản và đang chờ phê duyệt.";
@@ -191,13 +191,13 @@ public class EventNotificationService implements EventNotificationUseCase {
         case AI_JOB_PROCESSING -> "Tiến trình AI đang được xử lý.";
         case AI_GENERATION_COMPLETED -> "Tiến trình AI đã hoàn tất.";
         case AI_GENERATION_FAILED -> "Tiến trình AI thất bại. Vui lòng mở chi tiết để xem lý do an toàn.";
-        case USER_APPROVED -> "Xin chào "+name+", tài khoản HAU QM của bạn đã được quản trị viên phê duyệt.";
-        case USER_REJECTED -> "Xin chào "+name+", yêu cầu đăng ký tài khoản HAU QM chưa được chấp thuận.";
+        case USER_APPROVED -> "Xin chào "+name+", tài khoản HAU EXAM của bạn đã được quản trị viên phê duyệt.";
+        case USER_REJECTED -> "Xin chào "+name+", yêu cầu đăng ký tài khoản HAU EXAM chưa được chấp thuận.";
         default -> string(p,"message") == null ? title(t) : string(p,"message");
     };}
-    private String telegramBody(NotificationType t, Map<String,Object> p) { return "HAU QM\n━━━━━━━━━━━━\n\n"+content(t,p)+"\n\nXem tại:\n"+website(); }
-    private String otpBody(Map<String,Object> p) { return "Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản HAU QM của bạn.\n\nMã xác thực:  "+required(p,"otp")+"\n\nMã có hiệu lực trong 5 phút. Nếu bạn không thực hiện yêu cầu này, hãy bỏ qua email."; }
-    private String questionBody(NotificationType t, Map<String,Object> p, UserContact c) { return content(t,p)+" Vui lòng mở HAU QM để xem chi tiết."; }
+    private String telegramBody(NotificationType t, Map<String,Object> p) { return "HAU EXAM\n━━━━━━━━━━━━\n\n"+content(t,p)+"\n\nXem tại:\n"+website(); }
+    private String otpBody(Map<String,Object> p) { return "Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản HAU EXAM của bạn.\n\nMã xác thực:  "+required(p,"otp")+"\n\nMã có hiệu lực trong 5 phút. Nếu bạn không thực hiện yêu cầu này, hãy bỏ qua email."; }
+    private String questionBody(NotificationType t, Map<String,Object> p, UserContact c) { return content(t,p)+" Vui lòng mở HAU EXAM để xem chi tiết."; }
     private String safePreview(Map<String,Object> p) { String value=string(p,"questionPreview"); return value==null||value.isBlank()?"Nội dung câu hỏi":value; }
     private String reviewReason(Map<String,Object> p) { String reason=string(p,"reviewComment"); return reason==null||reason.isBlank()?"":" Lý do: "+reason; }
     private boolean isQuestionEmail(NotificationType t) { return t==NotificationType.QUESTION_APPROVED || t==NotificationType.QUESTION_REJECTED || t==NotificationType.QUESTION_REVISION_REQUESTED; }

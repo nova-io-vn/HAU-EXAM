@@ -32,16 +32,19 @@ public class AiController {
     }
 
     @PostMapping("/ai/generate/questions")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')")
     public ResponseEntity<ApiResponse<JobView>> generate(@AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody GenerateRequest r) {
         return accepted(JobView.from(jobs.create(UUID.fromString(jwt.getSubject()), r.documentId(), JobType.QUESTION_GENERATION, mapper.writeValueAsString(r), c, jwt.getClaimAsString("facultyId"), r.subjectId(), r.chapterId(), r.topicId(), jwt.getClaimAsString("role"))));
     }
 
     @PostMapping("/ai/analyze")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')")
     public ResponseEntity<ApiResponse<JobView>> analyze(@AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody AnalyzeRequest r) {
         return accepted(create(jwt, r.documentId(), JobType.ANALYSIS, r, c));
     }
 
     @PostMapping("/chat")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')")
     public ResponseEntity<ApiResponse<JobView>> chat(@AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody ChatRequest r) {
         return accepted(create(jwt, r.documentId(), JobType.CHAT, r, c));
     }
@@ -74,13 +77,13 @@ public class AiController {
         String result = detail.resultJson();
         return new JobDetailView(detail.summary(), detail.sourceType(), detail.document(), detail.description(), detail.generationConfig(),
                 detail.provider(), detail.model(), detail.acceptedCount(), detail.rejectedCount(),
-                result == null ? null : mapper.readTree(result), detail.errorCode(), detail.errorMessage());
+                result == null ? null : mapper.readTree(result), detail.errorCode(), detail.errorMessage(), detail.generationTrace());
     }
 
     public record JobDetailView(com.aiservice.application.model.AiJobViews.Summary summary, String sourceType,
             com.aiservice.application.model.AiJobViews.DocumentContext document, String description, java.util.Map<String,Object> generationConfig,
             String provider, String model, Integer acceptedCount, Integer rejectedCount, tools.jackson.databind.JsonNode result,
-            String errorCode, String errorMessage) { }
+            String errorCode, String errorMessage, com.aiservice.application.model.GenerationTrace generationTrace) { }
 
     private JobView create(Jwt jwt, UUID doc, JobType type, Object body, UUID c) {
         return JobView.from(jobs.create(UUID.fromString(jwt.getSubject()), doc, type, mapper.writeValueAsString(body), c));

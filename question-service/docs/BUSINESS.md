@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/question-service/docs/BUSINESS.md`
-
 # Question Service --- Business
 
 ## Actors

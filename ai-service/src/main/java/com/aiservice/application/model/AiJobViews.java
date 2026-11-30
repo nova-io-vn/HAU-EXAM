@@ -17,5 +17,5 @@ public final class AiJobViews {
     public record Detail(Summary summary, String sourceType, DocumentContext document, String description,
                          Map<String,Object> generationConfig, String provider, String model,
                          Integer acceptedCount, Integer rejectedCount, String resultJson,
-                         String errorCode, String errorMessage) { }
+                         String errorCode, String errorMessage, GenerationTrace generationTrace) { }
 }

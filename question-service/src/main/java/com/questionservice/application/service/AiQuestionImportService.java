@@ -38,7 +38,13 @@ public class AiQuestionImportService {
             String source = p.jobId() + ":" + item.sourceId();
             if (questions.existsByAiSourceId(source)) continue;
             var opts = item.options().stream().map(o -> new QuestionOption(UUID.randomUUID(), o.label(), o.content(), o.imageUrl(), o.storageKey(), o.correct(), o.sortOrder())).toList();
-            UUID topic = item.topicId() == null ? p.topicId() : item.topicId();
+            UUID topic = p.topicId();
+            if (topic == null && item.topicId() != null && catalog != null) {
+                topic = catalog.findTopic(item.topicId())
+                        .filter(candidate -> p.chapterId().equals(candidate.chapterId()))
+                        .map(Topic::id)
+                        .orElse(null);
+            }
             questions.save(Question.create(UUID.randomUUID(), p.facultyId(), p.subjectId(), p.chapterId(), topic, item.content(), item.imageUrl(), item.storageKey(), item.type(), item.difficulty(), QuestionSource.AI, source, p.requestedBy(), opts, Instant.now(clock)));
             count++;
         }

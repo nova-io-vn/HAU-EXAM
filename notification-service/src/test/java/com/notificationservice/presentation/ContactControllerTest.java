@@ -28,7 +28,7 @@ class ContactControllerTest {
 
         var response = controller.reply(contact.getId(), new ContactRequests.Reply("Phản hồi đã xác nhận"));
 
-        verify(email).send("persisted@example.test", "[HAU QM] Phản hồi yêu cầu hỗ trợ", "Phản hồi đã xác nhận");
+        verify(email).send("persisted@example.test", "[HAU EXAM] Phản hồi yêu cầu hỗ trợ", "Phản hồi đã xác nhận");
         verify(email, times(1)).send(anyString(), anyString(), anyString());
         verify(repository).save(contact);
         assertThat(response.data().status()).isEqualTo(ContactStatus.REPLIED);

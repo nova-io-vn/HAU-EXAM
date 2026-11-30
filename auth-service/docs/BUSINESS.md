@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/auth-service/docs/BUSINESS.md`
-
 # Auth Service --- Business
 
 ## Actors

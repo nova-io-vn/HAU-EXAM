@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/ai-service/docs/BUSINESS.md`
-
 # AI Service --- Business
 
 The initial extraction adapter deliberately accepts UTF-8 `text/plain` only.

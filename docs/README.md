@@ -17,6 +17,6 @@ Bộ tài liệu này mô tả hệ thống theo source code hiện tại, phụ
 11. [Kiểm thử](10-KIEM-THU.md)
 12. [Quy trình nghiệp vụ](11-QUY-TRINH-NGHIEP-VU.md)
 
-Tài liệu theo service nằm trong [services/](services/). Tài liệu Web nằm trong [hau-exam/docs/](../hau-exam/docs/), Mobile nằm trong [mobile/docs/](../mobile/docs/).
+Tài liệu theo service nằm trong [services/](services/). Xem thêm tài liệu trong [repository Web](https://github.com/nova-io-vn/hau-exam-web/tree/main/docs) và [repository Mobile](https://github.com/nova-io-vn/hau-exam-app/tree/main/docs).
 
 Các nhãn `ĐÃ CÓ`, `PARTIAL`, `NOT IMPLEMENTED` và `NOT TESTED` phản ánh trạng thái quan sát được từ source/test hiện tại.

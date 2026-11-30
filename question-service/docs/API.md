@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/question-service/docs/API.md`
-
 # Question Service --- API
 
 Implemented under `/api/v1`: Question CRUD/search, submit, approve, reject,

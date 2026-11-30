@@ -63,8 +63,6 @@ public final class Question {
         this.createdBy = Objects.requireNonNull(createdBy); this.createdAt = Objects.requireNonNull(createdAt);
         this.updatedAt = Objects.requireNonNull(updatedAt); this.options = List.copyOf(options);
         this.reviewHistory = new ArrayList<>(reviewHistory); validateOptions(type, this.options);
-        if (source == QuestionSource.AI && status == QuestionStatus.APPROVED)
-            throw new IllegalArgumentException("AI question cannot be imported as approved");
     }
 
     public static Question create(UUID id, String facultyId, UUID subjectId, UUID chapterId, UUID topicId,

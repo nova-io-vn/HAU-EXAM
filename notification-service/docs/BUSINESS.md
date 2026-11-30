@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/notification-service/docs/BUSINESS.md`
-
 # Notification Service --- Business
 
 ## Delivery channels

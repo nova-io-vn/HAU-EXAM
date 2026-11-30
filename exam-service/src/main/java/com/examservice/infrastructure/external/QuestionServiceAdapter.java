@@ -12,6 +12,7 @@ import org.springframework.cloud.client.loadbalancer.LoadBalanced;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestClientException;
+import org.springframework.web.util.UriComponentsBuilder;
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.ObjectMapper;
 
@@ -36,17 +37,16 @@ public class QuestionServiceAdapter implements QuestionCatalogPort {
             int totalPages;
             do {
                 int requestedPage = page;
-                String raw = client.get().uri(builder -> {
-                    builder.path(baseUrl + "/api/v1/questions/approved")
+                var uri = UriComponentsBuilder.fromUriString(baseUrl)
+                            .path("/api/v1/questions/approved")
                             .queryParam("subjectId", subjectId)
                             .queryParam("chapterId", chapterId)
                             .queryParamIfPresent("topicId", Optional.ofNullable(topicId))
                             .queryParam("difficulty", difficulty)
                             .queryParam("page", requestedPage)
                             .queryParam("size", PAGE_SIZE)
-                            .queryParam("sort", "createdAt,asc");
-                    return builder.build();
-                }).headers(headers -> headers.setBearerAuth(token)).retrieve().body(String.class);
+                            .queryParam("sort", "createdAt,asc").build().toUri();
+                String raw = client.get().uri(uri).headers(headers -> headers.setBearerAuth(token)).retrieve().body(String.class);
                 JsonNode data = mapper.readTree(raw).at("/data");
                 JsonNode items = data.get("items");
                 if (items == null || !items.isArray()) throw new DomainException("Invalid Question Service response");

@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/exam-service/docs/BUSINESS.md`
-
 # Exam Service --- Business
 
 Generation is synchronous for the current small selection workload. Every

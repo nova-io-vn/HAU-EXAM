@@ -1,6 +1,10 @@
-> **Vị trí đặt file:** `backend/ai-service/docs/API.md`
-
 # AI Service --- API
+
+## Experimental generation modes added November 2026
+
+`POST /api/v1/ai/generate/questions` also accepts `COVERAGE_RAG` and `AUDITED_RAG` as contextMode. Both require an owned source document and retrieval intent, retain existing authorization and return the existing asynchronous job response. Coverage intent can contain semicolon/newline-separated concepts (up to 20 used). Coverage mode can return fewer than retrievalTopK passages; absent lexical support fails context preparation.
+
+Audited mode requires count <= 3 and the evidence contract. Each validated generated item receives three additional solver calls. Its persisted result includes `evidenceAudit` with withEvidence, withoutEvidence, rotatedAnswer, rotatedOriginalLabel, matchesKeyWithEvidence, matchesKeyWithoutEvidence, stableUnderRotation, protocol and solverCalls. These are diagnostic observations, not approval decisions. A malformed solver response fails the job as INVALID_AI_OUTPUT. Probe outputs do not contain secrets or hidden answers in solver inputs. See [RESEARCH-PROTOCOL.md](RESEARCH-PROTOCOL.md) for limitations, costs and reproducibility requirements.
 
 Implemented endpoints: `POST /api/v1/documents`, `GET /api/v1/documents/{id}`,
 `POST /api/v1/ai/generate/questions`, `POST /api/v1/ai/analyze`,
@@ -29,14 +33,14 @@ Page: `{items,page,size,totalElements,totalPages}`; zero-based page, size 1–10
 Sort: createdAt descending, then ID. Invalid pagination: 400. Missing or another
 owner's resource: 404. Result before COMPLETED: 409. Standard API envelopes apply.
 
-Upload is multipart `file`, nonempty UTF-8 text/plain. The service size limit
+Upload is multipart `file`. Supported types include text, Markdown, PDF, Word, Excel and PowerPoint, with matching MIME type and extension. The service size limit
 defaults to 10485760 bytes (`AI_DOCUMENT_MAX_SIZE_BYTES`). Multipart file/request
 limits also apply (10MB); request overhead can cause rejection near the boundary.
 HTTP 201 returns `{id,originalName,contentType,size,storageKey,checksum,createdAt}`.
 There is no independent document processing status; extraction runs in AI jobs.
 
 Commands:
-- Generate: `{documentId,count,difficulty?,topicId?,subjectId?,chapterId?}`; count 1–100.
+- Generate: `{documentId?,count,difficulty?,topicId?,subjectId,chapterId,description?,contextMode?,retrievalQuery?,retrievalTopK?,chunkSize?,chunkOverlap?}`; count 1–100.
   `facultyId` is taken from the authenticated JWT snapshot and is not trusted
   from the request body. Subject/chapter/topic context is persisted with the
   job so the completion event can be consumed without reconstructing context.
@@ -45,7 +49,7 @@ Commands:
   conversation turns are not supplied implicitly as context.
 
 HTTP 202 JobView: `{jobId,type,status,resultReference,errorCode,errorMessage,
-createdAt,startedAt,completedAt}`. Status: PENDING, PROCESSING, COMPLETED, FAILED.
+createdAt,startedAt,completedAt}`. Status: PENDING, PROCESSING, COMPLETED, FAILED, CANCELLED, RETRIED.
 Poll the owner-scoped job endpoint until terminal status. No percentage or
 browser WebSocket progress event is defined.
 
@@ -63,3 +67,5 @@ the existing knowledge articles/provider context. A security guard refuses
 credential and secret disclosure, system-prompt disclosure, RBAC bypass,
 unauthorized user data, prompt-injection requests that disable security, and
 arbitrary SQL. The assistant never grants permissions or changes backend RBAC.
+
+See [generation modes and defaults](../../docs/08-AI.md).

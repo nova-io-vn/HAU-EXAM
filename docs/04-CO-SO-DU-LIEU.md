@@ -1,14 +1,14 @@
-# 5. Cơ sở dữ liệu
+# Cơ sở dữ liệu
 
-| Service | Database logic | Migration thực tế |
-|---|---|---|
-| Auth | `auth_db` | V1 baseline, V2 auth accounts, V3 refresh tokens, V4 security snapshot |
-| User | `user_db` | V1 baseline, V2 user profiles và inbox |
-| Question | `question_db` | V1 baseline, V2 question schema |
-| Exam | `exam_db` | V1 baseline, V2 exam schema |
-| AI | `ai_db` | V1 baseline, V2 AI schema, V3 generation context |
-| Notification | `notification_db` | V1 baseline, V2 notification schema, V3 device tokens |
+Docker Compose khởi tạo sáu database nghiệp vụ trên một PostgreSQL server. Mỗi dịch vụ quản lý database của mình. Eureka và Gateway không có database nghiệp vụ. Tham chiếu xuyên dịch vụ sử dụng định danh logic.
 
-Eureka và Gateway không có database nghiệp vụ. PostgreSQL có thể dùng chung một server trong Docker, nhưng service chỉ truy cập database của mình. Không có foreign key cross-service.
+| Service | Database | Số bảng | Migration mới nhất trong repo |
+|---|---|---:|---|
+| [Auth](../auth-service/docs/DATABASE.md) | `auth_db` | 3 | V5 |
+| [User](../user-service/docs/DATABASE.md) | `user_db` | 7 | V10 |
+| [Question](../question-service/docs/DATABASE.md) | `question_db` | 11 | V9 |
+| [Exam](../exam-service/docs/DATABASE.md) | `exam_db` | 7 | V4 |
+| [Ai](../ai-service/docs/DATABASE.md) | `ai_db` | 12 | V12 |
+| [Notification](../notification-service/docs/DATABASE.md) | `notification_db` | 13 | V12 |
 
-Flyway chạy khi service khởi động. Migration đã chạy trên môi trường thật không được sửa; thay đổi phải tạo version mới.
+Tổng cộng **53 bảng** theo migration trong repo, chưa tính bảng tạm và lịch sử Flyway. Cần đối chiếu phiên bản migration ở từng môi trường chạy. Khi lược đồ thay đổi, tạo migration mới để giữ nguyên lịch sử Flyway.

@@ -1,28 +1,22 @@
-# 10. Docker và triển khai
+# Docker và triển khai
 
-`docker-compose.yml` định nghĩa PostgreSQL, Redis, RabbitMQ, Eureka, Gateway và sáu business service. Client Web/Mobile không nằm trong compose backend mặc định.
+`docker-compose.yml` định nghĩa 12 thành phần gồm Web, tám dịch vụ Spring và PostgreSQL, Redis, RabbitMQ. Ứng dụng mobile chạy riêng và kết nối Gateway. Tên miền website của dự án là `exam.nova.io.vn`. Cấu hình Compose mô tả môi trường trong repo.
 
-Trong container, service dùng hostname Compose như `postgres`, `redis`, `rabbitmq`, `eureka`, `auth-service`, `question-service`, không dùng `localhost`. Profile được chọn bằng `SPRING_PROFILES_ACTIVE=docker` từ Compose.
+Các container dùng mạng `hau-exam-network` và kết nối theo tên service. Backend dùng profile `docker`. Các volume `postgres_data`, `rabbitmq_data` và `ai_documents` phục vụ lưu dữ liệu.
+
+Tạo `.env` từ `.env.example` và dùng cấu hình riêng cho môi trường phát triển.
 
 ```powershell
-docker compose --env-file .env.example config
+docker compose config --quiet
 docker compose up -d --build
 docker compose ps
-docker compose logs -f
 docker compose down
 ```
 
-`.env` không commit; chỉ commit `.env.example`. Volume PostgreSQL/RabbitMQ giữ dữ liệu phát triển. Xóa volume để reset là thao tác mất dữ liệu và chỉ dùng sau khi xác nhận.
+Giữ bí mật khi cấp cấu hình runtime, bao gồm tài khoản bootstrap, khóa JWT, mật khẩu hạ tầng và khóa tích hợp. Dùng `docker compose ps` và health check để xác nhận dịch vụ đang chạy.
 
-Cloudinary dùng chung `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` cho User, Question và Notification Service. Dashboard traffic dùng Vercel Web Analytics API qua `VERCEL_ANALYTICS_TOKEN`, `VERCEL_ANALYTICS_PROJECT_ID` và tùy chọn `VERCEL_ANALYTICS_TEAM_ID`; đây đều là biến backend, không đặt dưới tiền tố `VITE_`.
+## Tích hợp và khởi tạo tài khoản
 
-Compose config đã được xác minh trong môi trường phát triển; runtime phụ thuộc Docker daemon.
-# Bootstrap SYSTEM_ADMIN trong Docker
-
-Có thể bật bootstrap ở môi trường development bằng các biến
-`BOOTSTRAP_ADMIN_ENABLED`, `BOOTSTRAP_ADMIN_LECTURER_CODE`,
-`BOOTSTRAP_ADMIN_EMAIL`, `BOOTSTRAP_ADMIN_FULL_NAME`,
-`BOOTSTRAP_ADMIN_PASSWORD` và `BOOTSTRAP_ADMIN_FACULTY_ID`. Compose chỉ truyền
-giá trị từ `.env`; không chứa password literal và không copy `.env` vào image.
-Production phải thay placeholder bằng secret runtime, không dùng mật khẩu mặc
-định.
+- Docker Compose cấp cấu hình Cloudinary cho User, Question và Notification. Các biến `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` thuộc backend.
+- User Service dùng `VERCEL_ANALYTICS_TOKEN`, `VERCEL_ANALYTICS_PROJECT_ID` và `VERCEL_ANALYTICS_TEAM_ID` tùy chọn để đọc số liệu truy cập. Giữ token ở backend.
+- Môi trường phát triển có thể dùng nhóm biến `BOOTSTRAP_ADMIN_*` để khởi tạo Quản trị viên hệ thống. Xem `.env.example` để biết tên biến.

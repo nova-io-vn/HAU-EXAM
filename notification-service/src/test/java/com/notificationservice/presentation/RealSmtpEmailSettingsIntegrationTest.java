@@ -56,7 +56,7 @@ class RealSmtpEmailSettingsIntegrationTest {
         settings.put("smtpUsername", username);
         settings.put("smtpPassword", password);
         settings.put("fromEmail", username);
-        settings.put("fromName", "HAU QM");
+        settings.put("fromName", "HAU EXAM");
         settings.put("security", "STARTTLS");
         settings.put("enabled", true);
 

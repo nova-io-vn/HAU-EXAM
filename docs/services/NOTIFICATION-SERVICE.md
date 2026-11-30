@@ -18,4 +18,4 @@ Consume event từ auth, user, question, AI và exam. `QUESTION_*` nhận recipi
 
 ## 5. Scheduled/push/config
 
-Scheduled audience resolve qua User Service REST, không truy cập user DB; empty audience/failure chuyển FAILED. Expo push adapter và device-token API có trong source, nhưng provider thật/OS permission chưa live test. SMTP, WebSocket origin, User Service URL và internal token lấy từ profile/env. Port `8086`; root verify PASS.
+Scheduled audience resolve qua User Service REST, không truy cập user DB; empty audience/failure chuyển FAILED. Expo push adapter và device-token API có trong source, nhưng provider thật/OS permission chưa live test. SMTP, WebSocket origin, User Service URL và internal token lấy từ profile/env. Port `8086`.

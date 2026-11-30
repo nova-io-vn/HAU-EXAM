@@ -15,6 +15,7 @@ import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @RequestMapping("/api/v1/documents")
+@org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')")
 public class DocumentController {
     private final DocumentService service;
 

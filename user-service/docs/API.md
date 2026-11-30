@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/user-service/docs/API.md`
-
 # User Service --- API
 
 Nhóm API: - `/api/v1/users/me` - `/api/v1/users/{id}` -

@@ -22,4 +22,4 @@ RS256 ký bằng private key, JWKS chỉ public key. Role/faculty lấy từ acc
 
 ## 6. Profiles/chạy/test
 
-Port `8081`. Dev PostgreSQL/Redis/RabbitMQ/Eureka ở localhost; Docker dùng hostname. Prod cần key/env bắt buộc. `mvn -f auth-service/pom.xml test`; root verify đã PASS. Gửi mail trực tiếp từ Auth là NOT IMPLEMENTED; Notification đảm nhiệm delivery.
+Port `8081`. Dev PostgreSQL/Redis/RabbitMQ/Eureka ở localhost; Docker dùng hostname. Prod cần key/env bắt buộc. `mvn -f auth-service/pom.xml test`. Gửi mail trực tiếp từ Auth là NOT IMPLEMENTED; Notification đảm nhiệm delivery.

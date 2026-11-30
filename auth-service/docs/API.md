@@ -1,5 +1,3 @@
-> **Vị trí đặt file:** `backend/auth-service/docs/API.md`
-
 # Auth Service --- API
 
 `POST /api/v1/auth/register` nhận `lecturerCode`, `password`, `fullName`,

@@ -1,20 +1,17 @@
-> **Vị trí đặt file:** `backend/exam-service/docs/DATABASE.md`
+# Cơ sở dữ liệu Exam Service
 
-# Exam Service --- Database
+Exam Service lưu ma trận, bộ đề và thứ tự câu hỏi, phương án theo phiên bản. Dữ liệu từ Question Service được tham chiếu bằng định danh.
 
-Flyway V2 creates `exam_matrices`, `exam_matrix_rules`, `exam_templates`,
-`exams`, `exam_versions`, and `exam_question_references`. Question, subject,
-chapter, topic and user IDs are logical references; no cross-service foreign
-key exists.
+PostgreSQL `exam_db` có 7 bảng theo migration hiện tại.
 
-Flyway V4 adds knowledge-item buckets, generation configuration and seed/audit
-metadata, persisted question counts, and `exam_version_options` for stable
-answer display order. Existing versions are backfilled with their creator and
-question count; no Question Service foreign key is introduced.
+| Bảng | Migration tạo bảng |
+|---|---|
+| `exam_matrices` | V2 |
+| `exam_matrix_rules` | V2 |
+| `exam_templates` | V2 |
+| `exams` | V2 |
+| `exam_versions` | V2 |
+| `exam_question_references` | V2 |
+| `exam_version_options` | V4 |
 
-Database: `exam_db`.
-
-Owned entities: ExamMatrix, ExamMatrixRule/Distribution, ExamTemplate, Exam,
-ExamVersion, ExamQuestionReference, and ExamVersionOption.
-
-Question ID chỉ là logical reference. Không FK sang Question DB.
+Xem [migration](../src/main/resources/db/migration/) để tra cứu cột, khóa, chỉ mục và thay đổi lược đồ. Định danh xuyên dịch vụ là tham chiếu logic.

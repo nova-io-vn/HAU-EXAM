@@ -44,7 +44,7 @@ public class EmailSettingsService {
     public EmailSettingsService(JpaEmailSettingsRepository repository, SecretProtector protector,
             @Value("${spring.mail.host:}") String envHost, @Value("${spring.mail.port:587}") int envPort,
             @Value("${spring.mail.username:}") String envUsername, @Value("${spring.mail.password:}") String envPassword,
-            @Value("${notification.mail-from:}") String envFrom, @Value("${notification.mail-from-name:HAU QM}") String envFromName,
+            @Value("${notification.mail-from:}") String envFrom, @Value("${notification.mail-from-name:HAU EXAM}") String envFromName,
             @Value("${notification.mail-enabled:true}") boolean envEnabled,
             @Value("${spring.mail.properties.mail.smtp.auth:false}") boolean envAuth,
             @Value("${spring.mail.properties.mail.smtp.starttls.enable:false}") boolean envStartTls,
@@ -77,7 +77,7 @@ public class EmailSettingsService {
         if (enabled && !hasOldPassword && submittedPassword.isBlank() && security != EmailSecurity.NONE)
             throw invalid("Mật khẩu SMTP là bắt buộc khi bật gửi email lần đầu.");
         entity.setSmtpHost(host); entity.setSmtpPort(port); entity.setSmtpUsername(username); entity.setFromEmail(from);
-        entity.setFromName(fromName.isBlank() ? "HAU QM" : fromName); entity.setSecurity(security); entity.setEnabled(enabled); entity.setUpdatedAt(Instant.now());
+        entity.setFromName(fromName.isBlank() ? "HAU EXAM" : fromName); entity.setSecurity(security); entity.setEnabled(enabled); entity.setUpdatedAt(Instant.now());
         if (!submittedPassword.isBlank()) entity.setSmtpPasswordEncrypted(protector.encrypt(submittedPassword));
         return response(repository.save(entity));
     }
@@ -100,7 +100,7 @@ public class EmailSettingsService {
         entity.setSmtpUsername(trim(envUsername));
         if (!trim(envPassword).isBlank()) entity.setSmtpPasswordEncrypted(protector.encrypt(envPassword.trim()));
         entity.setFromEmail(envFrom.trim());
-        entity.setFromName(trim(envFromName).isBlank() ? "HAU QM" : envFromName.trim());
+        entity.setFromName(trim(envFromName).isBlank() ? "HAU EXAM" : envFromName.trim());
         entity.setSecurity(envStartTls || envStartTlsRequired ? EmailSecurity.STARTTLS : EmailSecurity.NONE);
         entity.setEnabled(envEnabled);
         entity.setCreatedAt(now);
@@ -111,7 +111,7 @@ public class EmailSettingsService {
         return true;
     }
 
-    public void sendTest(String recipient) { sendInternal(recipient, "[HAU QM] Kiểm tra cấu hình email", "Xin chào,\n\nĐây là email kiểm tra cấu hình gửi thư của hệ thống HAU QM.\n\nNếu bạn nhận được email này, cấu hình SMTP đang hoạt động bình thường.\n\nHAU QM System", "test-email"); }
+    public void sendTest(String recipient) { sendInternal(recipient, "[HAU EXAM] Kiểm tra cấu hình email", "Xin chào,\n\nĐây là email kiểm tra cấu hình gửi thư của hệ thống HAU EXAM.\n\nNếu bạn nhận được email này, cấu hình SMTP đang hoạt động bình thường.\n\nHAU EXAM", "test-email"); }
 
     public void send(String recipient, String subject, String content) {
         sendInternal(recipient, subject, content, "notification-email");

@@ -37,14 +37,14 @@ class EmailSettingsServiceTest {
     @BeforeEach
     void setUp() {
         protector = new SecretProtector("0123456789abcdef0123456789abcdef");
-        service = new EmailSettingsService(repository, protector, "", 587, "", "", "", "HAU QM",
+        service = new EmailSettingsService(repository, protector, "", 587, "", "", "", "HAU EXAM",
                 false, false, false, false);
     }
 
     @Test
     void mapsStartTlsToExplicitTlsWithoutImplicitSsl() {
         var sender = service.createSender(new EmailSettingsService.MailConfig(
-                "smtp.gmail.com", 587, "sender@example.com", "secret", "sender@example.com", "HAU QM",
+                "smtp.gmail.com", 587, "sender@example.com", "secret", "sender@example.com", "HAU EXAM",
                 EmailSecurity.STARTTLS, true, true));
 
         assertThat(sender.getPort()).isEqualTo(587);
@@ -58,7 +58,7 @@ class EmailSettingsServiceTest {
     @Test
     void mapsSslTlsToImplicitSslWithoutStartTls() {
         var sender = service.createSender(new EmailSettingsService.MailConfig(
-                "smtp.gmail.com", 465, "sender@example.com", "secret", "sender@example.com", "HAU QM",
+                "smtp.gmail.com", 465, "sender@example.com", "secret", "sender@example.com", "HAU EXAM",
                 EmailSecurity.SSL_TLS, true, true));
 
         assertThat(sender.getPort()).isEqualTo(465);
@@ -170,7 +170,7 @@ class EmailSettingsServiceTest {
 
     private SmtpSettingsRequest request(String password) {
         return new SmtpSettingsRequest("smtp.gmail.com", 587, "sender@example.com", password,
-                "sender@example.com", "HAU QM", EmailSecurity.STARTTLS, true);
+                "sender@example.com", "HAU EXAM", EmailSecurity.STARTTLS, true);
     }
 
     private EmailSettingsEntity storedSettings() {
@@ -180,7 +180,7 @@ class EmailSettingsServiceTest {
         entity.setSmtpPort(587);
         entity.setSmtpUsername("sender@example.com");
         entity.setFromEmail("sender@example.com");
-        entity.setFromName("HAU QM");
+        entity.setFromName("HAU EXAM");
         entity.setSecurity(EmailSecurity.STARTTLS);
         entity.setEnabled(true);
         entity.setCreatedAt(Instant.now());

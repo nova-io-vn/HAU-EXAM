@@ -54,8 +54,17 @@ public class AiResultRestClient implements AiResultClient {
             String label = text(o, "label");
             os.add(new GeneratedOption(label, text(o, "content"), null, null, label.equals(correct), i++));
         }
-        UUID topic = n.hasNonNull("topicId") ? UUID.fromString(n.get("topicId").asText()) : null;
+        UUID topic = optionalTopic(n.get("topicId"));
         return new GeneratedQuestion(source, content, null, null, QuestionType.SINGLE_CHOICE, d, topic, List.copyOf(os));
+    }
+
+    private UUID optionalTopic(JsonNode node) {
+        if (node == null || !node.isTextual() || node.asText().isBlank()) return null;
+        try {
+            return UUID.fromString(node.asText());
+        } catch (IllegalArgumentException ignored) {
+            return null;
+        }
     }
 
     private String text(JsonNode n, String f) {

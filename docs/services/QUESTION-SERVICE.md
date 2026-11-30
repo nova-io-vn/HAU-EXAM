@@ -20,4 +20,4 @@ Phân công câu hỏi cho USER cũng cấp quyền đọc taxonomy và tạo c�
 
 ## 5. Rabbit/Redis/config/test
 
-Publish question workflow events; consume `ai.generation.completed`, có retry/DLQ hữu hạn. Redis không có cache nghiệp vụ được xác nhận trong source hiện tại. Port `8083`; AI URL dev localhost, Docker service name. Root verify PASS; live AI/Rabbit chưa test khi thiếu daemon.
+Publish question workflow events; consume `ai.generation.completed`, có retry/DLQ hữu hạn. Redis không có cache nghiệp vụ được xác nhận trong source hiện tại. Port `8083`; AI URL dev localhost, Docker service name.

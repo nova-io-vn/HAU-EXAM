@@ -12,6 +12,16 @@ on:
       - "exam-service/**"
       - "ai-service/**"
       - "notification-service/**"
+      - ".dockerignore"
+      - "pom.xml"
+      - ".github/workflows/backend-services-ci.yml"
+
+  pull_request:
+    branches: [main]
+    paths:
+      - "gateway/**"
+      - "*-service/**"
+      - ".dockerignore"
       - "pom.xml"
       - ".github/workflows/backend-services-ci.yml"
 
@@ -19,11 +29,23 @@ on:
 
 permissions:
   contents: read
-  packages: write
 
 jobs:
+  verify:
+    name: Verify backend services
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - run: mvn -B -ntp -pl gateway,auth-service,user-service,question-service,exam-service,ai-service,notification-service -am verify
+
   detect-changes:
     name: Detect changed services
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
 
     outputs:
@@ -34,11 +56,14 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Detect changed services
         id: changes
         shell: bash
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
         run: |
           set -euo pipefail
 
@@ -52,47 +77,32 @@ jobs:
             notification-service
           )
 
-          # Manual run: deploy all services.
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            SERVICES_JSON=$(printf '%s\n' "${ALL_SERVICES[@]}" | jq -R . | jq -sc .)
-
-            echo "services=$SERVICES_JSON" >> "$GITHUB_OUTPUT"
+          emit_services() {
+            local services_json
+            services_json=$(printf '%s\n' "$@" | jq -R . | jq -sc .)
+            echo "services=$services_json" >> "$GITHUB_OUTPUT"
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            printf '%s\n' "$@"
+          }
 
-            echo "Manual run - all services selected:"
-            printf '%s\n' "${ALL_SERVICES[@]}"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] ||
+             ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            emit_services "${ALL_SERVICES[@]}"
             exit 0
           fi
 
-          BEFORE="${{ github.event.before }}"
-          AFTER="${{ github.sha }}"
+          CHANGED_FILES="$(git diff --name-only "$BEFORE" "$AFTER")"
+          printf '%s\n' "$CHANGED_FILES"
 
-          # New branch / unavailable previous SHA fallback.
-          if [ -z "$BEFORE" ] || \
-             [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
-            BEFORE="${AFTER}^"
-          fi
-
-          git diff --name-only "$BEFORE" "$AFTER" > /tmp/changed-files.txt
-
-          echo "Changed files:"
-          cat /tmp/changed-files.txt
-
-          # Root pom.xml can affect every Maven service.
-          if grep -qx "pom.xml" /tmp/changed-files.txt; then
-            SERVICES_JSON=$(printf '%s\n' "${ALL_SERVICES[@]}" | jq -R . | jq -sc .)
-
-            echo "services=$SERVICES_JSON" >> "$GITHUB_OUTPUT"
-            echo "has_changes=true" >> "$GITHUB_OUTPUT"
-
-            echo "Root pom.xml changed - all services selected."
+          # Both shared files are read when building every service's image.
+          if grep -Fxq -e pom.xml -e .dockerignore <<< "$CHANGED_FILES"; then
+            emit_services "${ALL_SERVICES[@]}"
             exit 0
           fi
 
           CHANGED_SERVICES=()
-
           for SERVICE in "${ALL_SERVICES[@]}"; do
-            if grep -q "^${SERVICE}/" /tmp/changed-files.txt; then
+            if grep -q "^${SERVICE}/" <<< "$CHANGED_FILES"; then
               CHANGED_SERVICES+=("$SERVICE")
             fi
           done
@@ -100,25 +110,20 @@ jobs:
           if [ "${#CHANGED_SERVICES[@]}" -eq 0 ]; then
             echo 'services=[]' >> "$GITHUB_OUTPUT"
             echo 'has_changes=false' >> "$GITHUB_OUTPUT"
-            echo "No backend service changes detected."
-            exit 0
+          else
+            emit_services "${CHANGED_SERVICES[@]}"
           fi
-
-          SERVICES_JSON=$(printf '%s\n' "${CHANGED_SERVICES[@]}" | jq -R . | jq -sc .)
-
-          echo "services=$SERVICES_JSON" >> "$GITHUB_OUTPUT"
-          echo "has_changes=true" >> "$GITHUB_OUTPUT"
-
-          echo "Selected services:"
-          printf '%s\n' "${CHANGED_SERVICES[@]}"
 
   build-images:
     name: Build ${{ matrix.service }}
-    needs: detect-changes
+    needs: [verify, detect-changes]
 
     if: needs.detect-changes.outputs.has_changes == 'true'
 
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
 
     strategy:
       fail-fast: false
@@ -151,11 +156,6 @@ jobs:
     needs:
       - detect-changes
       - build-images
-
-    if: |
-      always() &&
-      needs.detect-changes.outputs.has_changes == 'true' &&
-      needs.build-images.result == 'success'
 
     runs-on: self-hosted
 

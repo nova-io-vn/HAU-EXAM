@@ -1,11 +1,10 @@
-# 11. Kiểm thử
+# Kiểm thử HAU Exam
 
-| Loại | Ý nghĩa | Trạng thái |
-|---|---|---|
-| Unit/Application | Domain, use case, adapter bằng JUnit/Mockito | Có ở nhiều service |
-| Integration | Spring context, JPA/Flyway H2, security/JWKS, event contract | `mvn clean verify` PASS |
-| E2E fixture | Playwright đi qua UI nhưng mock Gateway boundary | 8/8 PASS hai lần |
-| Live E2E | Gateway/RabbitMQ/DB/AI thật | NOT TESTED trong lượt cuối vì Docker daemon unavailable |
-| Build test | Maven, Web lint/build, Mobile typecheck | PASS |
+| Phạm vi | Lệnh kiểm tra |
+|---|---|
+| Backend | `mvn clean verify` ở thư mục gốc |
+| Web | `npm test`, `npm run lint`, `npm run build` trong `hau-exam/` |
+| Web E2E | `npm run test:e2e` trong `hau-exam/`. Playwright dùng fixture tại ranh giới Gateway. |
+| Mobile | `npm run typecheck`, `npm run lint`, `npm run validate:export` trong `hau-exam-app/` |
 
-Lệnh backend: `mvn clean verify`. Web: `npm run lint`, `npm run build`, `npm run test:e2e`. Mobile hiện có `npm run typecheck`; native Android/iOS phụ thuộc môi trường Expo/SDK.
+Khi báo cáo kết quả, ghi phiên bản mã nguồn, môi trường, lệnh và kết quả thực tế. Kiểm tra liên dịch vụ, SMTP, nhà cung cấp AI, WebSocket và push trên thiết bị cần minh chứng riêng từ môi trường chạy. Xem [báo cáo QA lịch sử](QA_REPORT_2026-10-28.md).

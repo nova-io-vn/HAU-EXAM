@@ -20,15 +20,16 @@ import java.util.stream.Collectors;
 @Transactional(readOnly = true)
 public class AiJobQueryService {
     private static final DateTimeFormatter CODE_DATE=DateTimeFormatter.ofPattern("yyyyMMdd").withZone(ZoneOffset.UTC);
-    private static final Set<String> SAFE_CONFIG=Set.of("count","difficulty","language","includeImages","additionalRequirements","analysisType");
+    private static final Set<String> SAFE_CONFIG=Set.of("count","difficulty","language","includeImages","additionalRequirements","analysisType",
+            "contextMode","retrievalQuery","retrievalTopK","chunkSize","chunkOverlap");
     private final AiJobRepository jobs; private final AiResultRepository results; private final DocumentRepository documents;
-    private final UserDirectoryPort users; private final CatalogDirectoryPort catalogs; private final AiRuntimeMetadataPort runtime; private final ObjectMapper mapper; private final Clock clock; private final Duration stuckThreshold;
+    private final UserDirectoryPort users; private final CatalogDirectoryPort catalogs; private final AiRuntimeMetadataPort runtime; private final GenerationTraceRepository traces; private final ObjectMapper mapper; private final Clock clock; private final Duration stuckThreshold;
     public AiJobQueryService(AiJobRepository jobs,AiResultRepository results,DocumentRepository documents,UserDirectoryPort users,
-                             CatalogDirectoryPort catalogs,AiRuntimeMetadataPort runtime,ObjectMapper mapper){this(jobs,results,documents,users,catalogs,runtime,mapper,Clock.systemUTC(),Duration.ofMinutes(15));}
+                             CatalogDirectoryPort catalogs,AiRuntimeMetadataPort runtime,ObjectMapper mapper){this(jobs,results,documents,users,catalogs,runtime,null,mapper,Clock.systemUTC(),Duration.ofMinutes(15));}
     @Autowired
     public AiJobQueryService(AiJobRepository jobs,AiResultRepository results,DocumentRepository documents,UserDirectoryPort users,
-                             CatalogDirectoryPort catalogs,AiRuntimeMetadataPort runtime,ObjectMapper mapper,Clock clock,
-                             @Value("${ai.jobs.stuck-threshold:PT15M}") Duration stuckThreshold){this.jobs=jobs;this.results=results;this.documents=documents;this.users=users;this.catalogs=catalogs;this.runtime=runtime;this.mapper=mapper;this.clock=clock;this.stuckThreshold=stuckThreshold;}
+                             CatalogDirectoryPort catalogs,AiRuntimeMetadataPort runtime,GenerationTraceRepository traces,ObjectMapper mapper,Clock clock,
+                             @Value("${ai.jobs.stuck-threshold:PT15M}") Duration stuckThreshold){this.jobs=jobs;this.results=results;this.documents=documents;this.users=users;this.catalogs=catalogs;this.runtime=runtime;this.traces=traces;this.mapper=mapper;this.clock=clock;this.stuckThreshold=stuckThreshold;}
 
     public WorkspacePage<Summary> all(int page,int size){
         if(page<0||size<1||size>100)throw new IllegalArgumentException("Invalid pagination");
@@ -47,9 +48,10 @@ public class AiJobQueryService {
         JsonNode request=parse(job.requestJson());Map<String,Object> config=new LinkedHashMap<>();
         SAFE_CONFIG.forEach(key->{JsonNode value=request.path(key);if(!value.isMissingNode()&&!value.isNull())config.put(key,safeValue(value));});
         String description=redact(text(request,"description"));
+        GenerationTrace trace=traces==null?null:traces.findByJobId(id).orElse(null);
         var provider=runtime.current();
         return new Detail(summary,job.documentId()!=null?"DOCUMENT":description!=null?"DESCRIPTION":"DIRECT",document,description,
-                Collections.unmodifiableMap(config),provider.provider(),provider.model(),countField(result,"acceptedCount","savedCount"),countField(result,"rejectedCount","validationRejectedCount"),result,job.errorCode(),safeError(job.errorCode()));
+                Collections.unmodifiableMap(config),trace==null?provider.provider():trace.provider(),trace==null?provider.model():trace.model(),countField(result,"acceptedCount","savedCount"),countField(result,"rejectedCount","validationRejectedCount"),result,job.errorCode(),safeError(job.errorCode()),trace);
     }
 
     private WorkspacePage<Summary> mapPage(WorkspacePage<AiJob> source){

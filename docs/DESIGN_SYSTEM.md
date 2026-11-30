@@ -12,5 +12,5 @@ Không glassmorphism đại trà. - Không bo góc quá mức. - Ưu tiên
 typography, spacing, hierarchy và accessibility.
 
 Nếu design system chi tiết được đặt tại
-`frontend/docs/DESIGN_SYSTEM.md`, file đó là nguồn tham chiếu trực tiếp
+`hau-exam/docs/DESIGN_SYSTEM.md`, file đó là nguồn tham chiếu trực tiếp
 cho frontend.
