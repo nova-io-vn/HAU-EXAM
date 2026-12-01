@@ -20,6 +20,7 @@ import org.springframework.web.multipart.MultipartFile;
 @RestController
 @RequestMapping("/api/v1/questions")
 public class QuestionController {
+    private static final String QUESTION_ID = "/{id:[0-9a-fA-F-]{36}}";
     private final QuestionService service;
     private final ActorResolver actors;
     private final com.questionservice.application.service.ImageStorageService imageStorage;
@@ -86,25 +87,25 @@ public class QuestionController {
         return ApiResponse.ok(service.statistics(actors.from(jwt)));
     }
 
-    @PostMapping("/{id}/submit")
+    @PostMapping(QUESTION_ID + "/submit")
     @PreAuthorize("hasRole('USER')")
     public ApiResponse<QuestionResponse> submit(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c) {
         return ApiResponse.ok(QuestionResponse.from(service.submit(id, actors.from(jwt), c)));
     }
 
-    @PostMapping("/{id}/approve")
+    @PostMapping(QUESTION_ID + "/approve")
     @PreAuthorize("hasRole('SUBJECT_ADMIN')")
     public ApiResponse<QuestionResponse> approve(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @RequestBody(required = false) ReviewRequest r) {
         return ApiResponse.ok(QuestionResponse.from(service.approve(id, actors.from(jwt), r == null ? null : r.reason(), c)));
     }
 
-    @PostMapping("/{id}/reject")
+    @PostMapping(QUESTION_ID + "/reject")
     @PreAuthorize("hasRole('SUBJECT_ADMIN')")
     public ApiResponse<QuestionResponse> reject(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody ReviewRequest r) {
         return ApiResponse.ok(QuestionResponse.from(service.reject(id, actors.from(jwt), r.reason(), c)));
     }
 
-    @PostMapping("/{id}/request-revision")
+    @PostMapping(QUESTION_ID + "/request-revision")
     @PreAuthorize("hasRole('SUBJECT_ADMIN')")
     public ApiResponse<QuestionResponse> revision(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody ReviewRequest r) {
         return ApiResponse.ok(QuestionResponse.from(service.requestRevision(id, actors.from(jwt), r.reason(), c)));

@@ -69,9 +69,6 @@ public class EventNotificationService implements EventNotificationUseCase {
         }
         if (type == NotificationType.NEW_USER_REGISTERED || type == NotificationType.QUESTION_SUBMITTED || type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
             fanout(type, payload);
-            if (type == NotificationType.NEW_USER_REGISTERED && payload.get("email") != null) {
-                email.send(string(payload,"email"), title(type), renderer.render(string(payload,"fullName"), title(type), content(type,payload), "Xem tài khoản", website()+"/admin/registrations"));
-            }
             inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
             return true;
         }
@@ -79,12 +76,6 @@ public class EventNotificationService implements EventNotificationUseCase {
         deliver(recipient, type, payload);
         if ((type == NotificationType.USER_APPROVED || type == NotificationType.USER_REJECTED) && payload.get("email") != null) {
             email.send(string(payload,"email"), title(type), renderer.render(string(payload,"fullName"), title(type), content(type,payload), "Đăng nhập HAU EXAM", website()+"/login"));
-        }
-        if (isQuestionEmail(type) && contacts != null) {
-            UserContact contact = contacts.resolve(recipient);
-            if (contact != null && contact.email() != null && !contact.email().isBlank()) {
-                email.send(contact.email(), title(type), renderer.render(contact.fullName(), title(type), questionBody(type,payload,contact), "Xem câu hỏi", website()+"/questions/"+string(payload,"questionId")));
-            }
         }
         inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
         return true;
@@ -96,7 +87,6 @@ public class EventNotificationService implements EventNotificationUseCase {
         if (audience != null) {
             for (Recipient r : audience.resolve(role, faculty)) {
                 deliver(r.userId(), type, p);
-                if (r.email() != null && !r.email().isBlank()) email.send(r.email(), title(type), renderer.render(string(p,"fullName"), title(type), content(type,p), "Mở HAU EXAM", website()));
             }
         }
         if (type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
@@ -197,12 +187,11 @@ public class EventNotificationService implements EventNotificationUseCase {
     };}
     private String telegramBody(NotificationType t, Map<String,Object> p) { return "HAU EXAM\n━━━━━━━━━━━━\n\n"+content(t,p)+"\n\nXem tại:\n"+website(); }
     private String otpBody(Map<String,Object> p) { return "Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản HAU EXAM của bạn.\n\nMã xác thực:  "+required(p,"otp")+"\n\nMã có hiệu lực trong 5 phút. Nếu bạn không thực hiện yêu cầu này, hãy bỏ qua email."; }
-    private String questionBody(NotificationType t, Map<String,Object> p, UserContact c) { return content(t,p)+" Vui lòng mở HAU EXAM để xem chi tiết."; }
     private String safePreview(Map<String,Object> p) { String value=string(p,"questionPreview"); return value==null||value.isBlank()?"Nội dung câu hỏi":value; }
     private String reviewReason(Map<String,Object> p) { String reason=string(p,"reviewComment"); return reason==null||reason.isBlank()?"":" Lý do: "+reason; }
-    private boolean isQuestionEmail(NotificationType t) { return t==NotificationType.QUESTION_APPROVED || t==NotificationType.QUESTION_REJECTED || t==NotificationType.QUESTION_REVISION_REQUESTED; }
+    private boolean isQuestionReview(NotificationType t) { return t==NotificationType.QUESTION_APPROVED || t==NotificationType.QUESTION_REJECTED || t==NotificationType.QUESTION_REVISION_REQUESTED; }
     private String referenceId(NotificationType t, Map<String,Object> p) { if (t==NotificationType.NEW_USER_REGISTERED) return null; if (t==NotificationType.QUESTION_ASSIGNMENT_CREATED) return string(p,"assignmentId"); if (t==NotificationType.AI_JOB_CREATED || t==NotificationType.AI_JOB_PROCESSING || t==NotificationType.AI_GENERATION_COMPLETED || t==NotificationType.AI_GENERATION_FAILED) return string(p,"jobId"); return string(p,"questionId"); }
-    private String referenceType(NotificationType t, Map<String,Object> p) { if (t==NotificationType.NEW_USER_REGISTERED) return "PENDING_USERS"; if (t==NotificationType.QUESTION_ASSIGNMENT_CREATED) return "QUESTION_ASSIGNMENT"; if (t==NotificationType.AI_JOB_CREATED || t==NotificationType.AI_JOB_PROCESSING || t==NotificationType.AI_GENERATION_COMPLETED || t==NotificationType.AI_GENERATION_FAILED) return "AI_JOB"; return t==NotificationType.QUESTION_SUBMITTED || isQuestionEmail(t) ? "QUESTION" : null; }
+    private String referenceType(NotificationType t, Map<String,Object> p) { if (t==NotificationType.NEW_USER_REGISTERED) return "PENDING_USERS"; if (t==NotificationType.QUESTION_ASSIGNMENT_CREATED) return "QUESTION_ASSIGNMENT"; if (t==NotificationType.AI_JOB_CREATED || t==NotificationType.AI_JOB_PROCESSING || t==NotificationType.AI_GENERATION_COMPLETED || t==NotificationType.AI_GENERATION_FAILED) return "AI_JOB"; return t==NotificationType.QUESTION_SUBMITTED || isQuestionReview(t) ? "QUESTION" : null; }
     private String website() { return "https://exam.nova.io.vn"; }
     private String displayName(Map<String,Object> p) {
         String name = string(p, "fullName");

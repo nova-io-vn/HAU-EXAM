@@ -40,6 +40,7 @@ spring:
 
 notification:
   mail-from: no-reply@hau.edu.vn
+  digest-cron: "-"
   retry-delay-ms: 100
   scheduler-delay-ms: 600000
   websocket:

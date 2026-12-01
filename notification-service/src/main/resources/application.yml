@@ -19,6 +19,8 @@ spring:
 notification:
   retry-delay-ms: ${NOTIFICATION_RETRY_DELAY_MS:5000}
   scheduler-delay-ms: ${NOTIFICATION_SCHEDULER_DELAY_MS:5000}
+  digest-cron: "${NOTIFICATION_EMAIL_DIGEST_CRON:0 0 17 * * *}"
+  digest-timezone: "${NOTIFICATION_EMAIL_DIGEST_TIMEZONE:Asia/Ho_Chi_Minh}"
   mail-enabled: ${SMTP_ENABLED:true}
   mail-from-name: ${SMTP_FROM_NAME:HAU EXAM}
   system-name: ${HAU_QM_SYSTEM_NAME:HAU EXAM}

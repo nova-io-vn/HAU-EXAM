@@ -54,11 +54,17 @@ public class QuestionService {
     public Question update(UUID id, Actor actor, QuestionInput in) {
         var q = get(id);
         owner(q, actor);
+        boolean classifyAiDraft = q.source() == QuestionSource.AI
+                && q.assignmentId() == null && in.knowledgeItemId() != null;
+        if (classifyAiDraft && (!q.subjectId().equals(in.subjectId()) || !q.chapterId().equals(in.chapterId())))
+            throw new IllegalArgumentException("AI draft classification must stay in its original chapter");
         String oldImage = q.storageKey();
         var oldOptionImages = q.options().stream().map(QuestionOption::storageKey).filter(Objects::nonNull).toList();
         validateTaxonomy(in.subjectId(), in.chapterId(), in.topicId(), in.knowledgeItemId(), actor.facultyId());
         requireAssignment(in.subjectId(), actor);
-        q.edit(in.content(), in.imageUrl(), in.storageKey(), in.type(), in.difficulty(), withIds(in.options()), Instant.now(clock));
+        q.edit(in.content(), in.imageUrl(), in.storageKey(), in.type(), in.difficulty(),
+                preserveOptionIds(in.options(), q.options()), Instant.now(clock));
+        if (classifyAiDraft) q.classifyAiDraft(in.topicId(), in.knowledgeItemId());
         var saved = repository.save(q);
         if (oldImage != null && !Objects.equals(oldImage, saved.storageKey())) deleteImage(oldImage);
         saved.options().forEach(option -> oldOptionImages.stream().filter(old -> !Objects.equals(old, option.storageKey())).forEach(this::deleteImage));
@@ -224,6 +230,19 @@ public class QuestionService {
 
     private static List<QuestionOption> withIds(List<QuestionOption> options) {
         return options.stream().map(o -> new QuestionOption(o.id() == null ? UUID.randomUUID() : o.id(), o.label(), o.content(), o.imageUrl(), o.storageKey(), o.correct(), o.sortOrder())).toList();
+    }
+
+    private static List<QuestionOption> preserveOptionIds(List<QuestionOption> incoming, List<QuestionOption> existing) {
+        Map<String, UUID> idsByLabel = new HashMap<>();
+        for (QuestionOption option : existing) {
+            idsByLabel.put(option.label().toUpperCase(Locale.ROOT), option.id());
+        }
+        return incoming.stream().map(option -> {
+            UUID id = idsByLabel.get(option.label().toUpperCase(Locale.ROOT));
+            return new QuestionOption(id == null ? UUID.randomUUID() : id,
+                    option.label(), option.content(), option.imageUrl(), option.storageKey(),
+                    option.correct(), option.sortOrder());
+        }).toList();
     }
 
     private void deleteImage(String publicId) { if (imageStorage != null) imageStorage.delete(publicId); }

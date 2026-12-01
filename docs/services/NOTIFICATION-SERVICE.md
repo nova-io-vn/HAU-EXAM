@@ -18,4 +18,8 @@ Consume event từ auth, user, question, AI và exam. `QUESTION_*` nhận recipi
 
 ## 5. Scheduled/push/config
 
+Email nghiệp vụ được gửi theo bản tổng hợp lúc 17:00 (giờ Việt Nam). Mỗi tài khoản nhận tối đa một bản trong ngày, chỉ khi có thông báo thuộc nhóm tổng hợp còn chưa đọc trong 24 giờ qua. Email có số lượng theo nhóm và liên kết tới trang Thông báo. OTP, kết quả xét duyệt tài khoản, phản hồi liên hệ và email kiểm tra SMTP được gửi theo yêu cầu tương ứng.
+
+Có thể chỉnh lịch bằng `NOTIFICATION_EMAIL_DIGEST_CRON` và múi giờ bằng `NOTIFICATION_EMAIL_DIGEST_TIMEZONE`. Đặt cron thành `-` để tắt bản tổng hợp. Trạng thái gửi được chặn trùng theo tài khoản và ngày trong PostgreSQL.
+
 Scheduled audience resolve qua User Service REST, không truy cập user DB; empty audience/failure chuyển FAILED. Expo push adapter và device-token API có trong source, nhưng provider thật/OS permission chưa live test. SMTP, WebSocket origin, User Service URL và internal token lấy từ profile/env. Port `8086`.

@@ -9,8 +9,8 @@ public final class Question {
     private final String facultyId;
     private final UUID subjectId;
     private final UUID chapterId;
-    private final UUID topicId;
-    private final UUID knowledgeItemId;
+    private UUID topicId;
+    private UUID knowledgeItemId;
     private final UUID assignmentId;
     private String content;
     private String imageUrl;
@@ -89,6 +89,14 @@ public final class Question {
         validateOptions(type, options); this.content = required(content, "content"); this.imageUrl = imageUrl;
         this.storageKey = storageKey; this.type = type; this.difficulty = difficulty; this.options = List.copyOf(options);
         this.status = QuestionStatus.DRAFT; this.updatedAt = now;
+    }
+
+    public void classifyAiDraft(UUID topicId, UUID knowledgeItemId) {
+        requireStatus(QuestionStatus.DRAFT);
+        if (source != QuestionSource.AI || assignmentId != null)
+            throw new InvalidTransitionException("Only an unassigned AI draft can be reclassified");
+        this.topicId = Objects.requireNonNull(topicId);
+        this.knowledgeItemId = Objects.requireNonNull(knowledgeItemId);
     }
     public void submit(Instant now) { requireStatus(QuestionStatus.DRAFT); status = QuestionStatus.PENDING_REVIEW; updatedAt = now; }
     public void submit(UUID actorId, Instant now) {

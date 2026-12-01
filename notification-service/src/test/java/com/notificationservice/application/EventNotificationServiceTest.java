@@ -1,7 +1,6 @@
 package com.notificationservice.application;
 
 import com.notificationservice.application.dto.IncomingEvent;
-import com.notificationservice.application.dto.UserContact;
 import com.notificationservice.application.port.out.*;
 import com.notificationservice.application.service.EventNotificationService;
 import com.notificationservice.domain.repository.*;
@@ -12,18 +11,18 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.Mockito.*;
 
 class EventNotificationServiceTest {
-    @Test void questionApprovalResolvesAuthorAndSendsEmailOnlyOnce() {
+    @Test void questionApprovalIsStoredOnceWithoutAnImmediateEmail() {
         var repository = mock(NotificationRepository.class); var tokens = mock(DeviceTokenRepository.class); var inbox = mock(ProcessedEventStore.class); var ws = mock(RealtimeNotifier.class); var push = mock(PushProvider.class); var mail = mock(EmailSender.class); var contacts = mock(UserContactResolver.class);
         when(repository.save(any())).thenAnswer(invocation -> invocation.getArgument(0)); when(tokens.findActiveByUser(any())).thenReturn(List.of());
         UUID author = UUID.randomUUID(), eventId = UUID.randomUUID();
-        when(contacts.resolve(author)).thenReturn(new UserContact(author, "GV001", "Nguyen Van A", "a@hau.edu.vn", "CNTT", "USER", null));
         var service = new EventNotificationService(repository, tokens, inbox, ws, push, mail, Clock.systemUTC(), contacts);
         var payload = Map.<String,Object>of("authorUserId", author.toString(), "questionId", UUID.randomUUID().toString(), "reviewComment", "Đã đạt");
         assertThat(service.handle(new IncomingEvent(eventId, "QUESTION_APPROVED", UUID.randomUUID(), payload))).isTrue();
-        verify(mail).send(eq("a@hau.edu.vn"), contains("đã được phê duyệt"), contains("Nguyen Van A"));
         when(inbox.exists(eventId)).thenReturn(true);
         assertThat(service.handle(new IncomingEvent(eventId, "QUESTION_APPROVED", UUID.randomUUID(), payload))).isFalse();
-        verify(mail, times(1)).send(any(), any(), any());
+        verify(repository, times(1)).save(any());
+        verify(ws, times(1)).send(any());
+        verifyNoInteractions(mail, contacts);
     }
 
     @Test void otpUsesEmailOnlyAndDuplicateIsSkipped() {
