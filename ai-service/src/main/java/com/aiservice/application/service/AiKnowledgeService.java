@@ -10,7 +10,20 @@ import com.aiservice.application.port.out.*; import com.aiservice.infrastructure
  @Transactional(readOnly=true) public long chunkCount(UUID documentId){return chunks.countByDocumentId(documentId);}
  @Transactional(readOnly=true) public AiKnowledgeDocumentEntity document(UUID id){return documents.findById(id).orElseThrow(()->new NotFoundException("Knowledge document not found"));}
  @Transactional(readOnly=true) public List<AiKnowledgeChunkEntity> chunks(UUID id){document(id);return chunks.findByDocumentIdOrderByChunkIndex(id);}
- @Transactional(readOnly=true) public List<Source> retrieve(String question,int limit){var q=vector(question);return documents.findByEnabledTrueAndStatusOrderByUpdatedAtDesc("READY").stream().flatMap(d->chunks.findByDocumentIdOrderByChunkIndex(d.id).stream().map(c->new Scored(d,c,cosine(q,parse(c.embedding))))).filter(x->x.score>=0.08).sorted(Comparator.comparingDouble((Scored x)->x.score).reversed()).limit(limit).map(x->new Source(x.document.id,x.document.title,location(x.chunk.text),excerpt(x.chunk.text))).toList();}
+ @Transactional(readOnly=true) public List<Source> retrieve(String question, int limit) {
+    var query = vector(question);
+    return documents.findByEnabledTrueAndStatusOrderByUpdatedAtDesc("READY").stream()
+            .filter(document -> !KuteSafety.containsSecret(document.title))
+            .flatMap(document -> chunks.findByDocumentIdOrderByChunkIndex(document.id).stream()
+                    .filter(chunk -> !KuteSafety.containsSecret(chunk.text))
+                    .map(chunk -> new Scored(document, chunk, cosine(query, parse(chunk.embedding)))))
+            .filter(result -> result.score >= 0.08)
+            .sorted(Comparator.comparingDouble((Scored result) -> result.score).reversed())
+            .limit(limit)
+            .map(result -> new Source(result.document.id, result.document.title,
+                    location(result.chunk.text), excerpt(result.chunk.text)))
+            .toList();
+ }
  @Transactional(readOnly=true) public List<DebugSource> debugRetrieve(String question,int limit){var q=vector(question);return documents.findByEnabledTrueAndStatusOrderByUpdatedAtDesc("READY").stream().flatMap(d->chunks.findByDocumentIdOrderByChunkIndex(d.id).stream().map(c->new Scored(d,c,cosine(q,parse(c.embedding))))).sorted(Comparator.comparingDouble((Scored x)->x.score).reversed()).limit(Math.max(1,Math.min(limit,20))).map(x->new DebugSource(x.document.id,x.document.title,x.chunk.heading,x.chunk.pageNumber,x.chunk.chunkIndex,x.score,excerpt(x.chunk.text),x.document.embeddingProvider,x.document.embeddingModel,x.document.embeddingDimension)).toList();}
  private void index(AiKnowledgeDocumentEntity d,String text){int i=0;for(String section:semanticChunks(text)){var c=new AiKnowledgeChunkEntity();c.id=UUID.randomUUID();c.documentId=d.id;c.chunkIndex=i++;c.text=section;c.heading=heading(section);c.embedding=serialize(vector(section));c.metadataJson="{\"sourceFile\":\""+d.originalFileName.replace("\"","'")+"\",\"heading\":\""+c.heading.replace("\"","'")+"\",\"chunk\":"+c.chunkIndex+"}";chunks.save(c);}}
  private List<String> semanticChunks(String text){var parts=text.split("(?m)(?=^#{1,6}\\s|^\\[Slide\\s|^# Sheet:|\\n\\n)");var out=new ArrayList<String>();StringBuilder b=new StringBuilder();for(String p:parts){if(p.isBlank())continue;if(b.length()+p.length()>1800&&!b.isEmpty()){out.add(b.toString().trim());b=new StringBuilder(b.substring(Math.max(0,b.length()-250)));}b.append(p).append("\n");}if(!b.isEmpty())out.add(b.toString().trim());return out;}

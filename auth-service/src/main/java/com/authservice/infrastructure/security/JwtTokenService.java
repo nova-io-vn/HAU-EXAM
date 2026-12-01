@@ -3,6 +3,7 @@ package com.authservice.infrastructure.security;
 import com.authservice.application.port.out.TokenService;
 import com.authservice.domain.model.AuthAccount;
 import com.authservice.infrastructure.config.JwtProperties;
+import com.nimbusds.jose.jwk.RSAKey;
 import org.springframework.security.oauth2.jose.jws.SignatureAlgorithm;
 import org.springframework.security.oauth2.jwt.*;
 import org.springframework.stereotype.Component;
@@ -14,7 +15,13 @@ public class JwtTokenService implements TokenService {
     private final JwtEncoder encoder;
     private final JwtDecoder decoder;
     private final JwtProperties properties;
-    public JwtTokenService(JwtEncoder encoder, JwtDecoder decoder, JwtProperties properties) { this.encoder = encoder; this.decoder = decoder; this.properties = properties; }
+    private final String keyId;
+    public JwtTokenService(JwtEncoder encoder, JwtDecoder decoder, JwtProperties properties, RSAKey signingKey) {
+        this.encoder = encoder;
+        this.decoder = decoder;
+        this.properties = properties;
+        this.keyId = signingKey.getKeyID();
+    }
     public IssuedTokens issue(AuthAccount account) {
         Instant now = Instant.now(); Instant accessExp = now.plus(properties.getAccessTokenTtl()); Instant refreshExp = now.plus(properties.getRefreshTokenTtl()); UUID refreshId = UUID.randomUUID();
         String access = encode(account, now, accessExp, UUID.randomUUID(), "access");
@@ -25,7 +32,7 @@ public class JwtTokenService implements TokenService {
         JwtClaimsSet.Builder claims = JwtClaimsSet.builder().issuer(properties.getIssuer()).subject(account.getId().toString()).issuedAt(now).expiresAt(exp)
                 .id(id.toString()).claim("lecturerCode", account.getLecturerCode()).claim("role", account.getRole()).claim("tokenType", type);
         if (account.getFacultyId() != null) claims.claim("facultyId", account.getFacultyId());
-        return encoder.encode(JwtEncoderParameters.from(JwsHeader.with(SignatureAlgorithm.RS256).keyId(properties.getKeyId()).build(), claims.build())).getTokenValue();
+        return encoder.encode(JwtEncoderParameters.from(JwsHeader.with(SignatureAlgorithm.RS256).keyId(keyId).build(), claims.build())).getTokenValue();
     }
     public RefreshClaims parseRefreshToken(String token) {
         try {

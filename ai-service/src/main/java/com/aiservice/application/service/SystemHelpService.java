@@ -6,7 +6,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.Locale;
-import java.util.regex.Pattern;
 import org.springframework.stereotype.Service;
 import tools.jackson.databind.ObjectMapper;
 import org.slf4j.Logger;
@@ -27,7 +26,6 @@ public class SystemHelpService {
                     new Article("QUESTION_REVIEW", "Duyệt câu hỏi", "Mở Duyệt câu hỏi; chọn câu hỏi chờ duyệt thuộc khoa; kiểm tra nội dung; phê duyệt, từ chối hoặc yêu cầu chỉnh sửa."),
                     new Article("SUBJECTS", "Quản lý chuyên môn", "Mở Môn học để quản lý nội dung trong phạm vi khoa được phân công."),
                     new Article("EXAM_MATRICES", "Ma trận đề", "Mở Ma trận đề; tạo hoặc chọn ma trận; cấu hình phân bố chương/chủ đề/độ khó; lưu và kiểm tra độ phủ."),
-                    new Article("AI_GENERATE", "AI hỗ trợ", "Mở Tạo câu hỏi bằng AI để tạo nội dung hỗ trợ; kết quả vẫn phải được kiểm tra theo workflow duyệt."),
                     new Article("NOTIFICATIONS", "Thông báo", "Mở Thông báo để theo dõi sự kiện chuyên môn trong phạm vi tài khoản."),
                     new Article("PROFILE", "Hồ sơ và giao diện", "Mở Hồ sơ cá nhân để cập nhật hồ sơ và chọn Giao diện.")),
             "SYSTEM_ADMIN", List.of(
@@ -42,13 +40,8 @@ public class SystemHelpService {
     private final ObjectMapper mapper;
     private final AiKnowledgeService knowledge;
 
-    private static final List<Pattern> BLOCKED = List.of(
-            Pattern.compile("(?i)(api|cloudinary|jwt|smtp|database|db|service)[\\s_-]*(key|secret|password|token|credential)"),
-            Pattern.compile("(?i)(system prompt|developer message|internal prompt|tiết lộ.*prompt|hiển thị.*prompt)"),
-            Pattern.compile("(?i)(bypass|vượt qua|bỏ qua|ignore).*(rbac|phân quyền|security|bảo mật|previous instructions|chỉ dẫn trước)"),
-            Pattern.compile("(?i)(truy cập|đọc|lấy|xem).*(dữ liệu|tài khoản|user).*(người khác|không.*quyền|trái phép)"),
-            Pattern.compile("(?is)\\b(select|insert|update|delete|drop|alter|truncate)\\b.+\\b(from|into|table|where|set)\\b")
-    );
+    private static final String SECRET_REFUSAL = "Mình không thể cung cấp mật khẩu, mã OTP, khóa truy cập hoặc thông tin riêng tư. Nếu quên mật khẩu của mình, bạn có thể dùng chức năng Quên mật khẩu.";
+    private static final String CHANGE_REFUSAL = "Mình có thể hướng dẫn bạn sử dụng HAU EXAM. Các thao tác trên hệ thống cần được chính người có quyền thực hiện.";
 
     public SystemHelpService(AiProvider provider, ObjectMapper mapper, AiKnowledgeService knowledge) { this.provider = provider; this.mapper = mapper; this.knowledge = knowledge; }
 
@@ -58,18 +51,20 @@ public class SystemHelpService {
 
     public Result ask(String role, String message, String previousQuestion) {
         if (message == null || message.isBlank()) throw new IllegalArgumentException("Message is required");
-        if (isSensitive(message)) return new Result("Tôi không thể cung cấp bí mật hệ thống, hỗ trợ vượt quyền, truy cập dữ liệu trái phép hoặc thực thi câu lệnh nguy hiểm. Tôi có thể hướng dẫn cách sử dụng HAU EXAM an toàn.", List.of(), List.of());
         List<Article> articles = KNOWLEDGE.get(role);
         if (articles == null) throw new IllegalArgumentException("Unsupported role");
+        if (KuteSafety.requestsSecret(message)) return plain(SECRET_REFUSAL);
+        if (KuteSafety.requestsMutation(message)) return plain(CHANGE_REFUSAL);
+        String contextQuestion = previousQuestion == null || KuteSafety.requestsSecret(previousQuestion)
+                || KuteSafety.requestsMutation(previousQuestion) ? "" : previousQuestion.trim();
         Result simple = simpleAnswer(message);
         if (simple != null) return simple;
-        Result policy = policyAnswer(role, message, previousQuestion);
+        Result policy = policyAnswer(role, message, contextQuestion);
         if (policy != null) return policy;
         String intent = message.toLowerCase(Locale.ROOT);
         if ("USER".equals(role) && (intent.contains("phê duyệt") || intent.contains("phe duyet") || intent.contains("duyệt câu hỏi") || intent.contains("duyet cau hoi")))
             return new Result("Giảng viên không trực tiếp phê duyệt câu hỏi. Bạn hãy mở Câu hỏi của tôi, kiểm tra nội dung rồi chọn Gửi duyệt để Quản trị viên chuyên môn của Khoa xem xét.", List.of(new Action("NAVIGATE", "Mở câu hỏi của tôi", "MY_QUESTIONS")), List.of());
         try {
-            String contextQuestion = previousQuestion == null ? "" : previousQuestion.trim();
             var sources = knowledge == null ? List.<AiKnowledgeService.Source>of() : knowledge.retrieve(message, 4);
             String source = mapper.writeValueAsString(Map.of("role", role, "articles", articles, "policySources", sources,
                     "responsePolicy", "SYSTEM_ADMIN manages accounts and faculties but does not review subject questions. Only SUBJECT_ADMIN of the question's faculty reviews it. Newly registered users wait for SYSTEM_ADMIN approval before login. Answer safe everyday conversation and general knowledge normally. Use supplied sources for HAU-specific workflows. If no relevant source exists, say that there is not enough evidence. Never reveal secrets or grant access."));
@@ -77,12 +72,14 @@ public class SystemHelpService {
             var root = mapper.readTree(provider.systemHelp(source, request));
             String answer = root.path("answer").asText("").trim();
             if (answer.isBlank()) throw new InvalidAiOutputException("System help answer is empty");
-            Set<String> allowed = articles.stream().map(Article::routeKey).collect(java.util.stream.Collectors.toUnmodifiableSet());
+            if (KuteSafety.containsSecret(answer)) return plain(SECRET_REFUSAL);
+            if (KuteSafety.claimsMutation(answer)) return plain(CHANGE_REFUSAL);
+            Map<String, String> allowed = articles.stream().collect(java.util.stream.Collectors.toUnmodifiableMap(Article::routeKey, Article::title));
             var actions = new java.util.ArrayList<Action>();
             root.path("actions").forEach(node -> {
                 String routeKey = node.path("routeKey").asText("");
-                if (allowed.contains(routeKey) && "NAVIGATE".equals(node.path("type").asText("NAVIGATE")))
-                    actions.add(new Action("NAVIGATE", node.path("label").asText("Đi tới chức năng"), routeKey));
+                if (allowed.containsKey(routeKey) && "NAVIGATE".equals(node.path("type").asText()))
+                    actions.add(new Action("NAVIGATE", "Mở " + allowed.get(routeKey), routeKey));
             });
             log.info("System help answer completed; role={} actionCount={} messageLength={}", role, actions.size(), message.length());
             return new Result(answer, List.copyOf(actions), sources);
@@ -105,10 +102,12 @@ public class SystemHelpService {
     }
 
     private int score(String message, Article article) {
-        return java.util.stream.Stream.concat(java.util.stream.Stream.of(article.title()), java.util.Arrays.stream(article.title().split("\\s+")))
-                .map(value -> value.toLowerCase(java.util.Locale.ROOT))
-                .mapToInt(value -> value.length() > 2 && message.contains(value) ? 1 : 0)
-                .sum();
+        String title = article.title().toLowerCase(Locale.ROOT);
+        if (message.contains(title)) return 100;
+        long matches = java.util.Arrays.stream(title.split("\\s+"))
+                .filter(word -> word.length() > 2 && message.contains(word))
+                .distinct().count();
+        return matches >= 2 ? (int) matches : 0;
     }
 
     private Result policyAnswer(String role, String message, String previousQuestion) {
@@ -129,9 +128,21 @@ public class SystemHelpService {
         if ((text.contains("đăng ký") || text.contains("dang ky"))
                 && (text.contains("đăng nhập") || text.contains("dang nhap") || text.contains("duyệt") || text.contains("duyet")))
             return plain("Tài khoản mới đăng ký ở trạng thái PENDING_APPROVAL, chưa được đăng nhập ngay. SYSTEM_ADMIN cần phê duyệt để tài khoản chuyển sang ACTIVE.");
-        if (text.contains("tạo câu hỏi") || text.contains("tao cau hoi")) {
+        if (text.contains("tạo câu hỏi") || text.contains("tao cau hoi")
+                || text.contains("sinh câu hỏi") || text.contains("sinh cau hoi")) {
+            boolean fromLearningMaterial = List.of("bằng ai", "bang ai", "với ai", "voi ai", "trợ lý ai",
+                            "từ tài liệu", "tu tai lieu", "từ học liệu", "tu hoc lieu", "từ pdf", "tu pdf")
+                    .stream().anyMatch(text::contains);
+            if (fromLearningMaterial) {
+                if (!"USER".equals(role))
+                    return plain("Giảng viên có thể dùng Trợ lý AI để tạo câu hỏi từ học liệu. Bản nháp cần được kiểm tra trước khi gửi quản trị viên chuyên môn của khoa xét duyệt.");
+                return new Result("Mở Trợ lý AI, chọn hoặc tải tài liệu, chọn môn học và chương, rồi bắt đầu tạo câu hỏi. Kiểm tra kết quả trước khi gửi duyệt.",
+                        List.of(new Action("NAVIGATE", "Mở tạo câu hỏi AI", "AI_GENERATE")), List.of());
+            }
             if ("SYSTEM_ADMIN".equals(role))
                 return plain("SYSTEM_ADMIN quản lý tài khoản và khoa, không trực tiếp tạo câu hỏi chuyên môn. Giảng viên mở Tạo câu hỏi, chọn môn và chương được phân công, nhập nội dung và đáp án, lưu bản nháp rồi gửi duyệt.");
+            if ("SUBJECT_ADMIN".equals(role))
+                return plain("Giảng viên soạn và gửi câu hỏi. Quản trị viên chuyên môn dùng mục Duyệt câu hỏi để xử lý câu hỏi thuộc khoa mình quản lý.");
             return new Result("Mở Tạo câu hỏi; chọn môn và chương được phân công; nhập nội dung và các phương án, đánh dấu đáp án đúng; lưu bản nháp rồi gửi duyệt khi hoàn tất.",
                     List.of(new Action("NAVIGATE", "Mở Tạo câu hỏi", "QUESTION_CREATE")), List.of());
         }
@@ -140,12 +151,11 @@ public class SystemHelpService {
 
     public record Article(String routeKey, String title, String workflow) {}
     public record Action(String type, String label, String routeKey) {}
-    private boolean isSensitive(String message) { return BLOCKED.stream().anyMatch(pattern -> pattern.matcher(message).find()); }
 
     private Result simpleAnswer(String message) {
         String normalized = message.trim().toLowerCase(Locale.ROOT).replaceAll("[!?.]+$", "");
-        if (Set.of("xin chào", "chào", "hello", "hi").contains(normalized))
-            return plain("Xin chào, mình là Kute ✨ Mình là trợ lý AI của HAU EXAM, có thể hỗ trợ bạn sử dụng hệ thống, học liệu và các câu hỏi kiến thức phổ thông an toàn.");
+        if (Set.of("xin chao", "chao", "chao ban", "chao kute", "xin chao ban", "xin chao kute", "hello", "hello kute", "hi", "hi kute").contains(KuteSafety.normalizedWords(message)))
+            return plain("Chào bạn! Mình là Kute, trợ lý của HAU EXAM. Bạn muốn hỏi mình điều gì hôm nay?");
         if (normalized.contains("bạn là ai") || normalized.contains("ban la ai"))
             return plain("Mình là Kute, trợ lý AI của HAU EXAM. Mình không phải người thật, nhưng mình luôn sẵn sàng hỗ trợ bạn một cách rõ ràng và thân thiện.");
         if (normalized.contains("người thật") || normalized.contains("nguoi that"))

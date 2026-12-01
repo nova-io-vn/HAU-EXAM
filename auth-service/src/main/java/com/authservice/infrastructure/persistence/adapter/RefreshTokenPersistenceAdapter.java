@@ -4,6 +4,7 @@ import com.authservice.application.port.out.RefreshTokenStore;
 import com.authservice.infrastructure.persistence.entity.RefreshTokenEntity;
 import com.authservice.infrastructure.persistence.repository.JpaRefreshTokenRepository;
 import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
 import java.time.Instant;
 import java.util.Optional;
 import java.util.UUID;
@@ -19,6 +20,8 @@ public class RefreshTokenPersistenceAdapter implements RefreshTokenStore {
     public Optional<StoredRefreshToken> find(UUID tokenId) {
         return repository.findById(tokenId).map(e -> new StoredRefreshToken(e.getId(), e.getAccountId(), e.getTokenHash(), e.getExpiresAt(), e.getRevokedAt()));
     }
+    public boolean consume(UUID tokenId, Instant now) { return repository.consume(tokenId, now) == 1; }
     public void revoke(UUID tokenId, Instant revokedAt) { repository.findById(tokenId).ifPresent(e -> { e.setRevokedAt(revokedAt); repository.save(e); }); }
-    public void revokeAllForAccount(UUID accountId, Instant revokedAt) { repository.findByAccountIdAndRevokedAtIsNull(accountId).forEach(e -> e.setRevokedAt(revokedAt)); }
+    @Transactional
+    public void revokeAllForAccount(UUID accountId, Instant revokedAt) { repository.revokeAll(accountId, revokedAt); }
 }

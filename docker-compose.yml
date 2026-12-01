@@ -126,7 +126,7 @@ services:
       REDIS_HOST: redis
       REDIS_PORT: 6379
       REDIS_PASSWORD: ${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}
-      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:5173,http://localhost:8081}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:3000,http://localhost:5173,http://localhost:8081,http://127.0.0.1:4173}
     depends_on:
       eureka:
         condition: service_healthy
@@ -147,6 +147,7 @@ services:
     environment:
       <<: [*spring-environment, *rabbitmq-environment]
       AUTH_DB_URL: jdbc:postgresql://postgres:5432/auth_db
+      WEB_AUTH_ALLOWED_ORIGINS: ${WEB_AUTH_ALLOWED_ORIGINS:-https://exam.nova.io.vn,http://localhost:3000,http://localhost:5173,http://127.0.0.1:4173}
       AUTH_DB_USERNAME: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
       AUTH_DB_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       REDIS_HOST: redis

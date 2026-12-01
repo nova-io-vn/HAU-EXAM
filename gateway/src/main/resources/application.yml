@@ -24,7 +24,7 @@ spring:
             cors-configurations:
               '[/**]':
                 allowed-methods: [GET, POST, PUT, PATCH, DELETE, OPTIONS]
-                allowed-headers: [Authorization, Content-Type, X-Correlation-Id]
+                allowed-headers: [Authorization, Content-Type, X-Correlation-Id, X-HAU-Web-Auth]
                 exposed-headers: [X-Correlation-Id]
                 allow-credentials: true
                 max-age: 3600
@@ -32,7 +32,7 @@ spring:
             - id: auth-sensitive
               uri: lb://AUTH-SERVICE
               predicates:
-                - Path=/api/v1/auth/login,/api/v1/auth/forgot-password,/api/v1/auth/verify-otp,/api/v1/auth/reset-password
+                - Path=/api/v1/auth/login,/api/v1/auth/web/login,/api/v1/auth/forgot-password,/api/v1/auth/verify-otp,/api/v1/auth/reset-password
               filters:
                 - name: RequestRateLimiter
                   args:

@@ -54,7 +54,7 @@ public class GlobalExceptionHandler {
             case AuthAccountNotFoundException ignored -> HttpStatus.NOT_FOUND;
             case LecturerCodeAlreadyExistsException ignored -> HttpStatus.CONFLICT;
             case AuthException authException -> switch (authException.getCode()) {
-                case "ACCOUNT_PENDING_APPROVAL", "ACCOUNT_REJECTED", "ACCOUNT_LOCKED" -> HttpStatus.FORBIDDEN;
+                case "ACCOUNT_PENDING_APPROVAL", "ACCOUNT_REJECTED", "ACCOUNT_LOCKED", "WEB_AUTH_ORIGIN_DENIED" -> HttpStatus.FORBIDDEN;
                 case "INVALID_CREDENTIALS", "INVALID_REFRESH_TOKEN", "INVALID_RESET_AUTHORIZATION", "OTP_EXPIRED", "INVALID_OTP" -> HttpStatus.UNAUTHORIZED;
                 default -> HttpStatus.BAD_REQUEST;
             };

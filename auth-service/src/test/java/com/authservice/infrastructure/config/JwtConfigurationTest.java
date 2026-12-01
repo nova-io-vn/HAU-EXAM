@@ -1,6 +1,7 @@
 package com.authservice.infrastructure.config;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.security.KeyPairGenerator;
@@ -18,6 +19,17 @@ class JwtConfigurationTest {
         properties.setPublicKeyBase64(Base64.getEncoder().encodeToString(pair.getPublic().getEncoded()));
 
         assertDoesNotThrow(() -> configuration.jwtRsaKey(properties));
+    }
+
+    @Test
+    void changingEphemeralKeyChangesItsIdentifier() {
+        var properties = new JwtProperties();
+        properties.setGenerateEphemeralKey(true);
+
+        var first = configuration.jwtRsaKey(properties);
+        var second = configuration.jwtRsaKey(properties);
+
+        assertNotEquals(first.getKeyID(), second.getKeyID());
     }
 
     @Test

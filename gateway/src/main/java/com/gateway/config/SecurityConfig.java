@@ -26,6 +26,7 @@ import java.util.Map;
 public class SecurityConfig {
     private static final String[] PUBLIC = {
             "/api/v1/auth/register", "/api/v1/auth/login", "/api/v1/auth/refresh",
+            "/api/v1/auth/web/login", "/api/v1/auth/web/refresh", "/api/v1/auth/web/logout",
             "/api/v1/auth/forgot-password", "/api/v1/auth/verify-otp", "/api/v1/auth/reset-password", "/api/v1/public/faculties", "/api/v1/public/contact",
             "/actuator/health", "/swagger-ui/**", "/v3/api-docs/**", "/ws/**"
     };
@@ -53,7 +54,7 @@ public class SecurityConfig {
         configuration.setAllowedOriginPatterns(java.util.Arrays.stream(allowedOrigins.split(","))
                 .map(String::trim).filter(origin -> !origin.isBlank()).toList());
         configuration.setAllowedMethods(java.util.List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
-        configuration.setAllowedHeaders(java.util.List.of("Authorization", "Content-Type", "X-Correlation-Id", "Accept"));
+        configuration.setAllowedHeaders(java.util.List.of("Authorization", "Content-Type", "X-Correlation-Id", "Accept", "X-HAU-Web-Auth"));
         configuration.setExposedHeaders(java.util.List.of("X-Correlation-Id"));
         configuration.setAllowCredentials(true);
         return (exchange, chain) -> {

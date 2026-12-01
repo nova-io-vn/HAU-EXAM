@@ -7,6 +7,7 @@ import java.util.UUID;
 public interface RefreshTokenStore {
     void save(UUID tokenId, UUID accountId, String tokenHash, Instant expiresAt);
     Optional<StoredRefreshToken> find(UUID tokenId);
+    boolean consume(UUID tokenId, Instant now);
     void revoke(UUID tokenId, Instant revokedAt);
     void revokeAllForAccount(UUID accountId, Instant revokedAt);
 

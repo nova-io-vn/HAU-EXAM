@@ -98,13 +98,14 @@ class AuthApplicationServiceTest {
         UUID tokenId = UUID.randomUUID();
         when(tokenService.parseRefreshToken("refresh")).thenReturn(new TokenService.RefreshClaims(account.getId(), tokenId, Instant.now().plusSeconds(60)));
         when(refreshTokens.find(tokenId)).thenReturn(Optional.of(new RefreshTokenStore.StoredRefreshToken(tokenId, account.getId(), "hash", Instant.now().plusSeconds(60), null)));
+        when(refreshTokens.consume(eq(tokenId), any())).thenReturn(true);
         when(refreshTokenHasher.matches("refresh", "hash")).thenReturn(true);
         when(accounts.findById(account.getId())).thenReturn(Optional.of(account));
         TokenService.IssuedTokens issued = new TokenService.IssuedTokens("new-access", "new-refresh", UUID.randomUUID(), Instant.now().plusSeconds(60), Instant.now().plusSeconds(3600));
         when(tokenService.issue(account)).thenReturn(issued);
         when(refreshTokenHasher.hash("new-refresh")).thenReturn("new-hash");
         assertThat(service.refresh("refresh").accessToken()).isEqualTo("new-access");
-        verify(refreshTokens).revoke(eq(tokenId), any());
+        verify(refreshTokens).consume(eq(tokenId), any());
     }
 
     @Test void revokedRefreshIsRejected() {

@@ -59,16 +59,24 @@ public class GeminiAdapter implements AiProvider {
     }
 
     public String systemHelp(String roleKnowledge, String request, String runtimeKey, String model, String personaPrompt) {
-        return invoke(personaPrompt
-                + "For HAU EXAM workflows, give concise numbered steps when helpful. "
-                + "Return only JSON: {\"answer\":\"...\",\"actions\":[{\"type\":\"NAVIGATE\",\"label\":\"...\",\"routeKey\":\"...\"}]}. "
-                + "Actions are optional and routeKey must occur verbatim in ROLE_KNOWLEDGE.\nROLE_KNOWLEDGE:\n" + roleKnowledge + "\nREQUEST:\n" + request, runtimeKey, model);
+        String instructions = personaPrompt + "\nFor HAU EXAM workflows, give concise numbered steps when helpful.\n"
+                + KutePersona.RESPONSE_FORMAT;
+        String context = "ROLE_KNOWLEDGE:\n" + roleKnowledge + "\nREQUEST:\n" + request;
+        return invoke(context, runtimeKey, model, instructions);
     }
 
     private String invoke(String prompt, String runtimeKey, String model) {
+        return invoke(prompt, runtimeKey, model, null);
+    }
+
+    private String invoke(String prompt, String runtimeKey, String model, String instructions) {
         if (runtimeKey == null || runtimeKey.isBlank()) throw new ProviderException("AI provider credential is not configured", false, null);
         try {
-            Map<String, Object> body = Map.of("contents", List.of(Map.of("parts", List.of(Map.of("text", prompt)))));
+            Map<String, Object> body = new HashMap<>();
+            body.put("contents", List.of(Map.of("parts", List.of(Map.of("text", prompt)))));
+            if (instructions != null) {
+                body.put("systemInstruction", Map.of("parts", List.of(Map.of("text", instructions))));
+            }
             String raw = client.post().uri(configuredUrl(model) + runtimeKey).body(body).retrieve().body(String.class);
             JsonNode n = mapper.readTree(raw);
             JsonNode text = n.at("/candidates/0/content/parts/0/text");

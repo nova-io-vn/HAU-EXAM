@@ -44,7 +44,7 @@ class JwtJwksContractTest {
 
         @SuppressWarnings("unchecked")
         Map<String, Object> publicJwk = (Map<String, Object>) ((List<?>) jwks.jwks().get("keys")).getFirst();
-        assertThat(publicJwk).containsEntry("kty", "RSA").containsKeys("kid", "n", "e")
+        assertThat(publicJwk).containsEntry("kty", "RSA").containsEntry("kid", jwt.getHeaders().get("kid")).containsKeys("n", "e")
                 .doesNotContainKeys("d", "p", "q", "dp", "dq", "qi");
     }
 }

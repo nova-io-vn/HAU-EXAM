@@ -49,7 +49,9 @@ public class JwtConfiguration {
             } else {
                 throw new IllegalStateException("JWT RSA private/public keys are required");
             }
-            return new RSAKey.Builder(publicKey).privateKey(privateKey).keyID(properties.getKeyId()).build();
+            RSAKey.Builder key = new RSAKey.Builder(publicKey).privateKey(privateKey);
+            // Resource servers fetch a new JWKS when an ephemeral key has an unfamiliar ID.
+            return (hasPrivateKey ? key.keyID(properties.getKeyId()) : key.keyIDFromThumbprint()).build();
         } catch (Exception exception) {
             if (exception instanceof IllegalStateException illegalStateException) {
                 throw illegalStateException;

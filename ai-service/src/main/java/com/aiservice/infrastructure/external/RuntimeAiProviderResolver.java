@@ -13,7 +13,61 @@ import com.aiservice.application.service.KutePersona;
          Return only the JSON object.
          """;
  public void testConnection(){call("", "{\"message\":\"health check\"}", "system-help");}
- private String call(String source,String request,String purpose){var c=settings.findAll().stream().findFirst().orElse(null);if(c==null||c.provider==null)return environmentFallback(source,request,purpose);if(c.provider.equals("GEMINI")){String runtimeKey=c.apiKeyEncrypted==null||c.apiKeyEncrypted.isBlank()?env.getProperty("ai.provider.api-key",""):protector.decrypt(c.apiKeyEncrypted);if(runtimeKey==null||runtimeKey.isBlank())throw new ProviderException("AI provider credential is not configured",false,null);return purpose.equals("system-help")?fallback.systemHelp(source,request,runtimeKey,c.model,personaPrompt(c)):purpose.equals("analysis")?fallback.analyze(source,request,runtimeKey,c.model):purpose.equals("chat")?fallback.chat(source,request,runtimeKey,c.model):fallback.generateQuestions(source,request,runtimeKey,c.model);}if(!Set.of("OPENAI","MISTRAL").contains(c.provider))throw new ProviderException("Unsupported AI provider",false,null);if(c.apiKeyEncrypted==null||c.apiKeyEncrypted.isBlank())throw new ProviderException("AI provider credential is not configured",false,null);String key=protector.decrypt(c.apiKeyEncrypted);String endpoint="MISTRAL".equals(c.provider)?env.getProperty("ai.provider.mistral-url","https://api.mistral.ai/v1/chat/completions"):env.getProperty("ai.provider.openai-url","https://api.openai.com/v1/chat/completions");String prompt=(purpose.equals("system-help") ? personaPrompt(c) : purpose.equals("generation") ? QUESTION_OUTPUT : "You are the HAU EXAM AI assistant. Return only valid JSON when requested.\n")+"CONTEXT:\n"+source+"\nREQUEST:\n"+request;Map<String,Object> body = new HashMap<>(Map.of("model",c.model,"messages",List.of(Map.of("role","user","content",prompt)),"temperature",0.2));if ("OPENAI".equals(c.provider) && "generation".equals(purpose)) body.put("response_format", Map.of("type", "json_object"));try{String raw=builder.build().post().uri(endpoint).header("Authorization","Bearer "+key).body(body).retrieve().body(String.class);JsonNode n=mapper.readTree(raw);JsonNode text=n.at("/choices/0/message/content");if(!text.isTextual())throw new ProviderException("Provider returned no text",false,null);return stripFence(text.asText());}catch(HttpClientErrorException e){throw new ProviderException(e.getStatusCode().value()==401?"Invalid AI provider key":"Provider rejected request",e.getStatusCode().is5xxServerError(),e);}catch(ResourceAccessException e){throw new ProviderException("Provider timeout or unavailable",true,e);}catch(ProviderException e){throw e;}catch(Exception e){throw new ProviderException("Malformed provider response",false,e);}}
+    private String call(String source, String request, String purpose) {
+        var configured = settings.findAll().stream().findFirst().orElse(null);
+        if (configured == null || configured.provider == null) return environmentFallback(source, request, purpose);
+        boolean systemHelp = "system-help".equals(purpose);
+        boolean generation = "generation".equals(purpose);
+
+        if ("GEMINI".equals(configured.provider)) {
+            String key = configured.apiKeyEncrypted == null || configured.apiKeyEncrypted.isBlank()
+                    ? env.getProperty("ai.provider.api-key", "") : protector.decrypt(configured.apiKeyEncrypted);
+            if (key == null || key.isBlank()) throw new ProviderException("AI provider credential is not configured", false, null);
+            return switch (purpose) {
+                case "system-help" -> fallback.systemHelp(source, request, key, configured.model, personaPrompt(configured));
+                case "analysis" -> fallback.analyze(source, request, key, configured.model);
+                case "chat" -> fallback.chat(source, request, key, configured.model);
+                default -> fallback.generateQuestions(source, request, key, configured.model);
+            };
+        }
+
+        if (!Set.of("OPENAI", "MISTRAL").contains(configured.provider))
+            throw new ProviderException("Unsupported AI provider", false, null);
+        if (configured.apiKeyEncrypted == null || configured.apiKeyEncrypted.isBlank())
+            throw new ProviderException("AI provider credential is not configured", false, null);
+
+        String key = protector.decrypt(configured.apiKeyEncrypted);
+        boolean openAi = "OPENAI".equals(configured.provider);
+        String endpoint = openAi
+                ? env.getProperty("ai.provider.openai-url", "https://api.openai.com/v1/chat/completions")
+                : env.getProperty("ai.provider.mistral-url", "https://api.mistral.ai/v1/chat/completions");
+        String instructions = systemHelp ? personaPrompt(configured) + KutePersona.RESPONSE_FORMAT
+                : generation ? QUESTION_OUTPUT : "You are the HAU EXAM AI assistant. Return only valid JSON when requested.\n";
+        String context = "CONTEXT:\n" + source + "\nREQUEST:\n" + request;
+        var messages = systemHelp
+                ? List.of(Map.of("role", "system", "content", instructions), Map.of("role", "user", "content", context))
+                : List.of(Map.of("role", "user", "content", instructions + context));
+        Map<String, Object> body = new HashMap<>(Map.of(
+                "model", configured.model, "messages", messages, "temperature", 0.2));
+        if (openAi && (generation || systemHelp)) body.put("response_format", Map.of("type", "json_object"));
+
+        try {
+            String raw = builder.build().post().uri(endpoint).header("Authorization", "Bearer " + key)
+                    .body(body).retrieve().body(String.class);
+            JsonNode text = mapper.readTree(raw).at("/choices/0/message/content");
+            if (!text.isTextual()) throw new ProviderException("Provider returned no text", false, null);
+            return stripFence(text.asText());
+        } catch (HttpClientErrorException e) {
+            throw new ProviderException(e.getStatusCode().value() == 401 ? "Invalid AI provider key" : "Provider rejected request",
+                    e.getStatusCode().is5xxServerError(), e);
+        } catch (ResourceAccessException e) {
+            throw new ProviderException("Provider timeout or unavailable", true, e);
+        } catch (ProviderException e) {
+            throw e;
+        } catch (Exception e) {
+            throw new ProviderException("Malformed provider response", false, e);
+        }
+    }
  private String personaPrompt(com.aiservice.infrastructure.persistence.entity.AiSettingsEntity c){String style=switch(c.persona==null?"FRIENDLY":c.persona){case "FORMAL"->"Use a formal, precise academic tone.";case "CONCISE"->"Be extremely concise and action oriented.";case "CUSTOM"->c.personaInstructions==null?"":c.personaInstructions;default->"Be warm, friendly, patient and concise.";};return KutePersona.SYSTEM_PROMPT+"\nSelected persona instructions: "+style+"\n";}
  private String environmentFallback(String source,String request,String purpose){return purpose.equals("system-help")?fallback.systemHelp(source,request):purpose.equals("analysis")?fallback.analyze(source,request):purpose.equals("chat")?fallback.chat(source,request):fallback.generateQuestions(source,request);}
  private String stripFence(String value){String text=value==null?"":value.trim();if(text.startsWith("```")){int first=text.indexOf('\n'),last=text.lastIndexOf("```");if(first>=0&&last>first)return text.substring(first+1,last).trim();}return text;}

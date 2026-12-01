@@ -14,6 +14,7 @@ import com.authservice.domain.model.AccountStatus;
 import com.authservice.domain.model.AuthAccount;
 import com.authservice.domain.repository.AuthAccountRepository;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.security.SecureRandom;
 import java.time.Duration;
@@ -87,6 +88,7 @@ public class AuthApplicationService {
         return issueSession(account);
     }
 
+    @Transactional
     public AuthDtos.Session refresh(String refreshToken) {
         TokenService.RefreshClaims claims = tokens.parseRefreshToken(refreshToken);
         RefreshTokenStore.StoredRefreshToken stored = refreshTokens.find(claims.tokenId())
@@ -96,7 +98,9 @@ public class AuthApplicationService {
         AuthAccount account = accounts.findById(stored.accountId())
                 .orElseThrow(() -> new AuthAccountNotFoundException(stored.accountId()));
         if (!account.canAuthenticate()) throw new AuthException("ACCOUNT_NOT_ACTIVE", "Account is not active");
-        refreshTokens.revoke(claims.tokenId(), Instant.now());
+        if (!refreshTokens.consume(claims.tokenId(), Instant.now())) {
+            throw new AuthException("INVALID_REFRESH_TOKEN", "Refresh token is invalid");
+        }
         return issueSession(account);
     }
 
