@@ -1,0 +1,311 @@
+{
+  "environment": "http://localhost:8080",
+  "updatedAt": "2026-12-01T06:33:33.406Z",
+  "cases": [
+    {
+      "file": "Giai-tich-22.pdf",
+      "mode": "COVERAGE_RAG",
+      "bytes": 1215581,
+      "sha256": "77ace35dd625a7bb563a916f0e6b250e0db6afc5ebcdff72cf34adc9ef34db42",
+      "requested": 3,
+      "chapterId": "45516947-8b0e-4923-af59-6007b5b8a82a",
+      "documentId": "a5096969-1a03-49d4-abb6-c8d41d3df252",
+      "submitHttp": 202,
+      "jobId": "591f02be-2edb-4c3d-bef2-1bd7f7ea6b0c",
+      "ended": true,
+      "status": "COMPLETED",
+      "errorCode": null,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "accepted": null,
+      "generationTrace": {
+        "jobId": "591f02be-2edb-4c3d-bef2-1bd7f7ea6b0c",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 300,
+        "chunkOverlap": 50,
+        "topK": 3,
+        "totalChunks": 121,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 100767,
+        "contextCharacters": 3345,
+        "retrievedChunks": [
+          {
+            "index": 100,
+            "score": 0.121143,
+            "characters": 1227
+          },
+          {
+            "index": 9,
+            "score": 0.101121,
+            "characters": 1106
+          },
+          {
+            "index": 62,
+            "score": 0.090083,
+            "characters": 914
+          }
+        ],
+        "createdAt": "2026-12-01T06:33:05.357302Z"
+      },
+      "result": [
+        {
+          "question": "Cho hàm số u(x, y) có vi phân toàn phần với du = Pdx + Qdy, trong đó P và Q có đạo hàm riêng liên tục trên miền D. Điều kiện nào dưới đây đảm bảo tích phân đường ∫_L Pdx + Qdy không phụ thuộc vào đường đi trên D?",
+          "options": [
+            {
+              "label": "A",
+              "content": "∂P/∂y = ∂Q/∂x với mọi (x, y) ∈ D"
+            },
+            {
+              "label": "B",
+              "content": "P và Q đều là hàm hằng trên D"
+            },
+            {
+              "label": "C",
+              "content": "∫_L Pdx + Qdy = 0 với ít nhất một đường cong đóng L trong D"
+            },
+            {
+              "label": "D",
+              "content": "P và Q liên tục trên D nhưng không cần đạo hàm riêng"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Điều kiện cần và đủ để tích phân đường ∫_L Pdx + Qdy không phụ thuộc vào đường đi là ∂Q/∂x = ∂P/∂y trên miền D đơn liên và liên thông. Đây là điều kiện để Pdx + Qdy là vi phân toàn phần, tức tồn tại hàm u sao cho du = Pdx + Qdy."
+        },
+        {
+          "question": "Cho hàm số u(x, y) có vi phân toàn phần với du = Pdx + Qdy, biết P(x, y) = 2xy và Q(x, y) = x^2 + 3y^2. Tính ∂P/∂y và ∂Q/∂x, từ đó kiểm tra xem Pdx + Qdy có phải là vi phân toàn phần không?",
+          "options": [
+            {
+              "label": "A",
+              "content": "∂P/∂y = 2x, ∂Q/∂x = 2x, Pdx + Qdy là vi phân toàn phần"
+            },
+            {
+              "label": "B",
+              "content": "∂P/∂y = x^2, ∂Q/∂x = 3y^2, Pdx + Qdy không là vi phân toàn phần"
+            },
+            {
+              "label": "C",
+              "content": "∂P/∂y = 2y, ∂Q/∂x = 2x, Pdx + Qdy không là vi phân toàn phần"
+            },
+            {
+              "label": "D",
+              "content": "∂P/∂y = 2x, ∂Q/∂x = 3y^2, Pdx + Qdy không là vi phân toàn phần"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Ta có P(x, y) = 2xy nên ∂P/∂y = 2x. Q(x, y) = x^2 + 3y^2 nên ∂Q/∂x = 2x. Vì ∂P/∂y = ∂Q/∂x, nên Pdx + Qdy là vi phân toàn phần."
+        },
+        {
+          "question": "Cho hàm số u(x, y) có vi phân toàn phần với du = Pdx + Qdy, biết P(x, y) = y^3 và Q(x, y) = 3xy^2. Tính u(x, y) biết u(0, 0) = 0.",
+          "options": [
+            {
+              "label": "A",
+              "content": "u(x, y) = xy^3"
+            },
+            {
+              "label": "B",
+              "content": "u(x, y) = x y^3 + C"
+            },
+            {
+              "label": "C",
+              "content": "u(x, y) = x y^3 + y^3"
+            },
+            {
+              "label": "D",
+              "content": "u(x, y) = x y^3 + y^2"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Ta có du = Pdx + Qdy = y^3 dx + 3xy^2 dy. Tính u(x, y) bằng cách tích phân theo x: u(x, y) = ∫ y^3 dx = x y^3 + h(y). Đạo hàm theo y: ∂u/∂y = 3x y^2 + h'(y) phải bằng Q = 3x y^2, suy ra h'(y) = 0 ⇒ h(y) = C. Vì u(0,0) = 0 nên C = 0. Vậy u(x, y) = x y^3."
+        }
+      ],
+      "importedDrafts": 3
+    },
+    {
+      "file": "Lịch sử đảng.docx",
+      "mode": "EVIDENCE_RAG",
+      "bytes": 36832,
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+      "requested": 3,
+      "chapterId": "d4ed9ee3-3db3-49c8-8f0b-d4b38430e7d5",
+      "documentId": "a0654b7f-7b60-4dca-b89d-8c3cebb0c308",
+      "submitHttp": 202,
+      "jobId": "4389e086-c229-45a6-a890-eb30ba41f794",
+      "ended": true,
+      "status": "COMPLETED",
+      "errorCode": null,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "accepted": null,
+      "generationTrace": {
+        "jobId": "4389e086-c229-45a6-a890-eb30ba41f794",
+        "contextMode": "EVIDENCE_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_EVIDENCE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 300,
+        "chunkOverlap": 50,
+        "topK": 3,
+        "totalChunks": 16,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 4442,
+        "retrievedChunks": [
+          {
+            "index": 4,
+            "score": 0.381289,
+            "characters": 1494
+          },
+          {
+            "index": 11,
+            "score": 0.347311,
+            "characters": 1402
+          },
+          {
+            "index": 3,
+            "score": 0.334895,
+            "characters": 1451
+          }
+        ],
+        "createdAt": "2026-12-01T06:33:18.885936Z"
+      },
+      "result": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào từ ngày 13 đến 15 tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Thành lập Mặt trận Việt Minh để đoàn kết, tập hợp quần chúng."
+            },
+            {
+              "label": "C",
+              "content": "Khởi nghĩa từng phần tiến lên tổng khởi nghĩa."
+            },
+            {
+              "label": "D",
+              "content": "Đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945) đã khẳng định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương. Các phương án B, C và D không phải là quyết định chính của hội nghị này.",
+          "evidenceQuote": "Hội nghị toàn quốc của Đảng họp tại Tân Trào. Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đúng vì hội nghị đã phát động tổng khởi nghĩa giành chính quyền ngay trong tháng 8/1945."
+            },
+            {
+              "label": "B",
+              "reason": "Sai vì việc thành lập Mặt trận Việt Minh diễn ra trước đó, không phải quyết định của hội nghị Tân Trào."
+            },
+            {
+              "label": "C",
+              "reason": "Sai vì khởi nghĩa từng phần là phương pháp chung, không phải quyết định cụ thể của hội nghị này."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc là chủ trương sau này, không liên quan đến hội nghị Tân Trào."
+            }
+          ]
+        },
+        {
+          "question": "Khẩu hiệu chính của Tổng khởi nghĩa tháng Tám năm 1945 là gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phản đối xâm lược, Hoàn toàn độc lập, Chính quyền về tay nhân dân."
+            },
+            {
+              "label": "B",
+              "content": "Đánh đuổi thực dân Pháp, Giải phóng miền Nam, Xây dựng chủ nghĩa xã hội."
+            },
+            {
+              "label": "C",
+              "content": "Tịch thu ruộng đất của địa chủ, Chia cho dân cày nghèo, Đoàn kết toàn dân."
+            },
+            {
+              "label": "D",
+              "content": "Hòa bình, Dân chủ, Thống nhất đất nước."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Khẩu hiệu của Tổng khởi nghĩa tháng Tám được Hội nghị toàn quốc của Đảng tại Tân Trào xác định là “Phản đối xâm lược”, “Hoàn toàn độc lập”, “Chính quyền về tay nhân dân”. Các phương án khác không phản ánh đúng khẩu hiệu chính thức của cuộc khởi nghĩa.",
+          "evidenceQuote": "Khẩu hiệu: “Phản đối xâm lược”, “Hoàn toàn độc lập”, “Chính quyền về tay nhân dân”.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đúng vì đây là khẩu hiệu chính thức của Tổng khởi nghĩa tháng Tám."
+            },
+            {
+              "label": "B",
+              "reason": "Sai vì đây là các mục tiêu chung của cách mạng nhưng không phải khẩu hiệu chính của Tổng khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "reason": "Sai vì đây là khẩu hiệu của giai đoạn chuyển hướng chiến lược trước đó, không phải của Tổng khởi nghĩa."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì đây là các giá trị chung, không phải khẩu hiệu chính thức của cuộc khởi nghĩa."
+            }
+          ]
+        },
+        {
+          "question": "Phương pháp chỉ đạo Tổng khởi nghĩa tháng Tám năm 1945 được Hội nghị toàn quốc của Đảng tại Tân Trào xác định là gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Đánh những nơi chắc thắng, có tầm quan trọng chiến lược; phối hợp đấu tranh quân sự với đấu tranh chính trị."
+            },
+            {
+              "label": "B",
+              "content": "Khởi nghĩa từng phần tiến lên tổng khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "content": "Tập trung toàn bộ lực lượng vào miền Nam để giải phóng."
+            },
+            {
+              "label": "D",
+              "content": "Chỉ đấu tranh chính trị, không dùng vũ trang."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào đã xác định phương pháp là đánh những nơi chắc thắng, có tầm quan trọng chiến lược và phối hợp đấu tranh quân sự với đấu tranh chính trị. Các phương án B, C, D không phản ánh đúng phương pháp chỉ đạo của hội nghị.",
+          "evidenceQuote": "Phương pháp: đánh những nơi chắc thắng, có tầm quan trọng chiến lược; phối hợp đấu tranh quân sự với đấu tranh chính trị.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đúng vì đây là phương pháp chỉ đạo chính thức của Tổng khởi nghĩa tháng Tám."
+            },
+            {
+              "label": "B",
+              "reason": "Sai vì đây là phương pháp chung của cách mạng vũ trang trước đó, không phải quyết định của hội nghị Tân Trào."
+            },
+            {
+              "label": "C",
+              "reason": "Sai vì không tập trung toàn bộ lực lượng vào miền Nam trong Tổng khởi nghĩa tháng Tám."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì hội nghị xác định phối hợp đấu tranh quân sự với đấu tranh chính trị, không chỉ đấu tranh chính trị."
+            }
+          ]
+        }
+      ],
+      "importedDrafts": 3
+    }
+  ]
+}

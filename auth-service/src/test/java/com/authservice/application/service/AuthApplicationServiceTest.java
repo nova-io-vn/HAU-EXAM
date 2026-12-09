@@ -32,9 +32,10 @@ class AuthApplicationServiceTest {
     @Mock RefreshTokenStore refreshTokens;
     @Mock OtpStore otpStore;
     @Mock AuthEventPublisher events;
+    @Mock LoginAttemptGuard loginAttempts;
     private AuthApplicationService service;
 
-    @BeforeEach void setUp() { service = new AuthApplicationService(accounts, hasher, refreshTokenHasher, tokenService, refreshTokens, otpStore, events); }
+    @BeforeEach void setUp() { service = new AuthApplicationService(accounts, hasher, refreshTokenHasher, tokenService, refreshTokens, otpStore, events, loginAttempts); }
 
     @Test void registerCreatesPendingCredentialAndPublishesEvent() {
         when(accounts.existsByLecturerCode("GV001")).thenReturn(false);
@@ -60,6 +61,7 @@ class AuthApplicationServiceTest {
     @Test void pendingAccountCannotLogin() {
         AuthAccount account = account(AccountStatus.PENDING_APPROVAL);
         when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
+        when(hasher.matches("password123", "hash")).thenReturn(true);
         assertThatThrownBy(() -> service.login("GV001", "password123"))
                 .hasMessage("Account is pending approval").hasFieldOrPropertyWithValue("code", "ACCOUNT_PENDING_APPROVAL");
     }
@@ -73,6 +75,7 @@ class AuthApplicationServiceTest {
         when(refreshTokenHasher.hash("refresh")).thenReturn("refresh-hash");
         AuthDtos.Session session = service.login("GV001", "password123");
         assertThat(session.accessToken()).isEqualTo("access");
+        verify(loginAttempts).reset("GV001");
         verify(refreshTokens).save(any(), eq(account.getId()), eq("refresh-hash"), eq(issued.refreshExpiresAt()));
     }
 
@@ -82,12 +85,47 @@ class AuthApplicationServiceTest {
         when(hasher.matches("wrong", "hash")).thenReturn(false);
         assertThatThrownBy(() -> service.login("GV001", "wrong"))
                 .hasFieldOrPropertyWithValue("code", "INVALID_CREDENTIALS");
+        verify(loginAttempts).recordFailure("GV001");
+    }
+
+    @Test void wrongPasswordDoesNotRevealAccountStatus() {
+        AuthAccount account = account(AccountStatus.PENDING_APPROVAL);
+        when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
+        when(hasher.matches("wrong", "hash")).thenReturn(false);
+        assertThatThrownBy(() -> service.login("GV001", "wrong"))
+                .hasFieldOrPropertyWithValue("code", "INVALID_CREDENTIALS");
+    }
+
+    @Test void unknownAccountStillChecksAPasswordHashAndCountsTheFailure() {
+        when(accounts.findByLecturerCode("nobody")).thenReturn(Optional.empty());
+        assertThatThrownBy(() -> service.login("nobody", "password123"))
+                .hasFieldOrPropertyWithValue("code", "INVALID_CREDENTIALS");
+        verify(hasher).matches(eq("password123"), any());
+        verify(loginAttempts).recordFailure("NOBODY");
+    }
+
+    @Test void blockedLecturerCodeIsRejectedBeforeCheckingThePassword() {
+        when(loginAttempts.isBlocked("GV001")).thenReturn(true);
+        assertThatThrownBy(() -> service.login("GV001", "password123"))
+                .hasFieldOrPropertyWithValue("code", "TOO_MANY_LOGIN_ATTEMPTS");
+        verifyNoInteractions(accounts);
+        verify(hasher, never()).matches(anyString(), anyString());
+    }
+
+    @Test void forgotPasswordInCooldownSendsNothingButAnswersTheSame() {
+        AuthAccount account = account(AccountStatus.ACTIVE);
+        when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
+        when(otpStore.tryAcquireIssue("GV001")).thenReturn(false);
+        assertThat(service.forgotPassword("GV001", UUID.randomUUID()).status()).isEqualTo("OTP_REQUESTED");
+        verify(otpStore, never()).save(any(), any(), any());
+        verifyNoInteractions(events);
     }
 
     @Test void rejectedAndLockedAccountsAreDistinguished() {
         for (AccountStatus status : new AccountStatus[]{AccountStatus.REJECTED, AccountStatus.LOCKED}) {
             AuthAccount account = account(status);
             when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
+            when(hasher.matches("password123", "hash")).thenReturn(true);
             assertThatThrownBy(() -> service.login("GV001", "password123"))
                     .hasFieldOrPropertyWithValue("code", status == AccountStatus.REJECTED ? "ACCOUNT_REJECTED" : "ACCOUNT_LOCKED");
         }
@@ -124,6 +162,7 @@ class AuthApplicationServiceTest {
     @Test void forgotPasswordStoresOtpAndPublishesEventForExistingAccount() {
         AuthAccount account = account(AccountStatus.ACTIVE);
         when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
+        when(otpStore.tryAcquireIssue("GV001")).thenReturn(true);
         when(hasher.hash(anyString())).thenReturn("otp-hash");
         UUID correlationId = UUID.randomUUID();
         assertThat(service.forgotPassword("GV001", correlationId).status()).isEqualTo("OTP_REQUESTED");

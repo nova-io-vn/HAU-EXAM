@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="3420" viewBox="0 0 2600 3420"><rect width="100%" height="100%" fill="white"/>
+<text x="1300.0" y="65.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">TUẦN TỰ TẠO, GỬI DUYỆT VÀ PHÊ DUYỆT CÂU HỎI</text>
+<rect x="40.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="220.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Client theo</text>
+<text x="220.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">vai trò</text>
+<polyline points="220.0,305 220.0,3240" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="580.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="760.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Gateway</text>
+<polyline points="760.0,305 760.0,3240" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1120.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Question</text>
+<text x="1300.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Service</text>
+<polyline points="1300.0,305 1300.0,3240" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1660.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1840.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Question DB</text>
+<polyline points="1840.0,305 1840.0,3240" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="2200.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2380.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">RabbitMQ</text>
+<polyline points="2380.0,305 2380.0,3240" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<polyline points="220.0,425 760.0,425" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,425 740.1901637482412,434.5692417504471 740.1901637482412,415.4307582495529" fill="#134d8b"/>
+<rect x="236.0" y="358" width="508.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="387.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">USER: gửi thông tin câu hỏi</text>
+<polyline points="760.0,570 1300.0,570" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,570 1280.190163748241,579.5692417504471 1280.190163748241,560.4307582495529" fill="#134d8b"/>
+<rect x="829.0" y="503" width="402.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="532.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tạo câu hỏi kèm JWT</text>
+<rect x="1115.0" y="655" width="370" height="100" rx="10" fill="#f2f6fa" stroke="#a9b7c5" stroke-width="2"/>
+<text x="1300.0" y="683.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra USER, môn</text>
+<text x="1300.0" y="727.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">và dữ liệu câu hỏi</text>
+<polyline points="1300.0,860 1840.0,860" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,860 1820.190163748241,869.5692417504471 1820.190163748241,850.4307582495529" fill="#134d8b"/>
+<rect x="1381.5" y="793" width="377.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="822.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu câu hỏi DRAFT</text>
+<polyline points="1840.0,1005 1300.0,1005" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,1005 1319.809836251759,995.4307582495529 1319.809836251759,1014.5692417504471" fill="#667085"/>
+<rect x="1432.5" y="938" width="275.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="967.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Câu hỏi đã lưu</text>
+<polyline points="1300.0,1150 760.0,1150" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,1150 779.8098362517588,1140.430758249553 779.8098362517588,1159.569241750447" fill="#667085"/>
+<rect x="824.5078125" y="1083" width="410.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="1112.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả thông tin bản nháp</text>
+<polyline points="760.0,1295 220.0,1295" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,1295 239.8098362517589,1285.430758249553 239.8098362517589,1304.569241750447" fill="#667085"/>
+<rect x="326.5" y="1228" width="327.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="1257.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hiển thị bản nháp</text>
+<polyline points="220.0,1440 760.0,1440" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,1440 740.1901637482412,1449.569241750447 740.1901637482412,1430.430758249553" fill="#134d8b"/>
+<rect x="265.0" y="1373" width="450.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="1402.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">USER: gửi duyệt câu hỏi</text>
+<polyline points="760.0,1585 1300.0,1585" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,1585 1280.190163748241,1594.569241750447 1280.190163748241,1575.430758249553" fill="#134d8b"/>
+<rect x="796.5" y="1518" width="467.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="1547.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Yêu cầu submit kèm JWT</text>
+<polyline points="1300.0,1730 1840.0,1730" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,1730 1820.190163748241,1739.569241750447 1820.190163748241,1720.430758249553" fill="#134d8b"/>
+<rect x="1311.0078125" y="1561" width="517.984375" height="162" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="1590.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Cập nhật</text>
+<text x="1570.0" y="1642.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PENDING_REVIEW và lịch</text>
+<text x="1570.0" y="1694.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">sử</text>
+<polyline points="1300.0,1875 2380.0,1875" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,1875 2360.190163748241,1884.569241750447 2360.190163748241,1865.430758249553" fill="#134d8b"/>
+<rect x="1624.5" y="1808" width="431.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="1837.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Phát question.submitted</text>
+<polyline points="1300.0,2020 760.0,2020" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,2020 779.8098362517588,2010.430758249553 779.8098362517588,2029.569241750447" fill="#667085"/>
+<rect x="813.0078125" y="1953" width="433.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="1982.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả trạng thái chờ duyệt</text>
+<polyline points="760.0,2165 220.0,2165" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,2165 239.8098362517589,2155.430758249553 239.8098362517589,2174.569241750447" fill="#667085"/>
+<rect x="283.5" y="2098" width="413.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="2127.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hiển thị trạng thái mới</text>
+<polyline points="220.0,2310 760.0,2310" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,2310 740.1901637482412,2319.569241750447 740.1901637482412,2300.430758249553" fill="#134d8b"/>
+<rect x="266.5" y="2192" width="447.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="2221.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">SUBJECT_ADMIN: phê</text>
+<text x="490.0" y="2273.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">duyệt</text>
+<polyline points="760.0,2455 1300.0,2455" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,2455 1280.190163748241,2464.569241750447 1280.190163748241,2445.430758249553" fill="#134d8b"/>
+<rect x="786.0" y="2388" width="488.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="2417.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Yêu cầu approve kèm JWT</text>
+<rect x="1115.0" y="2540" width="370" height="100" rx="10" fill="#f2f6fa" stroke="#a9b7c5" stroke-width="2"/>
+<text x="1300.0" y="2568.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra vai trò,</text>
+<text x="1300.0" y="2612.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">khoa và trạng thái</text>
+<polyline points="1300.0,2745 1840.0,2745" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,2745 1820.190163748241,2754.569241750447 1820.190163748241,2735.430758249553" fill="#134d8b"/>
+<rect x="1319.515625" y="2627" width="500.96875" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="2656.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu APPROVED và lịch sử</text>
+<text x="1570.0" y="2708.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">xét duyệt</text>
+<polyline points="1300.0,2890 2380.0,2890" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,2890 2360.190163748241,2899.569241750447 2360.190163748241,2880.430758249553" fill="#134d8b"/>
+<rect x="1629.5" y="2823" width="421.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="2852.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Phát question.approved</text>
+<polyline points="1300.0,3035 760.0,3035" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,3035 779.8098362517588,3025.430758249553 779.8098362517588,3044.569241750447" fill="#667085"/>
+<rect x="837.0078125" y="2968" width="385.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="2997.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả kết quả xét duyệt</text>
+<polyline points="760.0,3180 220.0,3180" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,3180 239.8098362517589,3170.430758249553 239.8098362517589,3189.569241750447" fill="#667085"/>
+<rect x="341.5" y="3113" width="297.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="3142.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hiển thị kết quả</text>
+<text x="1300.0" y="3345.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sơ đồ thể hiện luồng chính; Notification nhận các sự kiện qua queue riêng.</text>
+</svg>

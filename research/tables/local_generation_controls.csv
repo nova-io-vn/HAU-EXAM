@@ -1,0 +1,7 @@
+﻿model,token_cap,mode,requested,attempts_with_text,parsed,valid,distinct_valid_stems,truncated,errors,input_tokens,output_tokens,median_seconds,local_provider_cost_usd
+qwen2.5-0.5b-q4,256,BM25_RAG,6,6,5,0,0,1,0,2562,1086,9.873808749999625,0
+qwen2.5-0.5b-q4,256,COVERAGE_RAG,6,6,5,0,0,1,0,2079,1188,11.992389000000003,0
+qwen2.5-0.5b-q4,256,NO_CONTEXT,6,6,6,0,0,0,0,1068,782,5.50667440000052,0
+qwen3-4b-q4,256,BM25_RAG,6,6,1,1,1,5,0,2586,1605,57.26302629999918,0
+qwen3-4b-q4,256,COVERAGE_RAG,6,6,3,3,3,3,0,2103,1572,55.38681319999978,0
+qwen3-4b-q4,256,NO_CONTEXT,6,6,3,3,2,3,0,1092,1533,52.40514230000008,0

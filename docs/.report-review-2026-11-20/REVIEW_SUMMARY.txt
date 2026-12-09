@@ -1,0 +1,17 @@
+﻿BÁO CÁO ĐÃ CHỈNH NGÀY 20/11/2026
+
+Bản đã chỉnh: docs/2255010017_Đinh Quốc Bảo_2027_DA_CHINH_SUA.docx.
+Tệp gốc đang được ứng dụng khác mở và khóa nên chưa bị ghi đè.
+Bản sao trước khi chỉnh: docs/2255010017_Đinh Quốc Bảo_2027_BAN_GOC_20261120.docx.
+
+Đã đối chiếu mã nguồn và sửa mô tả kiến trúc tám Spring services, Auth/User,
+JWT/BCrypt, ba role và faculty scope, GPT/Gemini, PDFBox/POI, RabbitMQ,
+PostgreSQL theo service, migration, Docker Compose và workflow CI hiện có.
+Bổ sung Chương 3 và kết luận/hạn chế; không giữ số đo bảo mật/throughput
+chưa có bằng chứng như kết quả đã đạt. Số test đã lưu có ghi rõ giới hạn.
+Chuẩn hóa Times New Roman, spacing và đánh số; cập nhật sơ đồ, mục lục,
+danh mục hình/bảng, thông tin sinh viên/GVHD và viền kép bìa.
+
+PDF kiểm tra có 97 trang; không phát hiện ký tự thay thế hoặc chữ vượt mép.
+31 chú thích hình trong phần chính có hình đi cùng trên cùng trang.
+Mã nguồn backend/frontend không thay đổi; không commit, push hay deploy.

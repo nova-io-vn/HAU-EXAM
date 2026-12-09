@@ -1,0 +1,1972 @@
+{
+  "started": "2026-12-01T06:16:33.392Z",
+  "execution": "repository context selector and direct provider requests",
+  "attempts": [
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "math-bayes",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "da7223ab-1217-429b-9b43-c015af6197f4",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 9451,
+        "contextCharacters": 9451,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 9451
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.765962700Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 4074,
+        "cached": 0,
+        "output": 1010
+      },
+      "estimatedUsd": 0.0032456000000000004,
+      "candidates": [
+        {
+          "question": "Một nhà máy có ba phân xưởng sản xuất sản phẩm với tỷ lệ sản lượng lần lượt là 25%, 35% và 40%. Tỷ lệ phế phẩm của từng phân xưởng lần lượt là 1%, 3% và 2%. Lấy ngẫu nhiên một sản phẩm từ nhà máy. Tính xác suất để sản phẩm lấy được là phế phẩm.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,25 × 0,01 + 0,35 × 0,03 + 0,40 × 0,02"
+            },
+            {
+              "label": "B",
+              "content": "0,25 × 0,03 + 0,35 × 0,01 + 0,40 × 0,02"
+            },
+            {
+              "label": "C",
+              "content": "0,25 × 0,02 + 0,35 × 0,02 + 0,40 × 0,02"
+            },
+            {
+              "label": "D",
+              "content": "0,25 × 0,01 + 0,35 × 0,01 + 0,40 × 0,01"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Dùng công thức xác suất toàn phần: P(phế phẩm) = Σ P(phân xưởng i) × P(phế phẩm | phân xưởng i) = 0,25×0,01 + 0,35×0,03 + 0,40×0,02."
+        },
+        {
+          "question": "Cho hai biến cố A và B với P(A) = 0,6, P(B) = 0,5 và P(B|A) = 0,7. Tính xác suất P(A|B).",
+          "options": [
+            {
+              "label": "A",
+              "content": "P(A|B) = \\frac{P(A)P(B|A)}{P(B)} = \\frac{0,6 \\times 0,7}{0,5} = 0,84"
+            },
+            {
+              "label": "B",
+              "content": "P(A|B) = \\frac{P(B)P(A|B)}{P(A)} = \\frac{0,5 \\times 0,7}{0,6} = 0,58"
+            },
+            {
+              "label": "C",
+              "content": "P(A|B) = P(A)P(B|A) = 0,6 \\times 0,7 = 0,42"
+            },
+            {
+              "label": "D",
+              "content": "P(A|B) = P(B|A) = 0,7"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Áp dụng công thức Bayes: P(A|B) = \\frac{P(A)P(B|A)}{P(B)} = \\frac{0,6 \\times 0,7}{0,5} = 0,84."
+        },
+        {
+          "question": "Một hộp có 3 viên bi đỏ và 7 viên bi xanh. Lấy ngẫu nhiên 2 viên bi không hoàn lại. Tính xác suất để lấy được đúng 1 viên bi đỏ.",
+          "options": [
+            {
+              "label": "A",
+              "content": "\\frac{C_3^1 \\times C_7^1}{C_{10}^2} = \\frac{3 \\times 7}{45} = \\frac{21}{45} = 0,4667"
+            },
+            {
+              "label": "B",
+              "content": "\\frac{C_3^2}{C_{10}^2} = \\frac{3}{45} = 0,0667"
+            },
+            {
+              "label": "C",
+              "content": "\\frac{C_7^2}{C_{10}^2} = \\frac{21}{45} = 0,4667"
+            },
+            {
+              "label": "D",
+              "content": "\\frac{C_3^1}{C_{10}^1} = \\frac{3}{10} = 0,3"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Xác suất lấy đúng 1 viên đỏ là số cách chọn 1 đỏ và 1 xanh chia cho tổng số cách chọn 2 viên: P = \\frac{C_3^1 C_7^1}{C_{10}^2}."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 14155
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "math-bayes",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "da7223ab-1217-429b-9b43-c015af6197f4",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 9451,
+        "contextCharacters": 9451,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 9451
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.765962700Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 4490,
+        "cached": 0,
+        "output": 932
+      },
+      "candidates": [],
+      "checks": [],
+      "status": "EMPTY",
+      "waitMs": 3652
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "math-bayes",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "e7751369-7bc3-4f87-9c0f-369243ae7742",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 26,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 9451,
+        "contextCharacters": 547,
+        "retrievedChunks": [
+          {
+            "index": 4,
+            "score": 0.429661,
+            "characters": 411
+          },
+          {
+            "index": 25,
+            "score": 0.225126,
+            "characters": 73
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.896940200Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 413,
+        "cached": 0,
+        "output": 691
+      },
+      "estimatedUsd": 0.0012708,
+      "candidates": [
+        {
+          "question": "Cho hai biến cố A và B với P(A) = 0.4, P(B) = 0.5 và P(A ∩ B) = 0.2. Tính xác suất có điều kiện P(A|B).",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.4"
+            },
+            {
+              "label": "B",
+              "content": "0.5"
+            },
+            {
+              "label": "C",
+              "content": "0.2"
+            },
+            {
+              "label": "D",
+              "content": "0.8"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Xác suất có điều kiện được tính theo công thức P(A|B) = P(A ∩ B) / P(B) = 0.2 / 0.5 = 0.4."
+        },
+        {
+          "question": "Một bệnh viện có 3 máy xét nghiệm A, B, C với tỉ lệ sử dụng lần lượt là 0.3, 0.5, 0.2. Xác suất máy A cho kết quả sai là 0.01, máy B là 0.02, máy C là 0.03. Tính xác suất một kết quả sai được lấy từ máy B.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.02"
+            },
+            {
+              "label": "B",
+              "content": "0.5"
+            },
+            {
+              "label": "C",
+              "content": "0.5 × 0.02 / (0.3×0.01 + 0.5×0.02 + 0.2×0.03)"
+            },
+            {
+              "label": "D",
+              "content": "0.3 × 0.01"
+            }
+          ],
+          "correctAnswer": "C",
+          "difficulty": "MEDIUM",
+          "explanation": "Dùng công thức Bayes: P(B|Sai) = P(B)×P(Sai|B) / [P(A)×P(Sai|A) + P(B)×P(Sai|B) + P(C)×P(Sai|C)]."
+        },
+        {
+          "question": "Một hộp có 3 quả bóng đỏ và 2 quả bóng xanh. Lấy ngẫu nhiên 2 quả bóng không hoàn lại. Tính xác suất lấy được ít nhất 1 quả bóng đỏ.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.7"
+            },
+            {
+              "label": "B",
+              "content": "0.8"
+            },
+            {
+              "label": "C",
+              "content": "0.9"
+            },
+            {
+              "label": "D",
+              "content": "0.6"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Xác suất lấy ít nhất 1 đỏ = 1 - P(không lấy quả đỏ nào). P(không lấy đỏ) = C(2,2)/C(5,2) = 1/10 = 0.1, nên xác suất cần tìm là 1 - 0.1 = 0.9."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 9676
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "math-bayes",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "e7751369-7bc3-4f87-9c0f-369243ae7742",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 26,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 9451,
+        "contextCharacters": 547,
+        "retrievedChunks": [
+          {
+            "index": 4,
+            "score": 0.429661,
+            "characters": 411
+          },
+          {
+            "index": 25,
+            "score": 0.225126,
+            "characters": 73
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.896940200Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 399,
+        "cached": 0,
+        "output": 914
+      },
+      "candidates": [
+        {
+          "question": "Trong một lớp học, 60% sinh viên là nam và 40% là nữ. Biết rằng 10% sinh viên nam và 20% sinh viên nữ thích chơi bóng đá. Nếu chọn ngẫu nhiên một sinh viên thích chơi bóng đá, xác suất sinh viên đó là nam là bao nhiêu?",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.35"
+            },
+            {
+              "label": "B",
+              "content": "0.43"
+            },
+            {
+              "label": "C",
+              "content": "0.50"
+            },
+            {
+              "label": "D",
+              "content": "0.60"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng công thức Bayes: P(Nam|Bóng đá) = [P(Bóng đá|Nam) * P(Nam)] / [P(Bóng đá|Nam) * P(Nam) + P(Bóng đá|Nữ) * P(Nữ)] = (0.1 * 0.6) / (0.1 * 0.6 + 0.2 * 0.4) = 0.06 / 0.14 ≈ 0.4286, làm tròn là 0.43."
+        },
+        {
+          "question": "Một nhà máy có hai dây chuyền sản xuất A và B. Dây chuyền A sản xuất 70% sản phẩm với tỷ lệ phế phẩm là 2%, dây chuyền B sản xuất 30% sản phẩm với tỷ lệ phế phẩm là 5%. Tính xác suất để một sản phẩm được chọn ngẫu nhiên từ kho là phế phẩm.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.029"
+            },
+            {
+              "label": "B",
+              "content": "0.035"
+            },
+            {
+              "label": "C",
+              "content": "0.070"
+            },
+            {
+              "label": "D",
+              "content": "0.021"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng công thức xác suất toàn phần: P(Phế phẩm) = P(Phế phẩm|A) * P(A) + P(Phế phẩm|B) * P(B) = 0.02 * 0.7 + 0.05 * 0.3 = 0.014 + 0.015 = 0.029."
+        },
+        {
+          "question": "Cho hai biến cố A và B với P(A) = 0.5, P(B) = 0.4 và P(A|B) = 0.3. Tính xác suất để cả hai biến cố A và B cùng xảy ra, tức là P(A ∩ B).",
+          "options": [
+            {
+              "label": "A",
+              "content": "0.12"
+            },
+            {
+              "label": "B",
+              "content": "0.20"
+            },
+            {
+              "label": "C",
+              "content": "0.15"
+            },
+            {
+              "label": "D",
+              "content": "0.07"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng công thức nhân xác suất: P(A ∩ B) = P(A|B) * P(B) = 0.3 * 0.4 = 0.12."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 3670
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "math-binomial",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "715b2aac-cb5e-4646-8f2a-93cc49f63fc9",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 9451,
+        "contextCharacters": 9451,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 9451
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.962223300Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 4076,
+        "cached": 0,
+        "output": 786
+      },
+      "estimatedUsd": 0.002888,
+      "candidates": [
+        {
+          "question": "Một sinh viên thi 7 môn, xác suất đậu mỗi môn là 0,8 và các lần thi độc lập nhau. Tính xác suất sinh viên đó đậu đúng 5 môn.",
+          "options": [
+            {
+              "label": "A",
+              "content": "C_7^5 * 0.8^5 * 0.2^2"
+            },
+            {
+              "label": "B",
+              "content": "C_7^5 * 0.2^5 * 0.8^2"
+            },
+            {
+              "label": "C",
+              "content": "C_7^2 * 0.8^5 * 0.2^2"
+            },
+            {
+              "label": "D",
+              "content": "C_7^5 * 0.8^2 * 0.2^5"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Áp dụng công thức Bernoulli: P_n(k) = C_n^k * p^k * q^{n-k} với n=7, k=5, p=0.8, q=0.2."
+        },
+        {
+          "question": "Một xạ thủ bắn 3 viên đạn, xác suất trúng mỗi viên là 0,6 và các lần bắn độc lập. Tính xác suất xạ thủ chỉ trúng đúng 1 viên đạn.",
+          "options": [
+            {
+              "label": "A",
+              "content": "C_3^1 * 0.6^1 * 0.4^2"
+            },
+            {
+              "label": "B",
+              "content": "C_3^2 * 0.6^1 * 0.4^2"
+            },
+            {
+              "label": "C",
+              "content": "C_3^1 * 0.4^1 * 0.6^2"
+            },
+            {
+              "label": "D",
+              "content": "C_3^1 * 0.6^2 * 0.4^1"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Dùng công thức Bernoulli với n=3, k=1, p=0.6, q=0.4: P_3(1) = C_3^1 * 0.6^1 * 0.4^2."
+        },
+        {
+          "question": "Một phép thử lặp lại 4 lần độc lập, xác suất thành công mỗi lần là 0,3. Tính xác suất thành công ít nhất 2 lần.",
+          "options": [
+            {
+              "label": "A",
+              "content": "P_4(2;4) = P_4(2) + P_4(3) + P_4(4)"
+            },
+            {
+              "label": "B",
+              "content": "P_4(0) + P_4(1)"
+            },
+            {
+              "label": "C",
+              "content": "1 - P_4(2;4)"
+            },
+            {
+              "label": "D",
+              "content": "P_4(2) * P_4(3) * P_4(4)"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Xác suất thành công ít nhất 2 lần là tổng xác suất thành công đúng 2, 3 và 4 lần: P_4(2;4) = Σ_{k=2}^4 C_4^k * 0.3^k * 0.7^{4-k}."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 11664
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "math-binomial",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "715b2aac-cb5e-4646-8f2a-93cc49f63fc9",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 9451,
+        "contextCharacters": 9451,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 9451
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.962223300Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 4492,
+        "cached": 0,
+        "output": 915
+      },
+      "candidates": [
+        {
+          "question": "Một sinh viên tham gia thi 5 môn học độc lập, xác suất đậu mỗi môn là 0,8. Tính xác suất để sinh viên đó đậu đúng 4 môn.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,4096"
+            },
+            {
+              "label": "B",
+              "content": "0,32768"
+            },
+            {
+              "label": "C",
+              "content": "0,2048"
+            },
+            {
+              "label": "D",
+              "content": "0,08192"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng công thức Bernoulli với n=5, k=4, p=0,8 và q=0,2. Công thức: P_n(k) = C_n^k * p^k * q^(n-k). Thay số: P_5(4) = C_5^4 * (0,8)^4 * (0,2)^1 = 5 * 0,4096 * 0,2 = 0,4096."
+        },
+        {
+          "question": "Một xạ thủ bắn 6 viên đạn vào mục tiêu một cách độc lập, xác suất trúng mỗi viên là 0,7. Tính xác suất xạ thủ bắn trúng ít nhất một viên.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,99927"
+            },
+            {
+              "label": "B",
+              "content": "0,00073"
+            },
+            {
+              "label": "C",
+              "content": "0,11765"
+            },
+            {
+              "label": "D",
+              "content": "0,88235"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng biến cố đối: P(ít nhất 1 trúng) = 1 - P(không trúng viên nào). Với n=6, p=0,7, q=0,3, xác suất không trúng viên nào là P_6(0) = C_6^0 * (0,7)^0 * (0,3)^6 = 0,3^6 = 0,000729. Vậy xác suất cần tìm là 1 - 0,000729 = 0,999271."
+        },
+        {
+          "question": "Một máy sản xuất linh kiện với xác suất lỗi là 0,1. Nếu lấy ngẫu nhiên 4 linh kiện, xác suất để có đúng 2 linh kiện bị lỗi là bao nhiêu?",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,0486"
+            },
+            {
+              "label": "B",
+              "content": "0,0081"
+            },
+            {
+              "label": "C",
+              "content": "0,0729"
+            },
+            {
+              "label": "D",
+              "content": "0,2916"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Sử dụng công thức Bernoulli với n=4, k=2, p=0,1 (xác suất lỗi), q=0,9. Công thức: P_4(2) = C_4^2 * (0,1)^2 * (0,9)^(4-2) = 6 * 0,01 * 0,81 = 0,0486."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 2838
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "math-binomial",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "5ae1164c-2d89-4c98-8edb-a7cd3634bfdd",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 26,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 9451,
+        "contextCharacters": 550,
+        "retrievedChunks": [
+          {
+            "index": 17,
+            "score": 0.203039,
+            "characters": 413
+          },
+          {
+            "index": 25,
+            "score": 0.138587,
+            "characters": 73
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.995082500Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 435,
+        "cached": 0,
+        "output": 920
+      },
+      "estimatedUsd": 0.001646,
+      "candidates": [
+        {
+          "question": "Một máy móc có xác suất hỏng trong một lần vận hành là 0,02. Giả sử vận hành máy 10 lần độc lập. Xác suất máy hỏng đúng 2 lần được tính theo công thức Bernoulli nào dưới đây?",
+          "options": [
+            {
+              "label": "A",
+              "content": "P_{10}(2) = C_{10}^2 \\times 0{,}02^2 \\times 0{,}98^8"
+            },
+            {
+              "label": "B",
+              "content": "P_{10}(2) = 10 \\times 0{,}02^2 \\times 0{,}98^8"
+            },
+            {
+              "label": "C",
+              "content": "P_{10}(2) = C_{10}^2 \\times 0{,}02 \\times 0{,}98^9"
+            },
+            {
+              "label": "D",
+              "content": "P_{10}(2) = 0{,}02^2 \\times 0{,}98^8"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Công thức Bernoulli tính xác suất đúng k lần thành công trong n lần thử độc lập là P_n(k) = C_n^k \\times p^k \\times q^{n-k}, với p = 0,02 và q = 1 - p = 0,98."
+        },
+        {
+          "question": "Một đồng xu được tung 5 lần độc lập. Xác suất mặt ngửa xuất hiện đúng 3 lần là bao nhiêu nếu đồng xu là cân bằng?",
+          "options": [
+            {
+              "label": "A",
+              "content": "P_5(3) = C_5^3 \\times (0{,}5)^3 \\times (0{,}5)^2"
+            },
+            {
+              "label": "B",
+              "content": "P_5(3) = 5 \\times (0{,}5)^3 \\times (0{,}5)^2"
+            },
+            {
+              "label": "C",
+              "content": "P_5(3) = C_5^3 \\times (0{,}3)^3 \\times (0{,}7)^2"
+            },
+            {
+              "label": "D",
+              "content": "P_5(3) = (0{,}5)^3 \\times (0{,}5)^2"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Đồng xu cân bằng có p = 0,5 cho mặt ngửa. Xác suất đúng k lần thành công trong n lần thử độc lập theo công thức Bernoulli là P_n(k) = C_n^k p^k q^{n-k}."
+        },
+        {
+          "question": "Một phép thử có xác suất thành công p = 0,3. Thực hiện 7 lần độc lập. Xác suất thành công đúng 4 lần được tính bằng công thức nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "P_7(4) = C_7^4 \\times 0{,}3^4 \\times 0{,}7^3"
+            },
+            {
+              "label": "B",
+              "content": "P_7(4) = 7 \\times 0{,}3^4 \\times 0{,}7^3"
+            },
+            {
+              "label": "C",
+              "content": "P_7(4) = C_7^4 \\times 0{,}3^3 \\times 0{,}7^4"
+            },
+            {
+              "label": "D",
+              "content": "P_7(4) = 0{,}3^4 \\times 0{,}7^3"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo công thức Bernoulli, xác suất đúng k lần thành công trong n lần thử độc lập là P_n(k) = C_n^k p^k q^{n-k}, với p = 0,3 và q = 0,7."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 13562
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "math-binomial",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "5ae1164c-2d89-4c98-8edb-a7cd3634bfdd",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 26,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 9451,
+        "contextCharacters": 550,
+        "retrievedChunks": [
+          {
+            "index": 17,
+            "score": 0.203039,
+            "characters": 413
+          },
+          {
+            "index": 25,
+            "score": 0.138587,
+            "characters": 73
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:02.995082500Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 428,
+        "cached": 0,
+        "output": 934
+      },
+      "candidates": [
+        {
+          "question": "Một máy sản xuất linh kiện với xác suất lỗi là 0,1. Nếu lấy ngẫu nhiên 5 linh kiện để kiểm tra, tính xác suất để có đúng 2 linh kiện bị lỗi.",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,0729"
+            },
+            {
+              "label": "B",
+              "content": "0,0810"
+            },
+            {
+              "label": "C",
+              "content": "0,0081"
+            },
+            {
+              "label": "D",
+              "content": "0,7290"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Áp dụng công thức Bernoulli: Pn(k) = C(n, k) * p^k * q^(n-k). Với n=5, k=2, p=0,1, q=0,9: P5(2) = C(5, 2) * (0,1)^2 * (0,9)^3 = 10 * 0,01 * 0,729 = 0,0729."
+        },
+        {
+          "question": "Xác suất một vận động viên bắn trúng bia là 0,8. Nếu vận động viên bắn 4 viên đạn độc lập, xác suất để có đúng 3 viên trúng bia là bao nhiêu?",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,32768"
+            },
+            {
+              "label": "B",
+              "content": "0,4096"
+            },
+            {
+              "label": "C",
+              "content": "0,512"
+            },
+            {
+              "label": "D",
+              "content": "0,2048"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Áp dụng công thức Bernoulli: Pn(k) = C(n, k) * p^k * q^(n-k). Với n=4, k=3, p=0,8, q=0,2: P4(3) = C(4, 3) * (0,8)^3 * (0,2)^1 = 4 * 0,512 * 0,2 = 0,4096."
+        },
+        {
+          "question": "Một bài thi trắc nghiệm có 6 câu hỏi, mỗi câu có 4 phương án chọn (chỉ 1 đúng). Nếu một sinh viên chọn ngẫu nhiên đáp án, xác suất để sinh viên đó làm đúng đúng 4 câu là bao nhiêu?",
+          "options": [
+            {
+              "label": "A",
+              "content": "0,03295"
+            },
+            {
+              "label": "B",
+              "content": "0,04395"
+            },
+            {
+              "label": "C",
+              "content": "0,01465"
+            },
+            {
+              "label": "D",
+              "content": "0,0033"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Áp dụng công thức Bernoulli: Pn(k) = C(n, k) * p^k * q^(n-k). Với n=6, k=4, p=0,25, q=0,75: P6(4) = C(6, 4) * (0,25)^4 * (0,75)^2 = 15 * 0,00390625 * 0,5625 ≈ 0,03295."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 2831
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "db-3nf",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "ef0cd4cb-8a48-4368-9b30-e16e729ab065",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 15694,
+        "contextCharacters": 15694,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 15694
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.051111800Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 5436,
+        "cached": 0,
+        "output": 729
+      },
+      "estimatedUsd": 0.0033408,
+      "candidates": [
+        {
+          "question": "Phụ thuộc hàm nào sau đây được gọi là phụ thuộc hàm bộ phận trong một quan hệ có khóa chính là tập hợp các thuộc tính X?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phụ thuộc hàm X → Y mà khi bỏ một thuộc tính A khỏi X thì phụ thuộc hàm vẫn đúng."
+            },
+            {
+              "label": "B",
+              "content": "Phụ thuộc hàm X → Y mà khi bỏ một thuộc tính A khỏi X thì phụ thuộc hàm không còn đúng."
+            },
+            {
+              "label": "C",
+              "content": "Phụ thuộc hàm X → Y mà Y là một thuộc tính khóa."
+            },
+            {
+              "label": "D",
+              "content": "Phụ thuộc hàm X → Y mà X là một thuộc tính khóa duy nhất."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Phụ thuộc hàm bộ phận xảy ra khi một phần của khóa chính vẫn có thể xác định thuộc tính phụ thuộc, tức là khi bỏ một thuộc tính A khỏi X mà phụ thuộc hàm vẫn đúng (X - {A} → Y)."
+        },
+        {
+          "question": "Trong chuẩn hóa cơ sở dữ liệu, phụ thuộc bắc cầu được định nghĩa như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phụ thuộc hàm X → Y mà tồn tại tập thuộc tính Z không phải khóa sao cho X → Z và Z → Y đều đúng."
+            },
+            {
+              "label": "B",
+              "content": "Phụ thuộc hàm X → Y mà X là khóa chính."
+            },
+            {
+              "label": "C",
+              "content": "Phụ thuộc hàm X → Y mà Y là thuộc tính khóa."
+            },
+            {
+              "label": "D",
+              "content": "Phụ thuộc hàm X → Y mà X là thuộc tính đơn."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Phụ thuộc bắc cầu là phụ thuộc hàm X → Y trong đó tồn tại tập thuộc tính Z không phải khóa và không phải tập con của khóa, đồng thời X → Z và Z → Y đều đúng, gây ra sự phụ thuộc gián tiếp."
+        },
+        {
+          "question": "Một quan hệ được gọi là ở dạng chuẩn 3NF khi nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Quan hệ thỏa mãn 2NF và không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính."
+            },
+            {
+              "label": "B",
+              "content": "Quan hệ thỏa mãn 1NF và không có phụ thuộc hàm bộ phận."
+            },
+            {
+              "label": "C",
+              "content": "Quan hệ có tất cả các thuộc tính đều phụ thuộc đầy đủ vào khóa chính."
+            },
+            {
+              "label": "D",
+              "content": "Quan hệ thỏa mãn BCNF."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Dạng chuẩn 3NF yêu cầu quan hệ phải thỏa mãn 2NF và không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính, nhằm loại bỏ các phụ thuộc hàm bắc cầu gây ra bất thường trong sửa đổi dữ liệu."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 11321
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "db-3nf",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "ef0cd4cb-8a48-4368-9b30-e16e729ab065",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 15694,
+        "contextCharacters": 15694,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 15694
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.051111800Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 5717,
+        "cached": 0,
+        "output": 797
+      },
+      "candidates": [
+        {
+          "question": "Trong lý thuyết thiết kế cơ sở dữ liệu, một phụ thuộc hàm X → Y được gọi là phụ thuộc hàm bộ phận khi nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Khi X là một siêu khóa của quan hệ."
+            },
+            {
+              "label": "B",
+              "content": "Khi tồn tại một thuộc tính A thuộc X sao cho (X - {A}) → Y vẫn đúng."
+            },
+            {
+              "label": "C",
+              "content": "Khi Y là một thuộc tính khóa của quan hệ."
+            },
+            {
+              "label": "D",
+              "content": "Khi X không chứa bất kỳ thuộc tính nào của khóa chính."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa trong học liệu, một phụ thuộc hàm X → Y là phụ thuộc bộ phận nếu có thể bỏ một thuộc tính A ra khỏi X mà phụ thuộc hàm vẫn đúng, tức là (X - {A}) → Y."
+        },
+        {
+          "question": "Một lược đồ quan hệ R được coi là đạt chuẩn 3NF khi thỏa mãn điều kiện nào sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi thuộc tính không khóa đều phụ thuộc đầy đủ vào khóa chính và không có phụ thuộc bắc cầu."
+            },
+            {
+              "label": "B",
+              "content": "Mọi thuộc tính đều là khóa chính."
+            },
+            {
+              "label": "C",
+              "content": "Chỉ cần thỏa mãn dạng chuẩn 1NF và không có phụ thuộc bộ phận."
+            },
+            {
+              "label": "D",
+              "content": "Mọi phụ thuộc hàm X → A đều có X là một tập con của khóa chính."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa, 3NF yêu cầu quan hệ phải ở 2NF (không có phụ thuộc bộ phận) và không có thuộc tính không khóa nào phụ thuộc bắc cầu vào khóa chính."
+        },
+        {
+          "question": "Khi thực hiện tách một quan hệ R thành các quan hệ con R1, R2,..., Rn, điều kiện 'bảo toàn phụ thuộc' có ý nghĩa gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi thuộc tính của R phải xuất hiện trong ít nhất một quan hệ con."
+            },
+            {
+              "label": "B",
+              "content": "Hợp của các phép chiếu của tập phụ thuộc hàm F trên các quan hệ con phải tương đương với F."
+            },
+            {
+              "label": "C",
+              "content": "Mỗi quan hệ con chỉ được phép có duy nhất một khóa chính."
+            },
+            {
+              "label": "D",
+              "content": "Số lượng phụ thuộc hàm trong các quan hệ con phải bằng số lượng phụ thuộc hàm ban đầu."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Bảo toàn phụ thuộc đảm bảo rằng các ràng buộc (phụ thuộc hàm) của quan hệ gốc vẫn có thể được kiểm tra và duy trì thông qua các quan hệ con sau khi tách."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 4160
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "db-3nf",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "81f530b5-e9e8-45b4-b852-f49957c1160e",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 40,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 15694,
+        "contextCharacters": 1001,
+        "retrievedChunks": [
+          {
+            "index": 8,
+            "score": 0.27068,
+            "characters": 522
+          },
+          {
+            "index": 24,
+            "score": 0.165997,
+            "characters": 416
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.123916Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 563,
+        "cached": 0,
+        "output": 689
+      },
+      "estimatedUsd": 0.0013276000000000002,
+      "candidates": [
+        {
+          "question": "Trong lược đồ quan hệ NHÂNVIÊN_ĐƠNVỊ(HọtênNV, MãsốNV, Ngàysinh, Địachỉ, MãsốĐV, TênĐV, MãsốNQL), thuộc tính nào được xem là phụ thuộc bắc cầu?",
+          "options": [
+            {
+              "label": "A",
+              "content": "MãsốNV → HọtênNV"
+            },
+            {
+              "label": "B",
+              "content": "MãsốĐV → TênĐV, MãsốNQL"
+            },
+            {
+              "label": "C",
+              "content": "MãsốNV → Ngàysinh"
+            },
+            {
+              "label": "D",
+              "content": "MãsốNQL → TênĐV"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Phụ thuộc bắc cầu là phụ thuộc hàm không trực tiếp từ khóa chính mà thông qua một thuộc tính trung gian. Ở đây, TênĐV và MãsốNQL phụ thuộc bắc cầu vào khóa chính MãsốNV thông qua MãsốĐV."
+        },
+        {
+          "question": "Điều kiện nào sau đây là bắt buộc để một lược đồ quan hệ đạt chuẩn 3NF?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi phụ thuộc hàm X → A thì X là siêu khóa hoặc A là thuộc tính khóa."
+            },
+            {
+              "label": "B",
+              "content": "Mọi phụ thuộc hàm X → A thì X là khóa chính duy nhất."
+            },
+            {
+              "label": "C",
+              "content": "Không tồn tại phụ thuộc hàm nào trong lược đồ quan hệ."
+            },
+            {
+              "label": "D",
+              "content": "Mọi thuộc tính đều phụ thuộc hàm trực tiếp vào khóa chính."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Chuẩn 3NF yêu cầu mọi phụ thuộc hàm X → A phải thỏa mãn X là siêu khóa hoặc A là thuộc tính khóa, nhằm loại bỏ phụ thuộc bắc cầu và giảm thiểu dư thừa."
+        },
+        {
+          "question": "Khóa ứng viên trong một lược đồ quan hệ được định nghĩa như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Là tập thuộc tính tối thiểu có thể xác định duy nhất một bản ghi trong quan hệ."
+            },
+            {
+              "label": "B",
+              "content": "Là tập thuộc tính lớn nhất trong quan hệ."
+            },
+            {
+              "label": "C",
+              "content": "Là tập thuộc tính không thể xác định duy nhất bản ghi."
+            },
+            {
+              "label": "D",
+              "content": "Là tập thuộc tính bao gồm tất cả các thuộc tính trong quan hệ."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Khóa ứng viên là tập thuộc tính tối thiểu có khả năng xác định duy nhất mỗi bản ghi trong quan hệ, không chứa thuộc tính thừa."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 8916
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "db-3nf",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "81f530b5-e9e8-45b4-b852-f49957c1160e",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 40,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 15694,
+        "contextCharacters": 1001,
+        "retrievedChunks": [
+          {
+            "index": 8,
+            "score": 0.27068,
+            "characters": 522
+          },
+          {
+            "index": 24,
+            "score": 0.165997,
+            "characters": 416
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.123916Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 526,
+        "cached": 0,
+        "output": 738
+      },
+      "candidates": [
+        {
+          "question": "Trong lược đồ quan hệ, điều kiện nào sau đây là bắt buộc để một quan hệ đạt dạng chuẩn 3NF?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi thuộc tính không khóa phải phụ thuộc hàm hoàn toàn vào khóa chính."
+            },
+            {
+              "label": "B",
+              "content": "Không tồn tại phụ thuộc bắc cầu từ thuộc tính không khóa vào khóa chính."
+            },
+            {
+              "label": "C",
+              "content": "Mọi thuộc tính khóa phải phụ thuộc hàm vào một phần của khóa chính."
+            },
+            {
+              "label": "D",
+              "content": "Tất cả các thuộc tính phải là thuộc tính khóa."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa 3NF, một quan hệ đạt chuẩn 3NF nếu nó đã đạt chuẩn 2NF và không tồn tại phụ thuộc bắc cầu giữa các thuộc tính không khóa với khóa chính."
+        },
+        {
+          "question": "Xét lược đồ quan hệ R(A, B, C) với các phụ thuộc hàm: A -> B và B -> C. Khóa của lược đồ R là gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "A"
+            },
+            {
+              "label": "B",
+              "content": "B"
+            },
+            {
+              "label": "C",
+              "content": "C"
+            },
+            {
+              "label": "D",
+              "content": "AB"
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Vì A -> B và B -> C, theo tính chất bắc cầu ta có A -> C. Do đó, bao đóng của A là {A, B, C}, nên A là khóa của lược đồ."
+        },
+        {
+          "question": "Khi một lược đồ quan hệ vi phạm dạng chuẩn 3NF do có phụ thuộc bắc cầu X -> Y (trong đó Y không phải là thuộc tính khóa), phương pháp chuẩn hóa là gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Gộp tất cả các thuộc tính vào một quan hệ duy nhất."
+            },
+            {
+              "label": "B",
+              "content": "Loại bỏ thuộc tính X khỏi lược đồ."
+            },
+            {
+              "label": "C",
+              "content": "Tách các thuộc tính phụ thuộc bắc cầu thành một quan hệ riêng với X là khóa chính."
+            },
+            {
+              "label": "D",
+              "content": "Chuyển đổi phụ thuộc hàm thành phụ thuộc đa trị."
+            }
+          ],
+          "correctAnswer": "C",
+          "difficulty": "MEDIUM",
+          "explanation": "Để đạt 3NF, cần loại bỏ các thuộc tính phụ thuộc bắc cầu bằng cách tách chúng thành một quan hệ riêng, trong đó thuộc tính quyết định (X) trở thành khóa chính của quan hệ mới."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 2964
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "db-bcnf",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "418c8bc8-6c23-41de-adf5-e07dbfbf9c7d",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 15694,
+        "contextCharacters": 15694,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 15694
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.171290300Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 5433,
+        "cached": 0,
+        "output": 701
+      },
+      "estimatedUsd": 0.0032948,
+      "candidates": [
+        {
+          "question": "Trong định nghĩa về dạng chuẩn Boyce-Codd (BCNF), điều kiện nào sau đây là đúng để một lược đồ quan hệ R được coi là ở BCNF?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì X là một siêu khóa của R."
+            },
+            {
+              "label": "B",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì A là thuộc tính khóa của R."
+            },
+            {
+              "label": "C",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì X là khóa chính của R."
+            },
+            {
+              "label": "D",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì A là thuộc tính không khóa."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa, một lược đồ quan hệ R ở BCNF nếu với mọi phụ thuộc hàm X → A, X phải là siêu khóa của R. Điều này ngăn chặn các phụ thuộc hàm mà vế trái không phải siêu khóa, giúp loại bỏ các bất thường cập nhật."
+        },
+        {
+          "question": "Siêu khóa trong một lược đồ quan hệ được định nghĩa như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Là tập thuộc tính mà giá trị của nó xác định duy nhất một bản ghi trong quan hệ."
+            },
+            {
+              "label": "B",
+              "content": "Là tập thuộc tính con của khóa chính."
+            },
+            {
+              "label": "C",
+              "content": "Là tập thuộc tính không chứa khóa chính."
+            },
+            {
+              "label": "D",
+              "content": "Là tập thuộc tính chỉ chứa một thuộc tính duy nhất."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Siêu khóa là tập hợp thuộc tính mà giá trị của nó xác định duy nhất một bản ghi trong quan hệ, có thể bao gồm khóa chính hoặc nhiều thuộc tính hơn khóa chính."
+        },
+        {
+          "question": "Phép tách lược đồ quan hệ nối không mất mát (lossless join decomposition) đảm bảo điều gì sau đây?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Khi nối các quan hệ con lại sẽ thu được quan hệ ban đầu mà không sinh ra bộ giả."
+            },
+            {
+              "label": "B",
+              "content": "Mỗi quan hệ con đều có khóa chính riêng biệt."
+            },
+            {
+              "label": "C",
+              "content": "Tất cả các phụ thuộc hàm đều được bảo toàn trong mỗi quan hệ con."
+            },
+            {
+              "label": "D",
+              "content": "Số lượng quan hệ con sau tách luôn bằng số lượng phụ thuộc hàm."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Phép tách nối không mất mát đảm bảo khi thực hiện phép nối tự nhiên các quan hệ con sẽ tái tạo lại quan hệ ban đầu mà không tạo ra các bộ giả, giúp duy trì tính toàn vẹn dữ liệu."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 8965
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "db-bcnf",
+      "contextMode": "FULL_DOCUMENT",
+      "requested": 3,
+      "trace": {
+        "jobId": "418c8bc8-6c23-41de-adf5-e07dbfbf9c7d",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 15694,
+        "contextCharacters": 15694,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 15694
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.171290300Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 5713,
+        "cached": 0,
+        "output": 955
+      },
+      "candidates": [
+        {
+          "question": "Theo định nghĩa của dạng chuẩn Boyce-Codd (BCNF), một lược đồ quan hệ R thỏa mãn BCNF khi và chỉ khi với mọi phụ thuộc hàm X → A thỏa mãn trong R, điều kiện nào sau đây phải đúng?",
+          "options": [
+            {
+              "label": "A",
+              "content": "X là một tập con của một khóa dự tuyển."
+            },
+            {
+              "label": "B",
+              "content": "X là một siêu khóa của R."
+            },
+            {
+              "label": "C",
+              "content": "A là một thuộc tính khóa của R."
+            },
+            {
+              "label": "D",
+              "content": "X là một khóa chính và A không phải là thuộc tính khóa."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa trong học liệu, một lược đồ quan hệ ở dạng chuẩn BCNF nếu với mọi phụ thuộc hàm X → A, X phải là một siêu khóa của R. Điều này nghiêm ngặt hơn 3NF vì nó không cho phép thuộc tính khóa phụ thuộc vào thuộc tính không khóa."
+        },
+        {
+          "question": "Trong thiết kế cơ sở dữ liệu, điều kiện nào sau đây mô tả đúng về tính chất 'bảo toàn phụ thuộc' của một phép tách lược đồ D = {R1, R2, ..., Rm} đối với tập phụ thuộc hàm F?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi phụ thuộc hàm trong F đều phải xuất hiện trực tiếp trong một lược đồ Ri bất kỳ."
+            },
+            {
+              "label": "B",
+              "content": "Hợp của các phép chiếu của F trên mỗi Ri phải tương đương với F (tức là có cùng bao đóng)."
+            },
+            {
+              "label": "C",
+              "content": "Mỗi phụ thuộc hàm trong F phải được chia nhỏ thành các phụ thuộc hàm đơn giản hơn trong các Ri."
+            },
+            {
+              "label": "D",
+              "content": "Phép tách phải đảm bảo không có thuộc tính nào bị mất sau khi thực hiện nối tự nhiên."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Phép tách bảo toàn phụ thuộc nếu hợp của các phép chiếu của F trên mỗi Ri trong D có bao đóng tương đương với bao đóng của F (F+). Điều này đảm bảo các ràng buộc dữ liệu gốc vẫn được duy trì."
+        },
+        {
+          "question": "Xét lược đồ quan hệ R = {A, B, C, D} với các phụ thuộc hàm: A → BCD, BC → DA, D → B. Tại sao phép tách R1 = {D, B} và R2 = {A, C, D} lại được coi là không bảo toàn phụ thuộc?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Vì phụ thuộc hàm A → BCD không còn được suy diễn từ các phụ thuộc trong R1 và R2."
+            },
+            {
+              "label": "B",
+              "content": "Vì phụ thuộc hàm D → B đã bị mất trong quá trình tách."
+            },
+            {
+              "label": "C",
+              "content": "Vì phụ thuộc hàm BC → DA không thể suy diễn được từ các phụ thuộc hàm trong R1 và R2."
+            },
+            {
+              "label": "D",
+              "content": "Vì lược đồ R2 không chứa đủ các thuộc tính để xác định khóa chính ban đầu."
+            }
+          ],
+          "correctAnswer": "C",
+          "difficulty": "MEDIUM",
+          "explanation": "Trong ví dụ này, phụ thuộc hàm BC → DA yêu cầu cả B, C, D, A cùng xuất hiện hoặc có thể suy diễn từ các quan hệ con. Sau khi tách thành {D, B} và {A, C, D}, không có quan hệ nào chứa cả B, C và A, D để duy trì ràng buộc BC → DA."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 4184
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "task": "db-bcnf",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "1b5297a4-bb77-49e5-a5d8-2d08b8a24bbf",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 40,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 15694,
+        "contextCharacters": 907,
+        "retrievedChunks": [
+          {
+            "index": 24,
+            "score": 0.170616,
+            "characters": 416
+          },
+          {
+            "index": 38,
+            "score": 0.18087,
+            "characters": 427
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.217064900Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gpt-4.1-mini-2025-04-14",
+      "finishReason": "stop",
+      "tokens": {
+        "input": 495,
+        "cached": 0,
+        "output": 660
+      },
+      "estimatedUsd": 0.001254,
+      "candidates": [
+        {
+          "question": "Theo định nghĩa chuẩn Boyce-Codd (BCNF), một lược đồ quan hệ R được gọi là ở dạng BCNF khi nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì X là một siêu khóa của R."
+            },
+            {
+              "label": "B",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì A là thuộc tính khóa."
+            },
+            {
+              "label": "C",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì X là khóa chính duy nhất."
+            },
+            {
+              "label": "D",
+              "content": "Mọi phụ thuộc hàm X → A trong R thì X là khóa dự tuyển."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Định nghĩa BCNF yêu cầu mọi phụ thuộc hàm X → A phải có X là siêu khóa, tức là X bao gồm khóa hoặc lớn hơn khóa, đảm bảo loại bỏ các phụ thuộc hàm không hợp lệ."
+        },
+        {
+          "question": "Trong một lược đồ quan hệ R, siêu khóa được định nghĩa là gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Tập thuộc tính mà phụ thuộc hàm từ nó đến tất cả các thuộc tính khác trong R."
+            },
+            {
+              "label": "B",
+              "content": "Tập thuộc tính nhỏ nhất có thể xác định tất cả các thuộc tính khác trong R."
+            },
+            {
+              "label": "C",
+              "content": "Tập thuộc tính không thể rút gọn mà vẫn xác định được tất cả các thuộc tính khác trong R."
+            },
+            {
+              "label": "D",
+              "content": "Tập thuộc tính không chứa khóa chính."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Siêu khóa là tập thuộc tính mà từ đó có thể xác định được tất cả các thuộc tính khác trong quan hệ, không nhất thiết phải nhỏ nhất (đó là khóa chính)."
+        },
+        {
+          "question": "Phép tách lược đồ quan hệ theo thuật toán bảo toàn phụ thuộc có thể không đảm bảo tính chất nào dưới đây?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Bảo toàn phụ thuộc hàm."
+            },
+            {
+              "label": "B",
+              "content": "Nối không mất mát."
+            },
+            {
+              "label": "C",
+              "content": "Tính đầy đủ của tập phụ thuộc."
+            },
+            {
+              "label": "D",
+              "content": "Tính đồng nhất của các lược đồ con."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Thuật toán tách lược đồ bảo toàn phụ thuộc đảm bảo giữ lại tất cả phụ thuộc hàm nhưng không đảm bảo phép nối các lược đồ con sẽ không mất mát dữ liệu (nối không mất mát)."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 7991
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "task": "db-bcnf",
+      "contextMode": "COVERAGE_RAG",
+      "requested": 3,
+      "trace": {
+        "jobId": "1b5297a4-bb77-49e5-a5d8-2d08b8a24bbf",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "REPLAY",
+        "model": "REPLAY",
+        "chunkSize": 100,
+        "chunkOverlap": 15,
+        "topK": 2,
+        "totalChunks": 40,
+        "retrievedChunkCount": 2,
+        "sourceCharacters": 15694,
+        "contextCharacters": 907,
+        "retrievedChunks": [
+          {
+            "index": 24,
+            "score": 0.170616,
+            "characters": 416
+          },
+          {
+            "index": 38,
+            "score": 0.18087,
+            "characters": 427
+          }
+        ],
+        "createdAt": "2026-12-01T03:03:03.217064900Z"
+      },
+      "retries": 0,
+      "http": 200,
+      "actualModel": "gemini-3.1-flash-lite",
+      "finishReason": "STOP",
+      "tokens": {
+        "input": 460,
+        "cached": 0,
+        "output": 805
+      },
+      "candidates": [
+        {
+          "question": "Theo định nghĩa dạng chuẩn Boyce-Codd (BCNF), điều kiện nào sau đây phải được thỏa mãn đối với mọi phụ thuộc hàm X → A trong lược đồ quan hệ R?",
+          "options": [
+            {
+              "label": "A",
+              "content": "X phải là một thuộc tính khóa chính."
+            },
+            {
+              "label": "B",
+              "content": "X phải là một siêu khóa của R."
+            },
+            {
+              "label": "C",
+              "content": "A phải là một thuộc tính khóa dự tuyển."
+            },
+            {
+              "label": "D",
+              "content": "X phải là tập hợp các thuộc tính không khóa."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Theo định nghĩa BCNF, một lược đồ quan hệ đạt chuẩn BCNF nếu với mọi phụ thuộc hàm X → A, X phải là một siêu khóa của lược đồ đó."
+        },
+        {
+          "question": "Khi thực hiện phép tách lược đồ quan hệ thành các lược đồ con, tính chất 'nối không mất mát' (lossless-join) có ý nghĩa gì?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Đảm bảo rằng mọi phụ thuộc hàm ban đầu đều được bảo toàn."
+            },
+            {
+              "label": "B",
+              "content": "Đảm bảo rằng các lược đồ con đều đạt chuẩn 3NF."
+            },
+            {
+              "label": "C",
+              "content": "Đảm bảo rằng có thể khôi phục lại quan hệ ban đầu bằng cách nối các lược đồ con mà không tạo ra các bộ dữ liệu giả."
+            },
+            {
+              "label": "D",
+              "content": "Đảm bảo rằng không có thuộc tính nào bị lặp lại giữa các lược đồ con."
+            }
+          ],
+          "correctAnswer": "C",
+          "difficulty": "MEDIUM",
+          "explanation": "Tính chất nối không mất mát đảm bảo rằng việc thực hiện phép nối tự nhiên trên các lược đồ con sẽ tái tạo chính xác quan hệ ban đầu mà không làm phát sinh thêm các bộ dữ liệu không mong muốn."
+        },
+        {
+          "question": "Trong ngữ cảnh thiết kế cơ sở dữ liệu, một 'siêu khóa' (superkey) được định nghĩa như thế nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Là tập hợp các thuộc tính có giá trị duy nhất xác định mọi thuộc tính khác trong quan hệ."
+            },
+            {
+              "label": "B",
+              "content": "Là tập hợp các thuộc tính chỉ bao gồm khóa chính của quan hệ."
+            },
+            {
+              "label": "C",
+              "content": "Là tập hợp các thuộc tính không bao giờ chứa giá trị NULL."
+            },
+            {
+              "label": "D",
+              "content": "Là tập hợp các thuộc tính tối thiểu có khả năng xác định duy nhất một bộ trong quan hệ."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Siêu khóa là một tập hợp các thuộc tính mà giá trị của chúng có thể xác định duy nhất một bộ trong quan hệ. Một siêu khóa không nhất thiết phải là tối thiểu (khóa dự tuyển mới là siêu khóa tối thiểu)."
+        }
+      ],
+      "checks": [
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        },
+        {
+          "valid": true
+        }
+      ],
+      "status": "RETURNED",
+      "waitMs": 3230
+    }
+  ],
+  "finished": "2026-12-01T06:17:59.663Z"
+}

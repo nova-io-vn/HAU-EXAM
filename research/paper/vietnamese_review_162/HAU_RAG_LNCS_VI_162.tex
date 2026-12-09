@@ -1,0 +1,399 @@
+% !TeX program = xelatex
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage[varvw]{newtxmath}
+\usepackage{graphicx,booktabs,tabularx,array,amsmath,xurl,xcolor,float}
+\usepackage[hidelinks]{hyperref}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+\urlstyle{rm}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\AtBeginDocument{\hyphenpenalty=10000\relax\setlength{\emergencystretch}{3em}}
+\begin{document}
+\renewcommand{\abstractname}{Tóm tắt.}
+\renewcommand{\keywordname}{\textbf{Từ khóa:}}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\refname}{Tài liệu tham khảo}
+\title{Đánh giá hiệu quả của tạo sinh tăng cường truy hồi trong biên soạn câu hỏi trắc nghiệm từ học liệu tiếng Việt}
+\titlerunning{Tạo sinh tăng cường truy hồi cho câu hỏi trắc nghiệm tiếng Việt}
+\renewcommand{\lastandname}{,}
+\author{Bao Dinh Quoc\inst{1} \and Tuan Pham Trong\inst{1} \and Trung Tran\inst{2*}}
+\authorrunning{B. Q. Dinh và cộng sự}
+\institute{Khoa Công nghệ thông tin, Trường Đại học Kiến trúc Hà Nội, Hà Nội, Việt Nam \and
+Khoa Tin học và Công nghệ số trong năng lượng, Trường Đại học Điện lực, Hà Nội, Việt Nam\\
+\email{dqbao.dev@gmail.com}\\
+\email{tuanpt@hau.edu.vn}\\
+\email{trungt@epu.edu.vn}\\
+\textsuperscript{*}Tác giả liên hệ}
+\maketitle
+
+\begin{abstract}
+Nghiên cứu khảo sát ảnh hưởng của truy hồi học liệu đến chất lượng và chi phí sinh câu hỏi trắc nghiệm tiếng Việt. Trên HAU EXAM, chúng tôi so sánh sáu điều kiện ngữ cảnh cho tám nhiệm vụ với GPT-4.1 mini và Gemini 3.1 Flash-Lite. Hai mô hình trả về 279 trong 288 câu được yêu cầu. Theo phiếu tổng hợp do nhóm tác giả xác nhận sau khi giảng viên đánh giá, 162 câu đạt tiêu chí dùng ngay, tương đương 56,25\% số yêu cầu và 58,06\% số câu trả về. Truy hồi theo khía cạnh giảm gần 90\% token đầu vào so với gửi toàn văn trích xuất trên các nhiệm vụ đối chiếu được. BM25 có 31/48 câu dùng ngay, so với 24/48 của truy hồi theo khía cạnh. Phép kiểm theo bốn nhóm học liệu chưa cho thấy khác biệt rõ về tỷ lệ dùng ngay. Các trường hợp thiếu giả thiết hoặc gán căn cứ sai sự kiện cho thấy cần kiểm tra riêng nội dung câu hỏi và bằng chứng hỗ trợ đáp án.
+
+\keywords{Tạo sinh tăng cường truy hồi \and Câu hỏi trắc nghiệm \and Học liệu tiếng Việt \and Căn cứ từ nguồn \and Chi phí API}
+\end{abstract}
+
+\section{Đặt vấn đề}
+Khi biên soạn câu hỏi từ học liệu, giảng viên cần biết câu hỏi có đủ giả thiết và có duy nhất một phương án đúng hay không. Một mô hình ngôn ngữ có thể trả đủ bốn phương án nhưng đánh dấu sai khóa. Câu hỏi cũng có thể trích đúng một câu trong tài liệu mà gán nhận định cho sai sự kiện. Việc đưa đoạn truy hồi vào lời nhắc có thể giảm lượng văn bản gửi đi, đồng thời có thể bỏ sót giả thiết hoặc thông tin nằm ngoài đoạn được chọn.
+
+HAU EXAM là hệ thống hỗ trợ giảng viên biên soạn câu hỏi từ học liệu và quản lý ngân hàng câu hỏi. Ngân hàng là nơi lưu câu hỏi để người có chuyên môn rà soát trước khi dùng. Nghiên cứu dùng quy trình sinh câu của hệ thống để thiết lập phép so sánh có kiểm soát. Số liệu vận hành được trình bày ở Mục~\ref{sec:deployment}.
+
+Nghiên cứu xem xét bốn câu hỏi. \textbf{RQ1} khảo sát số dữ kiện giữ được ở các giới hạn ngữ cảnh. \textbf{RQ2} so sánh tỷ lệ có đáp án đúng, duy nhất và tỷ lệ dùng ngay. \textbf{RQ3} đo số token, chi phí sinh và chi phí trên một câu dùng ngay. \textbf{RQ4} khảo sát mức khớp giữa trích dẫn và đáp án, cùng số lỗi phát hiện được và số câu đúng bị loại khi kiểm tra tự động. Đóng góp của bài là thiết kế so sánh sáu điều kiện trên cùng nhiệm vụ, áp dụng các tiêu chí đánh giá tách biệt và công bố cả trường hợp truy hồi tiết kiệm chi phí nhưng chất lượng đầu ra chưa tăng.
+
+\section{Nghiên cứu liên quan và khoảng trống}
+Tạo sinh tăng cường truy hồi (RAG) dùng nguồn ngoài để hỗ trợ mô hình trong các nhiệm vụ cần tri thức \cite{lewis}. Guinet và cộng sự dùng đề trắc nghiệm được tạo tự động để đánh giá hệ thống hỏi đáp tăng cường truy hồi \cite{examgen}. Tyndall và cộng sự so sánh điều kiện có và thiếu truy hồi khi mô hình vừa sinh vừa làm đề từ một giáo trình đại học, với các phép đo tương đồng văn bản \cite{tyndall}. QGEval đánh giá câu hỏi theo nhiều tiêu chí, gồm độ rõ và khả năng trả lời \cite{qgeval}. Feng và cộng sự cho thấy phương án nhiễu hợp lệ về toán học vẫn có thể ít phản ánh nhầm lẫn thực tế của người học \cite{feng}. Các kết quả này gợi ý đánh giá riêng khóa, câu dẫn và phương án nhiễu khi xét khả năng đưa câu hỏi vào ngân hàng \cite{haladyna,distractors}.
+
+Với tiếng Việt, UITeduQ đã khảo sát việc sinh câu trắc nghiệm bằng mô hình ngôn ngữ và RAG \cite{uiteduq}. Nhóm xác minh được thông tin thư mục của công trình. Ngọ Văn Sơn và cộng sự dùng BM25 để bám sát giáo trình và chấm chéo bằng hai mô hình trên 40 câu gắn với chuẩn đầu ra và thang Bloom \cite{ngo}. Nguyen và Quan đối chiếu các cách truy hồi tiếng Việt trên nhiều miền cho bài toán hỏi đáp \cite{vietir}. Trong hỏi đáp tăng cường truy hồi, ARES phân biệt độ liên quan của ngữ cảnh với mức độ câu trả lời bám nguồn. S2G-RAG truy hồi thêm khi chuỗi căn cứ còn thiếu \cite{ares,s2g}.
+
+Nghiên cứu này giữ cố định tám nhiệm vụ biên soạn tiếng Việt để đối chiếu số dữ kiện truy hồi, số câu đạt tiêu chí dùng ngay theo phiếu giảng viên và chi phí trên mỗi câu dùng ngay. Thiết kế đó cho phép đánh giá liệu lợi thế về lượng ngữ cảnh có đi cùng chất lượng đầu ra hay không. BM25 và phương pháp tối đa hóa mức liên quan biên (MMR) làm mốc so sánh \cite{bm25,mmr}. Truy hồi theo khía cạnh được khảo sát như một biến thể chấm điểm dựa trên phần truy vấn mà các đoạn đã chọn còn bỏ sót.
+
+\section{Quy trình nghiên cứu và phương pháp truy hồi}
+\begin{figure}[!htb]
+\centering
+\begingroup\small
+\setlength{\fboxsep}{1.5pt}
+\newcommand{\stage}[1]{\fcolorbox{black!45}{black!4}{\parbox[c]{.95\linewidth}{\centering#1}}}
+\begin{tabular}{@{}c@{}}
+\stage{\textbf{Học liệu và tám nhiệm vụ}\\Trích xuất văn bản, xác định phạm vi tài liệu và phân đoạn}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Sáu điều kiện ngữ cảnh}\\Không ngữ cảnh, toàn văn, cosine băm, BM25, theo khía cạnh, yêu cầu căn cứ}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Sinh câu qua API}\\Hai mô hình, một lượt mỗi tổ hợp, ba câu yêu cầu mỗi lượt}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Đánh giá và đối chiếu}\\Cấu trúc và nhật ký token, phiếu chấm nội dung, kiểm tra căn cứ, thống kê theo nhiệm vụ}
+\end{tabular}
+\endgroup
+\Description{Sơ đồ từ tám nhiệm vụ và học liệu, qua sáu điều kiện ngữ cảnh, đến bước sinh câu qua API và đánh giá.}
+\caption{Kiến trúc nghiên cứu của phép so sánh.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Nguồn và phân đoạn}
+Hình~\ref{fig:design} mô tả quy trình thực nghiệm. Tân Trào và Đồng Khởi dùng học liệu Lịch sử Đảng \cite{historydoc}. Cache-aside và RabbitMQ dùng ghi chú do nhóm biên soạn. Hai nhiệm vụ về Bayes và Bernoulli dùng bài giảng của Lê Anh Vũ \cite{uelmath}, còn hai nhiệm vụ về dạng chuẩn thứ ba (3NF) và dạng chuẩn Boyce--Codd (BCNF) dùng giáo trình Cơ sở dữ liệu \cite{nludb}. Văn bản được trích bằng Apache POI cho DOCX và PDFBox cho PDF có lớp chữ.
+
+Các điều kiện truy hồi chính dùng cửa sổ 100 đơn vị phân tách bằng khoảng trắng, dịch 85 đơn vị mỗi bước (chồng lấp 15) và chọn tối đa hai đoạn. Một đơn vị có thể là một tiếng trong từ tiếng Việt. Lời nhắc chung yêu cầu ba câu chọn một ở mức trung bình, mỗi câu có bốn phương án và lời giải ngắn. Nhiệm vụ toán còn yêu cầu bài tính có dữ kiện cụ thể và công thức trong lời giải. Điều kiện toàn văn trích xuất nhận trọn phần văn bản chuẩn bị cho từng nhiệm vụ. Điều kiện không cấp ngữ cảnh truy hồi vẫn nhận chủ đề và yêu cầu đầu ra. Điều kiện yêu cầu căn cứ dùng cùng đoạn với cosine trên véc-tơ băm và thêm yêu cầu trích nguyên văn tối thiểu 20 ký tự liên tiếp cùng lập luận cho cả bốn phương án.
+
+\subsection{Các bộ chọn đoạn}
+Ba bộ chọn từ vựng chuyển văn bản sang chữ thường, tách tại ký tự ngoài chữ và số, và giữ dấu tiếng Việt. Cosine trên véc-tơ băm gộp số đếm vào 256 chiều theo chỉ số \(\operatorname{floorMod}(h(t),256)\), với \(h(t)\) là hàm băm chuỗi của Java, rồi chuẩn hóa \(L_2\). BM25 thêm bước chuẩn hóa Unicode NFC, dùng các đơn vị truy vấn phân biệt và đặt \(k_1=1{,}2\), \(b=0{,}75\). Trọng số IDF là \(\ln(1+(N-\mathrm{df}+0{,}5)/(\mathrm{df}+0{,}5))\), với \(N\) là số đoạn của nhiệm vụ và \(\mathrm{df}\) là số đoạn chứa đơn vị đang xét. Truy hồi theo khía cạnh cũng chuẩn hóa NFC. Nó dùng TF--IDF cho đơn vị đơn và cặp liền kề, với \(\mathrm{TF}=1+\ln(\mathrm{tf})\), \(\mathrm{IDF}=1+\ln((N+1)/(\mathrm{df}+1))\) và chuẩn hóa \(L_2\). Truy vấn được tách thành tối đa 20 khía cạnh theo dấu chấm phẩy hoặc xuống dòng.
+
+Gọi \(F\) là tập khía cạnh và \(S\) là tập đoạn đã chọn. Với cosine \(s(d,f)\) giữa đoạn \(d\) và khía cạnh \(f\), mức đã bao phủ là \(c_f(S)=\max_{d'\in S}s(d',f)\), bằng 0 nếu \(S\) rỗng. Bộ chọn tính điểm cho từng đoạn ứng viên theo hai biểu thức sau.
+\begin{align}
+G(d\mid S)&=\frac{1}{|F|}\sum_{f\in F}\max\{0,s(d,f)-c_f(S)\},\\
+U(d\mid S)&=0{,}75G(d\mid S)+0{,}25R(d)-0{,}25D(d,S).
+\end{align}
+Ở đây \(R(d)=\max_{f\in F}s(d,f)\), còn \(D(d,S)\) là cosine lớn nhất với các đoạn đã chọn, bằng 0 khi \(S\) rỗng. Bộ chọn lấy đoạn có \(U\) cao nhất trong các ứng viên có \(R>0\) và \(U>0\), rồi dừng khi đủ hai đoạn hoặc hết ứng viên. Khi bằng điểm, ưu tiên thứ tự đoạn trong tài liệu.
+
+MMR xếp các đoạn có cosine dương với toàn bộ truy vấn theo \(0{,}8R_q(d)-0{,}2D(d,S)\), trong đó \(R_q(d)\) là cosine TF--IDF với truy vấn đầy đủ. Cách triển khai này có thể giữ đoạn thứ hai dù điểm tổng hợp không dương. BGE-M3 (\texttt{BAAI/bge-m3}, bản \texttt{5617a9f6}) xếp theo cosine của véc-tơ CLS chuẩn hóa \(L_2\). RRF cộng hai điểm \(1/(60+r)\) từ thứ hạng BM25 và BGE-M3, với \(r\) bắt đầu từ 1. Ba phương pháp này chỉ tham gia phép đo truy hồi \cite{mmr,bgem3,rrf}.
+
+\paragraph{Ví dụ minh họa.}
+Xét truy vấn về công thức Bayes và điều kiện áp dụng. Giả sử đã chọn một đoạn chứa công thức, với độ bao phủ hiện tại \((0{,}9;0{,}1)\). Một đoạn nhắc lại công thức có điểm tương đồng \((0{,}8;0{,}1)\) và độ trùng \(0{,}8\), nên \(G=0\) và \(U=0\). Đoạn khác giải thích điều kiện áp dụng có độ tương đồng \((0{,}2;0{,}7)\) và độ trùng \(0{,}2\). Đoạn này tăng bao phủ trung bình \(0{,}3\), cho \(U=0{,}35\) và được ưu tiên. Các điểm trong ví dụ chỉ dùng để minh họa cách tính.
+
+\subsection{Cấu hình khảo sát bổ sung}
+Khảo sát bổ sung chọn một chủ đề trên mỗi tệp trong mười học liệu vận hành. Với bộ chọn theo khía cạnh, cấu hình \(100/15\) giữ trung vị 200 đơn vị trong hai đoạn, còn \(350/60\) giữ trung vị 350 đơn vị trong một đoạn. Khảo sát này đo lượng văn bản giữ lại. Dịch vụ vận hành dùng mặc định \(500/80\) nếu yêu cầu không chỉ định giá trị.
+
+Phân tích thành phần có thêm trần 150 đơn vị trên tám nhiệm vụ. Trần này thường chỉ chứa được một đoạn đầy đủ 100 đơn vị. Vì vậy giá trị dư thừa bằng 0 có thể xuất hiện đơn giản do không có cặp đoạn, và được báo cáo như hệ quả của giới hạn ngữ cảnh.
+
+\section{Thiết kế đánh giá}
+\subsection{Đơn vị so sánh}
+Tám nhiệm vụ được chạy với sáu điều kiện trên GPT-4.1 mini và Gemini 3.1 Flash-Lite. Mỗi tổ hợp chạy một lượt, yêu cầu ba câu, nhiệt độ \(0{,}2\) và giới hạn 2\,400 token đầu ra. Mẫu số theo kế hoạch là 288 cho toàn bộ thí nghiệm, 144 cho mỗi mô hình, 48 cho mỗi điều kiện và 24 cho mỗi cặp mô hình và điều kiện. Câu thiếu, cấu trúc lỗi và câu chưa thể kết luận vẫn thuộc số đã yêu cầu. Khi phân tích câu đã trả về, căn cứ hay lỗi của bộ lọc, mẫu số là số câu thuộc phạm vi tương ứng và được ghi tại mỗi bảng.
+
+\subsection{Kiểm tra cấu trúc và đánh giá nội dung}
+Một câu đạt cấu trúc khi có câu dẫn, lời giải, nhãn độ khó trung bình và bốn phương án phân biệt mang nhãn A--D, cùng một nhãn đáp án hợp lệ. Khóa đáp án là lựa chọn do mô hình đánh dấu. Đáp án tham chiếu là tập lựa chọn đúng ghi trên phiếu. Câu được tính \emph{dùng ngay} nếu đạt cấu trúc, khóa đúng và duy nhất, câu dẫn đủ dữ kiện và phiếu kết luận dùng ngay.
+Ba giảng viên dùng ba phiếu riêng để đánh giá cùng 709 mục, gồm 279 câu thực nghiệm trả về và 430 mục ngân hàng. Mỗi phiếu ghi tập phương án đúng, mức độ đầy đủ của dữ kiện, chất lượng câu và quyết định sử dụng. Giảng viên thứ tư tổng hợp, lấy nhãn có ít nhất hai phiếu trùng khớp và đối chiếu toàn bộ tập phương án. Ô trống hoặc không áp dụng được bỏ qua. Nếu ba điểm thứ bậc hợp lệ đều khác nhau, lấy điểm giữa. Câu chưa chốt đáp án hoặc quyết định sử dụng được đánh dấu cần xác minh. Nhóm tác giả rà soát và xác nhận bản tổng hợp.
+
+Trên 279 câu thực nghiệm, ba phiếu thống nhất tập phương án đúng hoặc cùng kết luận không có phương án đúng ở 241 câu. Sau khi áp dụng tiêu chí dùng ngay cho từng phiếu, cả ba thống nhất ở 173 câu. Có ít nhất một câu hiển thị khóa gốc trên phiếu. Mức đồng thuận được tính trực tiếp từ ba phiếu riêng.
+
+\subsection{Đo dữ kiện, chi phí và độ bất định}
+Sau khi đối chiếu phiếu tổng hợp với học liệu gốc, 18 trong 23 dữ kiện tham chiếu có đủ căn cứ. Bốn dữ kiện được hỗ trợ một phần và một dữ kiện chưa định vị được. Một dữ kiện được tính là giữ lại nếu ngữ cảnh chứa ít nhất một đoạn tham chiếu đã xác định cho dữ kiện đó. Với các trần 128, 192 và 256, phép đo xét tối đa hai đoạn đã được chọn theo thứ tự xếp hạng và bỏ qua đoạn nếu cả đoạn vượt ngân sách còn lại. Bộ tách token BGE-M3 đếm trên văn bản ghép, trước khi thêm thẻ nguồn và token đặc biệt.
+
+Với \(N_{\mathrm{in}},N_{\mathrm{cache}},N_{\mathrm{out}}\) lần lượt là token đầu vào, token đầu vào đã lưu đệm và token đầu ra, chi phí GPT ước tính là
+\begin{equation}
+\widehat{C}=\frac{(N_{\mathrm{in}}-N_{\mathrm{cache}})\pi_{\mathrm{in}}+
+N_{\mathrm{cache}}\pi_{\mathrm{cache}}+N_{\mathrm{out}}\pi_{\mathrm{out}}}{10^6}.
+\end{equation}
+Với GPT, đơn giá trên một triệu token là 0,40 USD cho đầu vào thông thường, 0,10 USD cho đầu vào đã lưu đệm và 1,60 USD cho đầu ra \cite{openaiprice}. Với Gemini, các mức giá tiêu chuẩn tương ứng là 0,25 USD, 0,025 USD và 1,50 USD \cite{geminiprice}. Công thức chỉ tính phí sinh câu qua API. Tiêu chí dùng ngay dựa trên đánh giá chuyên môn trình bày ở trên.
+
+Khoảng bootstrap 95\% và phép đổi dấu hai phía giữ nguyên ghép cặp theo điều kiện. Tám nhiệm vụ thuộc bốn nhóm học liệu: lịch sử, ghi chú kỹ thuật, xác suất và cơ sở dữ liệu. Ở phân tích theo nhóm nguồn, bootstrap xét đủ \(4^4\) lần lấy mẫu có thứ tự và kiểm định xét \(2^4\) cấu hình dấu. Phân tích theo tám nhiệm vụ dùng quy tắc tương ứng với \(8^8\) và \(2^8\). Các kiểm định mang tính thăm dò, với giả định dấu chênh lệch có thể hoán đổi dưới giả thuyết không. Số cụm nhỏ và các giá trị \(p\) chưa hiệu chỉnh cho nhiều phép so sánh.
+
+\section{Kết quả}
+\subsection{Số câu trả về và số câu đạt yêu cầu cấu trúc}
+Hai mô hình trả về 279/288 câu, trong đó 275/288 đạt cấu trúc, tương ứng 275/279 trên số câu trả về. GPT trả đủ 144 câu. Gemini thiếu chín câu qua ba lượt, gồm hai phản hồi HTTP 503 và một mảng rỗng. Bảng~\ref{tab:yield} giữ các ô này trong mẫu số.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Tỷ lệ câu trả về và tỷ lệ câu đạt yêu cầu cấu trúc trên tổng số câu yêu cầu ở từng điều kiện.}
+\label{tab:yield}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}&\multicolumn{2}{c}{Gộp}\\
+Điều kiện & Trả về & Cấu trúc & Trả về & Cấu trúc & Trả về & Cấu trúc\\\midrule
+Không cấp ngữ cảnh & 24/24 & 24/24 & 24/24 & 23/24 & 48/48 & 47/48\\
+Toàn văn trích xuất & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Cosine trên véc-tơ băm & 24/24 & 24/24 & 24/24 & 24/24 & 48/48 & 48/48\\
+BM25 & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Theo khía cạnh & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Yêu cầu căn cứ & 24/24 & 24/24 & 24/24 & 21/24 & 48/48 & 45/48\\
+\midrule
+Tổng & 144/144 & 144/144 & 135/144 & 131/144 & 279/288 & 275/288\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Chất lượng nội dung}
+Phiếu tổng hợp có kết luận về tập đáp án cho 271/279 câu trả về. Có 247/288 câu có khóa đúng và 237/288 có khóa đúng, duy nhất. Phiếu đề xuất 165 câu dùng ngay, 62 sửa nhẹ, 39 sửa nhiều và 13 cần xác minh. Ba câu trong nhóm đề xuất dùng ngay có khóa gốc khác đáp án thống nhất. Sau khi áp dụng các tiêu chí, 162/288 câu dùng ngay, gồm 79/144 của GPT và 83/144 của Gemini. Trên số câu trả về, tỷ lệ dùng ngay là 162/279.
+
+BM25 có 31/48 câu dùng ngay, so với 24/48 của truy hồi theo khía cạnh. Trên bốn nhóm học liệu, chênh lệch theo hướng truy hồi theo khía cạnh trừ BM25 là \(-14{,}58\) điểm phần trăm, với khoảng bootstrap 95\% từ \(-25{,}00\) đến \(0{,}00\) và \(p=0{,}250\). Phân tích theo tám nhiệm vụ cho \(p=0{,}125\). Dữ liệu cho thấy chênh lệch trong mẫu, với độ bất định lớn khi suy rộng (Bảng~\ref{tab:paired}).
+
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Chất lượng theo điều kiện. «Đúng» đếm khóa đúng và duy nhất. «Dùng» đếm câu đạt tiêu chí dùng ngay. Khoảng 95\% tính theo bốn nhóm học liệu.}
+\label{tab:quality}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}&\multicolumn{4}{c}{Gộp}\\
+Điều kiện & Đúng & Dùng & Đúng & Dùng & Đúng & 95\% & Dùng & 95\%\\\midrule
+Không cấp ngữ cảnh & 19/24 & 12/24 & 21/24 & 12/24 & 40/48 & 70,8--95,8 & 24/48 & 37,5--62,5\\
+Toàn văn trích xuất & 20/24 & 14/24 & 20/24 & 14/24 & 40/48 & 56,2--100,0 & 28/48 & 35,4--81,2\\
+Cosine trên véc-tơ băm & 19/24 & 12/24 & 22/24 & 17/24 & 41/48 & 77,1--95,8 & 29/48 & 45,8--81,2\\
+BM25 & 18/24 & 15/24 & 21/24 & 16/24 & 39/48 & 66,7--95,8 & 31/48 & 41,7--87,5\\
+Theo khía cạnh & 19/24 & 13/24 & 19/24 & 11/24 & 38/48 & 62,5--95,8 & 24/48 & 33,3--62,5\\
+Yêu cầu căn cứ & 21/24 & 13/24 & 18/24 & 13/24 & 39/48 & 60,4--95,8 & 26/48 & 20,8--87,5\\
+Tổng & 116/144 & 79/144 & 121/144 & 83/144 & 237/288 & -- & 162/288 & --\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Chênh lệch của truy hồi theo khía cạnh so với từng đối chứng, tính bằng điểm phần trăm. Khoảng 95\% tính theo bốn nhóm học liệu.}
+\label{tab:paired}
+\begin{tabularx}{\linewidth}{@{}YYrrcc@{}}\toprule
+Đối chứng & Chỉ số & Chênh & Khoảng 95\% & \(p\), 4 nhóm & \(p\), 8 nhiệm vụ\\\midrule
+Toàn văn trích xuất & Đúng duy nhất & $-$4,17 & [\ensuremath{-}18,8\,;\,10,4] & 0,750 & 0,812\\
+Toàn văn trích xuất & Dùng ngay & $-$8,33 & [\ensuremath{-}33,3\,;\,16,7] & 0,750 & 0,586\\
+Không cấp ngữ cảnh & Đúng duy nhất & $-$4,17 & [\ensuremath{-}20,8\,;\,14,6] & 1,000 & 0,875\\
+Không cấp ngữ cảnh & Dùng ngay & 0,00 & [\ensuremath{-}20,8\,;\,16,7] & 1,000 & 1,000\\
+BM25 & Đúng duy nhất & $-$2,08 & [\ensuremath{-}6,2\,;\,0,0] & 1,000 & 1,000\\
+BM25 & Dùng ngay & $-$14,58 & [\ensuremath{-}25,0\,;\,0,0] & 0,250 & 0,125\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Phân bố vị trí đáp án}
+Bảng~\ref{tab:keys} và Hình~\ref{fig:positions} đếm vị trí khóa do mô hình đánh dấu trước khi chấm, kể cả các đầu ra lỗi cấu trúc. GPT đánh dấu A ở 105/144 câu (72,9\%). Gemini đánh dấu B nhiều nhất (65/135). Các nghiên cứu trước ghi nhận mô hình có thể nhạy với thứ tự lựa chọn khi trả lời câu hỏi \cite{order}. Ở đây, phép đo mô tả vị trí khóa khi sinh câu. Nếu xáo phương án, khóa cần được ánh xạ lại theo nội dung.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Phân bố vị trí khóa trong các câu trả về.}
+\label{tab:keys}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+Mô hình & A & B & C & D & Trả về\\\midrule
+GPT-4.1 mini & 105 & 35 & 3 & 1 & 144\\
+Gemini 3.1 Flash-Lite & 43 & 65 & 27 & 0 & 135\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.86\linewidth]{figures/answer_positions.pdf}
+\Description{Biểu đồ thanh ngang thể hiện tỷ lệ đánh dấu A, B, C, D. GPT chọn A nhiều nhất và Gemini chọn B nhiều nhất.}
+\caption{Tỷ lệ chọn từng vị trí khóa trên các câu đã trả về của mỗi mô hình.}
+\label{fig:positions}
+\end{figure}
+
+\subsection{Dữ kiện giữ được và tác động của mức phạt trùng lặp}
+Khi đối chiếu dữ kiện về phép nối tự nhiên, ví dụ ở trang PDF~109--110 xác nhận phép nối tạo ra các hàng không có trong quan hệ gốc và một trong hai quan hệ đạt BCNF \cite{nludb}. Đoạn nguồn chỉ hỗ trợ một phần nhận định rằng hiện tượng này xảy ra khi cả hai quan hệ đều đạt BCNF. Vì vậy Bảng~\ref{tab:retrieval} dùng 18 dữ kiện đủ căn cứ. Khi tính lại, số dữ kiện mỗi bộ chọn giữ được vẫn giữ nguyên ở mọi trần.
+
+MMR giữ 14/18 dữ kiện khi chỉ giới hạn hai đoạn và 13/18 ở trần 256 token, nhiều hơn BM25 một dữ kiện ở cả hai cấu hình. Ở trần 192, bộ chọn theo khía cạnh giữ 9/18, còn MMR và BM25 cùng giữ 8/18. Với cache-aside và RabbitMQ, MMR giữ cùng hai đoạn với BM25. So với bộ chọn theo khía cạnh, vốn dừng sau một đoạn ở hai nhiệm vụ này, đoạn thứ hai bổ sung lần lượt một và hai dữ kiện. Kết quả minh họa tác động của việc giữ thêm đoạn. Thiết kế hiện tại chưa tách được tác động riêng của hàm xếp hạng và quy tắc dừng. Thí nghiệm chỉ đo dữ kiện truy hồi của MMR.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Số dữ kiện giữ được trên 18 dữ kiện tham chiếu đủ căn cứ. Mỗi cấu hình giới hạn tối đa hai đoạn.}
+\label{tab:retrieval}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Bộ chọn & \shortstack[r]{Không áp\\trần chung} & 128 & 192 & 256\\\midrule
+Cosine trên véc-tơ băm & 9 & 4 & 5 & 9\\
+BM25 & 13 & 7 & 8 & 12\\
+Theo khía cạnh & 10 & 6 & 9 & 10\\
+MMR & 14 & 7 & 8 & 13\\
+BGE-M3 & 9 & 6 & 7 & 9\\
+BM25 + BGE-M3 (RRF) & 12 & 7 & 8 & 12\\
+\bottomrule\end{tabularx}
+\end{table}
+
+Khi bỏ thành phần phạt trùng lặp trên cùng tám nhiệm vụ, độ tương đồng trung vị giữa các đoạn tăng từ 0,056 lên 0,174, còn điểm bao phủ từ vựng tăng khoảng 0,005 (Bảng~\ref{tab:ablation}). Điểm bao phủ từ vựng dùng cùng biểu diễn với bộ chọn. Kết quả này cho biết cách thay đổi điểm số làm đổi các đoạn được giữ. Phép đánh giá dữ kiện cần thiết vẫn dựa trên Bảng~\ref{tab:retrieval}.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Phân tích thành phần trên tám nhiệm vụ. Hai đại lượng trung vị dùng thang \(0\)--\(1\).}
+\label{tab:ablation}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+Cấu hình & Bao phủ từ vựng & Tương đồng giữa các đoạn\\\midrule
+$G+R$ & 0,152 & 0,174\\
+$G+R-D$ & 0,147 & 0,056\\
+MMR & 0,144 & 0,143\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Token và chi phí trên mỗi câu dùng ngay}
+Bảng~\ref{tab:tokens} và Hình~\ref{fig:tokens} tổng hợp số token của 48/48 lượt GPT và 46/48 lượt Gemini. Hai lượt Gemini thiếu số liệu đều nhận lỗi HTTP 503 (BM25 ở nhiệm vụ BCNF và truy hồi theo khía cạnh ở nhiệm vụ Bernoulli). Lượt toàn văn ở nhiệm vụ Bayes không trả về câu nào nhưng vẫn ghi nhận số token. Trên sáu nhiệm vụ có cả câu trả về và số token ở hai điều kiện cho cả hai mô hình, truy hồi theo khía cạnh giảm 88,8\% token đầu vào với GPT và 89,5\% với Gemini so với toàn văn trích xuất. Trên tám nhiệm vụ GPT, chi phí ước tính giảm 53,9\% (khoảng bootstrap 95\% theo nhiệm vụ từ 43,0\% đến 60,4\%).
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Token trong các lượt có nhật ký sử dụng.}
+\label{tab:tokens}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}\\
+Điều kiện & Vào & Ra & Vào & Ra\\\midrule
+Không cấp ngữ cảnh & 1\,618 & 5\,205 & 1\,446 & 6\,527\\
+Toàn văn trích xuất & 32\,114 & 6\,076 & 33\,046 & 6\,966\\
+Cosine trên véc-tơ băm & 3\,889 & 5\,701 & 3\,708 & 6\,680\\
+BM25 & 4\,037 & 5\,626 & 3\,408 & 5\,746\\
+Theo khía cạnh & 3\,543 & 5\,610 & 2\,919 & 5\,652\\
+Yêu cầu căn cứ & 4\,889 & 9\,535 & 4\,732 & 11\,514\\
+\midrule
+Tổng & 50\,090 & 37\,753 & 49\,259 & 43\,085\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/token_usage_by_model.pdf}
+\Description{Hai nhóm biểu đồ so sánh token đầu vào và đầu ra của hai mô hình ở sáu điều kiện. Toàn văn dùng nhiều token đầu vào nhất ở cả hai mô hình.}
+\caption{Token đầu vào và đầu ra theo điều kiện và mô hình. Hai khung dùng thang đo khác nhau.}
+\label{fig:tokens}
+\end{figure}
+
+Báo cáo mức sử dụng API theo từng phút của OpenAI khớp với nhật ký thí nghiệm cho 48 lượt GPT. Các lượt này dùng 50\,090 token đầu vào và 37\,753 token đầu ra. Báo cáo ghi nhận 0 token đầu vào được tính theo giá lưu đệm. Tính theo đơn giá API, chi phí sinh ước tính cho 48 lượt là 0,080441 USD.
+
+Với GPT, BM25 có tổng chi phí sinh ước tính là 0,010616 USD và cho 15 câu dùng ngay. Truy hồi theo khía cạnh tốn khoảng 0,010393 USD và cho 13 câu dùng ngay. Chia tổng chi phí cho số câu dùng ngay, chi phí trung bình lần lượt là 0,0007078 USD và 0,0007995 USD. BM25 có chi phí trung bình thấp hơn nhờ có nhiều câu đạt tiêu chí hơn trong mẫu.
+
+Gemini chạy trong hạn mức miễn phí theo hồ sơ nghiên cứu. Các số tiền của Gemini trong Bảng~\ref{tab:cost} cho biết chi phí giả định nếu 46 lượt có số liệu token được tính theo biểu phí tiêu chuẩn.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{2.4pt}
+\caption{Chi phí sinh ước tính theo giá chuẩn (USD). Chi phí trên mỗi câu chia tổng theo điều kiện cho số câu dùng ngay.}
+\label{tab:cost}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+&\multicolumn{3}{c}{GPT, 48 lượt}&\multicolumn{3}{c}{Gemini, 46 lượt có số liệu}\\
+Điều kiện & Tổng & Số câu & Phí/câu & Tổng & Số câu & Phí/câu\\\midrule
+Không cấp ngữ cảnh & 0,008975 & 12 & 0,0007479 & 0,010152 & 12 & 0,0008460\\
+Toàn văn trích xuất & 0,022567 & 14 & 0,0016119 & 0,018710 & 14 & 0,0013365\\
+Cosine trên véc-tơ băm & 0,010677 & 12 & 0,0008898 & 0,010947 & 17 & 0,0006439\\
+BM25 & 0,010616 & 15 & 0,0007078 & 0,009471 & 16 & 0,0005919\\
+Theo khía cạnh & 0,010393 & 13 & 0,0007995 & 0,009208 & 11 & 0,0008371\\
+Yêu cầu căn cứ & 0,017212 & 13 & 0,0013240 & 0,018454 & 13 & 0,0014195\\
+Tổng & 0,080441 & 79 & 0,0010182 & 0,076942 & 83 & 0,0009270\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Căn cứ và sàng lọc}
+Trong 48 câu sinh theo điều kiện yêu cầu căn cứ, 37 câu có đoạn trích khớp ngữ cảnh gửi cho mô hình. Trong 37 đoạn khớp, 20 hỗ trợ khóa, 2 bác bỏ khóa, 14 chưa đủ căn cứ và 1 chưa phân xử. Tính khớp chữ giúp truy vết nguồn. Khả năng hỗ trợ khóa được đánh giá riêng từ nội dung đoạn trích.
+
+Phép đo sàng lọc dùng 45/48 câu có kết luận về tập đáp án, gồm 39 câu có khóa đúng và duy nhất cùng 6 câu lỗi về khóa hoặc tính duy nhất. Quy tắc sàng lọc bằng đối chiếu trích dẫn yêu cầu đạt cấu trúc, trích dẫn khớp và có lập luận cho bốn lựa chọn. Quy tắc phát hiện 2/6 câu lỗi và loại 12/39 câu đúng duy nhất. Nếu loại ngẫu nhiên cùng 14/45 câu, kỳ vọng tỷ lệ phát hiện và loại nhầm đều là 31,1\%. Với sáu lỗi tham chiếu, đây là phép đối chiếu thăm dò.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Kết quả sàng lọc. Số giữ lại tính trên 48 câu. Hai cột lỗi tính trên 45 câu có kết luận về đáp án.}
+\label{tab:filter}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Quy tắc & Giữ lại & Bắt lỗi & Loại câu đúng & Ngẫu nhiên\\\midrule
+Giữ tất cả & 48 & 0/6 & 0/39 & 0,0\%\\
+Kiểm tra cấu trúc & 45 & 0/6 & 0/39 & 0,0\%\\
+Đối chiếu trích dẫn & 31 & 2/6 & 12/39 & 31,1\%\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Dữ liệu vận hành HAU EXAM}
+\label{sec:deployment}
+Nhật ký vận hành gồm 83 tác vụ và 368 câu yêu cầu từ mười tệp ở Bảng~\ref{tab:materials}. GPT trả 264/280 câu, trong đó 263/264 đạt cấu trúc. Một câu có hai phương án trùng nhau sau khi bỏ phân biệt chữ hoa và chữ thường. Gemini trả 76/88 câu, trong đó 76/76 đạt cấu trúc theo cùng quy tắc. Các tác vụ có chủ đề và số yêu cầu khác nhau giữa hai mô hình.
+
+\begin{table}[H]
+\centering\small
+\caption{Danh mục mười tệp và số câu yêu cầu, trả về trong nhật ký vận hành. Hai phiên bản Giải tích II được xếp vào cùng một nhóm nguồn.}
+\label{tab:materials}
+\begin{tabularx}{\linewidth}{@{}lYrr@{}}\toprule
+Mã & Học liệu & Yêu cầu & Trả về\\\midrule
+S01 & Giải tích II, bản 2017 & 40 & 28\\
+S02 & Giải tích II, bản 2009 & 28 & 28\\
+S03 & Hệ thống thông tin quản lý & 56 & 56\\
+S04 & CNTT và truyền thông cho phát triển & 40 & 40\\
+S05 & Toán cao cấp & 36 & 36\\
+S06 & Giáo trình Lịch sử Đảng, bản 2019 & 36 & 36\\
+S07 & Kinh tế chính trị Mác--Lênin & 36 & 36\\
+S08 & Bài giảng Kinh tế vĩ mô & 36 & 36\\
+S09 & Kỹ thuật thi công, bản quét & 24 & 24\\
+S10 & Lịch sử Đảng, chuyên đề DOCX & 36 & 20\\
+\midrule
+Tổng &  & 368 & 340\\
+\bottomrule\end{tabularx}
+\end{table}
+
+Tài khoản giảng viên quan sát được 430 mục ngân hàng, gồm 340 đầu ra thuộc nhật ký mười tệp, 60 từ tác vụ chạy lặp, 3 từ một tác vụ ngoài bộ mười tệp và 27 mục nhập thủ công. Một số nội dung trùng giữa các tác vụ nên chưa thể gán duy nhất mã phiên sinh. Có 424 nội dung khác nhau sau chuẩn hóa. Phiếu tổng hợp có kết luận về đáp án cho 418/430 mục. Trong tập này, 401 mục có khóa đúng, 390 mục có khóa đúng và duy nhất theo tiêu chí dành cho câu chọn một, và 297/430 mục đáp ứng tiêu chí dùng ngay theo loại câu. Kết quả vận hành mô tả dữ liệu đã lưu riêng với phép so sánh theo 288 yêu cầu sinh.
+
+\section{Phân tích lỗi}
+\paragraph{Dữ kiện truy hồi và điều kiện chuyên môn.}
+BM25 giữ nhiều dữ kiện tham chiếu hơn truy hồi theo khía cạnh ở cache-aside, 3NF và RabbitMQ. Ba nhiệm vụ này đóng góp 5 trong chênh lệch 7 câu dùng ngay giữa hai phương pháp. Ở RabbitMQ, bộ chọn theo khía cạnh giữ đoạn về thời điểm gửi ACK nhưng bỏ các đoạn tham chiếu về phát lại khi mất kết nối và xử lý lũy đẳng. Một câu sinh ra dự đoán phát lại khi bên nhận chưa gửi ACK, với câu dẫn thiếu điều kiện kết nối đã đóng. Ở 3NF, bộ chọn này bỏ đoạn tham chiếu về phụ thuộc bắc cầu. Một câu yêu cầu xác định thuộc tính phụ thuộc bắc cầu chỉ từ danh sách cột, thiếu các phụ thuộc hàm cần để suy ra đáp án. Đây là những trường hợp lỗi trùng với dữ kiện ngoài các đoạn đã giữ. Chỉ dấu này giúp khoanh vùng lỗi, vì phép đo truy hồi gắn dữ kiện với nhiệm vụ và chưa đối chiếu đủ căn cứ cho từng câu.
+
+Trên các cặp nhiệm vụ và mô hình trả đủ đầu ra ở cả hai điều kiện, BM25 có 29/42 câu dùng ngay và truy hồi theo khía cạnh có 24/42. Cả hai có 36/42 câu đúng và duy nhất. Hai bộ chọn có thể giữ cùng dữ kiện nhưng cho số câu dùng ngay khác nhau, như ở nhiệm vụ Đồng Khởi. Các trường hợp này cho thấy cần theo dõi riêng tính đúng của khóa và khả năng dùng câu nguyên trạng.
+
+\paragraph{Khóa sai và phương án tương đương.}
+Câu Bernoulli hỏi xác suất đúng ba lần thành công trong năm phép thử độc lập với \(p=0{,}9\). Lời giải tính đúng \(\binom{5}{3}(0{,}9)^3(0{,}1)^2=0{,}0729\), tương ứng A, nhưng khóa lưu đánh dấu B. Một câu khác dùng \(\binom{7}{5}\) và \(\binom{7}{2}\) trong hai phương án có cùng các thừa số còn lại. Hai phương án bằng nhau. Trường hợp đầu cần đối chiếu khóa với lời giải, trường hợp sau cần kiểm tra giá trị của cả bốn phương án.
+
+\paragraph{Trích đúng chữ nhưng gán sai sự kiện.}
+Ở nhiệm vụ Đồng Khởi, một câu Gemini gán nhận định hoàn chỉnh, thống nhất đường lối chung cho Hội nghị Trung ương 15. Chuỗi trích dẫn khớp nguồn, trong khi đoạn đã gửi gắn nhận định với Đại hội III \cite{historydoc}. Căn cứ cần thiết đã có trong ngữ cảnh của câu này. Lỗi phát sinh khi mô hình gán căn cứ cho sai sự kiện.
+
+\subsection{Phân tích trích xuất công thức toán}
+Trong tám khối công thức được chọn để kiểm tra trực quan, PDFBox giữ được hai khối đọc trực tiếp, PyMuPDF giữ được một. Lỗi thường tách tử số, số mũ hoặc cận khỏi biểu thức. Trong một câu của tập vận hành, tính liên tục của \(f\) được dùng để suy ra
+\[
+ \frac{\mathrm{d}}{\mathrm{d}y}\int_a^b f(x,y)\,\mathrm{d}x
+ = \int_a^b \partial_y f(x,y)\,\mathrm{d}x .
+\]
+Với \(f(x,y)=|y|\) trên \([a,b]\times[-1,1]\), \(b>a\), vế trái không có đạo hàm tại \(y=0\). Một cách sửa là yêu cầu \(\partial_y f\) liên tục trên \([a,b]\times[c,d]\) và xét \(y\in(c,d)\) \cite{dieumath}. Khi câu hỏi dựa vào định lý, ngữ cảnh cần giữ phần giả thiết kèm công thức.
+
+\section{Thảo luận và giới hạn}
+\textbf{RQ1.} MMR giữ nhiều dữ kiện nhất ở trần 256 và khi chỉ giới hạn hai đoạn. Bộ chọn theo khía cạnh giữ nhiều nhất ở trần 192. Thứ hạng thay đổi theo trần ngữ cảnh, vì vậy cần báo rõ ngân sách khi so sánh bộ chọn.
+
+\textbf{RQ2.} Không cấp ngữ cảnh truy hồi và truy hồi theo khía cạnh đều có 24/48 câu dùng ngay trên số yêu cầu. Khi chỉ giữ các cặp trả đủ, hai điều kiện lần lượt có 37/45 và 38/45 câu đúng, duy nhất cùng 23/45 và 24/45 câu dùng ngay. Các mô hình đều nhận yêu cầu về chủ đề. Kết quả này chưa phân giải được cơ chế mô hình dùng tri thức sẵn có và cơ chế dùng học liệu, cũng chưa đủ để kết luận tương đương.
+
+\textbf{RQ3.} Truy hồi giúp giảm đầu vào và chi phí GPT so với toàn văn. Lợi thế của truy hồi theo khía cạnh so với BM25 về tổng phí GPT nhỏ, còn BM25 có chi phí thấp hơn trên mỗi câu GPT dùng ngay trong thí nghiệm. Hai nhà cung cấp dùng đơn giá và bộ tách token khác nhau. Các kết quả này mô tả từng cấu hình và từng mô hình trong thí nghiệm.
+
+\textbf{RQ4.} Trích dẫn khớp hỗ trợ truy vết nguồn. Việc chứng minh khóa vẫn tùy vào nội dung đoạn trích. Quy tắc đối chiếu có tỷ lệ phát hiện và loại nhầm gần mức kỳ vọng ngẫu nhiên khi giữ cùng số câu bị loại. Cỡ mẫu nhỏ giới hạn độ chính xác của so sánh này.
+
+Tám nhiệm vụ và một lượt sinh mỗi tổ hợp giới hạn khả năng khái quát. Ba đầu ra cùng lượt có chung ngữ cảnh. Kết quả theo số yêu cầu phản ánh cả chất lượng đầu ra và độ sẵn sàng của API. Phép so sánh cùng trần token đo dữ kiện truy hồi. Đánh giá chất lượng câu sinh dùng lượng ngữ cảnh do từng điều kiện chọn, nên còn khó tách tác động của cách xếp hạng và độ dài ngữ cảnh.
+
+Độ đồng thuận của ba phiếu cao hơn với tập đáp án so với quyết định dùng ngay. Nhãn dùng ngay có thêm yêu cầu về dữ kiện và khả năng sử dụng câu. Chưa có dữ liệu làm bài của sinh viên để xác nhận độ khó hoặc sức phân loại. Phân tích thống kê trên bốn nhóm học liệu cho biết độ nhạy khi đổi cấp cụm, trong khi việc suy rộng sang nguồn mới vẫn cần thêm nhóm tài liệu và lượt sinh.
+
+\section{Kết luận}
+Trên tám nhiệm vụ biên soạn tiếng Việt, truy hồi theo khía cạnh giảm token đầu vào và chi phí GPT so với gửi toàn văn trích xuất. Phiếu tổng hợp cho thấy 162/288 câu yêu cầu sinh đáp ứng tiêu chí dùng ngay. BM25 cho số câu dùng ngay cao hơn trong mẫu, với chi phí thấp hơn trên mỗi câu GPT đạt tiêu chí này. Phân tích theo bốn nhóm học liệu chưa cho thấy khác biệt rõ.
+
+Kiểm tra nguồn giúp nhận diện dữ kiện bị bỏ sót và trường hợp mô hình gán sai căn cứ đã có. Trước khi sử dụng, câu hỏi cần có đủ giả thiết, khóa đúng và duy nhất đối với câu chọn một, cùng bằng chứng phù hợp nếu có yêu cầu trích dẫn. Bằng chứng hiện có chưa đủ để khẳng định ưu thế tổng quát của bất kỳ bộ chọn đoạn nào.
+
+\section{Thông tin tái lập}
+Hồ sơ tái lập lưu cấu hình truy hồi, lời nhắc, ngữ cảnh đã gửi, nhật ký API, phiếu đánh giá và mã tính lại số liệu. API ghi nhận các phiên bản \texttt{gpt-4.1-mini-2025-04-14} và \texttt{gemini-3.1-flash-lite}. Nhóm đối chiếu số token của GPT với báo cáo mức sử dụng API theo từng phút của OpenAI. Các liên kết tại \cite{historydoc,dieumath} cho phép truy cập đúng bản học liệu đã dùng. Giấy phép phân phối lại hai học liệu này chưa được xác nhận. Phiếu chấm chi tiết được lưu trong hồ sơ nghiên cứu nội bộ.
+
+% Trước khi nộp, tác giả xác nhận và điền khai báo tài trợ, xung đột lợi ích
+% và sử dụng AI theo quy định của hội nghị.
+
+\begin{thebibliography}{99}
+\bibitem{lewis} Lewis, P., et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In: NeurIPS 33, pp. 9459--9474 (2020). \url{https://arxiv.org/abs/2005.11401}
+\bibitem{examgen} Guinet, G., Omidvar-Tehrani, B., Deoras, A., Callot, L.: Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation. In: ICML, PMLR 235, pp. 16773--16801 (2024). \url{https://proceedings.mlr.press/v235/guinet24a.html}
+\bibitem{tyndall} Tyndall, E., Gayheart, C., Some, A., Genz, J., Wagner, T., Langhals, B.: Impact of retrieval augmented generation and large language model complexity on undergraduate exams created and taken by AI agents. Data \& Policy 7, e57 (2025). \doi{10.1017/dap.2025.10024}
+\bibitem{qgeval} Fu, W., et al.: QGEval: Benchmarking Multi-dimensional Evaluation for Question Generation. In: EMNLP, pp. 11783--11803 (2024). \url{https://aclanthology.org/2024.emnlp-main.658/}
+\bibitem{feng} Feng, W., et al.: Exploring Automated Distractor Generation for Math Multiple-choice Questions via Large Language Models. In: Findings of NAACL, pp. 3067--3082 (2024). \doi{10.18653/v1/2024.findings-naacl.193}
+\bibitem{haladyna} Haladyna, T.M., Downing, S.M., Rodriguez, M.C.: A Review of Multiple-Choice Item-Writing Guidelines for Classroom Assessment. Applied Measurement in Education 15(3), 309--334 (2002). \doi{10.1207/S15324818AME1503_5}
+\bibitem{distractors} Benedetto, L., Taslimipoor, S., Buttery, P.: A Survey on Automated Distractor Evaluation in Multiple-Choice Tasks. In: BEA, pp. 55--69 (2025). \doi{10.18653/v1/2025.bea-1.5}
+\bibitem{uiteduq} Trịnh Trọng Tín, Ngô Hoàng Lan Anh, Nguyễn Hoàng Tú Trinh, Lý Doãn Duy Khanh: UITeduQ: Automatic Vietnamese Multiple-Choice Question Generation with LLM and RAG. In: Application of Automation Technology and Artificial Intelligence in Education to Meet Requirements of Digital Transformation (2024). ISBN 978-604-489-446-1. \href{https://khcn.uit.edu.vn/cbkhcn/loaibai/baibao/3?page=4}{Bản ghi công bố của UIT}.
+\bibitem{ngo} Ngọ Văn Sơn, Bùi Anh Tuấn, Nguyễn Quang Ánh: Tạo sinh câu hỏi trắc nghiệm theo chuẩn đầu ra học phần dựa trên mô hình ngôn ngữ lớn và thang nhận thức Bloom. Tạp chí Khoa học Trường Đại học Mở Hà Nội, số đặc biệt 16A (2026). \doi{10.59266/houjs.2026.1437}
+\bibitem{vietir} Nguyen, L.S.T., Quan, T.T.: Which Works Best for Vietnamese? A Practical Study of Information Retrieval Methods across Domains. In: Findings of EACL, pp. 2098--2119 (2026). \doi{10.18653/v1/2026.findings-eacl.110}
+\bibitem{ares} Saad-Falcon, J., et al.: ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems. In: NAACL, pp. 338--354 (2024). \url{https://aclanthology.org/2024.naacl-long.20/}
+\bibitem{s2g} Li, M., Zou, J., Lv, X., Zhang, C., Zhou, G.: S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA. In: ACL, pp. 25846--25862 (2026). \doi{10.18653/v1/2026.acl-long.1185}
+\bibitem{bm25} Robertson, S., Zaragoza, H.: The Probabilistic Relevance Framework: BM25 and Beyond. Foundations and Trends in Information Retrieval 3(4), 333--389 (2009). \doi{10.1561/1500000019}
+\bibitem{mmr} Carbonell, J., Goldstein, J.: The use of MMR, diversity-based reranking for reordering documents and producing summaries. In: SIGIR, pp. 335--336 (1998). \doi{10.1145/290941.291025}
+\bibitem{historydoc} Lịch sử Đảng. Học liệu tiếng Việt cho nhiệm vụ Tân Trào và Đồng Khởi, bản DOCX. \url{https://docs.google.com/document/d/1HCNvzdHVpwAbIV0CBTaBh2jXPLzxP97A/edit}.
+\bibitem{uelmath} Lê Anh Vũ: Bài giảng tóm lược ôn thi tuyển sinh sau đại học 2015. Trường Đại học Kinh tế - Luật (2015), trang 8--11 của tệp PDF. \url{https://psdh.uel.edu.vn/Resources/Docs/SubDomain/psdh/ThongBao/TuyenSinh/2017/ON%20THI%20toan%20TS%20CAO%20HOC%202015.pdf}
+\bibitem{nludb} Sở Bưu chính Viễn thông Thành phố Hà Nội: Giáo trình Cơ sở dữ liệu (2CD3). Hà Nội (2005), trang 103--111 của tệp PDF. Lưu tại Trường Đại học Nông Lâm. \url{https://hcmuaf.edu.vn/giangvien/data/trandacphihung/GiaoTrinhCSDL.pdf}
+\bibitem{bgem3} Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., Liu, Z.: M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation. In: Findings of ACL (2024). \url{https://aclanthology.org/2024.findings-acl.137/}
+\bibitem{rrf} Cormack, G.V., Clarke, C.L.A., B{\"u}ttcher, S.: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. In: SIGIR, pp. 758--759 (2009). \doi{10.1145/1571941.1572114}
+\bibitem{openaiprice} OpenAI. GPT-4.1 mini, API model and text-token pricing. \url{https://developers.openai.com/api/docs/models/gpt-4.1-mini}
+\bibitem{geminiprice} Google. Gemini API Pricing, Gemini 3.1 Flash-Lite standard tier. \url{https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite}
+\bibitem{order} Pezeshkpour, P., Hruschka, E.: Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions. In: Findings of NAACL, pp. 2006--2017 (2024). \doi{10.18653/v1/2024.findings-naacl.130}
+\bibitem{dieumath} Bùi Xuân Diệu: Bài giảng Giải tích II. Viện Toán ứng dụng và Tin học, Trường Đại học Bách khoa Hà Nội. Bản cập nhật 28/8/2017, tài liệu lưu hành nội bộ, trang PDF\ 7--24, 93--124, 145--166. \href{https://bktoanthu.com/wp-content/uploads/2025/12/GT2-1.pdf}{Bản PDF đối chiếu}.
+\end{thebibliography}
+\end{document}

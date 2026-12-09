@@ -1,0 +1,17 @@
+﻿task,method,matched_unit_ids,available_units,found,segments,source_words,bm25_replay_matches_archive
+history-tan-trao,BGE-M3,H1 H2,2,2,15 14,200,True
+history-tan-trao,BM25+BGE-M3-RRF,H1 H2,2,2,14 15,200,True
+history-dong-khoi,BGE-M3,H3 H4,2,2,35 14,200,True
+history-dong-khoi,BM25+BGE-M3-RRF,H3 H4,2,2,35 14,200,True
+cache,BGE-M3,T1 T2 T3,3,3,0 1,200,True
+cache,BM25+BGE-M3-RRF,T1 T2 T3,3,3,0 1,200,True
+queue,BGE-M3,T4,3,1,1 5,121,True
+queue,BM25+BGE-M3-RRF,T4 T5 T6,3,3,1 2,200,True
+math-bayes,BGE-M3,,2,0,25 10,116,True
+math-bayes,BM25+BGE-M3-RRF,M1,2,1,4 25,116,True
+math-binomial,BGE-M3,M4,2,1,17 20,200,True
+math-binomial,BM25+BGE-M3-RRF,M4,2,1,17 22,200,True
+db-3nf,BGE-M3,,3,0,6 8,200,True
+db-3nf,BM25+BGE-M3-RRF,,3,0,6 19,200,True
+db-bcnf,BGE-M3,,2,0,36 37,200,True
+db-bcnf,BM25+BGE-M3-RRF,,2,0,37 28,200,True

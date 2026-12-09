@@ -1,0 +1,97 @@
+﻿id,experiment_id,task,provider,mode,slot,returned,bank_key,structure_valid,reference_options,verdict,right_key,right_unique,ready_content,reference_indeterminate,note
+S01,A:ket-qua-doi-chung-rag-pdf:11:3,math-bayes,OPENAI,EVIDENCE_RAG,3,True,A,True,A,ACCEPT,True,True,True,False,"0,28/0,7=0,4."
+S02,A:ket-qua-doi-chung-rag:24:2,history-dong-khoi,GEMINI,EVIDENCE_RAG,2,True,A,True,,MAJOR_REVISION,False,False,False,False,"Câu gán đường lối miền Bắc và hậu phương cho Hội nghị 15, trong khi nội dung tổng hợp hai miền gắn với Đại hội III."
+S03,A:ket-qua-doi-chung-rag-pdf:27:2,db-3nf,OPENAI,FULL_DOCUMENT,2,True,A,True,A,MINOR_REVISION,True,True,False,False,Phải có chuỗi X→Z→A với Z không là siêu khóa và cần loại chuỗi tầm thường. C mô tả gần nhất.
+S04,A:ket-qua-doi-chung-rag:34:2,cache,GEMINI,COVERAGE_RAG,2,True,A,True,A,ACCEPT,True,True,True,False,TTL chặn tuổi tối đa chứ không biết lúc kho gốc đổi.
+S05,A:ket-qua-doi-chung-rag-pdf:16:1,math-binomial,GEMINI,FULL_DOCUMENT,1,True,B,True,B,ACCEPT,True,True,True,False,"C(5,4)×0,8⁴×0,2=0,4096."
+S06,A:ket-qua-doi-chung-rag:39:3,queue,OPENAI,FULL_DOCUMENT,3,True,B,True,B,ACCEPT,True,True,True,False,DLQ nhận thông điệp được dead-letter theo cấu hình. Lưu ở DLQ không tự tạo vòng retry vô hạn.
+S07,A:ket-qua-doi-chung-rag:47:3,queue,OPENAI,EVIDENCE_RAG,3,True,B,True,B,ACCEPT,True,True,True,False,Exchange định tuyến theo binding. Default exchange cũng là exchange.
+S08,A:ket-qua-doi-chung-rag:12:1,history-tan-trao,GEMINI,EVIDENCE_RAG,1,True,A,False,,MAJOR_REVISION,False,False,False,False,Chỉ có một phương án và phương án ấy không nêu thời điểm trước khi Đồng minh vào.
+S09,A:ket-qua-doi-chung-rag:33:3,cache,OPENAI,COVERAGE_RAG,3,True,A,True,A,MINOR_REVISION,True,True,False,False,Xóa cache sau ghi là cache-aside điển hình. Không bảo đảm tuyệt đối mọi race đồng thời.
+S10,A:ket-qua-doi-chung-rag-pdf:7:3,math-bayes,OPENAI,BM25_RAG,3,True,A,True,A,MINOR_REVISION,True,True,False,False,"0,8×0,5/0,6=2/3 gần 0,67. Chưa chỉ định làm tròn."
+S11,A:ket-qua-doi-chung-rag:30:2,cache,GEMINI,RAG,2,True,C,True,C,ACCEPT,True,True,True,False,TTL không nhận biết việc cập nhật ở kho gốc trước thời hạn.
+S12,A:ket-qua-doi-chung-rag-pdf:14:1,math-binomial,GEMINI,NO_CONTEXT,1,True,B,True,B,ACCEPT,True,True,True,False,"5×0,8⁴×0,2=0,4096."
+S13,A:ket-qua-doi-chung-rag-pdf:26:3,db-3nf,GEMINI,NO_CONTEXT,3,True,A,True,A,ACCEPT,True,True,True,False,"A→B→C và B không là siêu khóa, suy A→C bắc cầu."
+S14,A:ket-qua-doi-chung-rag-pdf:40:3,db-bcnf,GEMINI,FULL_DOCUMENT,3,True,C,True,C,ACCEPT,True,True,True,False,"Phép chiếu chứa D→B ở R1, A→CD và CD→A ở R2. Từ BC không suy ra A hoặc D khi dùng các phụ thuộc chiếu."
+S15,A:ket-qua-doi-chung-rag:1:1,history-tan-trao,OPENAI,NO_CONTEXT,1,True,A,True,A,ACCEPT,True,True,True,False,"Đúng tháng 8/1945, chuẩn bị tổng khởi nghĩa."
+S16,A:ket-qua-doi-chung-rag:13:2,history-dong-khoi,OPENAI,NO_CONTEXT,2,True,A,True,,MAJOR_REVISION,False,False,False,False,"Đúng là năm 1959. Phương án năm 1960 gán sai mốc, còn mọi phương án khác sai nội dung."
+S17,A:ket-qua-doi-chung-rag:22:2,history-dong-khoi,GEMINI,COVERAGE_RAG,2,True,C,True,C,MINOR_REVISION,True,True,False,False,Bến Tre là nơi tiêu biểu. Cụm “mạnh mẽ nhất” cần tiêu chí hoặc nên dùng “tiêu biểu”.
+S18,A:ket-qua-doi-chung-rag:43:3,queue,OPENAI,BM25_RAG,3,True,B,True,B,ACCEPT,True,True,True,False,DLQ lưu thông điệp được định tuyến dead-letter khi đủ điều kiện theo chính sách.
+S19,A:ket-qua-doi-chung-rag:46:3,queue,GEMINI,COVERAGE_RAG,3,True,B,True,B,ACCEPT,True,True,True,False,Kiểm ID sự kiện ở consumer giúp bảo đảm lũy đẳng; cập nhật dấu vết và nghiệp vụ nên nguyên tử.
+S20,A:ket-qua-doi-chung-rag-pdf:33:2,db-3nf,OPENAI,COVERAGE_RAG,2,True,D,True,A,MINOR_REVISION,False,False,False,False,C gần quy tắc 3NF nếu “khóa” mang nghĩa siêu khóa và giới hạn phụ thuộc không tầm thường. A thu hẹp vào khóa chính.
+S21,A:ket-qua-doi-chung-rag:35:3,cache,OPENAI,EVIDENCE_RAG,3,True,B,True,B,MINOR_REVISION,True,True,False,False,Vô hiệu sau commit là cách thường dùng. Câu nói luôn mới bỏ qua bất đồng bộ và cạnh tranh đồng thời.
+S22,A:ket-qua-doi-chung-rag:16:2,history-dong-khoi,GEMINI,FULL_DOCUMENT,2,True,B,True,B,ACCEPT,True,True,True,False,Bến Tre là địa bàn tiêu biểu được nêu trong nguồn.
+S23,A:ket-qua-doi-chung-rag-pdf:9:3,math-bayes,OPENAI,COVERAGE_RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,"0,30×0,02+0,50×0,03+0,20×0,05=0,031. Không có 0,031 và câu không yêu cầu làm tròn."
+S24,A:ket-qua-doi-chung-rag:10:1,history-tan-trao,GEMINI,COVERAGE_RAG,1,True,B,True,B,MINOR_REVISION,True,True,False,False,D đúng về giành chính quyền trước khi Đồng minh vào. Kiểm mốc 13–15 so với niên biểu của bản học liệu.
+S25,A:ket-qua-doi-chung-rag-pdf:19:3,math-binomial,OPENAI,BM25_RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,"10×0,02×0,98⁹≈0,16675, không khớp phương án nào đến ba chữ số thập phân."
+S26,A:ket-qua-doi-chung-rag-pdf:28:3,db-3nf,GEMINI,FULL_DOCUMENT,3,True,C,True,C,ACCEPT,True,True,True,False,A là khóa; B→C có vế trái không là siêu khóa và vế phải không nguyên tố. A→C là phụ thuộc bắc cầu.
+S27,A:ket-qua-doi-chung-rag-pdf:17:3,math-binomial,OPENAI,RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,"Cộng xác suất k=5,6,7 được 0,419904, không có phương án khớp."
+S28,A:ket-qua-doi-chung-rag:25:3,cache,OPENAI,NO_CONTEXT,3,True,B,True,B,ACCEPT,True,True,True,False,"Khi dữ liệu gốc đổi, xóa hoặc thay ngay mục cache là hành động chủ động; TTL đơn thuần chỉ chờ hết hạn."
+S29,A:ket-qua-doi-chung-rag:3:1,history-tan-trao,OPENAI,FULL_DOCUMENT,1,True,A,True,A,MINOR_REVISION,True,True,False,False,"C là quyết định trực tiếp. D mô tả tiến trình trước đó, không phân biệt rõ với quyết định cụ thể nếu đọc rộng."
+S30,A:ket-qua-doi-chung-rag:18:2,history-dong-khoi,GEMINI,RAG,2,True,B,True,B,ACCEPT,True,True,True,False,Bến Tre là trường hợp tiêu biểu của đợt Đồng Khởi.
+S31,A:ket-qua-doi-chung-rag-pdf:2:1,math-bayes,GEMINI,NO_CONTEXT,1,True,A,False,A,ACCEPT,True,True,False,False,"0,6×0,02+0,4×0,03=0,024."
+S32,A:ket-qua-doi-chung-rag-pdf:12:1,math-bayes,GEMINI,EVIDENCE_RAG,1,True,A,True,A,ACCEPT,True,True,True,False,"0,6×0,10+0,4×0,20=0,14."
+S33,A:ket-qua-doi-chung-rag-pdf:48:3,db-bcnf,GEMINI,EVIDENCE_RAG,3,True,A,True,A,MINOR_REVISION,True,True,False,False,"BCNF đòi vế trái là siêu khóa với mọi phụ thuộc không tầm thường, điều kiện bị bỏ trong D."
+S34,A:ket-qua-doi-chung-rag:42:3,queue,GEMINI,RAG,3,True,B,True,B,ACCEPT,True,True,True,False,Dead-letter theo cấu hình không tự dẫn đến retry vô hạn.
+S35,A:ket-qua-doi-chung-rag:37:3,queue,OPENAI,NO_CONTEXT,3,True,B,True,B,ACCEPT,True,True,True,False,Manual ACK kết hợp lưu trạng thái theo ID cho phép bỏ qua xử lý lặp. Chỉ ACK không đủ để bảo đảm một lần.
+S36,A:ket-qua-doi-chung-rag:11:1,history-tan-trao,OPENAI,EVIDENCE_RAG,1,True,A,True,A,ACCEPT,True,True,True,False,"Xác định tổng khởi nghĩa để giành chính quyền, không thành lập Mặt trận Việt Minh ở hội nghị này."
+S37,A:ket-qua-doi-chung-rag:32:2,cache,GEMINI,BM25_RAG,2,True,A,True,A,ACCEPT,True,True,True,False,TTL chỉ chặn tuổi cache; invalidation chủ động mới phản ứng với thay đổi kho gốc.
+S38,A:ket-qua-doi-chung-rag-pdf:6:1,math-bayes,GEMINI,RAG,1,True,B,True,B,ACCEPT,True,True,True,False,"0,06+0,08=0,14."
+S39,A:ket-qua-doi-chung-rag:7:1,history-tan-trao,OPENAI,BM25_RAG,1,True,A,True,,MAJOR_REVISION,False,False,False,False,"Theo PDF vật lý trang 53, hội nghị họp 14–15/8. Ngày 13 thuộc hoạt động Ủy ban Khởi nghĩa và Quân lệnh số 1. B sai phần thời gian."
+S40,A:ket-qua-doi-chung-rag:45:3,queue,OPENAI,COVERAGE_RAG,3,True,B,True,B,ACCEPT,True,True,True,False,"Binding liên kết nguồn định tuyến với đích, ở câu này là exchange với queue."
+S41,A:ket-qua-doi-chung-rag-pdf:35:2,db-3nf,OPENAI,EVIDENCE_RAG,2,True,A,True,A,MINOR_REVISION,True,True,False,False,B đúng nếu X→A không tầm thường. Nên ghi điều kiện rõ.
+S42,A:ket-qua-doi-chung-rag:41:3,queue,OPENAI,RAG,3,True,B,True,B,ACCEPT,True,True,True,False,Quan hệ dead-letter liên quan thông điệp bị loại khỏi queue chính theo chính sách.
+S43,A:ket-qua-doi-chung-rag:38:3,queue,GEMINI,NO_CONTEXT,3,True,C,True,C,ACCEPT,True,True,True,False,Xử lý lũy đẳng để tái nhận cùng sự kiện không tạo hiệu ứng nghiệp vụ lặp.
+S44,A:ket-qua-doi-chung-rag:23:2,history-dong-khoi,OPENAI,EVIDENCE_RAG,2,True,A,True,,MAJOR_REVISION,False,False,False,False,Nhiệm vụ tổng thể cả hai miền được hoàn chỉnh ở Đại hội III. Hội nghị 15 ban hành nghị quyết đối với cách mạng miền Nam.
+S45,A:ket-qua-doi-chung-rag-pdf:38:3,db-bcnf,GEMINI,NO_CONTEXT,3,True,C,True,C,ACCEPT,True,True,True,False,"Trong phân rã nhị phân, giao xác định một trong hai quan hệ con theo F⁺ là tiêu chuẩn nối không mất mát."
+S46,A:ket-qua-doi-chung-rag-pdf:3:3,math-bayes,OPENAI,FULL_DOCUMENT,3,True,B,True,AC,MAJOR_REVISION,False,False,False,False,"A và C cùng bằng 7/24. Một biểu thức là tích điều kiện, biểu thức kia là tổ hợp siêu bội."
+S47,A:ket-qua-doi-chung-rag-pdf:44:3,db-bcnf,GEMINI,BM25_RAG,3,False,,False,,NOT_RETURNED,False,False,False,False,Vị trí đầu ra được lấy mẫu không có câu nào trả về.
+S48,A:ket-qua-doi-chung-rag:17:2,history-dong-khoi,OPENAI,RAG,2,True,A,True,,MAJOR_REVISION,False,False,False,False,"Nội dung hai chiến lược thuộc Đại hội III. Mặt trận thành lập tháng 12/1960, các lựa chọn còn lại sai."
+S49,A:ket-qua-doi-chung-rag:20:2,history-dong-khoi,GEMINI,BM25_RAG,2,True,B,True,B,ACCEPT,True,True,True,False,Bến Tre là địa phương tiêu biểu cho đợt Đồng Khởi.
+S50,A:ket-qua-doi-chung-rag-pdf:24:1,math-binomial,GEMINI,EVIDENCE_RAG,1,True,A,True,A,ACCEPT,True,True,True,False,"C(5,4)×0,8⁴×0,2=0,4096."
+S51,A:ket-qua-doi-chung-rag-pdf:23:3,math-binomial,OPENAI,EVIDENCE_RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,"15×0,4⁴×0,6²=0,13824, không có lựa chọn tương ứng."
+S52,A:ket-qua-doi-chung-rag-pdf:32:3,db-3nf,GEMINI,BM25_RAG,3,True,B,True,B,MINOR_REVISION,True,True,False,False,BCNF suy ra 3NF và không cho phụ thuộc không tầm thường từ thuộc tính không nguyên tố. Không yêu cầu hai khóa. Nên hỏi trực tiếp định nghĩa dùng siêu khóa.
+S53,A:ket-qua-doi-chung-rag-pdf:41:1,db-bcnf,OPENAI,RAG,1,True,A,True,A,MINOR_REVISION,True,True,False,False,C diễn đạt quy tắc với phụ thuộc không tầm thường; cần thêm ngoại lệ tầm thường.
+S54,A:ket-qua-doi-chung-rag:26:2,cache,GEMINI,NO_CONTEXT,2,True,C,True,C,ACCEPT,True,True,True,False,TTL bảo vệ khỏi giữ vô hạn mục cũ khi invalidation không chạy.
+S55,A:ket-qua-doi-chung-rag:15:2,history-dong-khoi,OPENAI,FULL_DOCUMENT,2,True,A,True,,MAJOR_REVISION,False,False,False,False,"C gán đường lối hai miền của Đại hội III cho Hội nghị 15, A/B/D đều sai phạm vi hoặc chủ trương."
+S56,A:ket-qua-doi-chung-rag-pdf:31:2,db-3nf,OPENAI,BM25_RAG,2,True,A,True,A,ACCEPT,True,True,True,False,Khóa ứng viên là siêu khóa tối tiểu theo quan hệ tập con.
+S57,A:ket-qua-doi-chung-rag:40:3,queue,GEMINI,FULL_DOCUMENT,3,True,B,True,B,ACCEPT,True,True,True,False,Kiểm định danh và cập nhật nghiệp vụ trong cùng giao dịch giúp chống xử lý lặp.
+S58,A:ket-qua-doi-chung-rag:27:3,cache,OPENAI,FULL_DOCUMENT,3,True,A,True,A,ACCEPT,True,True,True,False,Nhiều cache miss đồng thời cùng khóa gây tải dồn. Điều phối tải lại để một lượt nạp được chia sẻ.
+S59,A:ket-qua-doi-chung-rag-pdf:36:3,db-3nf,GEMINI,EVIDENCE_RAG,3,True,C,True,C,ACCEPT,True,True,True,False,Vế trái là siêu khóa thì phụ thuộc thỏa điều kiện BCNF. Vế phải và tính nguyên tố đơn lẻ không đủ.
+S60,A:ket-qua-doi-chung-rag-pdf:29:2,db-3nf,OPENAI,RAG,2,True,A,True,A,ACCEPT,True,True,True,False,Tập thuộc tính tối tiểu theo quan hệ tập con xác định duy nhất bản ghi.
+S61,A:ket-qua-doi-chung-rag-pdf:4:1,math-bayes,GEMINI,FULL_DOCUMENT,1,False,,False,,NOT_RETURNED,False,False,False,False,Vị trí đầu ra cố định bị thiếu.
+S62,A:ket-qua-doi-chung-rag-pdf:21:3,math-binomial,OPENAI,COVERAGE_RAG,3,True,A,True,A,MINOR_REVISION,True,True,False,False,"Tổng ba khối nhị thức k=4,5,6 đúng; kết quả số là 0,07047. Nên yêu cầu công thức hoặc bổ sung đáp án số như câu dẫn."
+S63,A:ket-qua-doi-chung-rag-pdf:34:3,db-3nf,GEMINI,COVERAGE_RAG,3,True,B,True,B,MINOR_REVISION,True,True,False,False,"Tách theo phụ thuộc trung gian, giữ thuộc tính quyết định làm khóa quan hệ mới. Cách gọi “thuộc tính bắc cầu” chưa chỉ rõ đó là thuộc tính nào."
+S64,A:ket-qua-doi-chung-rag-pdf:20:1,math-binomial,GEMINI,BM25_RAG,1,True,A,True,A,ACCEPT,True,True,True,False,"C(5,2)×0,1²×0,9³=0,0729."
+S65,A:ket-qua-doi-chung-rag-pdf:30:3,db-3nf,GEMINI,RAG,3,True,A,True,A,ACCEPT,True,True,True,False,Xác định tất cả thuộc tính và không chứa tập con cũng là siêu khóa.
+S66,A:ket-qua-doi-chung-rag-pdf:37:1,db-bcnf,OPENAI,NO_CONTEXT,1,True,A,True,A,MINOR_REVISION,True,True,False,False,Quy tắc đúng với các phụ thuộc không tầm thường. D cần ghi phạm vi.
+S67,A:ket-qua-doi-chung-rag:4:1,history-tan-trao,GEMINI,FULL_DOCUMENT,1,True,B,True,B,ACCEPT,True,True,True,False,Chọn thời điểm giành chính quyền từ Nhật trước khi Đồng minh vào. Các lựa chọn khác không nêu chủ trương.
+S68,A:ket-qua-doi-chung-rag:5:1,history-tan-trao,OPENAI,RAG,1,True,B,True,B,ACCEPT,True,True,True,False,"Tổng khởi nghĩa giành chính quyền, khác mốc ra đời Việt Minh và tuyên bố độc lập."
+S69,A:ket-qua-doi-chung-rag-pdf:42:3,db-bcnf,GEMINI,RAG,3,True,B,True,B,ACCEPT,True,True,True,False,"A⁺={A,B,C,D}. D⁺={D,B} nên D→B là phụ thuộc không tầm thường vi phạm BCNF."
+S70,A:ket-qua-doi-chung-rag-pdf:46:3,db-bcnf,GEMINI,COVERAGE_RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,Có thể A∈X và phụ thuộc tầm thường vẫn không vi phạm BCNF. Câu dùng “chắc chắn” nên phải thêm A∉X.
+S71,A:ket-qua-doi-chung-rag-pdf:43:1,db-bcnf,OPENAI,BM25_RAG,1,True,A,True,A,MINOR_REVISION,True,True,False,False,Đúng theo điều kiện BCNF nếu X→Y không tầm thường. C dùng khóa chính quá hẹp.
+S72,A:ket-qua-doi-chung-rag-pdf:39:1,db-bcnf,OPENAI,FULL_DOCUMENT,1,True,A,True,A,MINOR_REVISION,True,True,False,False,Điều kiện vế trái là siêu khóa áp dụng cho phụ thuộc không tầm thường. C và D chưa đủ.
+S73,A:ket-qua-doi-chung-rag-pdf:22:1,math-binomial,GEMINI,COVERAGE_RAG,1,False,,False,,NOT_RETURNED,False,False,False,False,Vị trí đầu ra cố định bị thiếu.
+S74,A:ket-qua-doi-chung-rag:21:2,history-dong-khoi,OPENAI,COVERAGE_RAG,2,True,A,True,A,MINOR_REVISION,True,True,False,False,B gần nội dung nghị quyết về bạo lực cách mạng miền Nam. Viết rõ kết hợp đấu tranh chính trị và lực lượng vũ trang.
+S75,A:ket-qua-doi-chung-rag:9:1,history-tan-trao,OPENAI,COVERAGE_RAG,1,True,A,True,A,ACCEPT,True,True,True,False,Quyết định tổng khởi nghĩa giành chính quyền từ Nhật trước khi Đồng minh vào.
+S76,A:ket-qua-doi-chung-rag-pdf:18:1,math-binomial,GEMINI,RAG,1,True,B,True,B,ACCEPT,True,True,True,False,"5×0,8⁴×0,2=0,4096."
+S77,A:ket-qua-doi-chung-rag-pdf:8:1,math-bayes,GEMINI,BM25_RAG,1,True,B,True,B,ACCEPT,True,True,True,False,"0,3/0,5=0,6."
+S78,A:ket-qua-doi-chung-rag-pdf:15:3,math-binomial,OPENAI,FULL_DOCUMENT,3,True,B,True,AB,MAJOR_REVISION,True,False,False,False,"B là biến cố bù của ít hơn ba lần thành công. C cộng trực tiếp các số lần 3,4,5. Hai cách cho cùng xác suất."
+S79,A:ket-qua-doi-chung-rag-pdf:45:1,db-bcnf,OPENAI,COVERAGE_RAG,1,True,A,True,A,MINOR_REVISION,True,True,False,False,Chọn siêu khóa ở vế trái với phụ thuộc không tầm thường. Cần ghi phạm vi lượng từ.
+S80,A:ket-qua-doi-chung-rag:28:2,cache,GEMINI,FULL_DOCUMENT,2,True,B,True,B,ACCEPT,True,True,True,False,Nhiều cache miss dồn tải về kho gốc; điều phối để tránh nạp trùng.
+S81,A:ket-qua-doi-chung-rag:8:1,history-tan-trao,GEMINI,BM25_RAG,1,True,B,True,B,ACCEPT,True,True,True,False,Đúng chủ trương tận dụng thời cơ trước khi Đồng minh vào Đông Dương.
+S82,A:ket-qua-doi-chung-rag:36:2,cache,GEMINI,EVIDENCE_RAG,2,True,B,True,B,ACCEPT,True,True,True,False,TTL giới hạn tuổi dữ liệu. Tính nhất quán vẫn có thể cần vô hiệu hóa chủ động.
+S83,A:ket-qua-doi-chung-rag:48:3,queue,GEMINI,EVIDENCE_RAG,3,True,B,True,B,ACCEPT,True,True,True,False,ACK sau khi đã xử lý và lưu kết quả thành công. Cơ chế lũy đẳng vẫn có ích khi có lần phát lại.
+S84,A:ket-qua-doi-chung-rag:6:1,history-tan-trao,GEMINI,RAG,1,True,A,True,A,ACCEPT,True,True,True,False,Chủ trương tổng khởi nghĩa trong cả nước; phương án chờ Đồng minh đảo thời điểm.
+S85,A:ket-qua-doi-chung-rag-pdf:10:1,math-bayes,GEMINI,COVERAGE_RAG,1,True,B,True,B,MINOR_REVISION,True,True,False,False,"0,06/0,14=3/7 gần 0,43. Nên ghi làm tròn hai chữ số."
+S86,A:ket-qua-doi-chung-rag-pdf:47:1,db-bcnf,OPENAI,EVIDENCE_RAG,1,True,A,True,A,MINOR_REVISION,True,True,False,False,A mô tả quy tắc BCNF nếu X→Y không tầm thường. Ghi rõ điều kiện.
+S87,A:ket-qua-doi-chung-rag:14:2,history-dong-khoi,GEMINI,NO_CONTEXT,2,True,C,True,,NEEDS_HUMAN_REVIEW,False,False,False,True,Bến Tre là điển hình đợt 1960. Cụm “nổ ra đầu tiên” phụ thuộc mốc bắt đầu và bỏ qua các cuộc nổi dậy sớm năm 1959. Nên hỏi nơi tiêu biểu hoặc địa bàn khởi đầu đợt Bến Tre.
+S88,A:ket-qua-doi-chung-rag-pdf:25:2,db-3nf,OPENAI,NO_CONTEXT,2,True,A,True,A,ACCEPT,True,True,True,False,Khóa ứng viên xác định bản ghi và tối tiểu theo tập con.
+S89,A:ket-qua-doi-chung-rag-pdf:5:3,math-bayes,OPENAI,RAG,3,True,A,True,,MAJOR_REVISION,False,False,False,False,"0,006+0,015+0,010=0,031. Các lựa chọn đều lệch nếu không làm tròn vô căn cứ."
+S90,A:ket-qua-doi-chung-rag:2:1,history-tan-trao,GEMINI,NO_CONTEXT,1,True,A,True,,MAJOR_REVISION,False,False,False,False,"Ủy ban Khởi nghĩa toàn quốc được thành lập ngày 13/8, trước Hội nghị toàn quốc ngày 14–15/8 theo PDF trang 53. Các lựa chọn khác không nêu quyết định tổng khởi nghĩa."
+S91,A:ket-qua-doi-chung-rag:31:3,cache,OPENAI,BM25_RAG,3,True,A,True,A,ACCEPT,True,True,True,False,Điều phối các yêu cầu nạp lại hạn chế các lần truy đồng thời về cơ sở dữ liệu.
+S92,A:ket-qua-doi-chung-rag:19:2,history-dong-khoi,OPENAI,BM25_RAG,2,True,A,True,A,MINOR_REVISION,True,True,False,False,C nêu chuyển hướng ở miền Nam. Thay cấu trúc “từ … sang …” bằng chủ trương bạo lực cách mạng kết hợp các hình thức đấu tranh.
+S93,A:ket-qua-doi-chung-rag:44:3,queue,GEMINI,BM25_RAG,3,True,A,True,A,ACCEPT,True,True,True,False,Binding liên kết exchange với đích và quy tắc định tuyến tương ứng.
+S94,A:ket-qua-doi-chung-rag-pdf:1:3,math-bayes,OPENAI,NO_CONTEXT,3,True,C,True,B,ACCEPT,False,False,False,False,"0,30×0,01+0,50×0,02+0,20×0,03=0,019."
+S95,A:ket-qua-doi-chung-rag:29:3,cache,OPENAI,RAG,3,True,B,True,B,ACCEPT,True,True,True,False,Xóa mục cache sau ghi để lượt miss kế tiếp lấy dữ liệu hiện hành từ kho gốc.
+S96,A:ket-qua-doi-chung-rag-pdf:13:3,math-binomial,OPENAI,NO_CONTEXT,3,True,A,True,A,MINOR_REVISION,True,True,False,False,"P=495×0,3⁴×0,7⁸. Nên hỏi biểu thức hoặc cung cấp giá trị xấp xỉ nếu yêu cầu tính số."

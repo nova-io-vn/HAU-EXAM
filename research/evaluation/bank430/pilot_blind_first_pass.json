@@ -1,0 +1,212 @@
+﻿[
+  {
+    "blind_number": 1,
+    "answer": "C",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 63",
+    "reason": "150/136 = 75/68 ≈ 1,10294. C phù hợp khi làm tròn hai chữ số và báo dạng hệ số. A gần nghịch đảo, B và D sai."
+  },
+  {
+    "blind_number": 2,
+    "answer": "C",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 60–61",
+    "reason": "m=40, v=40 nên m′=100%. A, B, D không biểu diễn tỷ lệ 40/40."
+  },
+  {
+    "blind_number": 3,
+    "answer": "BD",
+    "decision": "MAJOR_REVISION",
+    "source_anchor": "PDF 60",
+    "reason": "A và C mô tả tư bản bất biến. B nêu vai trò quyết định. D cũng đúng theo nghĩa điều kiện cần, dù không diễn đạt vai trò riêng của tư bản khả biến."
+  },
+  {
+    "blind_number": 4,
+    "answer": "B",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 46",
+    "reason": "Cất trữ là rút tiền khỏi lưu thông để giữ giá trị. A là lưu thông, C là thanh toán, D là đo giá trị."
+  },
+  {
+    "blind_number": 5,
+    "answer": "D",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 54",
+    "reason": "Đóng và chưa có chính phủ cho G=NX=0. D là biểu thức rút gọn. A là phương pháp thu nhập; B mất C và I; C thêm các hạng công khai của mô hình tổng quát."
+  },
+  {
+    "blind_number": 6,
+    "answer": "D",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 46",
+    "reason": "Tiền làm trung gian trao đổi. A đo, B cất trữ, C thanh toán nợ."
+  },
+  {
+    "blind_number": 7,
+    "answer": "AC",
+    "decision": "MAJOR_REVISION",
+    "source_anchor": "PDF 55",
+    "reason": "C là công thức rút gọn. A là đồng nhất thức tổng quát vẫn đúng khi xuất khẩu ròng bằng 0, tạo phương án tương đương. B bỏ chính phủ, D bỏ chính phủ."
+  },
+  {
+    "blind_number": 8,
+    "answer": "D",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 46",
+    "reason": "D mô tả lưu giữ qua thời gian. A thanh toán, B đo giá trị, C lưu thông."
+  },
+  {
+    "blind_number": 9,
+    "answer": "A",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 55",
+    "reason": "Trong kinh tế đóng là C+I+G. B không có G; C, D nêu nhập khẩu dù đang giả định đóng và bỏ thành phần cần thiết."
+  },
+  {
+    "blind_number": 10,
+    "answer": "C",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 190",
+    "reason": "C khớp mốc ghi trong tài liệu. A/B/D không phải mốc tài liệu nêu. Thêm cụm theo giáo trình hoặc kỳ thống kê vì năm gốc hiện hành có thể thay đổi."
+  },
+  {
+    "blind_number": 11,
+    "answer": "A",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 192",
+    "reason": "Khác nhau về góc độ người sản xuất và người tiêu dùng. B/D nhập hai góc nhìn, C đảo chúng."
+  },
+  {
+    "blind_number": 12,
+    "answer": "C",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 54–55",
+    "reason": "Trừ nhập khẩu để giới hạn giá trị gia tăng trong nước. A/B có thể chỉ một phần chi nhập khẩu, D không giải thích loại khỏi GDP."
+  },
+  {
+    "blind_number": 13,
+    "answer": "A",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 60",
+    "reason": "Tư liệu sản xuất là điều kiện cần. B và D mô tả tư bản khả biến; C phủ nhận cả sự tham gia với tư cách điều kiện sản xuất."
+  },
+  {
+    "blind_number": 14,
+    "answer": "A",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 53–54",
+    "reason": "A nêu vốn cố định và tồn kho. B là C, C là G, D là X. Viết rõ phần hàng tồn kho là thay đổi tồn kho, không phải tổng tồn kho."
+  },
+  {
+    "blind_number": 15,
+    "answer": "D",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 53–54",
+    "reason": "I là đầu tư trong mô hình giáo trình. A là G, B là NX, C là C."
+  },
+  {
+    "blind_number": 16,
+    "answer": "D",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 62–63",
+    "reason": "D cho chỉ số dạng hệ số. Kiểu năm gốc 100 phải nhân 100. A/C là hiệu hoặc tổng, B nghịch đảo."
+  },
+  {
+    "blind_number": 17,
+    "answer": "C",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 63, 66–67",
+    "reason": "GDP theo giá cố định phản ánh biến động sản lượng. A sai về đầu vào trung gian, B đảo loại giá, D sai phạm vi sản phẩm cuối."
+  },
+  {
+    "blind_number": 18,
+    "answer": "C",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 60",
+    "reason": "Tư bản khả biến ký hiệu v, gắn với lao động tạo giá trị thặng dư. A, B, D lẫn với c. Viết lại câu dẫn để bỏ cấu trúc ngoặc lặp."
+  },
+  {
+    "blind_number": 19,
+    "answer": "B",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 62–67",
+    "reason": "GDP thực dùng giá năm gốc. A là danh nghĩa, C và D không đúng định nghĩa giáo trình."
+  },
+  {
+    "blind_number": 20,
+    "answer": "A",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 45",
+    "reason": "Đo lường và biểu hiện giá trị là thước đo. B cất trữ, C thanh toán, D lưu thông."
+  },
+  {
+    "blind_number": 21,
+    "answer": "C",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 189",
+    "reason": "C khớp sự thuận tiện và khả năng phản ánh sức mua theo giáo trình. A/B sai phạm vi. D mâu thuẫn với công thức chỉ số giảm phát. Nêu phạm vi so sánh, tránh phổ quát hóa."
+  },
+  {
+    "blind_number": 22,
+    "answer": "A",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 192",
+    "reason": "A gần đúng nếu giới hạn hàng hóa, dịch vụ cuối cùng thuộc GDP trong nước. B đo thất nghiệp, C giống CPI, D không phải tỷ số giá."
+  },
+  {
+    "blind_number": 23,
+    "answer": "D",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 192",
+    "reason": "Tỷ số GDP danh nghĩa/GDP thực nhân 100. A nghịch đảo, B trừ 100 sai công thức, C dùng chênh lệch."
+  },
+  {
+    "blind_number": 24,
+    "answer": "A",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 192",
+    "reason": "A phù hợp cách mô tả trong giáo trình nếu giới hạn hàng hóa, dịch vụ cuối cùng thuộc GDP. B giống CPI, C và D đo biến khác."
+  },
+  {
+    "blind_number": 25,
+    "answer": "B",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 60",
+    "reason": "Tư liệu sản xuất cung cấp điều kiện vật chất. A, C, D mô tả hoặc nhầm với tư bản khả biến."
+  },
+  {
+    "blind_number": 26,
+    "answer": "A",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 66",
+    "reason": "A chỉ năm gốc, là cách hiểu phù hợp nếu hỏi mức giá được dùng. B/C/D không phải năm gốc. GDP thực đo sản lượng theo mức giá cố định, nên sửa động từ đo lường mức giá."
+  },
+  {
+    "blind_number": 27,
+    "answer": "B",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 60–61",
+    "reason": "v là tư bản khả biến, c bất biến; m là giá trị thặng dư, k không phải ký hiệu được hỏi."
+  },
+  {
+    "blind_number": 28,
+    "answer": "B",
+    "decision": "MINOR_REVISION",
+    "source_anchor": "PDF 56, 65–68",
+    "reason": "Tính giá cố định là GNP thực, B là ngoại lệ. D đúng danh nghĩa, C nói về giá thị trường. A nên sửa thành tính điều chỉnh thu nhập ròng từ nước ngoài."
+  },
+  {
+    "blind_number": 29,
+    "answer": "C",
+    "decision": "ACCEPT",
+    "source_anchor": "PDF 45",
+    "reason": "Biểu hiện giá trị thuộc thước đo. A thanh toán, B cất trữ, D lưu thông."
+  },
+  {
+    "blind_number": 30,
+    "answer": "",
+    "decision": "MAJOR_REVISION",
+    "source_anchor": "PDF 46, 52",
+    "reason": "Tài liệu nêu tiền đủ giá trị trong ngữ cảnh tiền hàng hóa, không khẳng định giá vàng không bao giờ giảm. A tuyệt đối hóa; B/C/D không giải thích được tính đủ giá trị. Cần lựa chọn nêu giá trị nội tại theo cách trình bày của giáo trình."
+  }
+]

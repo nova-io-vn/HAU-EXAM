@@ -4,6 +4,12 @@ server:
 spring:
   application:
     name: question-service
+  servlet:
+    multipart:
+      # Matches cloudinary.image-max-size-bytes so the documented 5 MB limit is the real one.
+      max-file-size: ${CLOUDINARY_IMAGE_MAX_SIZE_BYTES:5242880}
+      # A little above the file limit for the multipart envelope and form fields.
+      max-request-size: 6MB
   jpa:
     open-in-view: false
     hibernate:

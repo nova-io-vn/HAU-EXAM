@@ -1,0 +1,40 @@
+{
+  "observed_at": "2026-12-01T17:22:36.263Z",
+  "scope": "USER",
+  "visible_bank": 430,
+  "bank_sources": {
+    "AI": 403,
+    "MANUAL": 27
+  },
+  "bank_statuses": {
+    "DRAFT": 329,
+    "APPROVED": 99,
+    "REJECTED": 1,
+    "ARCHIVED": 1
+  },
+  "jobs_visible": 108,
+  "documents_visible": 44,
+  "research_jobs_matched": 83,
+  "production_ai_outputs_matched": 403,
+  "generator_origin_totals": {
+    "C": 340,
+    "REPEAT": 60,
+    "OTHER_SOURCE": 3
+  },
+  "bank_rows_by_provenance": {
+    "C": 338,
+    "REPEAT": 57,
+    "C|REPEAT": 5,
+    "MANUAL": 27,
+    "OTHER_SOURCE": 3
+  },
+  "candidate_origin_ambiguous": 11,
+  "duplicate_content_groups": 5,
+  "rows_in_duplicate_content_groups": 11,
+  "duplicate_stem_groups": 32,
+  "rows_in_duplicate_stem_groups": 70,
+  "basic_structure_pass": 430,
+  "manual_demo_content_matches": 0,
+  "dataset_D_confirmed_new_ai_within_ten_books": 0,
+  "inventory_hash": "b78f8353aa766e8228845a1a49b36c35d7f7bdc90269ba5e4024cafa8b06687a"
+}

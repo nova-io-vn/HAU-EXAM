@@ -1,0 +1,156 @@
+{
+  "source": "https://exam.nova.io.vn",
+  "collectedAt": "2026-12-01T06:16:35.094Z",
+  "trials": [
+    {
+      "id": "3d0e1428-08f7-4567-84d3-6ef2d957c4b4",
+      "http": 200,
+      "status": "FAILED",
+      "contextMode": "FULL_DOCUMENT",
+      "retrievalMethod": "FULL_DOCUMENT",
+      "requested": 3,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "errorCode": "PROVIDER_FAILURE",
+      "createdAt": "2026-12-01T06:13:36.195716Z",
+      "startedAt": "2026-12-01T06:13:36.210692Z",
+      "completedAt": "2026-12-01T06:13:36.222731Z",
+      "sourceCharacters": 804,
+      "contextCharacters": 804,
+      "totalChunks": 1,
+      "retrievedChunkCount": 1,
+      "retrievedChunks": [
+        {
+          "index": 0,
+          "score": 1,
+          "characters": 804
+        }
+      ],
+      "acceptedCount": 0,
+      "hasResult": false
+    },
+    {
+      "id": "a61a7e89-c1d7-4f59-9c1f-e27a13225384",
+      "http": 200,
+      "status": "FAILED",
+      "contextMode": "BM25_RAG",
+      "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+      "requested": 3,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "errorCode": "PROVIDER_FAILURE",
+      "createdAt": "2026-12-01T06:13:36.393802Z",
+      "startedAt": "2026-12-01T06:13:36.404560Z",
+      "completedAt": "2026-12-01T06:13:36.494408Z",
+      "sourceCharacters": 804,
+      "contextCharacters": 902,
+      "totalChunks": 2,
+      "retrievedChunkCount": 2,
+      "retrievedChunks": [
+        {
+          "index": 0,
+          "score": 0.951691,
+          "characters": 423
+        },
+        {
+          "index": 1,
+          "score": 0,
+          "characters": 417
+        }
+      ],
+      "acceptedCount": 0,
+      "hasResult": false
+    },
+    {
+      "id": "a9952ed1-d775-4ce2-a231-260090da54e3",
+      "http": 200,
+      "status": "FAILED",
+      "contextMode": "COVERAGE_RAG",
+      "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+      "requested": 3,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "errorCode": "PROVIDER_FAILURE",
+      "createdAt": "2026-12-01T06:13:36.511851Z",
+      "startedAt": "2026-12-01T06:13:46.621213Z",
+      "completedAt": "2026-12-01T06:13:46.644218Z",
+      "sourceCharacters": 804,
+      "contextCharacters": 453,
+      "totalChunks": 2,
+      "retrievedChunkCount": 1,
+      "retrievedChunks": [
+        {
+          "index": 0,
+          "score": 0.127331,
+          "characters": 423
+        }
+      ],
+      "acceptedCount": 0,
+      "hasResult": false
+    },
+    {
+      "id": "a44c1d27-889b-4c65-bddb-62ead1011828",
+      "http": 200,
+      "status": "FAILED",
+      "contextMode": "EVIDENCE_RAG",
+      "retrievalMethod": "LOCAL_HASH_COSINE_EVIDENCE_V1",
+      "requested": 3,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "errorCode": "PROVIDER_FAILURE",
+      "createdAt": "2026-12-01T06:13:36.625895Z",
+      "startedAt": "2026-12-01T06:13:36.694706Z",
+      "completedAt": "2026-12-01T06:13:37.314323Z",
+      "sourceCharacters": 686,
+      "contextCharacters": 813,
+      "totalChunks": 2,
+      "retrievedChunkCount": 2,
+      "retrievedChunks": [
+        {
+          "index": 1,
+          "score": 0.043274,
+          "characters": 310
+        },
+        {
+          "index": 0,
+          "score": 0.027714,
+          "characters": 441
+        }
+      ],
+      "acceptedCount": 0,
+      "hasResult": false
+    },
+    {
+      "id": "6d59c915-31eb-4328-9686-3699478d7b68",
+      "http": 200,
+      "status": "FAILED",
+      "contextMode": "RAG",
+      "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+      "requested": 3,
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "errorCode": "PROVIDER_FAILURE",
+      "createdAt": "2026-12-01T06:13:36.805273Z",
+      "startedAt": "2026-12-01T06:13:37.403757Z",
+      "completedAt": "2026-12-01T06:13:39.805388Z",
+      "sourceCharacters": 6238,
+      "contextCharacters": 1230,
+      "totalChunks": 13,
+      "retrievedChunkCount": 2,
+      "retrievedChunks": [
+        {
+          "index": 4,
+          "score": 0.131399,
+          "characters": 571
+        },
+        {
+          "index": 9,
+          "score": 0.093659,
+          "characters": 596
+        }
+      ],
+      "acceptedCount": 0,
+      "hasResult": false
+    }
+  ]
+}

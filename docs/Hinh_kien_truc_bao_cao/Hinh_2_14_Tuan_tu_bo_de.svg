@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="3130" viewBox="0 0 2600 3130"><rect width="100%" height="100%" fill="white"/>
+<text x="1300.0" y="65.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">TUẦN TỰ SINH BỘ ĐỀ VÀ XUẤT PDF</text>
+<rect x="40.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="220.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">SUBJECT_ADMIN</text>
+<polyline points="220.0,305 220.0,2950" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="580.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="760.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Client /</text>
+<text x="760.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Gateway</text>
+<polyline points="760.0,305 760.0,2950" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1120.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Exam Service</text>
+<polyline points="1300.0,305 1300.0,2950" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1660.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1840.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Question API</text>
+<polyline points="1840.0,305 1840.0,2950" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="2200.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2380.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Exam DB</text>
+<polyline points="2380.0,305 2380.0,2950" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<polyline points="220.0,425 760.0,425" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,425 740.1901637482412,434.5692417504471 740.1901637482412,415.4307582495529" fill="#134d8b"/>
+<rect x="232.5" y="307" width="515.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="336.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chọn ma trận và cấu hình bộ</text>
+<text x="490.0" y="388.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">đề</text>
+<polyline points="760.0,570 1300.0,570" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,570 1280.190163748241,579.5692417504471 1280.190163748241,560.4307582495529" fill="#134d8b"/>
+<rect x="781.5078125" y="452" width="496.984375" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="481.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">POST /exams/generate kèm</text>
+<text x="1030.0" y="533.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">JWT</text>
+<polyline points="1300.0,715 2380.0,715" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,715 2360.190163748241,724.5692417504471 2360.190163748241,705.4307582495529" fill="#134d8b"/>
+<rect x="1492.5" y="648" width="695.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="677.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đọc ma trận và mẫu theo phạm vi khoa</text>
+<polyline points="2380.0,860 1300.0,860" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,860 1319.809836251759,850.4307582495529 1319.809836251759,869.5692417504471" fill="#667085"/>
+<rect x="1635.5" y="793" width="409.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="822.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ma trận và mẫu hợp lệ</text>
+<polyline points="1300.0,1005 1840.0,1005" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,1005 1820.190163748241,1014.5692417504471 1820.190163748241,995.4307582495529" fill="#134d8b"/>
+<rect x="1317.0078125" y="887" width="505.984375" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="916.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">REST lấy ứng viên đã duyệt</text>
+<text x="1570.0" y="968.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">theo tiêu chí</text>
+<polyline points="1840.0,1150 1300.0,1150" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,1150 1319.809836251759,1140.430758249553 1319.809836251759,1159.569241750447" fill="#667085"/>
+<rect x="1341.5" y="1032" width="457.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="1061.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Danh sách ứng viên được</text>
+<text x="1570.0" y="1113.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">phép</text>
+<rect x="1115.0" y="1235" width="370" height="100" rx="10" fill="#f2f6fa" stroke="#a9b7c5" stroke-width="2"/>
+<text x="1300.0" y="1263.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra số lượng</text>
+<text x="1300.0" y="1307.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">và chọn câu hỏi</text>
+<polyline points="1300.0,1440 2380.0,1440" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,1440 2360.190163748241,1449.569241750447 2360.190163748241,1430.430758249553" fill="#134d8b"/>
+<rect x="1593.0" y="1373" width="494.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="1402.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu bộ đề và các phiên bản</text>
+<polyline points="2380.0,1585 1300.0,1585" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,1585 1319.809836251759,1575.430758249553 1319.809836251759,1594.569241750447" fill="#667085"/>
+<rect x="1719.0" y="1518" width="242.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="1547.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Bộ đề đã lưu</text>
+<polyline points="1300.0,1730 760.0,1730" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,1730 779.8098362517588,1720.430758249553 779.8098362517588,1739.569241750447" fill="#667085"/>
+<rect x="877.5078125" y="1663" width="304.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="1692.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả bộ đề đã lưu</text>
+<polyline points="760.0,1875 220.0,1875" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,1875 239.8098362517589,1865.430758249553 239.8098362517589,1884.569241750447" fill="#667085"/>
+<rect x="341.5" y="1808" width="297.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="1837.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hiển thị kết quả</text>
+<polyline points="220.0,2020 760.0,2020" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,2020 740.1901637482412,2029.569241750447 740.1901637482412,2010.430758249553" fill="#134d8b"/>
+<rect x="252.5" y="1902" width="475.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="1931.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chọn xuất PDF theo phiên</text>
+<text x="490.0" y="1983.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">bản</text>
+<polyline points="760.0,2165 1300.0,2165" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,2165 1280.190163748241,2174.569241750447 1280.190163748241,2155.430758249553" fill="#134d8b"/>
+<rect x="835.0078125" y="2098" width="389.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="2127.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">GET /exams/{id}/pdf</text>
+<polyline points="1300.0,2310 2380.0,2310" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,2310 2360.190163748241,2319.569241750447 2360.190163748241,2300.430758249553" fill="#134d8b"/>
+<rect x="1543.5" y="2243" width="593.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1840.0" y="2272.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đọc bộ đề đã lưu, kiểm tra quyền</text>
+<polyline points="1300.0,2455 1840.0,2455" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,2455 1820.190163748241,2464.569241750447 1820.190163748241,2445.430758249553" fill="#134d8b"/>
+<rect x="1307.0078125" y="2337" width="525.984375" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="2366.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">REST lấy chi tiết câu hỏi nếu</text>
+<text x="1570.0" y="2418.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">cần</text>
+<polyline points="1840.0,2600 1300.0,2600" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,2600 1319.809836251759,2590.430758249553 1319.809836251759,2609.569241750447" fill="#667085"/>
+<rect x="1312.5" y="2533" width="515.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="2562.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nội dung câu hỏi theo quyền</text>
+<polyline points="1300.0,2745 760.0,2745" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,2745 779.8098362517588,2735.430758249553 779.8098362517588,2754.569241750447" fill="#667085"/>
+<rect x="913.5078125" y="2678" width="232.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="2707.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả tệp PDF</text>
+<polyline points="760.0,2890 220.0,2890" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,2890 239.8098362517589,2880.430758249553 239.8098362517589,2899.569241750447" fill="#667085"/>
+<rect x="327.0" y="2823" width="326.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="2852.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tải tệp về thiết bị</text>
+<text x="1300.0" y="3055.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Exam gọi Question qua API; không truy cập Question DB và không gọi AI để sinh bộ đề.</text>
+</svg>

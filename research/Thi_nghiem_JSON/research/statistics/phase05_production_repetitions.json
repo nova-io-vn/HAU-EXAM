@@ -1,0 +1,32 @@
+{
+  "pairs": 15,
+  "topics": 5,
+  "jobs": 30,
+  "full_outputs": 120,
+  "median_stem_jaccard": 0.14285714285714285,
+  "exact_overlaps": 2,
+  "per_kind": {
+    "original": {
+      "reviewed": 15,
+      "key_correct": 13,
+      "combined_correct_unique": 12,
+      "decisions": {
+        "MAJOR_REVISION": 3,
+        "ACCEPT": 9,
+        "MINOR_REVISION": 3
+      }
+    },
+    "repeat": {
+      "reviewed": 15,
+      "key_correct": 15,
+      "combined_correct_unique": 14,
+      "decisions": {
+        "MAJOR_REVISION": 1,
+        "ACCEPT": 8,
+        "MINOR_REVISION": 6
+      }
+    }
+  },
+  "single_review_per_job": true,
+  "usage_cost_observed": false
+}

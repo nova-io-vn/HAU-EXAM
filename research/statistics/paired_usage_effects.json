@@ -1,0 +1,21 @@
+{
+  "total_gpt_estimated_usd": "0.0804408",
+  "seed": 38671,
+  "bootstrap_samples": 10000,
+  "unit": "task (eight paired GPT observations, one call each); exploratory interval",
+  "full_to_facet_input": {
+    "percent_reduction": 88.96742853584107,
+    "percentile_low": 85.08631945451907,
+    "percentile_high": 90.74114747297264
+  },
+  "full_to_facet_cost": {
+    "percent_reduction": 53.94554929277891,
+    "percentile_low": 43.24324324324324,
+    "percentile_high": 60.4028233070494
+  },
+  "bm25_to_facet_cost": {
+    "percent_reduction": 2.102407595795186,
+    "percentile_low": -3.1785337338637643,
+    "percentile_high": 7.602206604700368
+  }
+}

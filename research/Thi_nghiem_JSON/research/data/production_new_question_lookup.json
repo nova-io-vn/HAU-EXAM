@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-01T17:00:38.366Z",
+  "question_read_scope": "USER",
+  "bank_count": 430,
+  "c_trace_cutoff": "2026-12-01T15:37:54.593965Z",
+  "latest_created_at": "2026-12-01T15:38:03.631503Z",
+  "post_latest_c_trace": [
+    {
+      "id": "41aa980a-13f6-48e0-a6f3-5c9751d34d1f",
+      "source": "AI",
+      "status": "DRAFT",
+      "createdAt": "2026-12-01T15:38:03.631503Z",
+      "updatedAt": "2026-12-01T15:38:03.631503Z",
+      "historical_ids": [
+        "S10-016"
+      ]
+    },
+    {
+      "id": "40612b6f-beee-4163-a8e2-31fe79d81c72",
+      "source": "AI",
+      "status": "DRAFT",
+      "createdAt": "2026-12-01T15:38:03.627329Z",
+      "updatedAt": "2026-12-01T15:38:03.627329Z",
+      "historical_ids": [
+        "S10-015"
+      ]
+    },
+    {
+      "id": "d3146b24-cde3-4e40-99e1-37f93ae063ae",
+      "source": "AI",
+      "status": "DRAFT",
+      "createdAt": "2026-12-01T15:38:03.622941Z",
+      "updatedAt": "2026-12-01T15:38:03.622941Z",
+      "historical_ids": [
+        "S10-014"
+      ]
+    },
+    {
+      "id": "7c4d07b6-3de0-4788-bbf4-2cc1251fe0d4",
+      "source": "AI",
+      "status": "DRAFT",
+      "createdAt": "2026-12-01T15:38:03.617980Z",
+      "updatedAt": "2026-12-01T15:38:03.617980Z",
+      "historical_ids": [
+        "S10-013"
+      ]
+    }
+  ],
+  "post_latest_c_trace_unmatched": [],
+  "observed_in_chrome": {
+    "id": "41aa980a-13f6-48e0-a6f3-5c9751d34d1f",
+    "source": "AI",
+    "status": "DRAFT",
+    "createdAt": "2026-12-01T15:38:03.631503Z",
+    "updatedAt": "2026-12-01T15:38:03.631503Z",
+    "historical_ids": [
+      "S10-016"
+    ]
+  }
+}

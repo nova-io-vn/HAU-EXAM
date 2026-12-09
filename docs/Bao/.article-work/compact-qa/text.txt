@@ -1,0 +1,819 @@
+Evaluating Retrieval-Augmented Generation for
+Multiple-Choice Question Generation from Vietnamese
+Educational Materials
+Bao Dinh Quoc1 and Trung Tran2
+1 Faculty of Information Technology, Hanoi Architectural University, Hanoi, Vietnam
+2 Faculty of Information Technology, Electric Power University, Hanoi, Vietnam
+dqbao.dev@gmail.com, trungt@epu.edu.vn
+Abstract. Retrieval can supply relevant teaching material without ensuring that
+a generated multiple-choice question has one supported answer and plausible dis-
+tractors. We present an implementation-grounded evaluation framework for Viet-
+namese question generation in HAU Exam, with runtime support for OpenAI GPT
+and Google Gemini. The framework separates passage selection, evidence con-
+straints, and behavioral diagnostics. A lexical selector rewards additional cover-
+age of requested concepts while penalizing redundant passages. An evidence con-
+tract checks located quotations and complete option rationales. A bounded audit
+reconstructs answers with evidence, without evidence, and after rotating options.
+Job-linked traces record the generation model and retrieval configuration; gener-
+ated questions remain subject to faculty review. We specify paired comparisons,
+failure-aware quality measures, and document-level uncertainty estimates. Sixteen
+focused automated tests verify selected implementation properties, including Uni-
+code handling, citation checks, hidden answer keys, and rotation mapping. These
+are software results, not measurements of educational effectiveness. A controlled
+GPT/Gemini corpus study and blinded expert assessment remain necessary to de-
+termine whether the methods improve usable questions per attempted generation
+and reduce reviewer effort.
+Keywords: Retrieval-augmented generation · Vietnamese educational materials
+· Multiple-choice questions · Evidence coverage · Reproducible evaluation
+1
+Introduction
+Writing a multiple-choice question requires more than producing a fluent interrogative
+sentence. An instructor must identify an assessable concept, formulate a suﬀiciently
+specified stem, justify one correct option, and construct distractors that are plausible
+yet incorrect under the stated conditions. The item must also fit its course taxonomy
+and intended diﬀiculty. In a university question bank, errors propagate beyond the draft-
+ing stage: an approved but ambiguous item may later be selected into several matrix-
+generated exam versions. Reducing authoring effort is useful only if the resulting drafts
+remain reviewable and academically defensible.
+Retrieval-augmented generation (RAG) conditions a language model on selected
+source material [1]. However, connecting a retriever to a generator does not establish
+
+source faithfulness. A relevant passage may support only part of a requested concept;
+several high-scoring passages may repeat the same definition; an apparently grounded
+answer may coexist with another defensible option. A retrieved quotation can be genuine
+while failing to support the keyed answer. These cases require separate measurements
+of retrieval coverage, evidence use, and complete-item quality.
+Vietnamese course materials introduce an additional source of uncertainty. Space-
+separated units are often syllables rather than complete words, diacritics distinguish
+meanings, and technical expressions mix Vietnamese with English. A lexical retriever
+may match repeated terminology well but miss paraphrases. Conversely, a more expen-
+sive semantic retriever can improve relevance without resolving weak distractors or am-
+biguous stems. The relevant research question is therefore which intervention improves a
+usable assessment item under a controlled evidence and cost budget, rather than whether
+one can build a conventional RAG pipeline.
+HAU Exam provides a working environment for this investigation. It separates doc-
+ument processing and generation from question ownership and professional approval,
+supports GPT and Gemini through provider adapters, and records asynchronous genera-
+tion jobs. The current implementation contains lexical retrieval alternatives, an evidence-
+constrained output contract, and a bounded answer-reconstruction audit. These compo-
+nents permit several effects to be studied independently, although the present API does
+not expose a fully crossed retrieval-by-validator experiment.
+Our contribution is a reproducible experimental design grounded in these imple-
+mented mechanisms. First, we specify a concept-coverage selector precisely enough
+to reproduce its feature construction, marginal-gain rule, and stopping behavior. Sec-
+ond, we distinguish machine-checkable evidence completeness from semantic and ed-
+ucational validity. Third, we define an answer audit that hides the generated key and
+maps rotated answers back to option content. Fourth, we connect those observations to
+failure-aware outcomes and a paired GPT/Gemini study. The mechanisms build on es-
+tablished retrieval diversification and context-faithfulness research; we do not claim to
+have invented those principles.
+The evidence reported here is deliberately bounded. Focused automated tests estab-
+lish selected software properties, while a small worked example explains the selector.
+Neither establishes that the proposed conditions improve real Vietnamese questions. We
+therefore omit simulated performance tables and state the empirical comparisons still re-
+quired. The intended outcome is a defensible evaluation of authoring support, not an
+assertion that AI output can replace specialist approval.
+2
+Related Work and Research Position
+2.1
+Retrieval and Evidence Selection
+The original RAG formulation combines retrieved non-parametric evidence with para-
+metric generation [1]. Dense passage retrieval and sentence encoders provide semantic
+alternatives to term matching [2,3], while BM25 remains a useful interpretable lexical
+baseline [4]. These are retrieval mechanisms with different assumptions and costs; their
+names should not be treated as interchangeable experimental labels. HAU Exam’s exist-
+ing hash-cosine retriever is a lexical baseline, not a trained embedding model.
+2
+
+Selecting several relevant passages also raises a diversity problem. Maximal
+Marginal Relevance balances relevance and novelty in document re-ranking and sum-
+marization [5]. Our selector applies a related trade-off to explicitly requested course
+concepts, using incremental facet coverage and a redundancy penalty. The resulting
+rule is an engineering adaptation that must be compared with strong retrieval baselines
+and ablated. Its inclusion alone does not establish algorithmic novelty or a guaranteed
+improvement.
+Vietnamese-specific pretraining, exemplified by PhoBERT, demonstrates why lan-
+guage representation deserves explicit attention [6]. A recent multi-domain Vietnamese
+retrieval study evaluates lexical, dense, and hybrid methods under a shared protocol [7].
+This motivates testing across document types and terminology conditions rather than as-
+suming that one course or one lexical representation generalizes. We retain diacritics and
+normalize Unicode in the coverage selector, but adjacent bigrams are not a Vietnamese
+word segmenter.
+2.2
+Question and Distractor Evaluation
+Reviews of automatic question generation separate answer selection, stem formulation,
+distractor generation, and evaluation [8]. A distractor that is grammatical or semanti-
+cally related is not necessarily wrong, plausible, or useful for assessment. The distractor-
+evaluation survey by Benedetto et al. documents the diversity of evaluation approaches
+and their imperfect relationship to exam behavior [9]. Our expert rubric therefore distin-
+guishes answer support, semantic uniqueness, distractor plausibility, course alignment,
+and language clarity.
+Task-specific exam generation has also been used to evaluate retrieval-augmented
+language models [10]. That objective differs from measuring whether an instructor can
+adopt a generated item with limited correction. A model that solves a generated ques-
+tion consistently may share the generator’s misconception. We treat automated solving
+as a diagnostic attached to an authoring candidate, while retaining independent expert
+judgment as the educational criterion.
+2.3
+Faithfulness and Answer Stability
+RAGAS separates dimensions of retrieval-augmented output evaluation [11]; these di-
+mensions do not by themselves validate all four options of an MCQ. Context-faithful
+prompting explicitly considers reliance on supplied context and abstention [12]. Option-
+order sensitivity has been demonstrated for multiple-choice evaluation [13]. These find-
+ings motivate our evidence-removal and rotation probes, but also limit their interpreta-
+tion. A correct answer without context may reflect prior knowledge, and stability under
+one rotation is weaker than stability across many permutations. The specific research
+gap addressed here is how these observations relate to expert-accepted Vietnamese au-
+thoring candidates under an auditable, failure-aware protocol.
+3
+
+3
+HAU Exam as the Experimental System
+3.1
+Service Boundary and Professional Review
+HAU Exam, publicly accessible at https://exam.nova.io.vn/, follows an eight-service
+architecture: Eureka, Gateway, Auth, User, Question, Exam, AI, and Notification. The
+AI Service owns uploaded documents, extraction, context preparation, provider invoca-
+tion, jobs, and generation traces. The Question Service owns course taxonomy, question
+state, and faculty-scoped review. The Exam Service selects from the approved question
+bank through service contracts rather than cross-service database access. Authentica-
+tion, profile management, and notification delivery remain within their existing service
+boundaries.
+This separation is experimentally useful. Changing a context condition does not
+grant the AI component approval authority. Generated objects are validated and im-
+ported as candidate questions; professional approval remains a separate domain decision.
+The system is an authoring and question-bank platform, not a student test-taking or grad-
+ing system. Consequently, this study does not report learner achievement, item-response
+diﬀiculty, discrimination, or exam reliability without a subsequent student study.
+3.2
+Generation Path and Persisted Evidence
+A question-generation request creates an asynchronous job and returns its identifier.
+RabbitMQ delivers the processing request to a consumer inside the AI Service. The
+consumer checks event idempotency, extracts document text when needed, prepares the
+selected context, records a generation trace, invokes the configured provider, validates
+the structured output, and stores the result. Completion is published through the existing
+event flow. Duplicate delivery is checked by event identity rather than question text.
+The trace associates one job with its context mode, retrieval-method identifier,
+provider and model, chunk size, overlap, requested depth, total passage count, selected
+passage count, source and context character counts, selected indexes and scores, and cre-
+ation time. It does not contain API keys or raw embeddings. Scores must be interpreted
+within their method: a cosine score and a BM25 score are not calibrated quantities.
+For coverage retrieval, the persisted score is maximum facet relevance; marginal utility
+drives selection internally but is not separately persisted.
+Reproduction also requires retaining the original source. Chunk indexes and lengths
+do not establish an immutable corpus version. The experimental export should there-
+fore add a document checksum, extraction version, prompt version, and study identifier.
+These are collection requirements unless independently implemented and verified; they
+are not presented as existing trace columns. Similarly, a generation-model snapshot does
+not freeze the provider for every later probe. Runtime settings must remain fixed during
+an experimental block.
+3.3
+Supported Conditions and Configuration
+Table 1 distinguishes the implemented conditions by the intervention actually applied.
+Full-document mode is the default for existing requests with document text; requests
+4
+
+without a source default to no context. Controlled experiments must set the condition
+explicitly rather than infer it from document availability. Retrieval intent is taken from
+an explicit query or supported description field and is required for retrieval-based gen-
+eration.
+Table 1. Implemented context conditions and the effects they isolate. Evidence and audit condi-
+tions currently retain hash-cosine retrieval.
+Condition
+Source supplied
+Additional intervention
+No context
+Empty source
+Parametric-knowledge control
+Full document
+Complete extracted text
+Long-context control
+Hash-cosine RAG
+Ranked fixed windows
+Existing lexical baseline
+BM25 RAG
+Ranked fixed windows
+Term weighting and length
+normalization
+Coverage RAG
+Facet-selected windows
+Coverage gain and redundancy
+penalty
+Evidence RAG
+Hash-cosine windows
+Located quotation and option
+rationales
+Audited RAG
+Same evidence condition
+Three solver probes per item
+The platform supports runtime selection of configured GPT or Gemini models.
+These are model families, not fixed model versions. A publication-quality comparison
+must name the actual model identifiers, collection dates, and supported decoding set-
+tings. No exact model identifier or provider-cost figure is inferred from the family name.
+Provider availability, output limits, and transient failures are recorded as operational
+conditions rather than silently changing models.
+4
+Concept Coverage in Passage Selection
+4.1
+Passages and Lexical Baselines
+The implemented segmenter divides extracted text into whitespace-delimited windows.
+With window length L and overlap o, starts advance by L−o. The supported bounds are
+100 ≤L ≤2000, 0 ≤o < L, and retrieval depth 1 ≤k ≤20. The default configuration
+is L = 500, o = 80, and k = 3. These are whitespace units, not provider billing tokens.
+Context characters are therefore reported separately from provider-reported token usage.
+The existing hash-cosine baseline lowercases Unicode letter and digit tokens, ac-
+cumulates their hashes in 256 dimensions, normalizes the vector, and ranks passages
+by cosine similarity. Index order breaks equal-score ties. Hash collisions and absent
+semantic modeling are limitations. BM25 uses the same windows with k1 = 1.2 and
+b = 0.75, supporting an initial retriever comparison without changing segmentation.
+Heading-based passages, semantic encoders, and re-ranking would be separate interven-
+tions, not assumed properties of the current implementation.
+5
+
+4.2
+Features and Incremental Coverage
+Coverage retrieval accepts a set of concept facets F = {f1, . . . , fm} separated by semi-
+colons or newlines. For example, an instructor can request neural networks and decision
+trees in one authoring task. Up to twenty nonempty facets are retained. NFC normal-
+ization preserves accented Vietnamese; lowercased Unicode unigrams and adjacent bi-
+grams form lexical features. Let N denote passage count, nt passage frequency, and
+tf(t, p) feature frequency. The unnormalized passage weight is
+w(t, p) = (1 + ln tf(t, p))
+[
+1 + ln N + 1
+nt + 1
+]
+,
+tf(t, p) > 0.
+(1)
+Vectors are L2-normalized. Facets use the same document-local feature-frequency statis-
+tics, allowing a deterministic cosine similarity s(p, f). This representation recognizes
+repeated phrases more selectively than unigrams alone, but does not equate synonyms
+or perform linguistic segmentation.
+For a selected set S, define current coverage of facet f as cf(S) = maxp∈S s(p, f),
+with zero for an empty set. The mean additional coverage contributed by candidate p is
+G(p | S) = 1
+m
+∑
+f∈F
+max{0, s(p, f) −cf(S)}.
+(2)
+Let relevance R(p) = maxf s(p, f) and redundancy D(p, S) = maxq∈S cos(p, q), with
+D(p, ∅) = 0. The implemented utility is
+U(p | S) = 0.75G(p | S) + 0.25R(p) −0.25D(p, S).
+(3)
+At each step, the selector appends the unused passage with the highest positive utility,
+provided its relevance is positive. The procedure stops at depth k or when no candidate
+satisfies those conditions. Equal utilities retain the first passage encountered in source
+order. A query with no lexical support yields a controlled invalid-context outcome rather
+than an arbitrary evidence set.
+The coeﬀicients are provisional engineering settings. They have not been tuned on
+a Vietnamese development corpus or justified as universally optimal. Likewise, the neg-
+ative redundancy term and relevance reward do not establish a submodular approxima-
+tion guarantee. The method must be tested against BM25, a relevance-only selector, and
+diversity-aware alternatives before attributing any improvement to its coverage term. Fig-
+ure 1 shows where the selection and validation interventions enter the authoring path.
+4.3
+A Reproducible Selection Example
+The coverage test fixture contains four passages: two identical neural-network passages,
+one decision-tree passage, and one unrelated construction passage. The query has two
+corresponding facets and depth two. The implementation selects source indexes 0 and
+2, rather than both repeated network passages. A second fixture with two identical pas-
+sages and a single facet returns only one passage even when depth is two. These are
+deterministic test inputs, not sampled course materials or evidence of improved educa-
+tional quality.
+6
+
+Source document and requested concepts
+Coverage selector
+Gain minus redundancy
+Hash-cosine retrieval
+Evidence condition
+Hash-cosine retrieval
+Audited condition
+Structured generation
+Standard validation
+Structured generation
+Evidence contract
+Structured generation
+Evidence contract
+With / without evidence
+Rotated options
+Persisted AI result and trace; independent faculty review
+Three separate paths; joint coverage-by-audit comparison is not yet implemented.
+Fig. 1. Implemented experimental paths. Coverage changes passage selection; evidence and audit
+paths retain the original retriever. These separate paths do not constitute a combined factorial
+experiment.
+Table 2 gives a separate arithmetic illustration of Eq. 3. Its similarities are chosen
+solely to make the decision transparent. Initially, the first neural-network candidate has
+slightly greater utility than the decision-tree candidate. After its selection, the duplicate
+provides no additional facet coverage and incurs a large redundancy penalty, while the
+decision-tree passage covers the second facet. This example illustrates the mechanism,
+not measured retrieval performance.
+Table 2. Illustrative utility calculation for two facets. Values are hypothetical arithmetic inputs,
+not corpus results.
+Candidate
+G R
+D
+U
+Network passage, first step
+.40 .80
+.00 .50
+Tree passage, first step
+.35 .70
+.00 .44
+Duplicate after network selection
+.00 .80 1.00 -.05
+Tree after network selection
+.35 .70
+.10 .41
+This behavior also explains a potential failure. Relevant passages may share terminol-
+ogy and receive a high redundancy penalty even when they contribute complementary
+7
+
+conditions or a worked example. Conversely, lexical diversity can introduce a different
+topic without improving evidential suﬀiciency. The empirical analysis must therefore
+distinguish feature diversity, target-concept coverage, and expert-labeled evidence cov-
+erage. None can substitute automatically for the others.
+5
+Evidence Constraints and Behavioral Diagnostics
+5.1
+What the Evidence Contract Checks
+Evidence-constrained generation requests one located quotation and one rationale for
+each option. The backend requires four options with distinct labels A–D and distinct
+normalized texts, a quotation of at least twenty normalized characters occurring within
+one supplied passage, and four nonempty rationales covering exactly those labels. NFC
+and whitespace normalization are applied to quotation matching. Passage labels cannot
+themselves count as evidence. Invalid output follows the existing validation-failure path
+and is not imported as a successful question batch.
+These checks establish a limited but useful contract. They reject invented quotations
+and incomplete explanations, while leaving semantic entailment unresolved. Twenty
+characters is an engineering threshold against trivial citations, not a scientifically val-
+idated boundary. A copied sentence may be irrelevant to the answer. A rationale may
+be fluent yet assert a false contrast, and absence from a passage does not prove that a
+distractor is false. Therefore quotation presence, answer support, and distractor validity
+remain separate labels.
+The structured AI result retains the additional evidence fields. The standard Question
+Service import may not display all of them, so evidence annotation must inspect the AI
+result rather than presume that every field survives into the ordinary question detail. This
+distinction prevents a reproducibility claim from exceeding the actual data path. Faculty
+review remains authoritative for approving a bank item.
+5.2
+Blinded Answer Reconstruction
+The audited condition first satisfies the evidence contract, then submits each candidate
+to three solver calls: original options with retrieved evidence, original options without
+evidence, and cyclically rotated options with evidence. Prompts omit the generated key,
+explanation, quotation, and rationales. The solver returns a label A–D or an abstention.
+For rotated options, the response is mapped to original option content before comparing
+answers.
+Let aE be the evidence-conditioned response, a0 the no-evidence response, aπ the
+response under rotation, and a∗the generated key. With π mapping displayed labels to
+original content, define
+KE = ⊮[aE = a∗],
+K0 = ⊮[a0 = a∗],
+Sπ = ⊮[aE̸ = ⊥∧aE = π(aπ)].
+(4)
+Here ⊥denotes abstention. The implementation stores the responses, mapped label, key-
+agreement flags, rotation-stability flag, protocol version, and a three-call count inside
+8
+
+the item result. A malformed solver response fails validation rather than producing a
+successful diagnostic.
+Auditing is bounded to at most three items per job, producing one generation call plus
+three solver calls per item in a successful single attempt. The same runtime provider is
+used; this is not an independent GPT-versus-Gemini jury. Retryable failures may repeat
+paid calls because per-probe checkpointing is not implemented. Model settings must
+remain fixed during a block, and actual provider usage must be measured rather than
+inferred solely from the nominal call count.
+5.3
+Interpretation and Failure Categories
+Agreement with the generated key is not independent proof that the key is correct. A
+shared model can repeat its own error, and a no-context correct answer is compatible
+with legitimate prior knowledge. One cyclic rotation changes positions but does not char-
+acterize every order effect. The audit flags cases for review; it does not automatically
+approve, reject, or establish causal evidence dependence. Independent expert labels and
+additional controls are needed to interpret its predictive value.
+A useful error taxonomy distinguishes missing evidence, incomplete evidence, mis-
+use of valid evidence, multiple defensible answers, implausible distractors, terminology
+errors, and structural failures. An item can occupy more than one category. For exam-
+ple, a quotation can be located correctly while omitting a prerequisite that makes two
+options correct. Coding that case only as a retrieval miss would hide the generator’s role
+in adding an unsupported condition.
+Coverage and audit remain separate conditions. The present study can compare base-
+line retrieval with coverage retrieval while keeping validation fixed, or compare base-
+line, evidence, and audit while keeping retrieval fixed. It cannot infer the interaction of
+coverage and auditing from an unimplemented combined path. A later factorial imple-
+mentation would be needed to estimate that interaction and separate citation-only from
+rationale-only effects.
+5.4
+A Worked Vietnamese Authoring Case
+The following constructed teaching passage illustrates the distinction between located
+evidence and a valid assessment item; it is not an extracted course passage or an observed
+model output:
+Trong cây quyết định, độlợi thông tin đo mức giảm entropy sau một phép chia. Với cùng
+tập dữliệu tại một nút, tiêu chí độlợi thông tin ưu tiên phép chia có mức giảm entropy
+lớn hơn.
+A directly supported stem asks, in Vietnamese, which quantity information gain mea-
+sures according to the passage. The keyed option states entropy reduction after a split.
+Candidate distractors might refer to the number of child nodes, training time, or the fre-
+quency of an arbitrary attribute value. A genuine quotation of the first sentence meets
+the provenance check. It does not establish that those distractors are plausible to the in-
+tended learners; experts may reject them as too easily eliminated or revise them to reflect
+actual misconceptions.
+9
+
+A comparison question requires greater care. If the stem asks which split should be
+preferred, its alternatives must describe quantities that can be compared under the same
+data and criterion. Removing the phrase about the same node and dataset can make
+options ambiguous. Adding a numerical entropy calculation would require suﬀicient
+data for that calculation, which this short source does not supply. The generator must
+not borrow unstated values from general knowledge and present the located definition
+as support for the calculation.
+The case therefore requires three separate judgments. The quotation check asks
+whether the cited Vietnamese text occurs in one selected passage. Answer-support
+annotation asks whether that passage justifies the proposed answer under the stem’s
+assumptions. Distractor annotation asks whether each alternative is both incorrect and
+educationally plausible. Passing the first judgment does not collapse the remaining two
+into a single machine-checkable property.
+The audit adds a fourth observation. If the solver answers the simple definition cor-
+rectly without evidence, that is compatible with prior familiarity with decision trees.
+It does not show that the teaching passage was unnecessary for the authoring task or
+that retrieval was ignored during generation. If the answer changes after option rotation,
+a reviewer should examine ambiguity, label mapping, and solver variability before at-
+tributing the change to positional bias. The generated key is withheld from the solver
+specifically to avoid turning these observations into a restatement of the generator’s
+choice.
+This calibration case also clarifies what a later empirical dataset must preserve: the
+actual course passage, the requested concept, every candidate option, the supplied con-
+text, and independent reasons for acceptance or revision. A screenshot of a fluent ques-
+tion cannot provide that evidence by itself. The trace and structured result should allow
+reviewers to reconstruct the same inspection without depending on a particular UI ses-
+sion.
+6
+Controlled GPT and Gemini Evaluation
+6.1
+Research Questions and Paired Tasks
+The primary question is whether coverage selection or evidence constraints improve
+expert-usable questions per attempted generation. Secondary questions concern source
+support, distractor quality, reviewer correction time, and operational cost. A third ques-
+tion asks whether solver diagnostics predict expert-detected ambiguity or unsupported
+answers. GPT/Gemini differences are examined as model-by-condition interactions, not
+as a pooled claim that one family is universally superior.
+The experimental unit is a source-concept task with a fixed document, concept set,
+taxonomy target, requested count, language, and diﬀiculty instruction. Each task is re-
+peated across eligible conditions for each exact model version. Paired tasks reduce varia-
+tion caused by document content; randomizing condition order within a collection block
+reduces confounding by provider load or temporal drift. Repeated generations remain
+distinct attempts rather than selecting the most attractive output after inspection.
+The initial study contains two separate comparison families. Retrieval comparisons
+hold the generator, prompt contract, segmenter, and validator fixed while comparing
+10
+
+hash-cosine, BM25, and coverage. Validation comparisons hold the original retriever
+fixed while comparing ordinary, evidence-constrained, and audited generation. No-
+context and full-document controls identify the value of source access and focusing, but
+should not replace the stronger lexical retrieval baseline.
+6.2
+Corpus and Evidence Annotation
+The corpus should contain legally usable Vietnamese teaching materials from several
+subjects, including slides and prose documents. Record subject area, document type, ex-
+traction quality, source length, and mixed-language terminology. Exclude unusable ex-
+traction through a predeclared rule, and report exclusions by reason. A source checksum
+fixes the input bytes but does not certify reading order or correctly extracted formulas
+and tables; those require a separate extraction review.
+Before generation, specialists define target concepts and identify suﬀicient evidence
+spans. A passage is suﬀicient when it provides the conditions needed to justify the in-
+tended answer, not merely a matching term. Gold evidence must be independent of gen-
+erated outputs to avoid rewarding the retriever for finding whichever passage the model
+happened to quote. Training, development, and test partitions should split documents,
+preventing overlapping windows from leaking across evaluation partitions.
+Two reviewers independently annotate answer support, uniqueness, plausible distrac-
+tors, alignment, and language clarity. Candidate order and condition labels are blinded
+where practical. Operational traces remain available for later diagnosis but are not shown
+during the initial quality rating. Disagreements are adjudicated only after preserving the
+original independent ratings. A calibration phase uses held-out examples and records
+decision rules before the main annotation.
+6.3
+Configuration, Budgets and Ablations
+Table 3 defines the controls required to interpret comparisons. An exploratory retrieval
+grid can vary window length, overlap, and depth on development data, then freeze one
+setting for held-out evaluation. The full grid should not be exhaustively tested on the
+same set used to claim an improvement. For coverage weights, ablate the coverage reward
+and redundancy penalty independently; include one-facet and multi-facet tasks because
+the expected benefit depends on concept multiplicity.
+Equal depth does not imply equal context size, particularly when a coverage selec-
+tor stops early. Report actual retrieved characters and suﬀicient-evidence coverage for
+the implemented fixed-depth comparison. A strict matched-token budget is a separate
+protocol: it requires an explicit provider-token counter and deterministic packing policy,
+neither of which is claimed as part of the present selector. If a full document exceeds
+the provider limit, the outcome is an eligibility failure under a recorded rule, not silent
+truncation advertised as full-document context.
+Additional controls address the audit’s interpretation. Same-order repeated solves
+estimate ordinary model variability; multiple permutations estimate position sensitivity;
+evidence-removal and irrelevant-evidence controls distinguish source availability from
+incidental answerability. An independent solver model would test agreement beyond
+11
+
+Table 3. Controls for a reproducible paired experiment. Proposed controls are not represented as
+completed measurements.
+Factor
+Control or reporting requirement
+Generator
+Exact GPT/Gemini model ID, supported decoding settings, collection
+dates
+Task
+Same source, facets, count, diﬀiculty and taxonomy across conditions
+Retrieval
+Same windows for initial comparisons; record depth and actual context
+size
+Budget
+Report fixed-depth comparison and a separately specified
+matched-context comparison
+Validation
+Keep fixed in retrieval experiments; vary only in validation experiments
+Attempts
+Retain failures, retries, rejected batches and provider usage
+Review
+Blind candidate order and preserve independent expert ratings
+shared-model behavior. These extensions are proposed empirical controls and should
+be reported separately from the three probes already implemented.
+6.4
+Failures and Operational Collection
+Every scheduled attempt receives a study record, including timeouts, rate limits, mal-
+formed output, missing evidence, contract rejection, and retry exhaustion. A rejected
+batch can contain an otherwise useful item, but the current contract rejects the batch as
+a whole. That operational loss belongs in the denominator. Excluding failed jobs and an-
+alyzing only surviving candidates would favor stricter conditions without demonstrating
+useful authoring yield.
+Collection should preserve request parameters, job identity, generation trace, struc-
+tured result, validation outcome, annotations, and retry count. API secrets and unneces-
+sary personal information are excluded. Source documents remain under their existing
+authorization and faculty scope; a research export does not grant cross-faculty access.
+Provider cost is computed from actual usage and pricing valid at collection time, with
+missing usage identified explicitly. Character counts and nominal solver calls are not
+presented as billed token totals.
+7
+Outcome Measures and Statistical Analysis
+7.1
+Primary Outcome and Reviewer Effort
+The primary endpoint is expert-usable yield. Let J be attempted jobs, nj requested items,
+and Aj items accepted under a predefined rubric. Define
+Y =
+∑J
+j=1 Aj
+∑J
+j=1 nj
+.
+(5)
+Failed and rejected jobs contribute zero accepted items while retaining requested items
+in the denominator. Acceptance requires a supported key, one defensible answer, course
+12
+
+relevance, and no disqualifying distractor or language defect. Major-revision and minor-
+edit categories must be defined before analysis. Displaying a high quality score among
+a few surviving items is not equivalent to increasing this yield.
+Reviewer effort complements yield. Record time to inspect and either accept, revise,
+or reject each candidate. Separate stem, key, distractor, and evidence corrections where
+feasible. Rejected candidates still consume review time. Report total review minutes per
+accepted item as well as median time per reviewed candidate; otherwise a condition that
+produces many unusable items could appear eﬀicient simply because each is rejected
+quickly.
+7.2
+Retrieval, Grounding and Item Quality
+Retrieval outcomes include recall of suﬀicient evidence at depth k, ranking quality un-
+der graded relevance, concept coverage, and redundancy. nDCG normalizes discounted
+gain relative to an ideal ranking [14]. A gold concept label and suﬀicient supporting pas-
+sage are different annotations: diverse topic coverage can coexist with inadequate answer
+support. For no-context mode, retrieval metrics are inapplicable rather than zero-valued
+evidence of a poor retriever.
+Table 4 separates the item-level judgments. Correctness concerns what the evidence
+supports; uniqueness concerns all alternatives under the stated conditions. Distractor
+plausibility is an expert authoring judgment until learner-response data are collected. In-
+tended diﬀiculty is also an expert judgment, not an item-response parameter. Automated
+overlap or semantic similarity can support error analysis, but cannot resolve a second
+correct option by itself.
+Table 4. Distinct expert labels for each generated item. A located quote alone satisfies none of the
+semantic labels.
+Dimension
+Annotation question
+Answer support
+Does the cited material justify the keyed option under all stated
+conditions?
+Uniqueness
+Is every other option defensibly incorrect in the same interpretation?
+Distractors
+Are incorrect options relevant and plausible without accidental clues?
+Alignment
+Does the question assess the requested course concept and taxonomy?
+Clarity
+Are Vietnamese wording, terminology and prerequisites unambiguous?
+Evidence use
+Is the quote located, relevant and suﬀicient, recorded separately?
+Audit diagnostics are evaluated against independent expert labels. Estimate whether
+instability or key disagreement increases the probability of an expert-detected defect. Re-
+port sensitivity and false-positive rates, not merely the fraction of audit flags. An absten-
+tion may be appropriate for an ambiguous item or may reflect solver weakness. Without
+expert labels, a flag count cannot be interpreted as a validated detection accuracy.
+13
+
+7.3
+Uncertainty and Comparison Strategy
+Items from one source document are correlated, as are repeated ratings by one reviewer.
+Preserve task pairs and bootstrap at document level when estimating yield differences
+and uncertainty. A hierarchical binary model may include condition and model as fixed
+effects and document as a grouping factor, provided the sample supports it. Pooling all
+generated items as independent observations would overstate precision.
+For ordinal rubric scores, paired non-parametric comparisons or an appropriate or-
+dinal mixed model can be used. Predeclare primary comparisons and apply Holm cor-
+rection to a family of multiple tests [15]. Report absolute effect sizes and confidence
+intervals alongside significance. Determine sample size from a pilot’s document-level
+variation and a meaningful yield difference; a large item count generated from very few
+documents is not a substitute for domain diversity.
+Reviewer agreement is reported before adjudication, with raw agreement and a suit-
+able coeﬀicient. Cohen’s kappa applies to two-reviewer nominal decisions [16]; ordinal
+ratings require the chosen weighting to be stated. Latency and correction-time distribu-
+tions are summarized with medians, quantiles, and uncertainty. A model-by-condition
+interaction is retained even if overall averages look similar, because retrieval and output
+constraints may affect GPT and Gemini differently.
+8
+Implementation Evidence and Interpretation
+8.1
+Focused Software Verification
+Table 5 reports sixteen focused automated tests for the implemented research path. The
+checks exercise deterministic fixtures rather than external GPT/Gemini responses. They
+verify that no-context preparation excludes the document, retrieval records the expected
+metadata, unsupported contexts are rejected, and coverage does not simply fill depth
+with duplicate passages. Evidence tests reject fabricated quotes, duplicate options, and
+incomplete rationales. Probe tests verify hidden keys, mapped rotation labels, and failure
+on malformed solver output.
+Table 5. Focused automated verification of the research implementation. These counts are soft-
+ware checks, not educational-performance measurements.
+Component
+Tests Checked behavior
+Context preparation
+5
+No-source isolation, BM25 ranking, metadata, validation, legacy
+default
+Coverage selection
+4
+Facet diversity, duplicate stopping, Unicode normalization,
+no-overlap abstention
+Evidence contract
+5
+Located quote, labels, distinct options and complete rationales
+Answer probes
+2
+Key hiding, rotation mapping and malformed-response failure
+Total
+16
+Selected implementation properties only
+14
+
+The checks map directly to context preparation, coverage selection, quotation valida-
+tion, and solver reconstruction components in the AI Service. The persisted generation
+trace and structured result provide the evidence path for subsequent corpus collection.
+Exact source-file and test-report locations are retained with the editable project for repli-
+cation without filling the narrative with internal identifiers.
+8.2
+What Can and Cannot Be Concluded
+The verified fixtures show that the implementation can distinguish repeated evidence
+from a second requested concept under controlled lexical conditions. They also show
+that answer reconstruction can conceal the generated answer and compare rotated option
+content correctly. These are necessary conditions for the proposed study, but they do not
+establish educational effectiveness, independent solver reliability, or production-wide
+fault tolerance.
+No completed paired GPT/Gemini corpus experiment is reported in this manuscript.
+Consequently, there is no observed improvement percentage, cost saving, reviewer agree-
+ment estimate, or claim that coverage retrieval outperforms BM25. The worked utility
+calculation is explicitly illustrative. Empirical claims should be added only after the
+paired exports and blinded labels exist. This makes a null or negative result publishable
+on its merits rather than requiring the protocol to confirm an assumed advantage.
+The most informative future result may be an interaction rather than a single winning
+condition. Coverage could help multi-concept tasks while harming a tightly focused def-
+inition question. Evidence constraints could reduce fabricated quotations while rejecting
+otherwise correct batches. Auditing could detect unstable options while adding substan-
+tial latency and repeated-call cost. Reporting yield, effort, and failure categories together
+makes those trade-offs interpretable.
+8.3
+Reading Operational Outcomes
+Operational outcomes must distinguish controlled abstention from infrastructure failure.
+In coverage mode, absence of lexical support produces an explicit context error. That
+outcome can prevent unsupported generation, but can also reject a legitimate paraphrase
+that the lexical representation fails to recognize. It should be labeled as insuﬀicient re-
+trieved support and reviewed against gold evidence, rather than counted automatically
+as a correct refusal. The original and BM25 rankings do not share this coverage-specific
+stopping policy, so their zero-score cases require separate reporting.
+Contract rejection creates another trade-off. The implementation validates an entire
+generated batch. If one item invents a quote, successful import is withheld for that batch
+even when other items appear usable. The relevant comparison therefore concerns ac-
+cepted yield per requested item and total effort, not only the proportion of surviving
+quotations that are located. Changing to item-level salvage would alter the operational
+intervention and would require a separate experiment.
+Normalization also changes the interpretation of errors. NFC and whitespace normal-
+ization accommodate equivalent Vietnamese Unicode sequences and ordinary spacing
+15
+
+differences. They do not repair OCR substitutions, missing formula symbols, or an ex-
+traction order that interleaves columns. A source-faithful model may then produce a quo-
+tation that fails the location check because the stored passage differs from the readable
+document. Extraction-related failures should be distinguished from fabricated evidence
+before interpreting rejection rates.
+Finally, pipeline overhead is not represented adequately by generation latency alone.
+Evidence generation adds output content; audit adds solver calls; retries can repeat work.
+Measure end-to-end job duration and actual usage, while retaining a reason-coded fail-
+ure record. A method is operationally useful only if any reduction in correction effort
+justifies additional waiting, failures, and cost under the institution’s authoring workload.
+These criteria allow an apparently stricter method to be judged unfavorably when it re-
+duces practical utility.
+9
+Limitations and Threats to Validity
+Construct validity is limited when software checks, citation presence, or model agree-
+ment are treated as educational validity. Our protocol separates those constructs and
+requires expert assessment, but its expert rubric still needs calibration. Learner-facing
+distractor effectiveness and empirical item diﬀiculty remain outside the present evidence.
+A later classroom study would require its own consent, sampling, and assessment design.
+Internal validity is threatened by model nondeterminism, hidden provider updates,
+settings changes during collection, and extraction errors. Exact model identifiers, a com-
+pact collection window, frozen settings, randomized task order, and retained failures
+reduce these risks. Separate model snapshots for each solver probe and per-call check-
+points are not currently stored. The existing transaction boundary also covers external AI
+work; bounded auditing limits workload but does not eliminate resource or retry risks.
+External validity depends on subjects, document formats, and Vietnamese terminol-
+ogy. The selector is lexical and document-local; it does not implement learned seman-
+tic representations, cross-document indexing, heading-aware extraction, or a knowledge
+graph. Performance against hash-cosine alone would be insuﬀicient evidence of supe-
+riority. Strong baselines, a segmented-text comparison, and independent domains are
+necessary before generalizing beyond the evaluated corpus.
+Conclusion validity depends on retaining clustering, failed batches, and predeclared
+comparisons. Tuning coeﬀicients or thresholds on the test set would bias estimated im-
+provements. Rejecting more batches may increase survivor quality while reducing useful
+yield. Audit calls can repeat after retries, so nominal call counts understate some costs.
+These issues should be treated as outcomes of the operational design rather than removed
+from analysis.
+The research distinction is therefore specific and testable: whether explicit concept
+coverage and reviewable evidence improve the utility of Vietnamese MCQ authoring
+under controlled budgets. Diversification, citations, abstention, and option rotation are
+established ideas. Their value here must be demonstrated through matched comparisons
+and independent annotation, not asserted from their combination.
+16
+
+10
+Conclusion
+HAU Exam supports a reproducible investigation of RAG-assisted Vietnamese MCQ
+authoring across GPT and Gemini. The implemented path separates lexical evidence
+selection, a machine-checkable evidence contract, and bounded answer-stability diag-
+nostics while preserving faculty approval. We give the selection equations, document
+the actual traces and limitations, and report sixteen focused software checks.
+The proposed empirical endpoint is usable questions per attempted generation, ac-
+companied by reviewer effort, evidence suﬀiciency, failures, and operational cost. The
+next step is a frozen-corpus paired study with exact model versions and blinded expert
+labels. Its results must determine whether the mechanisms improve authoring utility; no
+simulated performance result is used to anticipate that conclusion.
+References
+1. Lewis, P., et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In:
+NeurIPS 33, pp. 9459–9474 (2020). https://arxiv.org/abs/2005.11401
+2. Karpukhin, V., et al.: Dense Passage Retrieval for Open-Domain Question Answering. In:
+EMNLP, pp. 6769–6781 (2020). https://doi.org/10.18653/v1/2020.emnlp-main.550
+3. Reimers, N., Gurevych, I.: Sentence-BERT: Sentence Embeddings using Siamese BERT-
+Networks. In: EMNLP-IJCNLP, pp. 3982–3992 (2019). https://doi.org/10.18653/v1/D1
+9-1410
+4. Robertson, S., Zaragoza, H.: The Probabilistic Relevance Framework: BM25 and Beyond.
+Foundations and Trends in Information Retrieval 3(4), 333–389 (2009). https://doi.org/10.1
+561/1500000019
+5. Carbonell, J., Goldstein, J.: The use of MMR, diversity-based reranking for reordering docu-
+ments and producing summaries. In: SIGIR, pp. 335–336 (1998). https://doi.org/10.1145/29
+0941.291025
+6. Nguyen, D.Q., Nguyen, A.T.: PhoBERT: Pre-trained Language Models for Vietnamese. In:
+Findings of EMNLP, pp. 1037–1042 (2020). https://doi.org/10.18653/v1/2020.findings-emn
+lp.92
+7. Nguyen, L.S.T., Quan, T.T.: Which Works Best for Vietnamese? A Practical Study of Infor-
+mation Retrieval Methods across Domains. In: Findings of EACL (2026). https://aclantholo
+gy.org/2026.findings-eacl.110/
+8. Kurdi, G., Leo, J., Parsia, B., Sattler, U., Al-Emari, S.: A Systematic Review of Automatic
+Question Generation for Educational Purposes. International Journal of Artificial Intelligence
+in Education 30, 121–204 (2020). https://doi.org/10.1007/s40593-019-00186-y
+9. Benedetto, L., Taslimipoor, S., Buttery, P.: A Survey on Automated Distractor Evaluation in
+Multiple-Choice Tasks. In: BEA, pp. 55–69 (2025). https://doi.org/10.18653/v1/2025.bea-1
+.5
+10. Guinet, G., Omidvar-Tehrani, B., Deoras, A., Callot, L.: Automated Evaluation of Retrieval-
+Augmented Language Models with Task-Specific Exam Generation. In: ICML, PMLR 235,
+pp. 16773–16801 (2024). https://proceedings.mlr.press/v235/guinet24a.html
+11. Es, S., James, J., Espinosa-Anke, L., Schockaert, S.: RAGAS: Automated Evaluation of
+Retrieval Augmented Generation. In: EACL System Demonstrations, pp. 150–158 (2024).
+https://doi.org/10.18653/v1/2024.eacl-demo.16
+12. Zhou, W., Zhang, S., Poon, H., Chen, M.: Context-faithful Prompting for Large Language
+Models. In: Findings of EMNLP, pp. 14544–14556 (2023). https://doi.org/10.18653/v1/20
+23.findings-emnlp.968
+17
+
+13. Pezeshkpour, P., Hruschka, E.: Large Language Models Sensitivity to The Order of Options
+in Multiple-Choice Questions. In: Findings of NAACL, pp. 2006–2017 (2024). https://doi.or
+g/10.18653/v1/2024.findings-naacl.130
+14. Järvelin, K., Kekäläinen, J.: Cumulated Gain-Based Evaluation of IR Techniques. ACM
+Transactions on Information Systems 20(4), 422–446 (2002). https://doi.org/10.1145/58
+2415.582418
+15. Holm, S.: A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of
+Statistics 6(2), 65–70 (1979). https://www.jstor.org/stable/4615733
+16. Cohen, J.: A Coeﬀicient of Agreement for Nominal Scales. Educational and Psychological
+Measurement 20(1), 37–46 (1960). https://doi.org/10.1177/001316446002000104
+18

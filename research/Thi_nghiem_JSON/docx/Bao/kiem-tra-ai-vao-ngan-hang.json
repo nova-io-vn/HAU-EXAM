@@ -1,0 +1,19 @@
+{
+  "time": "2026-11-30T17:18:45.886Z",
+  "questionBankHttp": 200,
+  "pilotCompleted": 14,
+  "importedAi": 14,
+  "statuses": {
+    "DRAFT": 13,
+    "PENDING_REVIEW": 1
+  },
+  "auditedGptCandidateFound": true,
+  "importsByProvider": {
+    "GEMINI": 7,
+    "OPENAI": 7
+  },
+  "approvalHttp": 200,
+  "approvalCode": "SUCCESS",
+  "approvalMessage": "Operation successful",
+  "finalStatus": "APPROVED"
+}

@@ -1,0 +1,681 @@
+[
+  {
+    "page": 1,
+    "characters": 526,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "TRƯỜNG ĐẠI HỌC KIẾN TRÚC HÀ NỘI\nKHOA CÔNG NGHỆ THÔNG TIN\n \n      ĐỒ ÁN TỐT NGHIỆP KỸ SƯ\nNGÀNH: CÔNG "
+  },
+  {
+    "page": 2,
+    "characters": 526,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "TRƯỜNG ĐẠI HỌC KIẾN TRÚC HÀ NỘI\nKHOA CÔNG NGHỆ THÔNG TIN\n \n      ĐỒ ÁN TỐT NGHIỆP KỸ SƯ\nNGÀNH: CÔNG "
+  },
+  {
+    "page": 3,
+    "characters": 1602,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "i\nLỜI CẢM ƠN\nTrong suốt quá trình học tập và thực hiện đồ án tốt nghiệp với đề tài: “Nghiên cứu \nnền"
+  },
+  {
+    "page": 4,
+    "characters": 1001,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "ii\nLỜI CAM ĐOAN\nEm xin cam đoan rằng đồ án tốt nghiệp với đề tài “Nghiên cứu nền tảng quản lý \nthông"
+  },
+  {
+    "page": 5,
+    "characters": 1624,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "iii\nLỜI NÓI ĐẦU\nTrong bối cảnh cuộc Cách mạng Công nghiệp 4.0 đang diễn ra mạnh mẽ, ngành \ngiáo dục "
+  },
+  {
+    "page": 6,
+    "characters": 2947,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "iv\nMỤC LỤC\nCHƯƠNG 1: CƠ SỞ LÝ THUYẾT................................................................"
+  },
+  {
+    "page": 7,
+    "characters": 3120,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "v\n1.5.2. JWT........................................................................................"
+  },
+  {
+    "page": 8,
+    "characters": 3083,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "vi\n2.3.2. Sơ đồ phân cấp chức năng và ma trận phân quyền...........................................4"
+  },
+  {
+    "page": 9,
+    "characters": 2766,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "vii\n3.2.7. Phân quyền nghiệp vụ....................................................................."
+  },
+  {
+    "page": 10,
+    "characters": 544,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "viii\nDANH MỤC VIẾT TẮT\nKý hiệu\nTên đầy đủ\nÝ nghĩa trong hệ thống\nAI\nArtificial Intelligence\nHỗ trợ x"
+  },
+  {
+    "page": 11,
+    "characters": 2970,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "ix\nDANH MỤC HÌNH ẢNH\nHình 1.1. Kiến trúc của Microservices.........................................."
+  },
+  {
+    "page": 12,
+    "characters": 561,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "x\nHình 2.16. Biểu đồ use case sinh đề thi..........................................................."
+  },
+  {
+    "page": 13,
+    "characters": 2849,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "xi\nDANH MỤC BẢNG BIỂU\nBảng 1.1. Bảng so sánh Microservice và Monolithic............................."
+  },
+  {
+    "page": 14,
+    "characters": 2452,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "xii\nBảng 2.26. Bảng topics.........................................................................."
+  },
+  {
+    "page": 15,
+    "characters": 2034,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "1\nCHƯƠNG 1: CƠ SỞ LÝ THUYẾT\n1.1. Tổng quan về đề tài\n1.1.1. Đặt vấn đề\nTrong bối cảnh cuộc Cách mạng"
+  },
+  {
+    "page": 16,
+    "characters": 1701,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "2\nCuối cùng là yêu cầu về một Hệ thống Thông tin Quản lý thực thụ. Thay vì tập trung \nvào việc tổ ch"
+  },
+  {
+    "page": 17,
+    "characters": 1516,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "3\no Phát triển công cụ quản lý ma trận kiến thức (Knowledge Matrix), \ncho phép số hóa đề cương chi t"
+  },
+  {
+    "page": 18,
+    "characters": 1618,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "4\n-\nNghiên cứu tích hợp GPT/Gemini và chuẩn bị ngữ cảnh từ học liệu tiếng Việt, \nphân biệt trích xuấ"
+  },
+  {
+    "page": 19,
+    "characters": 1512,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "5\no Kiến trúc Microservices: Nghiên cứu và triển khai hệ thống dựa \ntrên kiến trúc 8 dịch vụ độc lập"
+  },
+  {
+    "page": 20,
+    "characters": 1699,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "6\n-\nPhương pháp nghiên cứu thực nghiệm:\n\nThiết kế và triển khai hệ thống gồm nhiều microservices gi"
+  },
+  {
+    "page": 21,
+    "characters": 943,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "7\n-\nTăng khả năng kiểm soát truy cập và truy vết thao tác bằng ràng buộc backend, \nlịch sử xét duyệt"
+  },
+  {
+    "page": 22,
+    "characters": 1743,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "8\n1.2.2. Mục tiêu và lợi ích của Microservice\nKiến trúc Microservice hướng đến việc chia hệ thống th"
+  },
+  {
+    "page": 23,
+    "characters": 925,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "9\nTiêu chí\nMicroservice\nMonolithic\nPhù hợp\nHệ thống lớn, phức tạp, cần mở rộng Ứng dụng nhỏ, đơn giả"
+  },
+  {
+    "page": 24,
+    "characters": 1558,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "10\nsử dụng trong các hệ thống phân tán, đặc biệt là Microservice, để xử lý các tác vụ bất \nđồng bộ n"
+  },
+  {
+    "page": 25,
+    "characters": 1313,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "11\n1.4.2. Công nghệ backend: Java với framework Spring\nHình 1.3. Logo Spring Boot\nJava là ngôn ngữ l"
+  },
+  {
+    "page": 26,
+    "characters": 936,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "12\nHình 1.4. Logo ReactJS\nMột trong những điểm nổi bật của ReactJS là cơ chế Virtual DOM, giúp tối ư"
+  },
+  {
+    "page": 27,
+    "characters": 1098,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "13\nKhác với ứng dụng web, React Native sử dụng các thành phần giao diện native của \nhệ điều hành, gi"
+  },
+  {
+    "page": 28,
+    "characters": 1134,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "14\nPostgreSQL lưu trữ dữ liệu dưới dạng bảng và hỗ trợ quản lý mối quan hệ giữa các \nbảng thông qua "
+  },
+  {
+    "page": 29,
+    "characters": 1072,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "15\nDữ liệu hiện diện chỉ phản ánh phiên còn hiệu lực, không phải thống kê toàn bộ lịch \nsử truy cập."
+  },
+  {
+    "page": 30,
+    "characters": 648,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "16\nModel không có thẩm quyền phê duyệt câu hỏi. Kết quả được lưu dưới dạng ứng \nviên và tiếp tục wor"
+  },
+  {
+    "page": 31,
+    "characters": 1076,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "17\n1.5. Tổng quan về bảo mật hệ thống\n1.5.1. Xác thực nội bộ và vòng đời tài khoản\nHình 1.10. Luồng "
+  },
+  {
+    "page": 32,
+    "characters": 1956,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "18\n1.5.2. JWT\nJWT (JSON Web Token) mang các claim dưới dạng JSON được mã hóa biểu diễn \nBase64url và"
+  },
+  {
+    "page": 33,
+    "characters": 2241,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "19\nTrong RBAC có ba thành phần chính gồm người dùng (User), vai trò (Role) và \nquyền (Permission). M"
+  },
+  {
+    "page": 34,
+    "characters": 1324,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "20\nViệc nhận diện và phòng tránh các lỗ hổng trong OWASP Top 10 giúp nâng cao \nmức độ an toàn cho hệ"
+  },
+  {
+    "page": 35,
+    "characters": 2020,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "21\n1.6.2. Docker Compose\nDocker Compose là công cụ hỗ trợ quản lý nhiều container Docker thông qua m"
+  },
+  {
+    "page": 36,
+    "characters": 1981,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "22\ndụng, chạy test hoặc deploy. Các workflow này có thể được kích hoạt bởi nhiều sự kiện \nkhác nhau "
+  },
+  {
+    "page": 37,
+    "characters": 2192,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "23\nTrong các framework hiện đại như Spring Boot, việc sử dụng parameterized queries \nthường được thự"
+  },
+  {
+    "page": 38,
+    "characters": 2124,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "24\nvới các thư viện hỗ trợ validation. Ngoài ra, các thư viện xử lý HTML như encoder cũng \ncó thể đư"
+  },
+  {
+    "page": 39,
+    "characters": 2129,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "25\nNhìn chung, CORS là một cơ chế cần thiết trong các hệ thống web hiện đại, giúp \nđảm bảo việc chia"
+  },
+  {
+    "page": 40,
+    "characters": 1746,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "26\nCHƯƠNG 2: PHÂN TÍCH VÀ THIẾT KẾ\n2.1. Khảo sát và phân tích yêu cầu hệ thống\n2.1.1. Đối tượng sử d"
+  },
+  {
+    "page": 41,
+    "characters": 1848,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "27\nBảng 2.1. Bảng tóm tắt thông tin về các nhóm đối tượng sử dụng hệ thống\nĐối tượng\nRole\nTrách nhiệ"
+  },
+  {
+    "page": 42,
+    "characters": 1761,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "28\nhỏi do AI sinh ra, từ đó đưa ra quyết định phê duyệt hoặc yêu cầu chỉnh sửa một \ncách nhanh chóng"
+  },
+  {
+    "page": 43,
+    "characters": 1673,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "29\nĐối tượng\nNhu cầu chính\nƯu tiên\nUSER\nBiên soạn, học liệu, nhận việc và theo dõi kết quả\nCao\n2.1.3"
+  },
+  {
+    "page": 44,
+    "characters": 2059,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "30\n-\nQuản lý loại câu hỏi: Hệ thống phân loại câu hỏi theo mức độ khó gồm \nDễ, Trung bình và Khó, ph"
+  },
+  {
+    "page": 45,
+    "characters": 1798,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "31\nKết quả AI được kiểm định và chuyển theo event contract thành câu nháp. \nNgười dùng kiểm tra nội "
+  },
+  {
+    "page": 46,
+    "characters": 1578,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "32\nBảng 2.3. Bảng tổng hợp các yêu cầu chức năng theo nhóm và đối tượng sử dụng\nNhóm chức năng\nVai t"
+  },
+  {
+    "page": 47,
+    "characters": 1910,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "33\n-\nGateway kiểm JWT ở cổng vào; service nghiệp vụ kiểm tra lại và áp dụng rule \ntheo dữ liệu. Gate"
+  },
+  {
+    "page": 48,
+    "characters": 1834,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "34\n-\nSao lưu dữ liệu: Dữ liệu ngân hàng câu hỏi và thông tin người dùng phải \nđược sao lưu định kỳ đ"
+  },
+  {
+    "page": 49,
+    "characters": 1202,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "35\ntuân theo các nguyên tắc UI/UX hiện đại, tham khảo bản thiết kế Figma đã được \nxây dựng sẵn.\n-\nMụ"
+  },
+  {
+    "page": 50,
+    "characters": 819,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "36\n2.1.5. Tổng hợp use case và tác nhân\nHình 2.1. Sơ đồ tác nhân và phạm vi chức năng\nBảng 2.5. Bảng"
+  },
+  {
+    "page": 51,
+    "characters": 1842,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "37\nNhóm use case\nMô tả\nThông báo và hỗ trợ\nSự kiện, in-app/WebSocket/email, chat, broadcast, typing,"
+  },
+  {
+    "page": 52,
+    "characters": 1717,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "38\nBảo vệ theo chiều sâu gồm Gateway, Spring Security tại service, validation và \nauthorization tron"
+  },
+  {
+    "page": 53,
+    "characters": 1818,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "39\n2.2.2. Mô hình kiến trúc tổng thể\nKiến trúc gồm đúng tám Spring services: Eureka, Gateway, Auth, "
+  },
+  {
+    "page": 54,
+    "characters": 1816,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "40\nAuth Service sở hữu credential, BCrypt, access JWT, refresh token, OTP và \nprojection bảo mật cần"
+  },
+  {
+    "page": 55,
+    "characters": 869,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "41\nPostgreSQL có thể dùng chung một server development nhưng tách database logic \ntheo Auth, User, Q"
+  },
+  {
+    "page": 56,
+    "characters": 1600,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "42\nThành phần\nTrách nhiệm\nExam\nMa trận, mẫu, đề, phiên bản và PDF\nAI\nTài liệu, extraction, provider,"
+  },
+  {
+    "page": 57,
+    "characters": 1758,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "43\n2.2.4. Thiết kế bảo mật hệ thống\nXác thực do Auth Service quản lý; User là nguồn dữ liệu hồ sơ/qu"
+  },
+  {
+    "page": 58,
+    "characters": 1426,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "44\nSử dụng Parameterized Queries để chống SQL Injection \nKiểm tra và làm sạch dữ liệu đầu vào nhằm"
+  },
+  {
+    "page": 59,
+    "characters": 611,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "45\nXây dựng hệ thống ổn định, an toàn và có khả năng mở rộng trong tương \nlai. \n2.3.2. Sơ đồ phân c"
+  },
+  {
+    "page": 60,
+    "characters": 726,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "46\nChức năng\nGiảng viên\nQuản trị chuyên \nmôn\nQuản trị hệ thống\nGửi duyệt\nCủa mình\nTheo rule\nKhông\nPh"
+  },
+  {
+    "page": 61,
+    "characters": 911,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "47\nBảng 2.10. Bảng kịch bản use-case đăng nhập\nMục\nNội dung\nTên use case\nĐăng nhập\nTác nhân\nBa role\n"
+  },
+  {
+    "page": 62,
+    "characters": 217,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "48\n2.3.3.2. Luồng xác thực và quản lý phiên\nHình 2.5. Luồng xử lý chức năng đăng nhập\n2.3.4. Thiết k"
+  },
+  {
+    "page": 63,
+    "characters": 715,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "49\nMô tả: giảng viên quản lý câu hỏi của mình và gửi duyệt; quản trị viên chuyên môn \nxử lý trong ph"
+  },
+  {
+    "page": 64,
+    "characters": 92,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "50\n2.3.4.2. Luồng xử lý câu hỏi\nHình 2.7. Luồng xử lý chức năng quản lý câu hỏi trắc nghiệm\n"
+  },
+  {
+    "page": 65,
+    "characters": 751,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "51\n2.3.5. Thiết kế chức năng quản lý môn học\n2.3.5.1. Biểu đồ use case quản lý môn học\nHình 2.8. Biể"
+  },
+  {
+    "page": 66,
+    "characters": 212,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "52\n2.3.5.2. Luồng kiểm tra cấu trúc kiến thức\nHình 2.9. Luồng xử lý chức năng quản lý môn học\n2.3.6."
+  },
+  {
+    "page": 67,
+    "characters": 768,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "53\nMô tả: người nhận đọc thông báo của mình, đánh dấu đã đọc và nhận realtime. Chức \nnăng phát thông"
+  },
+  {
+    "page": 68,
+    "characters": 798,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "54\n2.3.7. Thiết kế quản lý ma trận và bộ đề\n2.3.7.1. use case quản lý ma trận và bộ đề\nHình 2.12. Bi"
+  },
+  {
+    "page": 69,
+    "characters": 92,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "55\n2.3.7.2. Luồng chọn câu hỏi đủ điều kiện\nHình 2.13. Luồng xử lý chức năng quản lý đề thi\n"
+  },
+  {
+    "page": 70,
+    "characters": 815,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "56\n2.3.8. Thiết kế xử lý học liệu\n2.3.8.1. use case xử lý học liệu\nHình 2.14. Use case xử lý học liệ"
+  },
+  {
+    "page": 71,
+    "characters": 96,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "57\n2.3.8.2. Luồng trích xuất và kiểm tra nguồn\nHình 2.15. Luồng trích xuất và kiểm tra học liệu\n"
+  },
+  {
+    "page": 72,
+    "characters": 788,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "58\n2.3.9. Thiết kế sinh phiên bản đề\n2.3.9.1. use case sinh phiên bản đề\nHình 2.16. Biểu đồ use case"
+  },
+  {
+    "page": 73,
+    "characters": 89,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "59\n2.3.9.2. Luồng tạo sinh bộ đề từ ma trận\nHình 2.17. Luồng xử lý chức năng sinh đề thi\n"
+  },
+  {
+    "page": 74,
+    "characters": 828,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "60\n2.3.10. Thiết kế kiểm tra độ bao phủ\n2.3.10.1. use case kiểm tra độ bao phủ\nHình 2.18. Biểu đồ us"
+  },
+  {
+    "page": 75,
+    "characters": 654,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "61\n2.3.10.2. Luồng tính độ bao phủ\nHình 2.19. Luồng xử lý chức năng kiểm tra độ bao phủ kiến thức\n2."
+  },
+  {
+    "page": 76,
+    "characters": 1654,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "62\nBảng 2.19. Bảng Tổng hợp dữ liệu theo service\nService\nDatabase \nlogic\nNhóm dữ liệu\nAuth\nauth_db\na"
+  },
+  {
+    "page": 77,
+    "characters": 1039,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "63\nCột\nKiểu và ràng buộc khai báo\ncreated_at\nTIMESTAMP WITH TIME ZONE NOT NULL\nupdated_at\nTIMESTAMP "
+  },
+  {
+    "page": 78,
+    "characters": 990,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "64\nCột\nKiểu và ràng buộc khai báo\nemail\nVARCHAR(254) NOT NULL\naddress\nVARCHAR(500)\navatar\nVARCHAR(10"
+  },
+  {
+    "page": 79,
+    "characters": 969,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "65\nNguồn\n \nschema:\n \nquestion-service/src/main/resources/db/migration,\n \ntừ \nV1__baseline.sql đến V9"
+  },
+  {
+    "page": 80,
+    "characters": 868,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "66\nBảng 2.27. Bảng knowledge_items\nCột\nKiểu và ràng buộc khai báo\nid\nUUID PRIMARY KEY\ntopic_id\nUUID "
+  },
+  {
+    "page": 81,
+    "characters": 916,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "67\nCột\nKiểu và ràng buộc khai báo\ncreated_by\nUUID NOT NULL\ncreated_at\nTIMESTAMP WITH TIME ZONE NOT N"
+  },
+  {
+    "page": 82,
+    "characters": 964,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "68\nCột\nKiểu và ràng buộc khai báo\nfrom_status\nVARCHAR(30)\nto_status\nVARCHAR(30)\nBảng 2.31. Bảng ques"
+  },
+  {
+    "page": 83,
+    "characters": 987,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "69\n2.4.4. Exam Service\nMa trận và quy tắc mô tả yêu cầu chọn câu. Đề và phiên bản lưu kết quả lựa ch"
+  },
+  {
+    "page": 84,
+    "characters": 1012,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "70\nBảng 2.34. Bảng exam_versions\nCột\nKiểu và ràng buộc khai báo\nid\nUUID PRIMARY KEY\nexam_id\nUUID NOT"
+  },
+  {
+    "page": 85,
+    "characters": 788,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "71\nBảng 2.36. Bảng ai_jobs\nCột\nKiểu và ràng buộc khai báo\nid\nUUID PRIMARY KEY\nrequested_by\nUUID NOT "
+  },
+  {
+    "page": 86,
+    "characters": 1053,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "72\nBảng 2.38. Bảng ai_generation_traces\nCột\nKiểu và ràng buộc khai báo\njob_id\nUUID PRIMARY KEY REFER"
+  },
+  {
+    "page": 87,
+    "characters": 769,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "73\nCột\nKiểu và ràng buộc khai báo\ntype\nVARCHAR(64) NOT NULL\ntitle\nVARCHAR(200) NOT NULL\ncontent\nVARC"
+  },
+  {
+    "page": 88,
+    "characters": 899,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "74\nBảng 2.41. Bảng email_settings\nCột\nKiểu và ràng buộc khai báo\nid\nUUID PRIMARY KEY\nsmtp_host\nVARCH"
+  },
+  {
+    "page": 89,
+    "characters": 701,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "75\nCột\nKiểu và ràng buộc khai báo\ndirect_participant_key\nTEXT\nBảng 2.43. Bảng support_messages\nCột\nK"
+  },
+  {
+    "page": 90,
+    "characters": 725,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "76\nCHƯƠNG 3: XÂY DỰNG ỨNG DỤNG\n3.1. Sơ đồ kiến trúc hệ thống đa nền tảng\nHình 3.1. Sơ đồ kiến trúc h"
+  },
+  {
+    "page": 91,
+    "characters": 1594,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "77\n3.2.3. Dashboard theo vai trò\nDashboard hiển thị dữ liệu backend theo role. Quản trị hệ thống xem"
+  },
+  {
+    "page": 92,
+    "characters": 1574,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "78\n3.2.9. Trợ lý Kute\nAI Service chứa hội thoại trợ lý, học liệu/knowledge và cấu hình model. Cần ki"
+  },
+  {
+    "page": 93,
+    "characters": 1560,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "79\n3.3. Thiết kế giao diện trên thiết bị di động\n3.3.1. Đăng nhập và điều hướng theo vai trò\nMobile "
+  },
+  {
+    "page": 94,
+    "characters": 1440,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "80\nBảng 3.1. Bảng kết quả Surefire còn lưu trong workspace. Các tệp có thể đến từ nhiều \nlần chạy; k"
+  },
+  {
+    "page": 95,
+    "characters": 1770,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "81\nVới CSRF, security chain hiện có vô hiệu hóa CSRF cho API stateless; refresh gửi \ntheo JSON contr"
+  },
+  {
+    "page": 96,
+    "characters": 1845,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "82\nCHƯƠNG 4: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN\n4.1. Những nội dung đã thực hiện\nĐồ án đã có nền tảng tám "
+  },
+  {
+    "page": 97,
+    "characters": 1598,
+    "out_of_page_text": [],
+    "missing_glyphs": 0,
+    "head": "83\nTÀI LIỆU THAM KHẢO\n[1] Tài liệu kiến trúc và quy tắc dự án HAU Exam: AGENTS.md; docs/01-KIEN-\nTRU"
+  }
+]

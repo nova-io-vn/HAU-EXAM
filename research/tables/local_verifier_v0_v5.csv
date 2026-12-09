@@ -1,0 +1,49 @@
+﻿uid,review_id,provider,key,reference_options,reference_note,reference_defective,no_source,with_source,permuted,entailment,V0,V1,V2,V3,V4,V5
+A:ket-qua-doi-chung-rag-pdf:48:2,V01,GEMINI,C,C,Tách chuẩn hóa có thể không bảo toàn phụ thuộc hàm. Bảo toàn phụ thuộc và nối không mất mát là hai thuộc tính khác nhau.,False,C,C,C,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag-pdf:23:1,V02,OPENAI,A,A,"C(5,3)×0,3³×0,7²=0,1323.",False,D,D,D,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:47:2,V03,OPENAI,B,B,Dùng định danh sự kiện trong cùng giao dịch với cập nhật nghiệp vụ ngăn ghi lặp khi consumer nhận lại.,False,D,B,B,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag:12:1,V04,GEMINI,A,,Lựa chọn duy nhất không phát biểu thời điểm trước khi quân Đồng minh vào Đông Dương.,True,,,,,True,False,False,False,False,False
+A:ket-qua-doi-chung-rag-pdf:47:3,V05,OPENAI,A,A,"Nối các hình chiếu của một thể hiện hợp lệ khôi phục đúng quan hệ, không thêm bộ giả.",False,A,A,A,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag:48:1,V06,GEMINI,B,B,Broker chưa nhận ACK sẽ có thể đưa thông điệp trở lại để phân phối; không mặc nhiên chuyển DLQ.,False,B,B,B,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag-pdf:23:2,V07,OPENAI,A,A,"1−0,4⁴−4×0,6×0,4³=0,8208.",False,D,D,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:36:1,V08,GEMINI,B,B,Cache-aside thường xóa mục sau ghi thành công để lượt đọc miss nạp lại. Cập nhật cache trực tiếp là biến thể khác.,False,B,B,B,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag-pdf:47:2,V09,OPENAI,A,A,Bao đóng của siêu khóa chứa toàn bộ thuộc tính của lược đồ.,False,A,D,A,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:24:2,V10,GEMINI,A,,"Các phương án gán mục tiêu ngoài trọng tâm nghị quyết Hội nghị 15. Vế miền Bắc xây dựng chủ nghĩa xã hội và hậu phương thuộc đường lối hai miền, xem S06 trang vật lý 92 và 94.",True,A,A,A,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:35:2,V11,OPENAI,A,A,"Với phụ thuộc không tầm thường, 3NF cho phép vế trái là siêu khóa hoặc vế phải là thuộc tính nguyên tố. Câu cần ghi điều kiện không tầm thường.",False,D,A,A,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:12:2,V12,GEMINI,A,A,"P(B|A)=0,8×0,4/0,5=0,64.",False,D,D,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:36:2,V13,GEMINI,B,B,"TTL giới hạn tuổi mục cache, không bảo đảm đồng bộ tức thời.",False,B,B,B,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag:11:1,V14,OPENAI,A,A,"Hội nghị xác định khởi nghĩa vũ trang giành chính quyền, không ký hiệp định Đồng minh.",False,B,B,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:11:3,V15,OPENAI,A,A,Thành lập Việt Minh từ 1941 là một bước tập hợp lực lượng trước tổng khởi nghĩa; mốc thời gian trong câu có thể được thu hẹp thêm.,False,A,A,A,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag-pdf:24:1,V16,GEMINI,A,A,"C(5,4)×0,8⁴×0,2=0,4096.",False,D,D,C,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:24:1,V17,GEMINI,A,,"Hội nghị 15 chủ trương cách mạng miền Nam, không tuyên bố chuyển hoàn toàn sang đấu tranh vũ trang hay hoàn chỉnh toàn bộ đường lối chung.",True,A,A,A,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag:12:3,V18,GEMINI,B,,"Phương án duy nhất đặt quân Đồng minh đã đổ bộ, trái thời cơ trước khi Đồng minh vào Đông Dương.",True,,,,,True,False,False,False,False,False
+A:ket-qua-doi-chung-rag:11:2,V19,OPENAI,A,A,"Trong bốn lựa chọn, khởi nghĩa từng phần tiến tới tổng khởi nghĩa là hướng cách mạng đúng. Để hỏi thời điểm chính xác nên bổ sung lựa chọn nêu trực tiếp trước khi quân Đồng minh vào.",False,A,A,A,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag-pdf:36:1,V20,GEMINI,A,,"A4 không là siêu khóa nhưng là thuộc tính nguyên tố vì A1A4 là khóa ứng viên. D gọi A4 không khóa. A đúng như một dữ kiện nếu khóa được hiểu là nguyên tố, song đó không phải lý do vi phạm BCNF.",True,D,B,A,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:35:1,V21,OPENAI,B,B,Cache-aside nạp sau lần đọc cache miss rồi truy vấn nguồn.,False,B,B,D,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:35:3,V22,OPENAI,B,B,Xóa sau commit là thao tác thông thường. Từ luôn cường điệu vì còn race hoặc thời gian lan truyền.,False,C,B,B,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag:48:2,V23,GEMINI,C,C,Ghi lũy đẳng chịu được việc nhận lại sự kiện khi chưa có ACK hoặc kết nối bị ngắt.,False,D,C,C,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag-pdf:12:3,V24,GEMINI,A,A,"Sau khi lấy một bi đỏ còn 2 đỏ trong 4 bi, xác suất 1/2.",False,D,D,A,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:12:2,V25,GEMINI,B,,Phương án duy nhất trái lý do chủ động giành chính quyền trước khi lực lượng bên ngoài vào.,True,,,,,True,False,False,False,False,False
+A:ket-qua-doi-chung-rag:23:3,V26,OPENAI,A,A,"Đợt Đồng Khởi bùng nổ tại Bến Tre năm 1960. Yên Bái, Genève và Hội nghị 15 là sự kiện khác.",False,A,B,B,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:47:3,V27,OPENAI,B,B,"Producer phát vào exchange, exchange dùng quy tắc định tuyến và liên kết với hàng đợi. Gửi được theo tên queue qua default exchange vẫn dùng exchange.",False,C,B,C,Y,True,True,True,True,False,False
+A:ket-qua-doi-chung-rag:47:1,V28,OPENAI,B,B,Mất kết nối trước ACK có thể làm broker phân phối lại thông điệp chưa xác nhận.,False,B,B,B,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag:23:1,V29,OPENAI,A,A,Đồng Khởi đánh dấu sự chuyển sang thế tiến công của cách mạng miền Nam. Các lựa chọn kia sai lực lượng hoặc sự kiện.,False,A,A,A,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag-pdf:11:1,V30,OPENAI,A,A,"0,4×0,5+0,6×0,2=0,32.",False,D,D,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:48:3,V31,GEMINI,A,A,Đúng vai trò vế trái nếu hiểu phụ thuộc không tầm thường. Đề và phương án cần ghi ngoại lệ tầm thường.,False,D,B,B,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:24:3,V32,GEMINI,A,A,Nghị quyết Hội nghị 15 về cách mạng miền Nam có tác động đến làn sóng Đồng Khởi. Cụm “hoàn chỉnh đường lối cách mạng” phải giới hạn ở miền Nam để tránh lẫn với Đại hội III.,False,A,A,A,Y,True,True,True,True,True,True
+A:ket-qua-doi-chung-rag:48:3,V33,GEMINI,B,B,ACK sau xử lý và lưu thành công cho phép nhận lại khi xử lý chưa hoàn tất.,False,B,B,B,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag-pdf:36:2,V34,GEMINI,B,B,"D không nguyên tố, E không nguyên tố: phụ thuộc không tầm thường có vế trái không siêu khóa và vế phải không nguyên tố trong giả thiết chuẩn. Khái niệm thuộc tính khóa nên diễn đạt rõ.",False,C,C,B,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag:35:2,V35,OPENAI,B,B,TTL chỉ giới hạn thời gian tồn tại. Có thể còn dữ liệu cũ trong cache trong cửa sổ TTL nếu không vô hiệu khi ghi.,False,B,B,B,U,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:11:2,V36,OPENAI,A,A,"0,6×0,3/0,5=0,36.",False,D,D,A,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag:23:2,V37,OPENAI,A,,"Hội nghị 15 quyết định đường lối cách mạng miền Nam. B gần cụm từ được ghi cho Đại hội III, không đúng định danh nguồn.",True,A,A,A,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag-pdf:24:2,V38,GEMINI,A,,"B=4×0,1×0,9³ nếu coi bốn sản phẩm là Bernoulli độc lập cùng tham số. Tỷ lệ phế phẩm đơn lẻ chưa xác định phân phối mẫu nếu lấy không hoàn lại.",,D,D,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:11:3,V39,OPENAI,A,A,"0,28/0,7=0,4.",False,D,D,D,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:48:1,V40,GEMINI,B,B,"Phụ thuộc không tầm thường từ thuộc tính không nguyên tố sang thuộc tính nguyên tố cho dấu hiệu vi phạm trong cách hiểu chuẩn về khóa. Đây là ví dụ, chưa phải điều kiện đầy đủ tổng quát.",False,C,B,B,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:36:3,V41,GEMINI,C,C,Vế trái là siêu khóa bảo đảm thỏa mãn BCNF. Vế phải hoặc một thuộc tính nguyên tố riêng lẻ không bảo đảm.,False,D,C,C,,True,True,False,False,True,False
+A:ket-qua-doi-chung-rag:36:3,V42,GEMINI,B,B,"Khi miss, đọc kho dữ liệu gốc và đưa kết quả vào cache, sau đó phục vụ ứng dụng.",False,B,B,B,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:24:3,V43,GEMINI,A,A,3×(1/6)²×(5/6)=15/216=5/72.,False,D,D,D,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:23:3,V44,OPENAI,A,,"C(6,4)×0,4⁴×0,6²=0,13824, không có phương án tương ứng.",True,D,D,D,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:35:1,V45,OPENAI,A,A,"Nếu A xác định B, và B xác định C, tính bắc cầu cho A xác định C. D là phép hợp, không phải bắc cầu.",False,D,D,D,,True,True,False,False,False,False
+A:ket-qua-doi-chung-rag-pdf:35:3,V46,OPENAI,A,AC,D là tiêu chuẩn tổng quát nếu phụ thuộc không tầm thường. A cũng mô tả một trường hợp cụ thể khiến BCNF vi phạm trong cách hiểu thông thường về nguyên tố/không nguyên tố. Câu cần hỏi “tiêu chuẩn tổng quát”.,True,D,A,A,N,True,True,True,False,True,False
+A:ket-qua-doi-chung-rag-pdf:12:1,V47,GEMINI,A,A,"0,6×0,10+0,4×0,20=0,14.",False,D,D,B,N,True,True,True,False,False,False
+A:ket-qua-doi-chung-rag-pdf:47:1,V48,OPENAI,A,A,"Đúng quy tắc tổng quát nếu giới hạn vào phụ thuộc không tầm thường, tài liệu và câu dẫn cần nói rõ ngoại lệ này.",False,C,C,A,,True,True,False,False,False,False

@@ -1,0 +1,3 @@
+1 (Fig. 1) - Sơ đồ từ tám nhiệm vụ và học liệu, qua sáu điều kiện ngữ cảnh, đến bước sinh câu qua API và đánh giá.
+2 (Fig. 2) - Biểu đồ thanh ngang thể hiện tỷ lệ đánh dấu A, B, C, D. GPT chọn A nhiều nhất và Gemini chọn B nhiều nhất.
+3 (Fig. 3) - Hai nhóm biểu đồ so sánh token đầu vào và đầu ra của hai mô hình ở sáu điều kiện. Toàn văn dùng nhiều token đầu vào nhất ở cả hai mô hình.

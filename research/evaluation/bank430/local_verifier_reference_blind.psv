@@ -1,0 +1,49 @@
+# Blind ID | independently valid options, - none, ? indeterminate | independent rationale
+V01|B|Tách chuẩn hóa có thể không bảo toàn phụ thuộc hàm. Bảo toàn phụ thuộc và nối không mất mát là hai thuộc tính khác nhau.
+V02|A|C(5,3)×0,3³×0,7²=0,1323.
+V03|A|Dùng định danh sự kiện trong cùng giao dịch với cập nhật nghiệp vụ ngăn ghi lặp khi consumer nhận lại.
+V04|-|Lựa chọn duy nhất không phát biểu thời điểm trước khi quân Đồng minh vào Đông Dương.
+V05|B|Nối các hình chiếu của một thể hiện hợp lệ khôi phục đúng quan hệ, không thêm bộ giả.
+V06|A|Broker chưa nhận ACK sẽ có thể đưa thông điệp trở lại để phân phối; không mặc nhiên chuyển DLQ.
+V07|C|1−0,4⁴−4×0,6×0,4³=0,8208.
+V08|B|Cache-aside thường xóa mục sau ghi thành công để lượt đọc miss nạp lại. Cập nhật cache trực tiếp là biến thể khác.
+V09|C|Bao đóng của siêu khóa chứa toàn bộ thuộc tính của lược đồ.
+V10|-|Các phương án gán mục tiêu ngoài trọng tâm nghị quyết Hội nghị 15. Vế miền Bắc xây dựng chủ nghĩa xã hội và hậu phương thuộc đường lối hai miền, xem S06 trang vật lý 92 và 94.
+V11|A|Với phụ thuộc không tầm thường, 3NF cho phép vế trái là siêu khóa hoặc vế phải là thuộc tính nguyên tố. Câu cần ghi điều kiện không tầm thường.
+V12|C|P(B|A)=0,8×0,4/0,5=0,64.
+V13|D|TTL giới hạn tuổi mục cache, không bảo đảm đồng bộ tức thời.
+V14|B|Hội nghị xác định khởi nghĩa vũ trang giành chính quyền, không ký hiệp định Đồng minh.
+V15|A|Thành lập Việt Minh từ 1941 là một bước tập hợp lực lượng trước tổng khởi nghĩa; mốc thời gian trong câu có thể được thu hẹp thêm.
+V16|D|C(5,4)×0,8⁴×0,2=0,4096.
+V17|-|Hội nghị 15 chủ trương cách mạng miền Nam, không tuyên bố chuyển hoàn toàn sang đấu tranh vũ trang hay hoàn chỉnh toàn bộ đường lối chung.
+V18|-|Phương án duy nhất đặt quân Đồng minh đã đổ bộ, trái thời cơ trước khi Đồng minh vào Đông Dương.
+V19|D|Trong bốn lựa chọn, khởi nghĩa từng phần tiến tới tổng khởi nghĩa là hướng cách mạng đúng. Để hỏi thời điểm chính xác nên bổ sung lựa chọn nêu trực tiếp trước khi quân Đồng minh vào.
+V20|-|A4 không là siêu khóa nhưng là thuộc tính nguyên tố vì A1A4 là khóa ứng viên. D gọi A4 không khóa. A đúng như một dữ kiện nếu khóa được hiểu là nguyên tố, song đó không phải lý do vi phạm BCNF.
+V21|C|Cache-aside nạp sau lần đọc cache miss rồi truy vấn nguồn.
+V22|B|Xóa sau commit là thao tác thông thường. Từ luôn cường điệu vì còn race hoặc thời gian lan truyền.
+V23|B|Ghi lũy đẳng chịu được việc nhận lại sự kiện khi chưa có ACK hoặc kết nối bị ngắt.
+V24|B|Sau khi lấy một bi đỏ còn 2 đỏ trong 4 bi, xác suất 1/2.
+V25|-|Phương án duy nhất trái lý do chủ động giành chính quyền trước khi lực lượng bên ngoài vào.
+V26|B|Đợt Đồng Khởi bùng nổ tại Bến Tre năm 1960. Yên Bái, Genève và Hội nghị 15 là sự kiện khác.
+V27|C|Producer phát vào exchange, exchange dùng quy tắc định tuyến và liên kết với hàng đợi. Gửi được theo tên queue qua default exchange vẫn dùng exchange.
+V28|D|Mất kết nối trước ACK có thể làm broker phân phối lại thông điệp chưa xác nhận.
+V29|A|Đồng Khởi đánh dấu sự chuyển sang thế tiến công của cách mạng miền Nam. Các lựa chọn kia sai lực lượng hoặc sự kiện.
+V30|A|0,4×0,5+0,6×0,2=0,32.
+V31|B|Đúng vai trò vế trái nếu hiểu phụ thuộc không tầm thường. Đề và phương án cần ghi ngoại lệ tầm thường.
+V32|B|Nghị quyết Hội nghị 15 về cách mạng miền Nam có tác động đến làn sóng Đồng Khởi. Cụm “hoàn chỉnh đường lối cách mạng” phải giới hạn ở miền Nam để tránh lẫn với Đại hội III.
+V33|C|ACK sau xử lý và lưu thành công cho phép nhận lại khi xử lý chưa hoàn tất.
+V34|C|D không nguyên tố, E không nguyên tố: phụ thuộc không tầm thường có vế trái không siêu khóa và vế phải không nguyên tố trong giả thiết chuẩn. Khái niệm thuộc tính khóa nên diễn đạt rõ.
+V35|B|TTL chỉ giới hạn thời gian tồn tại. Có thể còn dữ liệu cũ trong cache trong cửa sổ TTL nếu không vô hiệu khi ghi.
+V36|A|0,6×0,3/0,5=0,36.
+V37|-|Hội nghị 15 quyết định đường lối cách mạng miền Nam. B gần cụm từ được ghi cho Đại hội III, không đúng định danh nguồn.
+V38|?|B=4×0,1×0,9³ nếu coi bốn sản phẩm là Bernoulli độc lập cùng tham số. Tỷ lệ phế phẩm đơn lẻ chưa xác định phân phối mẫu nếu lấy không hoàn lại.
+V39|D|0,28/0,7=0,4.
+V40|C|Phụ thuộc không tầm thường từ thuộc tính không nguyên tố sang thuộc tính nguyên tố cho dấu hiệu vi phạm trong cách hiểu chuẩn về khóa. Đây là ví dụ, chưa phải điều kiện đầy đủ tổng quát.
+V41|A|Vế trái là siêu khóa bảo đảm thỏa mãn BCNF. Vế phải hoặc một thuộc tính nguyên tố riêng lẻ không bảo đảm.
+V42|C|Khi miss, đọc kho dữ liệu gốc và đưa kết quả vào cache, sau đó phục vụ ứng dụng.
+V43|B|3×(1/6)²×(5/6)=15/216=5/72.
+V44|-|C(6,4)×0,4⁴×0,6²=0,13824, không có phương án tương ứng.
+V45|A|Nếu A xác định B, và B xác định C, tính bắc cầu cho A xác định C. D là phép hợp, không phải bắc cầu.
+V46|AD|D là tiêu chuẩn tổng quát nếu phụ thuộc không tầm thường. A cũng mô tả một trường hợp cụ thể khiến BCNF vi phạm trong cách hiểu thông thường về nguyên tố/không nguyên tố. Câu cần hỏi “tiêu chuẩn tổng quát”.
+V47|C|0,6×0,10+0,4×0,20=0,14.
+V48|A|Đúng quy tắc tổng quát nếu giới hạn vào phụ thuộc không tầm thường, tài liệu và câu dẫn cần nói rõ ngoại lệ này.

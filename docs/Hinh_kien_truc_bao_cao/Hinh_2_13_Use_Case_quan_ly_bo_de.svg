@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1400" viewBox="0 0 2400 1400"><rect width="100%" height="100%" fill="white"/>
+<text x="1200" y="70.0" font-family="Times New Roman,serif" font-size="46" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">USE CASE QUẢN LÝ BỘ ĐỀ</text>
+<rect x="650" y="175" width="1610" height="1070" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<circle cx="290" cy="528.0" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="290,566.0 290,680.0" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="210,608.0 370,608.0" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="290,680.0 225,760.0" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="290,680.0 355,760.0" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="290" y="798.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản trị chuyên môn</text>
+<text x="290" y="842.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">SUBJECT_ADMIN</text>
+<ellipse cx="1450" cy="340" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="340.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem danh sách và chi tiết bộ đề</text>
+<polyline points="370,608.0 860,340" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1450" cy="585" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="585.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sinh bộ đề từ ma trận hợp lệ</text>
+<polyline points="370,608.0 860,585" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1450" cy="830" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="830.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tạo thêm phiên bản bộ đề</text>
+<polyline points="370,608.0 860,830" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1450" cy="1075" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="1075.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xuất PDF / tải các phiên bản</text>
+<polyline points="370,608.0 860,1075" fill="none" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="1300.0" font-family="Times New Roman,serif" font-size="31" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chỉ sử dụng câu hỏi đã duyệt; kiểm tra quyền theo khoa.</text>
+</svg>

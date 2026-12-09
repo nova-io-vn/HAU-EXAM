@@ -1,0 +1,13 @@
+[
+  {
+    "version": "historical-v1-453c3cb256cb",
+    "basis": "Retained local records",
+    "new_question_dataset": "UNVERIFIED"
+  },
+  {
+    "version": "production-bank-v2-b78f8353aa76",
+    "basis": "API census plus normalized content matches",
+    "new_question_dataset": "EMPTY_IN_TEN_BOOK_SCOPE",
+    "snapshot": "production_bank_manifest_430.json"
+  }
+]

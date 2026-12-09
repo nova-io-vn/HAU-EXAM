@@ -12,11 +12,11 @@ Configure these values through Kubernetes Secrets or the deployment environment:
 - `TELEGRAM_API_URL` — normally `https://api.telegram.org`.
 - `EMAIL_SETTINGS_ENCRYPTION_KEY` — AES key used for encrypted database secrets.
 
-The SYSTEM_ADMIN may replace the bot token through the UI. The service stores it encrypted with AES-GCM, and GET responses only expose `tokenConfigured`; plaintext is never returned or logged. SUBJECT_ADMIN can link their own account and manage personal delivery preferences, but cannot change the global bot configuration.
+The SYSTEM_ADMIN may replace the bot token through the UI. The service stores it encrypted with AES-GCM, and GET responses only expose `tokenConfigured`; plaintext is never returned or logged. SUBJECT_ADMIN and USER can link their own account and manage personal delivery preferences, but cannot change the global bot configuration.
 
 ## User linking
 
-1. Open User Menu → Tích hợp Telegram.
+1. Open User Menu → Cài đặt thông báo (web and mobile, all roles).
 2. Select Tạo liên kết Telegram.
 3. Open HAU QM Bot and press START.
 4. The one-time random token is validated by the webhook and mapped to the Telegram `chat.id`.
@@ -26,7 +26,11 @@ Users never copy or enter a chat ID. Unlink removes the connection and disables 
 
 ## Delivery policy
 
-Registration and important administrative events target SYSTEM_ADMIN. Submitted questions target SUBJECT_ADMIN in the question's faculty. Normal login events are available in-app and Telegram login delivery is off by default. Telegram failures are isolated from the business transaction; RabbitMQ retry/DLQ handles event processing and the inbox event ID prevents duplicate processing.
+Registration and important administrative events target SYSTEM_ADMIN. Submitted questions target SUBJECT_ADMIN in the question's faculty. Normal login events are available in-app and Telegram login delivery is off by default. Lecturers (USER) receive assigned authoring work (`assignments`), question review results (`reviewResults`) and AI job results (`aiResults`); these preference keys were added in migration `V14` and default to on. The per-account Telegram channel switch (`PUT /api/v1/notifications/channels`) overrides all type preferences: when it is off nothing is sent to Telegram, but the in-app notification is still stored. Telegram failures are isolated from the business transaction; RabbitMQ retry/DLQ handles event processing and the inbox event ID prevents duplicate processing.
+
+## Message format
+
+Every message starts with `🔔 HAU EXAM · <title>`, followed by the content and detail lines, then `👉 Xem chi tiết:` with a deep link (for example `/question-assignments`, `/review`, `/questions/{id}`, `/ai/jobs/{id}`). People are always written as `Full Name (LECTURER_CODE)`. Assignment messages list the subject (`CODE · Name`), question count split by difficulty, deadline (`dd/MM/yyyy`) and the assigner.
 
 ## Webhook
 

@@ -1,0 +1,38 @@
+{
+  "100/R": {
+    "pool": 47.0,
+    "selected_count": 2.0,
+    "selected_units": 200.0,
+    "lexical_proxy": 0.1862626894660647
+  },
+  "100/FULL": {
+    "pool": 47.0,
+    "selected_count": 2.0,
+    "selected_units": 200.0,
+    "lexical_proxy": 0.2001530153671282
+  },
+  "100/MMR": {
+    "pool": 47.0,
+    "selected_count": 2.0,
+    "selected_units": 200.0,
+    "lexical_proxy": 0.1927853644494386
+  },
+  "350/R": {
+    "pool": 14.5,
+    "selected_count": 2.0,
+    "selected_units": 700.0,
+    "lexical_proxy": 0.15164610625935518
+  },
+  "350/FULL": {
+    "pool": 14.5,
+    "selected_count": 1.0,
+    "selected_units": 350.0,
+    "lexical_proxy": 0.15164610625935518
+  },
+  "350/MMR": {
+    "pool": 14.5,
+    "selected_count": 2.0,
+    "selected_units": 700.0,
+    "lexical_proxy": 0.15164610625935518
+  }
+}

@@ -27,6 +27,9 @@ public class EventNotificationService implements EventNotificationUseCase {
     private final AudienceResolver audience;
     private final TelegramNotificationService telegram;
     private final EmailTemplateRenderer renderer;
+    private ChannelPreferenceStore channels;
+    private static final java.time.ZoneId VIETNAM = java.time.ZoneId.of("Asia/Ho_Chi_Minh");
+    private static final java.time.format.DateTimeFormatter DEADLINE = java.time.format.DateTimeFormatter.ofPattern("HH:mm 'ngày' dd/MM/yyyy");
 
     public EventNotificationService(NotificationRepository n, DeviceTokenRepository d, ProcessedEventStore i,
                                     RealtimeNotifier r, PushProvider p, EmailSender e, Clock c, UserContactResolver u) {
@@ -43,6 +46,10 @@ public class EventNotificationService implements EventNotificationUseCase {
                                     AudienceResolver a, TelegramNotificationService t, EmailTemplateRenderer x) {
         notifications=n; deviceTokens=d; inbox=i; realtime=r; push=p; email=e; clock=c; contacts=u; audience=a; telegram=t; renderer=x;
     }
+
+    /** Optional so the narrower constructors used by tests keep working; absent means every channel is on. */
+    @Autowired(required = false)
+    public void setChannelPreferences(ChannelPreferenceStore store) { this.channels = store; }
 
     @Transactional
     public boolean handle(IncomingEvent event) {
@@ -106,7 +113,11 @@ public class EventNotificationService implements EventNotificationUseCase {
         Notification n = notifications.save(Notification.unread(user, type, title(type), content(type,p), referenceId(type,p), referenceType(type,p), Instant.now(clock)));
         realtime.send(n);
         deviceTokens.findActiveByUser(user).forEach(t -> { if (push.send(t,n) == PushProvider.PushResult.INVALID_TOKEN) deviceTokens.save(t.deactivate(Instant.now(clock))); });
-        if (telegram != null && telegram.enabled(user) && telegramAllowed(user,type)) try { telegram.send(user, telegramBody(type,p)); } catch (Exception ignored) { }
+        if (telegram != null && telegramChannelOn(user) && telegram.enabled(user) && telegramAllowed(user,type)) try { telegram.send(user, telegramBody(type,p)); } catch (Exception ignored) { }
+    }
+    private boolean telegramChannelOn(UUID user) {
+        if (channels == null) return true;
+        try { return channels.get(user).telegram(); } catch (RuntimeException ex) { return true; }
     }
     private boolean telegramAllowed(UUID u, NotificationType t) {
         var p = telegram.preferences(u);
@@ -114,6 +125,9 @@ public class EventNotificationService implements EventNotificationUseCase {
             case NEW_USER_REGISTERED -> p.newUsers();
             case QUESTION_SUBMITTED -> p.questionPending();
             case USER_APPROVED, USER_REJECTED, USER_ROLE_CHANGED, USER_FACULTY_CHANGED, USER_STATUS_CHANGED -> p.actionable();
+            case QUESTION_ASSIGNMENT_CREATED -> p.assignments() == null || p.assignments();
+            case QUESTION_APPROVED, QUESTION_REJECTED, QUESTION_REVISION_REQUESTED -> p.reviewResults() == null || p.reviewResults();
+            case AI_GENERATION_COMPLETED, AI_GENERATION_FAILED -> p.aiResults() == null || p.aiResults();
             default -> p.systemEvents();
         };
     }
@@ -170,10 +184,10 @@ public class EventNotificationService implements EventNotificationUseCase {
         case PASSWORD_RESET_OTP -> "[HAU EXAM] Mã xác thực đặt lại mật khẩu";
         default -> "HAU EXAM - Thông báo hệ thống";
     };}
-    private String content(NotificationType t, Map<String,Object> p) { String name=displayName(p), code=string(p,"lecturerCode"); return switch(t) {
-        case NEW_USER_REGISTERED -> (name==null?"Người dùng":name)+" ("+code+") đã đăng ký tài khoản và đang chờ phê duyệt.";
-        case QUESTION_SUBMITTED -> (name==null?"Người dùng":name)+" vừa gửi "+(p.get("questionCount") == null ? "một câu hỏi" : string(p,"questionCount")+" câu hỏi")+" chờ phê duyệt.";
-        case QUESTION_ASSIGNMENT_CREATED -> "Bạn được giao biên soạn "+string(p,"requiredQuestionCount")+" câu hỏi môn "+string(p,"subjectName")+".";
+    private String content(NotificationType t, Map<String,Object> p) { String person=person(displayName(p), string(p,"lecturerCode")); return switch(t) {
+        case NEW_USER_REGISTERED -> person+" đã đăng ký tài khoản và đang chờ phê duyệt.";
+        case QUESTION_SUBMITTED -> person+" vừa gửi "+(p.get("questionCount") == null ? "một câu hỏi" : string(p,"questionCount")+" câu hỏi")+" chờ phê duyệt.";
+        case QUESTION_ASSIGNMENT_CREATED -> "Bạn được giao biên soạn "+string(p,"requiredQuestionCount")+" câu hỏi môn "+subject(p)+deadlineSuffix(p)+".";
         case QUESTION_APPROVED -> "Câu hỏi “"+safePreview(p)+"” đã được phê duyệt.";
         case QUESTION_REJECTED -> "Câu hỏi “"+safePreview(p)+"” đã bị từ chối."+reviewReason(p);
         case QUESTION_REVISION_REQUESTED -> "Câu hỏi “"+safePreview(p)+"” cần chỉnh sửa."+reviewReason(p);
@@ -181,11 +195,83 @@ public class EventNotificationService implements EventNotificationUseCase {
         case AI_JOB_PROCESSING -> "Tiến trình AI đang được xử lý.";
         case AI_GENERATION_COMPLETED -> "Tiến trình AI đã hoàn tất.";
         case AI_GENERATION_FAILED -> "Tiến trình AI thất bại. Vui lòng mở chi tiết để xem lý do an toàn.";
-        case USER_APPROVED -> "Xin chào "+name+", tài khoản HAU EXAM của bạn đã được quản trị viên phê duyệt.";
-        case USER_REJECTED -> "Xin chào "+name+", yêu cầu đăng ký tài khoản HAU EXAM chưa được chấp thuận.";
+        case USER_APPROVED -> "Xin chào "+greeting(p)+", tài khoản HAU EXAM của bạn đã được quản trị viên phê duyệt.";
+        case USER_REJECTED -> "Xin chào "+greeting(p)+", yêu cầu đăng ký tài khoản HAU EXAM chưa được chấp thuận.";
         default -> string(p,"message") == null ? title(t) : string(p,"message");
     };}
-    private String telegramBody(NotificationType t, Map<String,Object> p) { return "HAU EXAM\n━━━━━━━━━━━━\n\n"+content(t,p)+"\n\nXem tại:\n"+website(); }
+    /** Plain text (no parse mode), so names and question text need no escaping. */
+    String telegramBody(NotificationType t, Map<String,Object> p) {
+        StringBuilder b = new StringBuilder("🔔 HAU EXAM · ").append(title(t).replace("[HAU EXAM] ", "")).append("\n━━━━━━━━━━━━\n\n").append(content(t,p));
+        List<String> details = telegramDetails(t, p);
+        if (!details.isEmpty()) { b.append("\n"); details.forEach(line -> b.append("\n").append(line)); }
+        return b.append("\n\n👉 Xem chi tiết: ").append(website()).append(link(t,p)).toString();
+    }
+    private List<String> telegramDetails(NotificationType t, Map<String,Object> p) {
+        List<String> lines = new ArrayList<>();
+        switch (t) {
+            case QUESTION_ASSIGNMENT_CREATED -> {
+                lines.add("📘 Môn học: "+subject(p));
+                String split = difficultySplit(p);
+                lines.add("📝 Số câu: "+string(p,"requiredQuestionCount")+(split.isEmpty() ? "" : " ("+split+")"));
+                String due = deadline(p); if (due != null) lines.add("⏰ Hạn hoàn thành: "+due);
+                String by = assigner(p); if (by != null) lines.add("👤 Người giao: "+by);
+            }
+            case QUESTION_SUBMITTED, NEW_USER_REGISTERED -> lines.add("👤 Giảng viên: "+person(displayName(p), string(p,"lecturerCode")));
+            default -> { }
+        }
+        return lines;
+    }
+    /** Path on the website that opens the related screen. */
+    private String link(NotificationType t, Map<String,Object> p) {
+        String id = referenceId(t,p);
+        return switch (t) {
+            case QUESTION_ASSIGNMENT_CREATED -> "/question-assignments";
+            case NEW_USER_REGISTERED -> "/admin/users";
+            case QUESTION_SUBMITTED -> "/review";
+            case QUESTION_APPROVED, QUESTION_REJECTED, QUESTION_REVISION_REQUESTED -> id == null ? "/questions/mine" : "/questions/"+id;
+            case AI_JOB_CREATED, AI_JOB_PROCESSING, AI_GENERATION_COMPLETED, AI_GENERATION_FAILED -> id == null ? "/ai/jobs" : "/ai/jobs/"+id;
+            case EXAM_GENERATED -> "/exams";
+            default -> "/notifications";
+        };
+    }
+    /** "Đinh Quốc Bảo (C130124)": the name and the lecturer code never run together. */
+    static String person(String name, String code) {
+        boolean hasName = name != null && !name.isBlank(), hasCode = code != null && !code.isBlank();
+        if (hasName && hasCode) return name.trim()+" ("+code.trim()+")";
+        if (hasName) return name.trim();
+        return hasCode ? "Giảng viên "+code.trim() : "Một giảng viên";
+    }
+    private String greeting(Map<String,Object> p) { String name = displayName(p); return name == null || name.isBlank() ? "bạn" : name; }
+    private String subject(Map<String,Object> p) {
+        String code = string(p,"subjectCode"), name = string(p,"subjectName");
+        if (code != null && !code.isBlank() && name != null && !name.isBlank()) return code+" · "+name;
+        return name != null && !name.isBlank() ? name : (code == null ? "được phân công" : code);
+    }
+    private String difficultySplit(Map<String,Object> p) {
+        List<String> parts = new ArrayList<>();
+        addCount(parts, "Dễ", string(p,"requiredEasy")); addCount(parts, "Trung bình", string(p,"requiredMedium")); addCount(parts, "Khó", string(p,"requiredHard"));
+        return String.join(" · ", parts);
+    }
+    private static void addCount(List<String> parts, String label, String value) { if (value != null && !"0".equals(value) && !"null".equals(value)) parts.add(label+" "+value); }
+    private String deadline(Map<String,Object> p) {
+        String raw = string(p,"deadline");
+        if (raw == null || raw.isBlank()) return null;
+        // Assignments carry a date only (2026-12-20); other events may carry an instant.
+        try { return java.time.LocalDate.parse(raw).format(java.time.format.DateTimeFormatter.ofPattern("dd/MM/yyyy")); }
+        catch (java.time.format.DateTimeParseException notADate) { }
+        try { return DEADLINE.format(Instant.parse(raw).atZone(VIETNAM)); }
+        catch (java.time.format.DateTimeParseException ex) {
+            try { return DEADLINE.format(java.time.OffsetDateTime.parse(raw).atZoneSameInstant(VIETNAM)); }
+            catch (java.time.format.DateTimeParseException ignored) { return raw; }
+        }
+    }
+    private String deadlineSuffix(Map<String,Object> p) { String due = deadline(p); return due == null ? "" : ", hạn "+due; }
+    private String assigner(Map<String,Object> p) {
+        String id = string(p,"assignedBy");
+        if (id == null || contacts == null) return null;
+        try { UserContact c = contacts.resolve(UUID.fromString(id)); return c == null ? null : person(c.fullName(), c.lecturerCode()); }
+        catch (RuntimeException ex) { return null; }
+    }
     private String otpBody(Map<String,Object> p) { return "Chúng tôi nhận được yêu cầu đặt lại mật khẩu cho tài khoản HAU EXAM của bạn.\n\nMã xác thực:  "+required(p,"otp")+"\n\nMã có hiệu lực trong 5 phút. Nếu bạn không thực hiện yêu cầu này, hãy bỏ qua email."; }
     private String safePreview(Map<String,Object> p) { String value=string(p,"questionPreview"); return value==null||value.isBlank()?"Nội dung câu hỏi":value; }
     private String reviewReason(Map<String,Object> p) { String reason=string(p,"reviewComment"); return reason==null||reason.isBlank()?"":" Lý do: "+reason; }

@@ -1,0 +1,112 @@
+{
+  "startedAt": "2026-11-30T17:10:17.437Z",
+  "checks": [
+    {
+      "label": "SYSTEM_ADMIN page on real Docker",
+      "status": "PASS",
+      "value": {
+        "heading": "Cấu hình hệ thống",
+        "title": "Cấu hình hệ thống | HAU EXAM",
+        "legacyText": false
+      }
+    },
+    {
+      "label": "Settings email test controls at seven widths",
+      "status": "PASS",
+      "value": [
+        {
+          "viewport": 375,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 430,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 768,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 1024,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 1366,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 1440,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        },
+        {
+          "viewport": 1920,
+          "overflow": 0,
+          "gap": "10px",
+          "input": 40,
+          "button": 40
+        }
+      ]
+    },
+    {
+      "label": "SUBJECT_ADMIN page on real Docker",
+      "status": "PASS",
+      "value": {
+        "heading": "Ma trận đề",
+        "title": "Ma trận đề | HAU EXAM",
+        "legacyText": false
+      }
+    },
+    {
+      "label": "USER page on real Docker",
+      "status": "PASS",
+      "value": {
+        "heading": "Không gian AI",
+        "title": "Trợ lý AI | HAU EXAM",
+        "legacyText": false
+      }
+    },
+    {
+      "label": "Kute panel at mobile and desktop widths",
+      "status": "PASS",
+      "value": [
+        {
+          "width": 1440,
+          "rect": {
+            "x": 964,
+            "y": 16,
+            "width": 460,
+            "height": 868
+          }
+        },
+        {
+          "width": 375,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 375,
+            "height": 900
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-11-30T17:10:28.092Z"
+}

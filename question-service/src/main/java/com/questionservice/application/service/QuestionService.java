@@ -14,6 +14,7 @@ import org.springframework.transaction.annotation.Transactional;
 @Service
 @Transactional
 public class QuestionService {
+    static final int MAX_BULK_ITEMS = 500;
     private final QuestionRepository repository;
     private final QuestionEventPublisher publisher;
     private final Clock clock;
@@ -114,6 +115,9 @@ public class QuestionService {
     }
 
     public BulkResult bulk(String action, Actor actor, List<UUID> ids, String reason, UUID correlationId) {
+        // Bounds the work one request can trigger; the web selects at most a few pages of 100.
+        if (ids != null && ids.size() > MAX_BULK_ITEMS)
+            throw new IllegalArgumentException("A bulk action accepts at most " + MAX_BULK_ITEMS + " questions");
         List<Question> changed = new ArrayList<>();
         List<Map<String, String>> failed = new ArrayList<>();
         for (UUID id : ids == null ? List.<UUID>of() : ids) {

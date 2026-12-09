@@ -1,0 +1,9 @@
+# source|page|visual reference expression|PDFBox readability|PyMuPDF readability|error origin|notes in Vietnamese
+S01|103|I'(y)=int_a^infty partial_y f(x,y) dx|LAYOUT_LOSS|LAYOUT_LOSS|EXTRACTION|Cận trên được đưa trước ký hiệu tích phân và chỉ số y của đạo hàm xuống dòng riêng.
+S01|118|Gamma(p)=int_0^infty x^(p-1) exp(-x) dx|LAYOUT_LOSS|LAYOUT_LOSS|EXTRACTION|Số mũ của x và e bị trải phẳng thành xp−1e−x; mất quan hệ giữa cơ số và số mũ.
+S01|163|(Ry-Qz) dy dz+(Pz-Rz) dz dx+(Qx-Py) dx dy [printed]|LAYOUT_LOSS|LAYOUT_LOSS|SOURCE_AND_EXTRACTION|Ảnh PDF in ∂R/∂z ở thành phần thứ hai; công thức curl dùng ∂R/∂x. Hai bộ đọc còn trải phẳng phân số đạo hàm riêng.
+S02|25|I=int_Duv f(x(u,v),y(u,v))*abs(J) du dv|READABLE|LAYOUT_LOSS|EXTRACTION|PDFBox giữ hai dấu tích phân, miền và trị tuyệt đối. PyMuPDF xuất dấu tích phân kép thành ZZ trong công thức đóng khung.
+S02|76|Gamma(p+1)=p*Gamma(p)|READABLE|READABLE|NONE_FOR_TARGET|Cả hai đầu ra giữ quan hệ hạ bậc liền mạch. Không đánh giá toàn bộ công thức còn lại trên trang.
+S02|103|flux=int_V (partial_x P+partial_y Q+partial_z R) dV|LAYOUT_LOSS|LAYOUT_LOSS|EXTRACTION|Ký hiệu thành phần được giữ nhưng tử và mẫu đạo hàm riêng nằm trên các dòng khác nhau trong dạng phẳng.
+S05|25|cofactor_ij=(-1)^(i+j) minor_ij|LAYOUT_LOSS|LAYOUT_LOSS|EXTRACTION|Chỉ số và toán tử nhảy vị trí, có ký tự vùng sử dụng riêng của font trên PDFBox.
+S05|41|a11*x1+a12*x2+...+a1n*xn=b1|LAYOUT_LOSS|LAYOUT_LOSS|EXTRACTION|Hệ số, chỉ số, dấu cộng và vế phải bị đọc thành các cụm khác thứ tự giữa các dòng.

@@ -56,6 +56,7 @@ public class GlobalExceptionHandler {
             case AuthException authException -> switch (authException.getCode()) {
                 case "ACCOUNT_PENDING_APPROVAL", "ACCOUNT_REJECTED", "ACCOUNT_LOCKED", "WEB_AUTH_ORIGIN_DENIED" -> HttpStatus.FORBIDDEN;
                 case "INVALID_CREDENTIALS", "INVALID_REFRESH_TOKEN", "INVALID_RESET_AUTHORIZATION", "OTP_EXPIRED", "INVALID_OTP" -> HttpStatus.UNAUTHORIZED;
+                case "TOO_MANY_LOGIN_ATTEMPTS" -> HttpStatus.TOO_MANY_REQUESTS;
                 default -> HttpStatus.BAD_REQUEST;
             };
             default -> HttpStatus.BAD_REQUEST;
@@ -66,6 +67,32 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(TokenException.class)
     ResponseEntity<ApiErrorResponse> handleToken(TokenException exception, HttpServletRequest request) {
         return error(HttpStatus.UNAUTHORIZED, "INVALID_REFRESH_TOKEN", "Refresh token is invalid", List.of(), request);
+    }
+
+    /** Malformed or unsupported requests are the client's fault: answer 4xx instead of a 500. */
+    @ExceptionHandler({org.springframework.http.converter.HttpMessageNotReadableException.class,
+            org.springframework.web.method.annotation.MethodArgumentTypeMismatchException.class,
+            org.springframework.web.bind.MissingServletRequestParameterException.class,
+            org.springframework.web.bind.MissingRequestHeaderException.class,
+            org.springframework.web.multipart.support.MissingServletRequestPartException.class,
+            org.springframework.web.multipart.MultipartException.class,
+            org.springframework.web.HttpRequestMethodNotSupportedException.class,
+            org.springframework.web.HttpMediaTypeNotSupportedException.class,
+            org.springframework.web.servlet.resource.NoResourceFoundException.class})
+    ResponseEntity<ApiErrorResponse> clientError(Exception e, jakarta.servlet.http.HttpServletRequest req) {
+        HttpStatus status; String code; String message;
+        if (e instanceof org.springframework.web.multipart.MaxUploadSizeExceededException) {
+            status = HttpStatus.valueOf(413); code = "FILE_TOO_LARGE"; message = "Uploaded file is too large";
+        } else if (e instanceof org.springframework.web.HttpRequestMethodNotSupportedException) {
+            status = HttpStatus.METHOD_NOT_ALLOWED; code = "METHOD_NOT_ALLOWED"; message = "HTTP method is not supported for this endpoint";
+        } else if (e instanceof org.springframework.web.HttpMediaTypeNotSupportedException) {
+            status = HttpStatus.UNSUPPORTED_MEDIA_TYPE; code = "UNSUPPORTED_MEDIA_TYPE"; message = "Content type is not supported";
+        } else if (e instanceof org.springframework.web.servlet.resource.NoResourceFoundException) {
+            status = HttpStatus.NOT_FOUND; code = "RESOURCE_NOT_FOUND"; message = "Resource not found";
+        } else {
+            status = HttpStatus.BAD_REQUEST; code = "INVALID_REQUEST"; message = "Request is malformed or missing a required value";
+        }
+        return error(status, code, message, java.util.List.of(), req);
     }
 
     @ExceptionHandler(Exception.class)

@@ -1,0 +1,63 @@
+{
+  "run": "ff13adea",
+  "site": "https://exam.nova.io.vn",
+  "started": "2026-12-01T02:56:24.118Z",
+  "attempts": [],
+  "configuration": [],
+  "initial": {
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "status": "NOT_CONFIGURED"
+  },
+  "subjectId": "1db37ede-8ff1-4a23-b3b9-f9be3f794326",
+  "sources": {
+    "history": {
+      "id": "3535e1fd-30bf-4d51-a2f3-4673dc8f3362",
+      "filename": "RAG-ff13adea-Lịch sử đảng.docx",
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9"
+    },
+    "notes": {
+      "id": "2e51bd96-bad0-42ac-aa7f-7f73143b15b1",
+      "filename": "RAG-ff13adea-he-thong.txt",
+      "sha256": "11600bd2fc1f34527c81746fb88354ad005a32679781eefe42792ae9b74a21c7"
+    }
+  },
+  "taskQueries": [
+    {
+      "id": "history-tan-trao",
+      "query": "Hội nghị toàn quốc của Đảng ở Tân Trào; chủ trương tổng khởi nghĩa trước khi quân Đồng minh vào Đông Dương",
+      "source": "history"
+    },
+    {
+      "id": "history-dong-khoi",
+      "query": "Phong trào Đồng khởi; Hội nghị Trung ương lần thứ 15; sự kiện tại Bến Tre",
+      "source": "history"
+    },
+    {
+      "id": "cache",
+      "query": "Cache-aside; hết hạn TTL và vô hiệu hóa dữ liệu cũ",
+      "source": "notes"
+    },
+    {
+      "id": "queue",
+      "query": "RabbitMQ; xác nhận xử lý và xử lý trùng thông điệp",
+      "source": "notes"
+    }
+  ],
+  "design": {
+    "modes": [
+      "NO_CONTEXT",
+      "FULL_DOCUMENT",
+      "BM25_RAG",
+      "COVERAGE_RAG",
+      "EVIDENCE_RAG"
+    ],
+    "questionsPerJob": 3,
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2
+  },
+  "blocker": "PUT /api/v1/admin/ai-settings HTTP 400 VALIDATION_ERROR",
+  "restoreError": "PUT /api/v1/admin/ai-settings HTTP 400 VALIDATION_ERROR",
+  "finished": "2026-12-01T02:56:33.958Z"
+}

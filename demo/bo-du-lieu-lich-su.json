@@ -1,0 +1,967 @@
+{
+  "source": "Lịch sử đảng.docx",
+  "subject": {
+    "code": "DEMO-LSD",
+    "name": "Lịch sử Đảng Cộng sản Việt Nam – Demo"
+  },
+  "chapters": [
+    {
+      "code": "C01",
+      "name": "Nguyễn Ái Quốc và sự ra đời của Đảng",
+      "ordinalNumber": 1,
+      "topics": [
+        {
+          "code": "T01",
+          "name": "Tìm đường cứu nước và chuẩn bị tổ chức",
+          "knowledgeItems": [
+            {
+              "code": "K01-1",
+              "name": "Quá trình tìm đường cứu nước",
+              "ordinal": 1,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            },
+            {
+              "code": "K01-2",
+              "name": "Chuẩn bị tổ chức và hợp nhất",
+              "ordinal": 2,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C02",
+      "name": "Chuyển hướng chỉ đạo chiến lược 1939–1941",
+      "ordinalNumber": 2,
+      "topics": [
+        {
+          "code": "T02",
+          "name": "Hội nghị Trung ương 6, 7 và 8",
+          "knowledgeItems": [
+            {
+              "code": "K02-1",
+              "name": "Tiến trình qua ba hội nghị",
+              "ordinal": 1,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            },
+            {
+              "code": "K02-2",
+              "name": "Nội dung chuyển hướng chiến lược",
+              "ordinal": 2,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "C03",
+      "name": "Cách mạng Tháng Tám 1945",
+      "ordinalNumber": 3,
+      "topics": [
+        {
+          "code": "T03",
+          "name": "Thời cơ, chỉ đạo và diễn biến",
+          "knowledgeItems": [
+            {
+              "code": "K03-1",
+              "name": "Thời cơ và quyết định tổng khởi nghĩa",
+              "ordinal": 1,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            },
+            {
+              "code": "K03-2",
+              "name": "Diễn biến và kết quả",
+              "ordinal": 2,
+              "targetEasy": 1,
+              "targetMedium": 1,
+              "targetHard": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "code": "LS-01",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-1",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguyễn Tất Thành ra đi tìm đường cứu nước vào ngày nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "5/6/1911",
+          "correct": true,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "7/11/1917",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "18/6/1919",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "25/12/1920",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu ghi mốc ra đi là ngày 5/6/1911.",
+      "evidence": [
+        {
+          "paragraph": 20,
+          "text": "05/6/1911: Nguyễn Tất Thành ra đi sang phương Tây tìm đường cứu nước."
+        }
+      ]
+    },
+    {
+      "code": "LS-02",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-2",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội Việt Nam Cách mạng Thanh niên được thành lập tại đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tua",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Quảng Châu",
+          "correct": true,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Véc-xai",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Hà Nội",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Hội được thành lập tại Quảng Châu năm 1925.",
+      "evidence": [
+        {
+          "paragraph": 27,
+          "text": "Năm 1925: Người thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu; tổ chức này có vai trò xúc tiến các điều kiện thành lập Đảng."
+        }
+      ]
+    },
+    {
+      "code": "LS-03",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-1",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự kiện nào trực tiếp giúp Nguyễn Ái Quốc xác định con đường cách mạng vô sản theo học liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gửi bản Yêu sách của nhân dân An Nam",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Thành lập Hội Việt Nam Cách mạng Thanh niên",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Đọc Luận cương của Lênin về vấn đề dân tộc và thuộc địa",
+          "correct": true,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Tổng hợp bài giảng thành Đường Kách mệnh",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu gắn việc xác định con đường cách mạng vô sản với việc đọc Luận cương tháng 7/1920.",
+      "evidence": [
+        {
+          "paragraph": 24,
+          "text": "Tháng 7/1920: Người đọc “Sơ thảo lần thứ nhất Luận cương về vấn đề dân tộc và thuộc địa” của Lênin; đến với chủ nghĩa Mác – Lênin và tìm thấy con đường cách mạng vô sản."
+        }
+      ]
+    },
+    {
+      "code": "LS-04",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-2",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Đường Kách mệnh gắn trực tiếp với hoạt động nào của Hội Việt Nam Cách mạng Thanh niên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gửi kiến nghị tới Hội nghị Véc-xai",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Hợp nhất các tổ chức cộng sản",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Thành lập một mặt trận dân tộc",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Mở lớp đào tạo cán bộ",
+          "correct": true,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Tác phẩm được tổng hợp từ bài giảng tại các lớp đào tạo cán bộ.",
+      "evidence": [
+        {
+          "paragraph": 28,
+          "text": "Thông qua Hội Việt Nam Cách mạng Thanh niên, Người mở các lớp đào tạo cán bộ; bài giảng được tổng hợp thành tác phẩm Đường Kách mệnh, nêu rõ các điều kiện thành lập Đảng."
+        }
+      ]
+    },
+    {
+      "code": "LS-05",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-1",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Cách giải thích nào phân biệt đúng vai trò của Luận cương năm 1920 với hoạt động đào tạo cán bộ về sau?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luận cương giúp xác định đường lối, đào tạo cán bộ góp phần chuẩn bị tổ chức",
+          "correct": true,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Luận cương lập ra các lớp đào tạo, đào tạo cán bộ xác định đường lối lần đầu",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Cả hai chỉ nhằm hợp nhất ba tổ chức cộng sản",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Cả hai chỉ phục vụ việc gửi yêu sách năm 1919",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Đối chiếu hai giai đoạn cho thấy sự khác nhau giữa chuẩn bị về đường lối và về tổ chức.",
+      "evidence": [
+        {
+          "paragraph": 24,
+          "text": "Tháng 7/1920: Người đọc “Sơ thảo lần thứ nhất Luận cương về vấn đề dân tộc và thuộc địa” của Lênin; đến với chủ nghĩa Mác – Lênin và tìm thấy con đường cách mạng vô sản."
+        },
+        {
+          "paragraph": 28,
+          "text": "Thông qua Hội Việt Nam Cách mạng Thanh niên, Người mở các lớp đào tạo cán bộ; bài giảng được tổng hợp thành tác phẩm Đường Kách mệnh, nêu rõ các điều kiện thành lập Đảng."
+        }
+      ]
+    },
+    {
+      "code": "LS-06",
+      "chapterCode": "C01",
+      "topicCode": "T01",
+      "knowledgeItemCode": "K01-2",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao sự xuất hiện của ba tổ chức cộng sản vừa là bước phát triển vừa đặt ra nhu cầu hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các tổ chức thống nhất sẵn nhưng thiếu hoạt động đào tạo",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Phong trào phát triển theo khuynh hướng vô sản nhưng lực lượng còn phân tán",
+          "correct": true,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Phong trào suy yếu nên phải từ bỏ khuynh hướng vô sản",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Các tổ chức đã có một bộ máy lãnh đạo duy nhất",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu ghi nhận sự phát triển về chất nhưng chỉ ra tình trạng phân tán tổ chức.",
+      "evidence": [
+        {
+          "paragraph": 35,
+          "text": "Sự ra đời của ba tổ chức cộng sản khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản. Tuy nhiên, sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, dẫn tới sự ra đời của Đảng (3/1930)."
+        }
+      ]
+    },
+    {
+      "code": "LS-07",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-1",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội nghị Trung ương 6 tháng 11/1939 diễn ra ở đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Pác Bó",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Tân Trào",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Bà Điểm",
+          "correct": true,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Đình Bảng",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu ghi Hội nghị Trung ương 6 họp tại Bà Điểm, Gia Định.",
+      "evidence": [
+        {
+          "paragraph": 50,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 6 (11/1939), tại Bà Điểm (Gia Định): mở đầu chuyển hướng."
+        }
+      ]
+    },
+    {
+      "code": "LS-08",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-2",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Mặt trận nào được nêu trong học liệu để đoàn kết và tập hợp quần chúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mặt trận Nhân dân Pháp",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Mặt trận Liên Việt",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Mặt trận Tổ quốc Việt Nam",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Mặt trận Việt Minh",
+          "correct": true,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Tài liệu nêu chủ trương thành lập Mặt trận Việt Minh.",
+      "evidence": [
+        {
+          "paragraph": 57,
+          "text": "Tập hợp lực lượng: thành lập Mặt trận Việt Minh để đoàn kết, tập hợp quần chúng."
+        }
+      ]
+    },
+    {
+      "code": "LS-09",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-1",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội nghị Trung ương 7 giữ vai trò nào trong tiến trình chuyển hướng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiếp tục bổ sung chuyển hướng",
+          "correct": true,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Mở đầu chuyển hướng",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Hoàn tất chuyển hướng",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Phát động Tổng khởi nghĩa tháng 8/1945",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Hội nghị 6 mở đầu, Hội nghị 7 bổ sung, Hội nghị 8 hoàn tất.",
+      "evidence": [
+        {
+          "paragraph": 50,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 6 (11/1939), tại Bà Điểm (Gia Định): mở đầu chuyển hướng."
+        },
+        {
+          "paragraph": 51,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 7 (11/1940), tại Đình Bảng (Bắc Ninh): tiếp tục bổ sung chuyển hướng."
+        },
+        {
+          "paragraph": 52,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 8 (5/1941), tại Pác Bó (Cao Bằng): hoàn tất chuyển hướng."
+        }
+      ]
+    },
+    {
+      "code": "LS-10",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-2",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, chủ trương về khẩu hiệu cách mạng ruộng đất được điều chỉnh ra sao?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiếp tục đặt lên hàng đầu trong mọi hoàn cảnh",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Tạm gác và tập trung vào ruộng đất của đế quốc, địa chủ phản bội",
+          "correct": true,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Bãi bỏ mọi chính sách liên quan tới ruộng đất",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện ngay việc tịch thu ruộng đất của tất cả địa chủ",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Tài liệu phân biệt tạm gác khẩu hiệu rộng với chủ trương tịch thu có đối tượng.",
+      "evidence": [
+        {
+          "paragraph": 55,
+          "text": "Nhiệm vụ cách mạng: đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; tạm gác khẩu hiệu cách mạng ruộng đất, nêu khẩu hiệu tịch thu ruộng đất của đế quốc và địa chủ phản bội quyền lợi dân tộc chia cho dân cày nghèo."
+        }
+      ]
+    },
+    {
+      "code": "LS-11",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-1",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Sơ đồ nào phản ánh đúng thứ tự và vai trò của các hội nghị trong chuyển hướng chiến lược?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đình Bảng mở đầu → Bà Điểm bổ sung → Pác Bó hoàn tất",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Pác Bó mở đầu → Bà Điểm bổ sung → Đình Bảng hoàn tất",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Bà Điểm mở đầu → Đình Bảng bổ sung → Pác Bó hoàn tất",
+          "correct": true,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Bà Điểm mở đầu → Pác Bó bổ sung → Đình Bảng hoàn tất",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Cần đối chiếu địa điểm và vai trò của cả ba hội nghị trong học liệu.",
+      "evidence": [
+        {
+          "paragraph": 50,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 6 (11/1939), tại Bà Điểm (Gia Định): mở đầu chuyển hướng."
+        },
+        {
+          "paragraph": 51,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 7 (11/1940), tại Đình Bảng (Bắc Ninh): tiếp tục bổ sung chuyển hướng."
+        },
+        {
+          "paragraph": 52,
+          "text": "Hội nghị Ban Chấp hành Trung ương Đảng lần 8 (5/1941), tại Pác Bó (Cao Bằng): hoàn tất chuyển hướng."
+        }
+      ]
+    },
+    {
+      "code": "LS-12",
+      "chapterCode": "C02",
+      "topicCode": "T02",
+      "knowledgeItemCode": "K02-2",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Tổ hợp chủ trương nào phù hợp nhất với chuyển hướng được mô tả trong học liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ưu tiên cải cách ruộng đất và hoãn chuẩn bị lực lượng",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Giải quyết vấn đề dân tộc bằng một mặt trận duy nhất cho toàn Đông Dương",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên đấu tranh nghị trường và gác chuẩn bị khởi nghĩa",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên giải phóng dân tộc, tổ chức mặt trận theo từng nước và chuẩn bị khởi nghĩa vũ trang",
+          "correct": true,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Tổ hợp đúng kết nối nhiệm vụ ưu tiên, cách tập hợp lực lượng và phương pháp đấu tranh.",
+      "evidence": [
+        {
+          "paragraph": 55,
+          "text": "Nhiệm vụ cách mạng: đặt nhiệm vụ giải phóng dân tộc lên hàng đầu; tạm gác khẩu hiệu cách mạng ruộng đất, nêu khẩu hiệu tịch thu ruộng đất của đế quốc và địa chủ phản bội quyền lợi dân tộc chia cho dân cày nghèo."
+        },
+        {
+          "paragraph": 56,
+          "text": "Giải quyết vấn đề dân tộc trong khuôn khổ từng nước ở Đông Dương; mỗi nước có một mặt trận riêng."
+        },
+        {
+          "paragraph": 59,
+          "text": "Phương pháp cách mạng: chủ trương khởi nghĩa vũ trang; coi chuẩn bị khởi nghĩa vũ trang là trọng tâm."
+        }
+      ]
+    },
+    {
+      "code": "LS-13",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-1",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội nghị toàn quốc của Đảng tháng 8/1945 họp tại đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tân Trào",
+          "correct": true,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Đình Bảng",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Pác Bó",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Bà Điểm",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu ghi hội nghị họp tại Tân Trào từ ngày 13 đến 15/8/1945.",
+      "evidence": [
+        {
+          "paragraph": 71,
+          "text": "13–15/8/1945: Hội nghị toàn quốc của Đảng họp tại Tân Trào."
+        }
+      ]
+    },
+    {
+      "code": "LS-14",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-2",
+      "difficulty": "EASY",
+      "type": "SINGLE_CHOICE",
+      "content": "Ngày 19/8/1945 gắn với sự kiện nào trong học liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giành chính quyền ở Huế",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Giành chính quyền ở Hà Nội",
+          "correct": true,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Vua Bảo Đại thoái vị",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Đọc Tuyên ngôn Độc lập",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Mốc 19/8 được gắn với việc giành chính quyền ở Hà Nội.",
+      "evidence": [
+        {
+          "paragraph": 78,
+          "text": "19/8/1945: Giành chính quyền ở Hà Nội."
+        }
+      ]
+    },
+    {
+      "code": "LS-15",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-1",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Bộ nguyên tắc nào được nêu cho chỉ đạo Tổng khởi nghĩa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đồng loạt, bí mật, kéo dài",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Phân tán, tự phát, linh hoạt",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Tập trung, thống nhất, kịp thời",
+          "correct": true,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Tuần tự, cục bộ, thận trọng",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Ba nguyên tắc được liệt kê là tập trung, thống nhất và kịp thời.",
+      "evidence": [
+        {
+          "paragraph": 74,
+          "text": "Nguyên tắc chỉ đạo: tập trung, thống nhất, kịp thời."
+        }
+      ]
+    },
+    {
+      "code": "LS-16",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-2",
+      "difficulty": "MEDIUM",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự kiện nào diễn ra sau khi giành chính quyền ở Huế và trước khi công bố Tuyên ngôn Độc lập?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhật tiến vào Đông Dương",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Hội nghị Trung ương 8",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Hội nghị toàn quốc tại Tân Trào",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Vua Bảo Đại tuyên bố thoái vị và trao ấn kiếm",
+          "correct": true,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Mốc thoái vị 30/8 nằm giữa mốc 23/8 và 2/9.",
+      "evidence": [
+        {
+          "paragraph": 79,
+          "text": "23/8/1945: Giành chính quyền ở Huế."
+        },
+        {
+          "paragraph": 80,
+          "text": "30/8/1945: Vua Bảo Đại tuyên bố thoái vị, trao ấn kiếm cho Chính phủ."
+        },
+        {
+          "paragraph": 81,
+          "text": "02/9/1945: Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập."
+        }
+      ]
+    },
+    {
+      "code": "LS-17",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-1",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao quyết định Tổng khởi nghĩa vào tháng 8/1945 cần được thực hiện kịp thời theo học liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhật đã đầu hàng, tạo thời cơ giành chính quyền trước khi quân Đồng minh vào Đông Dương",
+          "correct": true,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Nhật vừa vào Đông Dương và chính quyền đương thời được củng cố",
+          "correct": false,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Cần chờ quân Đồng minh vào Đông Dương mới bắt đầu giành chính quyền",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Hội nghị Trung ương 8 vừa kết thúc và chính quyền mới đã được thành lập",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Học liệu liên hệ việc Nhật đầu hàng với quyết định chủ động giành chính quyền trước khi quân Đồng minh vào.",
+      "evidence": [
+        {
+          "paragraph": 68,
+          "text": "Chính phủ Nhật đầu hàng Đồng minh vô điều kiện; quân Nhật ở Đông Dương hoang mang, chính quyền Trần Trọng Kim (do Nhật dựng lên) rệu rã."
+        },
+        {
+          "paragraph": 72,
+          "text": "Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+        }
+      ]
+    },
+    {
+      "code": "LS-18",
+      "chapterCode": "C03",
+      "topicCode": "T03",
+      "knowledgeItemCode": "K03-2",
+      "difficulty": "HARD",
+      "type": "SINGLE_CHOICE",
+      "content": "Trình tự nào đúng từ giành chính quyền ở Hà Nội đến công bố Tuyên ngôn Độc lập?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hà Nội → Bảo Đại thoái vị → Huế → Tuyên ngôn",
+          "correct": false,
+          "sortOrder": 0
+        },
+        {
+          "label": "B",
+          "content": "Hà Nội → Huế → Bảo Đại thoái vị → Tuyên ngôn",
+          "correct": true,
+          "sortOrder": 1
+        },
+        {
+          "label": "C",
+          "content": "Huế → Hà Nội → Tuyên ngôn → Bảo Đại thoái vị",
+          "correct": false,
+          "sortOrder": 2
+        },
+        {
+          "label": "D",
+          "content": "Hà Nội → Tuyên ngôn → Huế → Bảo Đại thoái vị",
+          "correct": false,
+          "sortOrder": 3
+        }
+      ],
+      "explanation": "Đối chiếu các mốc 19/8, 23/8, 30/8 và 2/9.",
+      "evidence": [
+        {
+          "paragraph": 78,
+          "text": "19/8/1945: Giành chính quyền ở Hà Nội."
+        },
+        {
+          "paragraph": 79,
+          "text": "23/8/1945: Giành chính quyền ở Huế."
+        },
+        {
+          "paragraph": 80,
+          "text": "30/8/1945: Vua Bảo Đại tuyên bố thoái vị, trao ấn kiếm cho Chính phủ."
+        },
+        {
+          "paragraph": 81,
+          "text": "02/9/1945: Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập."
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "name": "Ma trận Lịch sử Đảng – Demo",
+    "totalQuestions": 9,
+    "rules": [
+      {
+        "chapterCode": "C01",
+        "difficulty": "EASY",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C01",
+        "difficulty": "MEDIUM",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C01",
+        "difficulty": "HARD",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C02",
+        "difficulty": "EASY",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C02",
+        "difficulty": "MEDIUM",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C02",
+        "difficulty": "HARD",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C03",
+        "difficulty": "EASY",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C03",
+        "difficulty": "MEDIUM",
+        "questionCount": 1
+      },
+      {
+        "chapterCode": "C03",
+        "difficulty": "HARD",
+        "questionCount": 1
+      }
+    ]
+  },
+  "exam": {
+    "name": "Bộ đề Lịch sử Đảng – Demo",
+    "examCode": "DEMO-LSD-01",
+    "durationMinutes": 20,
+    "startCode": 101,
+    "endCode": 102,
+    "shuffleQuestions": true,
+    "shuffleAnswers": true,
+    "allowQuestionReplacement": false
+  }
+}

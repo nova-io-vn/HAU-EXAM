@@ -1,0 +1,503 @@
+{
+  "quotation_assessments": [
+    {
+      "review_id": "T031",
+      "context_id": "N01",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T032",
+      "context_id": "N01",
+      "quotation_match": "Khớp",
+      "options_supported": "A",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T033",
+      "context_id": "N01",
+      "quotation_match": "Khớp",
+      "options_supported": "A",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T034",
+      "context_id": "N01",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T035",
+      "context_id": "N01",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T036",
+      "context_id": "N01",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T067",
+      "context_id": "N02",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T068",
+      "context_id": "N02",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "A"
+    },
+    {
+      "review_id": "T069",
+      "context_id": "N02",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T070",
+      "context_id": "N02",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "A"
+    },
+    {
+      "review_id": "T071",
+      "context_id": "N02",
+      "quotation_match": "Khớp",
+      "options_supported": "A",
+      "options_refuted": "NA"
+    },
+    {
+      "review_id": "T072",
+      "context_id": "N02",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "A"
+    },
+    {
+      "review_id": "T103",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T104",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C"
+    },
+    {
+      "review_id": "T105",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T106",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T107",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "NA"
+    },
+    {
+      "review_id": "T108",
+      "context_id": "N03",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T139",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T140",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T141",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T142",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T143",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "C",
+      "options_refuted": "A,B,D"
+    },
+    {
+      "review_id": "T144",
+      "context_id": "N04",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "A,C,D"
+    },
+    {
+      "review_id": "T172",
+      "context_id": "N05",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T173",
+      "context_id": "N05",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T174",
+      "context_id": "N05",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T175",
+      "context_id": "N05",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T176",
+      "context_id": "N05",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T177",
+      "context_id": "N05",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T205",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T206",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T207",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T208",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T209",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T210",
+      "context_id": "N06",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T241",
+      "context_id": "N07",
+      "quotation_match": "Không khớp",
+      "options_supported": "A",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T242",
+      "context_id": "N07",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T243",
+      "context_id": "N07",
+      "quotation_match": "Khớp",
+      "options_supported": "A",
+      "options_refuted": "B,D"
+    },
+    {
+      "review_id": "T244",
+      "context_id": "N07",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "NA"
+    },
+    {
+      "review_id": "T245",
+      "context_id": "N07",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T246",
+      "context_id": "N07",
+      "quotation_match": "Khớp",
+      "options_supported": "C",
+      "options_refuted": "A,B,D"
+    },
+    {
+      "review_id": "T274",
+      "context_id": "N08",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T275",
+      "context_id": "N08",
+      "quotation_match": "Không khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T276",
+      "context_id": "N08",
+      "quotation_match": "Khớp",
+      "options_supported": "KHÔNG",
+      "options_refuted": "KHÔNG"
+    },
+    {
+      "review_id": "T277",
+      "context_id": "N08",
+      "quotation_match": "Khớp",
+      "options_supported": "B",
+      "options_refuted": "NA"
+    },
+    {
+      "review_id": "T278",
+      "context_id": "N08",
+      "quotation_match": "Khớp",
+      "options_supported": "C",
+      "options_refuted": "A"
+    },
+    {
+      "review_id": "T279",
+      "context_id": "N08",
+      "quotation_match": "Không khớp",
+      "options_supported": "A",
+      "options_refuted": "NA"
+    }
+  ],
+  "reference_facts": [
+    {
+      "fact_id": "D01",
+      "topic": "Tân Trào",
+      "reference_fact": "Hội nghị toàn quốc họp ở Tân Trào và nhận định thời cơ giành chính quyền",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D02",
+      "topic": "Tân Trào",
+      "reference_fact": "Chủ trương giành chính quyền từ Nhật trước khi quân Đồng minh vào Đông Dương",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D03",
+      "topic": "Đồng Khởi",
+      "reference_fact": "Hội nghị Trung ương 15 diễn ra tháng 1/1959",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D04",
+      "topic": "Đồng Khởi",
+      "reference_fact": "Đại hội III tháng 9/1960 hoàn chỉnh đường lối hai miền",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D05",
+      "topic": "Đồng Khởi",
+      "reference_fact": "Học liệu giải thích cụ thể quan hệ giữa Hội nghị 15 và sự kiện Đồng Khởi tại Bến Tre",
+      "faculty_source_status": "Không tìm thấy",
+      "status_used_in_table_5": "Không tìm thấy"
+    },
+    {
+      "fact_id": "D06",
+      "topic": "Cache-aside",
+      "reference_fact": "Cache-aside đọc kho chính và điền cache khi hụt",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D07",
+      "topic": "Cache-aside",
+      "reference_fact": "Vô hiệu hóa mục cache sau khi ghi kho chính thành công",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D08",
+      "topic": "Cache-aside",
+      "reference_fact": "TTL giới hạn vòng đời và có mục đích khác với vô hiệu hóa dữ liệu sau cập nhật",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D09",
+      "topic": "RabbitMQ",
+      "reference_fact": "ACK thủ công sau khi xử lý và lưu thành công",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D10",
+      "topic": "RabbitMQ",
+      "reference_fact": "Ngắt kết nối trước ACK có thể dẫn đến nhận lại",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D11",
+      "topic": "RabbitMQ",
+      "reference_fact": "Thao tác ghi cần lũy đẳng để tránh nhân đôi kết quả",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D12",
+      "topic": "Bayes",
+      "reference_fact": "Định nghĩa và ký hiệu xác suất điều kiện",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D13",
+      "topic": "Bayes",
+      "reference_fact": "Công thức xác suất toàn phần trên hệ đầy đủ",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D14",
+      "topic": "Bayes",
+      "reference_fact": "Biểu thức Bayes với tử và mẫu xác định được từ văn bản PDF",
+      "faculty_source_status": "Một phần",
+      "status_used_in_table_5": "Một phần"
+    },
+    {
+      "fact_id": "D15",
+      "topic": "Bernoulli",
+      "reference_fact": "Các phép thử độc lập cùng xác suất thành công p không đổi",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D16",
+      "topic": "Bernoulli",
+      "reference_fact": "Đúng k lần thành công từ n phép thử và giới hạn k",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D17",
+      "topic": "Bernoulli",
+      "reference_fact": "Công thức Bernoulli còn nguyên vị trí hệ số và số mũ trong văn bản PDF",
+      "faculty_source_status": "Một phần",
+      "status_used_in_table_5": "Một phần"
+    },
+    {
+      "fact_id": "D18",
+      "topic": "3NF",
+      "reference_fact": "Phụ thuộc hàm bắc cầu thông qua tập thuộc tính trung gian",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D19",
+      "topic": "3NF",
+      "reference_fact": "Định nghĩa thuộc tính khóa xét mọi khóa ứng viên",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D20",
+      "topic": "3NF",
+      "reference_fact": "Điều kiện 3NF tổng quát với siêu khóa hoặc thuộc tính khóa",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D21",
+      "topic": "BCNF",
+      "reference_fact": "Điều kiện BCNF với vế trái của phụ thuộc hàm là siêu khóa",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Có"
+    },
+    {
+      "fact_id": "D22",
+      "topic": "BCNF",
+      "reference_fact": "Phép nối tự nhiên có thể sinh bộ giả dù các thành phần ở BCNF",
+      "faculty_source_status": "Có",
+      "status_used_in_table_5": "Một phần"
+    },
+    {
+      "fact_id": "D23",
+      "topic": "BCNF",
+      "reference_fact": "Tiêu chí kiểm tra phép tách nối không mất mát đầy đủ",
+      "faculty_source_status": "Một phần",
+      "status_used_in_table_5": "Một phần"
+    }
+  ]
+}

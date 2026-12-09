@@ -1,0 +1,1154 @@
+{
+  "observedAt": "2026-12-01T16:36:59.188Z",
+  "source": "Production Question Service API, filters source=AI",
+  "access": [
+    {
+      "role": "SUBJECT_ADMIN",
+      "count": 403
+    },
+    {
+      "role": "USER",
+      "count": 403
+    }
+  ],
+  "visible_count": 403,
+  "matched_research_rows": 188,
+  "distinct_matched_bank_ids": 191,
+  "matched": [
+    {
+      "research_id": "S05-001",
+      "bank_ids": [
+        "45c1ff87-eadb-4e54-95c6-f631fac574af"
+      ]
+    },
+    {
+      "research_id": "S05-002",
+      "bank_ids": [
+        "f8a2c75c-bcbd-4bac-9bd4-b3b8e035cb4e"
+      ]
+    },
+    {
+      "research_id": "S05-003",
+      "bank_ids": [
+        "0b9a259b-6b04-4c2f-bb59-1f0c6b251c0c"
+      ]
+    },
+    {
+      "research_id": "S05-004",
+      "bank_ids": [
+        "50d0ec5b-41ed-4007-925c-d8c48401d6a8"
+      ]
+    },
+    {
+      "research_id": "S05-005",
+      "bank_ids": [
+        "93cb283b-0b57-4029-a4a0-69823f59684b"
+      ]
+    },
+    {
+      "research_id": "S05-006",
+      "bank_ids": [
+        "755217f3-f68d-4dc6-a671-fd909b087dfd"
+      ]
+    },
+    {
+      "research_id": "S05-007",
+      "bank_ids": [
+        "9cba468a-3134-45ba-a86a-08db525bd807"
+      ]
+    },
+    {
+      "research_id": "S05-008",
+      "bank_ids": [
+        "cc73c9df-f24c-4a3a-8567-fd119621c4e7"
+      ]
+    },
+    {
+      "research_id": "S05-009",
+      "bank_ids": [
+        "81a45cef-3e6d-4439-8bd6-50ccbd780663"
+      ]
+    },
+    {
+      "research_id": "S05-010",
+      "bank_ids": [
+        "deaa19d2-46bd-461f-8835-f33ad4a84070"
+      ]
+    },
+    {
+      "research_id": "S05-011",
+      "bank_ids": [
+        "1384c50f-2d86-49dc-a0e0-24f3c3a2d25a"
+      ]
+    },
+    {
+      "research_id": "S05-012",
+      "bank_ids": [
+        "313b94ac-2d1f-4171-94d2-c0c2ca559881"
+      ]
+    },
+    {
+      "research_id": "S05-013",
+      "bank_ids": [
+        "4b579742-2663-4a79-833d-762203e09c90"
+      ]
+    },
+    {
+      "research_id": "S05-014",
+      "bank_ids": [
+        "4550880f-3e7b-42c2-adfb-8a170e305fb9"
+      ]
+    },
+    {
+      "research_id": "S05-015",
+      "bank_ids": [
+        "d8d161fa-37f3-4fa2-b476-373c2b2af3ae"
+      ]
+    },
+    {
+      "research_id": "S05-016",
+      "bank_ids": [
+        "d619c84d-92cb-4804-a39e-9157c155d5bf"
+      ]
+    },
+    {
+      "research_id": "S05-017",
+      "bank_ids": [
+        "8465eb52-814b-42f0-a60b-44650367094d",
+        "c96ba79b-ebff-416c-8467-80706ded9a5b"
+      ]
+    },
+    {
+      "research_id": "S05-018",
+      "bank_ids": [
+        "edeb38b3-368f-4578-aabf-26462afff06f"
+      ]
+    },
+    {
+      "research_id": "S05-019",
+      "bank_ids": [
+        "3442ef22-4a00-4eb2-add4-d3b3d29ca5b7",
+        "3db3eb3a-3e91-466b-90b3-5eb7f86fa1ec"
+      ]
+    },
+    {
+      "research_id": "S05-020",
+      "bank_ids": [
+        "c149f339-42cf-43eb-83dc-79f6b6cd9ef4"
+      ]
+    },
+    {
+      "research_id": "S05-021",
+      "bank_ids": [
+        "8465eb52-814b-42f0-a60b-44650367094d",
+        "c96ba79b-ebff-416c-8467-80706ded9a5b"
+      ]
+    },
+    {
+      "research_id": "S05-022",
+      "bank_ids": [
+        "44221d2d-0304-424b-80a8-39f25abe9266"
+      ]
+    },
+    {
+      "research_id": "S05-023",
+      "bank_ids": [
+        "3442ef22-4a00-4eb2-add4-d3b3d29ca5b7",
+        "3db3eb3a-3e91-466b-90b3-5eb7f86fa1ec"
+      ]
+    },
+    {
+      "research_id": "S05-024",
+      "bank_ids": [
+        "32cbf28c-321b-4dd2-9ebe-f52813e78853"
+      ]
+    },
+    {
+      "research_id": "S05-025",
+      "bank_ids": [
+        "bf634a5b-fc97-4b63-8056-8768d9ffdf92"
+      ]
+    },
+    {
+      "research_id": "S05-026",
+      "bank_ids": [
+        "f7a0883a-e79d-45de-b58f-02e79ed67ab3"
+      ]
+    },
+    {
+      "research_id": "S05-027",
+      "bank_ids": [
+        "43f3c9f5-f1b5-4f49-82c6-f69db3588a16"
+      ]
+    },
+    {
+      "research_id": "S05-028",
+      "bank_ids": [
+        "aaa450fa-f829-41fd-9f8d-de1f4a43ee7e"
+      ]
+    },
+    {
+      "research_id": "S05-029",
+      "bank_ids": [
+        "92cf9a41-2cff-4da8-8d6c-5518e0dc6cbf"
+      ]
+    },
+    {
+      "research_id": "S05-030",
+      "bank_ids": [
+        "243c52a7-7da7-4069-8f4c-5887a2dc5ae1"
+      ]
+    },
+    {
+      "research_id": "S05-031",
+      "bank_ids": [
+        "171cdda3-db69-4d46-b122-83727d43e1fb"
+      ]
+    },
+    {
+      "research_id": "S05-032",
+      "bank_ids": [
+        "e3dc29f3-fc55-4d85-8743-240b856d3134"
+      ]
+    },
+    {
+      "research_id": "S05-033",
+      "bank_ids": [
+        "d2785ee3-c80f-4e41-a185-76277355f119"
+      ]
+    },
+    {
+      "research_id": "S05-034",
+      "bank_ids": [
+        "a4139757-59e3-4b84-8331-10f4766e76ae"
+      ]
+    },
+    {
+      "research_id": "S05-035",
+      "bank_ids": [
+        "d421f917-9548-4848-9644-ea6f19063699"
+      ]
+    },
+    {
+      "research_id": "S05-036",
+      "bank_ids": [
+        "4e776068-2445-4ea9-8d87-88f6412a9003"
+      ]
+    },
+    {
+      "research_id": "S06-001",
+      "bank_ids": [
+        "c7afb4c4-f5c2-4df1-8c75-640f02d076b1"
+      ]
+    },
+    {
+      "research_id": "S06-002",
+      "bank_ids": [
+        "ee27e09d-68ef-45c4-bebe-75d3168341c4"
+      ]
+    },
+    {
+      "research_id": "S06-003",
+      "bank_ids": [
+        "d0af4da0-1bec-43e1-bf1c-4700fffa1470"
+      ]
+    },
+    {
+      "research_id": "S06-004",
+      "bank_ids": [
+        "20b17a44-6e8b-4faa-981c-27f0dd0c3a6a"
+      ]
+    },
+    {
+      "research_id": "S06-005",
+      "bank_ids": [
+        "d831e87e-3b1f-409c-bfcf-31fae11ed5d3"
+      ]
+    },
+    {
+      "research_id": "S06-006",
+      "bank_ids": [
+        "3aeb3e3a-e4a7-4761-97ac-69cbe075e088"
+      ]
+    },
+    {
+      "research_id": "S06-007",
+      "bank_ids": [
+        "53652639-8f58-4f9e-aafc-7d4c64430c41"
+      ]
+    },
+    {
+      "research_id": "S06-008",
+      "bank_ids": [
+        "d4ea0bad-103f-4af0-8dfd-67da8e43e39d"
+      ]
+    },
+    {
+      "research_id": "S06-009",
+      "bank_ids": [
+        "b78a81c8-d33e-4efa-b877-a6ce82ed154c"
+      ]
+    },
+    {
+      "research_id": "S06-010",
+      "bank_ids": [
+        "3137df32-bad1-4ecb-b1af-c2495d42dc30"
+      ]
+    },
+    {
+      "research_id": "S06-011",
+      "bank_ids": [
+        "71254813-95dd-4326-9386-b1c37a059346"
+      ]
+    },
+    {
+      "research_id": "S06-012",
+      "bank_ids": [
+        "a1bcded9-e7d7-44b8-8681-260bf9763f68"
+      ]
+    },
+    {
+      "research_id": "S06-013",
+      "bank_ids": [
+        "d615e0e7-12a2-45a5-b7ea-0948a291f05d"
+      ]
+    },
+    {
+      "research_id": "S06-014",
+      "bank_ids": [
+        "9e061d76-e018-49d8-a284-66d1a0a9e669"
+      ]
+    },
+    {
+      "research_id": "S06-015",
+      "bank_ids": [
+        "43aa7c7e-9069-4efb-b691-1870c45d0416"
+      ]
+    },
+    {
+      "research_id": "S06-016",
+      "bank_ids": [
+        "ed46e826-bc82-4190-a514-e2d646423f53"
+      ]
+    },
+    {
+      "research_id": "S06-017",
+      "bank_ids": [
+        "03e6569c-c8b7-4e5f-b48f-996952663be4"
+      ]
+    },
+    {
+      "research_id": "S06-018",
+      "bank_ids": [
+        "3a9043e5-1a13-4526-bbb1-f2dc8e0ba189"
+      ]
+    },
+    {
+      "research_id": "S06-019",
+      "bank_ids": [
+        "7a60f278-3714-454a-83db-4ecb3879bacf"
+      ]
+    },
+    {
+      "research_id": "S06-020",
+      "bank_ids": [
+        "9ee114ce-321d-4500-9063-41a06991f978"
+      ]
+    },
+    {
+      "research_id": "S06-021",
+      "bank_ids": [
+        "886ac06b-7b7f-402a-aa17-38bf0f1bed7a"
+      ]
+    },
+    {
+      "research_id": "S06-022",
+      "bank_ids": [
+        "7d42ca1d-f55b-404b-b535-0249354bf17c"
+      ]
+    },
+    {
+      "research_id": "S06-023",
+      "bank_ids": [
+        "86472c8d-2d2a-4058-a57d-539c1018e042"
+      ]
+    },
+    {
+      "research_id": "S06-024",
+      "bank_ids": [
+        "2df90612-a079-483f-a20d-450062f9924a"
+      ]
+    },
+    {
+      "research_id": "S06-025",
+      "bank_ids": [
+        "7c0d1654-0f1e-4896-84f7-d11747de063a"
+      ]
+    },
+    {
+      "research_id": "S06-026",
+      "bank_ids": [
+        "abb5069a-8bad-4f64-9465-c2ec6afee430"
+      ]
+    },
+    {
+      "research_id": "S06-027",
+      "bank_ids": [
+        "3d9e8bff-9537-48b2-b9a0-dfe56bbfc0fe"
+      ]
+    },
+    {
+      "research_id": "S06-028",
+      "bank_ids": [
+        "5b1e6284-dbdd-4626-b45a-f1b32bc6509c"
+      ]
+    },
+    {
+      "research_id": "S06-029",
+      "bank_ids": [
+        "54d7556d-d6cd-4fe6-ae24-aa603102ffd6"
+      ]
+    },
+    {
+      "research_id": "S06-030",
+      "bank_ids": [
+        "db2cf996-b84a-42f7-99ec-36dd10a43135"
+      ]
+    },
+    {
+      "research_id": "S06-031",
+      "bank_ids": [
+        "2d9e649c-b371-4259-8fdc-68b662ea0c82"
+      ]
+    },
+    {
+      "research_id": "S06-032",
+      "bank_ids": [
+        "b0600843-f67a-4893-9f38-b7f82de0477a"
+      ]
+    },
+    {
+      "research_id": "S06-033",
+      "bank_ids": [
+        "1b66ac3f-2a9d-427e-9930-9e7c5a5feca5"
+      ]
+    },
+    {
+      "research_id": "S06-034",
+      "bank_ids": [
+        "daf7242e-2556-46d3-892d-02e331315850"
+      ]
+    },
+    {
+      "research_id": "S06-035",
+      "bank_ids": [
+        "7c5fc44a-e70c-4b83-a8c9-a51a3d2ed4a1"
+      ]
+    },
+    {
+      "research_id": "S06-036",
+      "bank_ids": [
+        "6eaa0d7c-eb9f-4515-bbe5-b41ec53b431c"
+      ]
+    },
+    {
+      "research_id": "S07-001",
+      "bank_ids": [
+        "9a66489b-4e11-4931-9e24-636372d775aa"
+      ]
+    },
+    {
+      "research_id": "S07-002",
+      "bank_ids": [
+        "2f9b7bcc-87a9-408d-b25f-c7e7253c7d4b"
+      ]
+    },
+    {
+      "research_id": "S07-003",
+      "bank_ids": [
+        "6cf3449c-22fb-410c-b315-bd2d73e31913"
+      ]
+    },
+    {
+      "research_id": "S07-004",
+      "bank_ids": [
+        "0e18e7a6-59c9-4f6f-9489-8b9ab257ec2b"
+      ]
+    },
+    {
+      "research_id": "S07-005",
+      "bank_ids": [
+        "cf0432f2-ecb2-45ab-84f5-383792ef4319"
+      ]
+    },
+    {
+      "research_id": "S07-006",
+      "bank_ids": [
+        "b84163c6-bf43-4416-b6d3-d840c65c795a"
+      ]
+    },
+    {
+      "research_id": "S07-007",
+      "bank_ids": [
+        "47347e3b-6a70-4976-af9e-a77b4311fa8a"
+      ]
+    },
+    {
+      "research_id": "S07-008",
+      "bank_ids": [
+        "4a146541-2216-4aa6-9f6e-ce1ddb0c1e69"
+      ]
+    },
+    {
+      "research_id": "S07-009",
+      "bank_ids": [
+        "86a74fd7-72e1-4b31-802f-ac213234c4f0"
+      ]
+    },
+    {
+      "research_id": "S07-010",
+      "bank_ids": [
+        "80829e68-bf17-4e14-b6df-04b496666a68"
+      ]
+    },
+    {
+      "research_id": "S07-011",
+      "bank_ids": [
+        "caf37007-4eb3-4742-968f-f2da90fbc397"
+      ]
+    },
+    {
+      "research_id": "S07-012",
+      "bank_ids": [
+        "7bd55a81-2631-4a70-adbc-ee018a445c27"
+      ]
+    },
+    {
+      "research_id": "S07-013",
+      "bank_ids": [
+        "c697a48a-76dd-4723-9bab-6cae2bf68143"
+      ]
+    },
+    {
+      "research_id": "S07-014",
+      "bank_ids": [
+        "3515df1c-e144-4e2c-9648-54801b5bcf54"
+      ]
+    },
+    {
+      "research_id": "S07-015",
+      "bank_ids": [
+        "0e4569ef-55ed-4160-a614-c3bbb1dc2d44"
+      ]
+    },
+    {
+      "research_id": "S07-016",
+      "bank_ids": [
+        "081788e4-b72c-46f5-a127-a772715720f4"
+      ]
+    },
+    {
+      "research_id": "S07-017",
+      "bank_ids": [
+        "ee2b8aac-1bfe-4e78-9094-7806bb4a99ac"
+      ]
+    },
+    {
+      "research_id": "S07-018",
+      "bank_ids": [
+        "9e6c525a-fb32-4d8a-ba51-3264b01fbf01"
+      ]
+    },
+    {
+      "research_id": "S07-019",
+      "bank_ids": [
+        "ffad53b2-0e05-4400-b702-60ce9a76d686"
+      ]
+    },
+    {
+      "research_id": "S07-020",
+      "bank_ids": [
+        "ca50b109-5cb8-43e9-b3a0-5ba908b25d2c"
+      ]
+    },
+    {
+      "research_id": "S07-021",
+      "bank_ids": [
+        "079584a8-1b0f-4bb1-9113-58d29969e120"
+      ]
+    },
+    {
+      "research_id": "S07-022",
+      "bank_ids": [
+        "b6f42011-b3dd-4952-8abc-68112a188c1f"
+      ]
+    },
+    {
+      "research_id": "S07-023",
+      "bank_ids": [
+        "c04300d5-5ee1-4436-ac18-2ec0e1be2ce5"
+      ]
+    },
+    {
+      "research_id": "S07-024",
+      "bank_ids": [
+        "85bdc2de-b690-48d1-b031-445b4ea80eeb"
+      ]
+    },
+    {
+      "research_id": "S07-025",
+      "bank_ids": [
+        "a58b93f6-2661-44fa-b1e6-19f98a2615b4"
+      ]
+    },
+    {
+      "research_id": "S07-026",
+      "bank_ids": [
+        "18195fea-9ee5-445a-a083-111fc4049933"
+      ]
+    },
+    {
+      "research_id": "S07-027",
+      "bank_ids": [
+        "9458e8f6-fb33-4057-8527-c864465eee90"
+      ]
+    },
+    {
+      "research_id": "S07-028",
+      "bank_ids": [
+        "ef55f4e9-b643-409c-b782-a2dad16ed4ea"
+      ]
+    },
+    {
+      "research_id": "S07-029",
+      "bank_ids": [
+        "d38512ca-db52-4e8b-9d14-52f2098216b0"
+      ]
+    },
+    {
+      "research_id": "S07-030",
+      "bank_ids": [
+        "b5985e0c-c6d0-4e13-9de3-4604c75e35f1"
+      ]
+    },
+    {
+      "research_id": "S07-031",
+      "bank_ids": [
+        "e7b94623-cc6f-46c0-ab29-147e1016d647"
+      ]
+    },
+    {
+      "research_id": "S07-032",
+      "bank_ids": [
+        "09698c5b-78f3-46b3-a931-ab2b4c62d4ae"
+      ]
+    },
+    {
+      "research_id": "S07-033",
+      "bank_ids": [
+        "03b2d7e9-c798-4d02-ad28-87b200536946"
+      ]
+    },
+    {
+      "research_id": "S07-034",
+      "bank_ids": [
+        "dda4dc50-6e78-4767-aa96-aac767b0a0f7"
+      ]
+    },
+    {
+      "research_id": "S07-035",
+      "bank_ids": [
+        "d8a63f74-659b-45d8-9176-69a20c1afe52"
+      ]
+    },
+    {
+      "research_id": "S07-036",
+      "bank_ids": [
+        "3994edfa-e8ca-4908-93fb-3a3031d4e06c"
+      ]
+    },
+    {
+      "research_id": "S08-001",
+      "bank_ids": [
+        "33fde615-1a6f-465e-b54f-f4db1ec609e4"
+      ]
+    },
+    {
+      "research_id": "S08-002",
+      "bank_ids": [
+        "e488ed3b-3ae8-4bb0-8c98-cdb34ce1f7ae"
+      ]
+    },
+    {
+      "research_id": "S08-003",
+      "bank_ids": [
+        "400492c2-392e-4e90-913f-f0a369e52b48"
+      ]
+    },
+    {
+      "research_id": "S08-004",
+      "bank_ids": [
+        "2027e724-178f-4798-b67b-6ebff901256b"
+      ]
+    },
+    {
+      "research_id": "S08-005",
+      "bank_ids": [
+        "a65e5c66-e7c4-4ea1-9aa5-be648321767b"
+      ]
+    },
+    {
+      "research_id": "S08-006",
+      "bank_ids": [
+        "018a0696-48c7-4828-ba64-ee92e97d75ce"
+      ]
+    },
+    {
+      "research_id": "S08-007",
+      "bank_ids": [
+        "f64c814b-a0ba-49a7-afa8-b75a179bcff8"
+      ]
+    },
+    {
+      "research_id": "S08-008",
+      "bank_ids": [
+        "cd26f814-bdfe-4bd8-896b-4293a5a19f20"
+      ]
+    },
+    {
+      "research_id": "S08-009",
+      "bank_ids": [
+        "07934291-d90a-4ee9-a402-863fb905581d"
+      ]
+    },
+    {
+      "research_id": "S08-010",
+      "bank_ids": [
+        "eba547eb-02c5-47d3-8420-de23aa36dd15"
+      ]
+    },
+    {
+      "research_id": "S08-011",
+      "bank_ids": [
+        "0d8958e8-d625-40d2-b2fc-fc91f22066d7"
+      ]
+    },
+    {
+      "research_id": "S08-012",
+      "bank_ids": [
+        "4839636b-952f-4897-84c4-dfb9e7580191",
+        "8ee5f4d5-2e90-478c-ae75-ba85f2d26f8b"
+      ]
+    },
+    {
+      "research_id": "S08-013",
+      "bank_ids": [
+        "c832558a-8de4-47a6-ba7c-efb72721a946"
+      ]
+    },
+    {
+      "research_id": "S08-014",
+      "bank_ids": [
+        "2449ccb8-274a-4f0d-b28e-93cd20fd00c8"
+      ]
+    },
+    {
+      "research_id": "S08-015",
+      "bank_ids": [
+        "db032850-2980-4c0c-babd-277436273c4c"
+      ]
+    },
+    {
+      "research_id": "S08-016",
+      "bank_ids": [
+        "b2b441f4-d735-4f40-b975-4a5dbada9d21",
+        "e1872b40-de1f-403e-bb09-da2795cc0903",
+        "f51f95c4-efff-41b9-b28c-d6361853c1a6"
+      ]
+    },
+    {
+      "research_id": "S08-017",
+      "bank_ids": [
+        "2bc938e9-b7ec-4e5d-abc4-42c1fd0eef92"
+      ]
+    },
+    {
+      "research_id": "S08-018",
+      "bank_ids": [
+        "05ce5d3c-786e-4874-b165-01e653e84f9f"
+      ]
+    },
+    {
+      "research_id": "S08-019",
+      "bank_ids": [
+        "ae41185b-14e0-4f20-9ea5-bbc905f8ee68"
+      ]
+    },
+    {
+      "research_id": "S08-020",
+      "bank_ids": [
+        "010eaa64-c899-4ae0-98d7-1f8b4f53fbba"
+      ]
+    },
+    {
+      "research_id": "S08-021",
+      "bank_ids": [
+        "f68af1cb-4551-452e-adb4-0b0330d1a5ff"
+      ]
+    },
+    {
+      "research_id": "S08-022",
+      "bank_ids": [
+        "fc009eda-f271-4843-8883-292ea07570b8"
+      ]
+    },
+    {
+      "research_id": "S08-023",
+      "bank_ids": [
+        "497a98ac-07d0-4723-ab34-d1c0d8155653"
+      ]
+    },
+    {
+      "research_id": "S08-024",
+      "bank_ids": [
+        "eed4b205-0c12-479b-8af2-eb69cce39f52"
+      ]
+    },
+    {
+      "research_id": "S08-025",
+      "bank_ids": [
+        "03d1f16c-1ec6-47ec-a532-d77cd264b102"
+      ]
+    },
+    {
+      "research_id": "S08-026",
+      "bank_ids": [
+        "fad3446f-a520-472c-8b4e-11835705675f"
+      ]
+    },
+    {
+      "research_id": "S08-027",
+      "bank_ids": [
+        "43f76bbd-d5bb-42fd-b198-5c048f7ecaad"
+      ]
+    },
+    {
+      "research_id": "S08-028",
+      "bank_ids": [
+        "403b1792-9d1d-4428-8040-9b1cfaa59707"
+      ]
+    },
+    {
+      "research_id": "S08-029",
+      "bank_ids": [
+        "c074f1bf-e97b-4bc4-b72a-8da6df6638ed"
+      ]
+    },
+    {
+      "research_id": "S08-030",
+      "bank_ids": [
+        "6681e117-988d-4b41-ac4e-9c4bb02fc969"
+      ]
+    },
+    {
+      "research_id": "S08-031",
+      "bank_ids": [
+        "a9bf9c5c-99ae-4e8f-9f34-8c7749392923"
+      ]
+    },
+    {
+      "research_id": "S08-032",
+      "bank_ids": [
+        "52fb1c73-8b27-4451-8b94-b9307bea63b9"
+      ]
+    },
+    {
+      "research_id": "S08-033",
+      "bank_ids": [
+        "70360a02-5f61-458f-8577-b0e3f2fb3a1f"
+      ]
+    },
+    {
+      "research_id": "S08-034",
+      "bank_ids": [
+        "a966b506-63ee-480d-bdd4-22ed4e9821f7"
+      ]
+    },
+    {
+      "research_id": "S08-035",
+      "bank_ids": [
+        "993a4ca4-6c23-4e52-96ad-e3ac5e40ea57"
+      ]
+    },
+    {
+      "research_id": "S08-036",
+      "bank_ids": [
+        "871ae19f-6c15-4591-a355-e9278d17b896"
+      ]
+    },
+    {
+      "research_id": "S09-001",
+      "bank_ids": [
+        "af3863ea-46b5-491d-8a38-49cf0f9b0953"
+      ]
+    },
+    {
+      "research_id": "S09-002",
+      "bank_ids": [
+        "7dbb158f-ef0b-40df-aa51-2541b7a7a53d"
+      ]
+    },
+    {
+      "research_id": "S09-003",
+      "bank_ids": [
+        "525b3db4-ebc1-4493-af5e-093fdf4d64bd"
+      ]
+    },
+    {
+      "research_id": "S09-004",
+      "bank_ids": [
+        "392447a4-2f6c-400c-9bdc-d52674afabec"
+      ]
+    },
+    {
+      "research_id": "S09-005",
+      "bank_ids": [
+        "62d6b3fe-b0ad-4766-a495-0b044d69b5d2"
+      ]
+    },
+    {
+      "research_id": "S09-006",
+      "bank_ids": [
+        "c58fa2cf-e8cc-4562-9f73-f9f7b66e5d60"
+      ]
+    },
+    {
+      "research_id": "S09-007",
+      "bank_ids": [
+        "64ad8124-6ae5-4af7-b52c-fde77f5c5b30"
+      ]
+    },
+    {
+      "research_id": "S09-008",
+      "bank_ids": [
+        "0397d7f4-ef11-4801-852b-84a44392164f"
+      ]
+    },
+    {
+      "research_id": "S09-009",
+      "bank_ids": [
+        "ef6b3bd8-c8ed-4c7b-a8de-0f5c5b4071c0"
+      ]
+    },
+    {
+      "research_id": "S09-010",
+      "bank_ids": [
+        "242d15e0-6289-4dca-aad8-d1dc4f848a8e"
+      ]
+    },
+    {
+      "research_id": "S09-011",
+      "bank_ids": [
+        "998b01d2-65ab-465c-825c-2e91db74fa62"
+      ]
+    },
+    {
+      "research_id": "S09-012",
+      "bank_ids": [
+        "572f700e-9463-4737-b124-45082458dcd2"
+      ]
+    },
+    {
+      "research_id": "S09-013",
+      "bank_ids": [
+        "6265003a-9553-4081-8e95-b08bb6a7d48e"
+      ]
+    },
+    {
+      "research_id": "S09-014",
+      "bank_ids": [
+        "c9216beb-2987-4a6e-b2a0-8a6fa8f74493"
+      ]
+    },
+    {
+      "research_id": "S09-015",
+      "bank_ids": [
+        "9710a82d-fbbd-43e1-9981-927642f1dd43"
+      ]
+    },
+    {
+      "research_id": "S09-016",
+      "bank_ids": [
+        "4b384f2e-bc0f-44d8-b1dc-5ce24e88dee2"
+      ]
+    },
+    {
+      "research_id": "S09-017",
+      "bank_ids": [
+        "3d660496-6b9a-4415-8408-b5638a570d20"
+      ]
+    },
+    {
+      "research_id": "S09-018",
+      "bank_ids": [
+        "bb7f56df-38bb-4b90-a7ab-0785531313da"
+      ]
+    },
+    {
+      "research_id": "S09-019",
+      "bank_ids": [
+        "f4a1b586-1857-422c-8ebd-8b0e7bbd523a"
+      ]
+    },
+    {
+      "research_id": "S09-020",
+      "bank_ids": [
+        "5657f66b-276d-487f-b837-78fea5b4b143"
+      ]
+    },
+    {
+      "research_id": "S09-021",
+      "bank_ids": [
+        "af9b960b-7191-4e77-8fa2-47a9b345bfee"
+      ]
+    },
+    {
+      "research_id": "S09-022",
+      "bank_ids": [
+        "181d7f40-8eeb-4205-9fc4-6e67ab428332"
+      ]
+    },
+    {
+      "research_id": "S09-023",
+      "bank_ids": [
+        "58484e4e-0b09-4e1f-a9d1-8b0eb1f03cd9"
+      ]
+    },
+    {
+      "research_id": "S09-024",
+      "bank_ids": [
+        "1b9a7edd-e3b9-42bf-a3ad-c5e75c6e594a"
+      ]
+    },
+    {
+      "research_id": "S10-001",
+      "bank_ids": [
+        "95f62eb9-4d55-4910-a1d6-9cb3f301b3f4"
+      ]
+    },
+    {
+      "research_id": "S10-002",
+      "bank_ids": [
+        "3eafcc1a-01f3-4951-92c3-6e9026eb51a4"
+      ]
+    },
+    {
+      "research_id": "S10-003",
+      "bank_ids": [
+        "f1e5485a-0485-4f36-8dda-1fdb945b88f9"
+      ]
+    },
+    {
+      "research_id": "S10-004",
+      "bank_ids": [
+        "b2b401c0-1691-4ab6-9670-c9bfd6b5b802"
+      ]
+    },
+    {
+      "research_id": "S10-005",
+      "bank_ids": [
+        "eabd6774-93e0-402b-8373-eea19e9b8e68"
+      ]
+    },
+    {
+      "research_id": "S10-006",
+      "bank_ids": [
+        "80f67f08-6686-439b-895d-4e95aac1884c"
+      ]
+    },
+    {
+      "research_id": "S10-007",
+      "bank_ids": [
+        "0b668d1c-6ad5-453a-a78e-10c47b7213db"
+      ]
+    },
+    {
+      "research_id": "S10-008",
+      "bank_ids": [
+        "5617a209-86f3-4455-898f-fd31a2fa3c30"
+      ]
+    },
+    {
+      "research_id": "S10-009",
+      "bank_ids": [
+        "38f4728b-2511-490a-8292-92bb987c3be6"
+      ]
+    },
+    {
+      "research_id": "S10-010",
+      "bank_ids": [
+        "c01e5027-6123-424b-9488-6f74a6f2b3e1"
+      ]
+    },
+    {
+      "research_id": "S10-011",
+      "bank_ids": [
+        "e35e4053-3634-4a4f-93d7-75042e8f806e"
+      ]
+    },
+    {
+      "research_id": "S10-012",
+      "bank_ids": [
+        "3bcce7c9-1089-49b4-a897-4f1197e07e31"
+      ]
+    },
+    {
+      "research_id": "S10-013",
+      "bank_ids": [
+        "7c4d07b6-3de0-4788-bbf4-2cc1251fe0d4"
+      ]
+    },
+    {
+      "research_id": "S10-014",
+      "bank_ids": [
+        "d3146b24-cde3-4e40-99e1-37f93ae063ae"
+      ]
+    },
+    {
+      "research_id": "S10-015",
+      "bank_ids": [
+        "40612b6f-beee-4163-a8e2-31fe79d81c72"
+      ]
+    },
+    {
+      "research_id": "S10-016",
+      "bank_ids": [
+        "41aa980a-13f6-48e0-a6f3-5c9751d34d1f"
+      ]
+    },
+    {
+      "research_id": "S10-017",
+      "bank_ids": [
+        "38410693-1521-403e-af03-d6a9d676cac8"
+      ]
+    },
+    {
+      "research_id": "S10-018",
+      "bank_ids": [
+        "9e12a1a7-f9b2-4031-9fed-97cb7d6fc2fc"
+      ]
+    },
+    {
+      "research_id": "S10-019",
+      "bank_ids": [
+        "4adc0084-951d-434c-ba0f-1ec1f1dee4e3"
+      ]
+    },
+    {
+      "research_id": "S10-020",
+      "bank_ids": [
+        "896a1a8e-2de7-4a17-8ec8-99cd9f858af5"
+      ]
+    }
+  ]
+}

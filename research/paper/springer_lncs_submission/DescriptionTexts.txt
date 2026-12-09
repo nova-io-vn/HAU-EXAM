@@ -1,0 +1,3 @@
+1 (Fig. 1) - Flowchart from learning materials and eight tasks through six context conditions and API generation to evaluation.
+2 (Fig. 2) - Horizontal bars show the distribution of marked answer positions. GPT most often marked A, while Gemini most often marked B.
+3 (Fig. 3) - Two grouped bar panels compare input and output token totals for GPT and Gemini across six context conditions. Full text has the largest input total for both models.

@@ -1,0 +1,902 @@
+[
+  [
+    75,
+    "Các hệ thống quản lý truyền thống theo kiến trúc nguyên khối (Monolithic) thường bộc lộ những hạn chế về khả năng mở rộng và hiệu suất khi xử lý các tác vụ nặng. Chính vì vậy, việc ứng dụng kiến trúc Microservices kết hợp với nền tảng quản lý thông điệp RabbitMQ là một hướng đi chiến lược. Giải pháp này không chỉ giúp hệ thống vận hành linh hoạt, độc lập mà còn đảm bảo khả năng xử lý bất đồng bộ các tác vụ phức tạp như trích xuất dữ liệu từ file bài giảng PDF chuyên ngành hay tạo sinh câu hỏi tự động mà không làm nghẽn hệ thống.",
+    "Điểm nhấn của đề tài là xử lý bất đồng bộ bằng RabbitMQ, hỗ trợ tạo sinh câu hỏi từ học liệu bằng OpenAI GPT và Google Gemini, đồng thời bảo vệ dữ liệu theo vai trò và phạm vi khoa. Nội dung tài liệu được trích xuất bằng bộ đọc phù hợp định dạng; kết quả AI được kiểm định và vẫn phải qua xét duyệt chuyên môn. Hệ thống có chức năng quản lý độ bao phủ, ma trận và bộ đề nhưng không tổ chức thi trực tuyến."
+  ],
+  [
+    223,
+    "Mục tiêu tổng quát: nghiên cứu và hiện thực hóa một hệ thống thông tin quản lý hiện đại dựa trên kiến trúc Microservices, tích hợp nền tảng quản lý thông điệp RabbitMQ và trí tuệ nhân tạo (AI) để hỗ trợ giảng viên trong việc tạo sinh học liệu và quản lý ngân hàng đề thi trắc nghiệm chuyên ngành. Hệ thống tập trung vào việc đảm bảo tính chính xác, độ bao phủ kiến thức bám sát thực tế đào tạo tại Đại học Kiến trúc Hà Nội và áp dụng các tiêu chuẩn lập trình an toàn tuyệt đối. Hệ thống tập trung hoàn toàn vào khâu Quản lý và Tạo sinh học liệu, tuyệt đối không bao gồm các chức năng tổ chức thi, làm bài hay chấm điểm trực tuyến để đảm bảo đúng phạm vi nghiên cứu của một Hệ thống thông tin chuyên sâu",
+    "Mục tiêu tổng quát là xây dựng hệ thống hỗ trợ tạo sinh, quản lý và xét duyệt ngân hàng câu hỏi trắc nghiệm theo kiến trúc Microservices. RabbitMQ phục vụ tác vụ nền và sự kiện; AI hỗ trợ biên soạn; các cơ chế xác thực, phân quyền và kiểm tra dữ liệu giảm rủi ro trong vận hành. Hệ thống hỗ trợ ma trận và bộ đề từ câu hỏi đã duyệt, không thực hiện tổ chức thi hoặc chấm bài trực tuyến."
+  ],
+  [
+    227,
+    "Tích hợp thành công RabbitMQ làm Message Broker để xử lý bất đồng bộ các tác vụ nặng như trích xuất dữ liệu từ PDF bài giảng hoặc gọi API AI, đảm bảo hệ thống vận hành mượt mà, không bị treo (non-blocking).",
+    "Tích hợp RabbitMQ để xử lý job AI và sự kiện bất đồng bộ, giúp HTTP tiếp nhận tác vụ không phải chờ toàn bộ lượt gọi provider. Khả năng chịu tải và độ trễ thực tế cần được đo, không được suy từ việc có message broker."
+  ],
+  [
+    228,
+    "Triển khai thực tế hệ thống trên môi trường Docker và thiết lập quy trình CI/CD tự động để tối ưu hóa việc vận hành tại địa chỉ nova.io.vn",
+    "Đóng gói bằng Docker và sử dụng workflow GitHub Actions hiện có; địa chỉ web được cung cấp là https://exam.nova.io.vn/. Trạng thái vận hành phải được kiểm chứng theo thời điểm."
+  ],
+  [
+    231,
+    "Xây dựng thuật toán kiểm tra tính chính xác và độ bao phủ (Coverage Analysis) để thống kê, đánh giá chất lượng ngân hàng đề, đảm bảo câu hỏi phủ đủ các chủ đề kiến thức theo yêu cầu của nhà trường.",
+    "Thống kê độ bao phủ theo đơn vị kiến thức có ít nhất một câu APPROVED và báo cáo chỉ tiêu độ khó riêng. Thống kê số lượng không tự chứng minh nội dung câu hỏi đúng hoặc có giá trị sư phạm."
+  ],
+  [
+    234,
+    "Tích hợp Mistral AI để bóc tách cấu trúc và nội dung từ các file PDF bài giảng chuyên ngành có đặc thù phức tạp.",
+    "Trích xuất văn bản PDF bằng Apache PDFBox, tài liệu Word/Excel/PowerPoint bằng Apache POI và bộ đọc văn bản phù hợp. PDF không có lớp chữ có thể bị trả DOCUMENT_REQUIRES_OCR; không mặc định mọi bản quét được đọc đầy đủ."
+  ],
+  [
+    235,
+    "Sử dụng Google Gemini để tự động thiết kế câu hỏi, tạo các phương án nhiễu logic và phân tích độ khó dựa trên bộ ví dụ mẫu (Few-shot prompting) bám sát văn phong sư phạm đại học.",
+    "Gọi GPT hoặc Gemini qua adapter theo cấu hình runtime để sinh đầu ra có cấu trúc. Kiểm định lựa chọn, đáp án và bằng chứng theo chế độ trước khi chuyển kết quả vào luồng câu hỏi nháp."
+  ],
+  [
+    237,
+    "Áp dụng cơ chế xác thực và phân quyền tập trung thông qua Keycloak kết hợp giao thức OAuth2.",
+    "Xác thực nội bộ tại Auth Service bằng mã giảng viên, mật khẩu băm BCrypt, access JWT và refresh token. User Service là nguồn dữ liệu hồ sơ, vai trò và khoa; service nghiệp vụ kiểm tra quyền và phạm vi dữ liệu."
+  ],
+  [
+    241,
+    "Nghiên cứu ứng dụng AI (Google Gemini, Mistral AI) trong việc tạo câu hỏi trắc nghiệm và xử lý nội dung từ file PDF. ",
+    "Nghiên cứu tích hợp GPT/Gemini và chuẩn bị ngữ cảnh từ học liệu tiếng Việt, phân biệt trích xuất tài liệu với tạo sinh nội dung."
+  ],
+  [
+    243,
+    "Nghiên cứu các kỹ thuật bảo mật hệ thống như xác thực, phân quyền bằng Keycloak và phòng chống các lỗi OWASP Top 10. ",
+    "Nghiên cứu Spring Security, JWT, RBAC và phạm vi khoa; kiểm tra đầu vào, mã hóa đầu ra phù hợp ngữ cảnh và các nguy cơ bảo mật ứng dụng web."
+  ],
+  [
+    249,
+    "Trí tuệ nhân tạo: Tập trung nghiên cứu khả năng của AI (Gemini, Mistral) trong việc trích xuất nội dung từ file PDF bài giảng chuyên ngành và tự động thiết kế câu hỏi trắc nghiệm có tính sư phạm đại học.",
+    "AI hỗ trợ tạo sinh câu hỏi từ nội dung được trích xuất. Tính đúng, độ khó dự kiến và phương án nhiễu vẫn cần chuyên gia xét duyệt; không mô tả đầu ra model là kết quả đã bảo đảm chất lượng."
+  ],
+  [
+    255,
+    "Lập trình an toàn: Nghiên cứu áp dụng cơ chế xác thực Keycloak (OAuth2) và ngăn chặn các lỗ hổng bảo mật phổ biến như SQL Injection, XSS, CSRF.",
+    "Áp dụng xác thực JWT, quản lý vòng đời refresh token, phân quyền theo vai trò và khoa; bảo vệ truy vấn, nội dung hiển thị, upload và cấu hình tích hợp theo từng lớp."
+  ],
+  [
+    256,
+    "Triển khai thực tế: Đóng gói hệ thống bằng Docker và thiết lập quy trình CI/CD (GitHub Actions) để vận hành trên môi trường hosting thực tế tại tên miền nova.io.vn.",
+    "Duy trì Docker Compose cho môi trường phát triển và các workflow triển khai hiện có. Không đồng nhất nội dung cấu hình với bằng chứng một lần triển khai đã thành công."
+  ],
+  [
+    265,
+    "Tìm hiểu cơ chế hoạt động của Google Gemini, Mistral AI trong xử lý ngôn ngữ và trích xuất dữ liệu PDF.",
+    "Tìm hiểu GPT/Gemini, truy hồi và ràng buộc đầu ra; đối chiếu mã nguồn trích xuất PDFBox/POI và cơ chế kiểm định kết quả."
+  ],
+  [
+    266,
+    "Nghiên cứu các giải pháp bảo mật như OAuth2, Keycloak và OWASP Top 10.",
+    "Đối chiếu Spring Security, JWT và các biện pháp bảo vệ với implementation, không thay xác thực nội bộ bằng một nhà cung cấp danh tính khác."
+  ],
+  [
+    273,
+    "Kiểm thử chức năng, hiệu năng hệ thống bằng Postman và triển khai trên Docker với tên miền nova.io.vn để đánh giá tính ổn định, bảo mật.",
+    "Kiểm thử có lưu log theo môi trường và thời điểm; phân biệt kiểm thử đơn vị, tích hợp, tải và E2E. Kiểm tra thất bại cũng được lưu để đánh giá giới hạn hệ thống."
+  ],
+  [
+    275,
+    "Ý nghĩa khoa học: đề tài góp phần nghiên cứu và làm rõ khả năng ứng dụng của kiến trúc Microservices kết hợp cùng nền tảng quản lý thông điệp RabbitMQ trong việc xây dựng các hệ thống thông tin giáo dục có độ phức tạp cao. Nghiên cứu đề xuất một mô hình tích hợp đồng bộ giữa xử lý bất đồng bộ (Asynchronous Processing), trí tuệ nhân tạo (Gemini, Mistral AI) và các kỹ thuật lập trình an toàn (Keycloak, OAuth2). Kết quả của đồ án cung cấp cơ sở học thuật về việc tối ưu hóa hiệu năng hệ thống khi xử lý các tác vụ nặng như trích xuất dữ liệu phi cấu trúc từ PDF và tạo sinh nội dung thông minh, đồng thời làm rõ mối quan hệ giữa tính bao phủ kiến thức và chất lượng của ngân hàng đề thi trong môi trường đại học. Đây là nguồn tài liệu tham khảo có giá trị cho các nghiên cứu tiếp theo về hệ thống thông tin quản lý học liệu và an toàn bảo mật trong kiến trúc phân tán.",
+    "Về kỹ thuật, đề tài hiện thực hóa sự phối hợp giữa REST, RabbitMQ, Redis và WebSocket trong hệ thống quản lý ngân hàng câu hỏi có workflow chuyên môn. Việc tách quyền tạo sinh khỏi quyền xét duyệt và lưu vết xử lý giúp kiểm tra nguồn gốc kết quả. Hiệu quả về chất lượng câu hỏi hoặc hiệu năng cần được xác định bằng thực nghiệm có đối chứng, không suy từ lựa chọn công nghệ."
+  ],
+  [
+    277,
+    "Xây dựng hệ thống học liệu AI: hệ thống có khả năng xử lý các file bài giảng PDF chuyên ngành nặng của các Khoa như Xây dựng, Kiến trúc, CNTT để tạo sinh câu hỏi trắc nghiệm bám sát đề cương chi tiết.",
+    "Hỗ trợ giảng viên quản lý học liệu và biên soạn câu hỏi từ nguồn được phép sử dụng; chất lượng trích xuất phụ thuộc định dạng, lớp chữ và cấu trúc tài liệu."
+  ],
+  [
+    278,
+    "Đảm bảo chất lượng sư phạm qua thuật toán độ phủ: thuật toán này giúp quản trị viên chuyên môn nhận diện chính xác các \"vùng lõm\" kiến thức trong ngân hàng đề, đảm bảo bộ đề xuất bản luôn phủ đủ các chủ đề trong chương trình đào tạo của nhà trường.",
+    "Cung cấp thống kê phần kiến thức còn thiếu câu hỏi đã duyệt, hỗ trợ quản trị viên chuyên môn lập phân công; không đánh đồng độ bao phủ số lượng với bảo đảm chất lượng mọi bộ đề."
+  ],
+  [
+    279,
+    "Nâng cao năng suất và hiệu quả quản lý giúp giảng viên tiết kiệm tối đa thời gian trong khâu ra đề, phê duyệt và xuất bản học liệu (PDF/Docx) nhờ pipeline xử lý ngầm của RabbitMQ, tránh tình trạng block hệ thống khi có nhiều người dùng đồng thời.",
+    "Hướng tới giảm thao tác thủ công bằng quy trình tạo sinh và sự kiện nền; mức tiết kiệm thời gian và khả năng xử lý đồng thời chưa được công bố khi thiếu phép đo thực tế."
+  ],
+  [
+    280,
+    "An toàn và bảo mật dữ liệu, các kỹ thuật lập trình an toàn giúp bảo vệ tài sản trí tuệ là ngân hàng đề thi của giảng viên, ngăn chặn các nguy cơ tấn công mạng và đảm bảo tính minh bạch trong việc đánh giá học tập của sinh viên.",
+    "Tăng khả năng kiểm soát truy cập và truy vết thao tác bằng ràng buộc backend, lịch sử xét duyệt và quản lý cấu hình an toàn. Các biện pháp này không phải cam kết an toàn tuyệt đối."
+  ],
+  [
+    331,
+    "1.4.6. Hệ quản trị cơ sở dữ liệu: MongoDB",
+    "1.4.6. Redis và dữ liệu tạm"
+  ],
+  [
+    332,
+    "MongoDB là một hệ quản trị cơ sở dữ liệu NoSQL, được thiết kế theo mô hình lưu trữ dữ liệu dạng document. Khác với các hệ quản trị cơ sở dữ liệu quan hệ, MongoDB không lưu trữ dữ liệu dưới dạng bảng mà sử dụng các document có cấu trúc tương tự JSON, giúp việc biểu diễn dữ liệu trở nên linh hoạt và dễ mở rộng.",
+    "Redis là kho dữ liệu trong bộ nhớ được sử dụng cho OTP, giới hạn truy cập, hiện diện và cache theo chức năng của từng service. Dữ liệu có TTL; PostgreSQL vẫn là nguồn sự thật cho dữ liệu nghiệp vụ."
+  ],
+  [
+    333,
+    "Hình 1.7. Hình ảnh logo MongoDB",
+    "Hình 1.7. Vai trò của Redis trong luồng đọc dữ liệu"
+  ],
+  [
+    334,
+    "Trong MongoDB, dữ liệu được tổ chức thành các collection, mỗi collection chứa nhiều document. Các document trong cùng một collection không bắt buộc phải có cấu trúc giống nhau, cho phép thay đổi schema một cách linh hoạt mà không cần thực hiện các thao tác chỉnh sửa phức tạp như trong hệ quản trị quan hệ. Điều này đặc biệt phù hợp với các hệ thống có dữ liệu thay đổi thường xuyên hoặc không có cấu trúc cố định.",
+    "Cache có thể được đọc trước database, làm mới hoặc loại bỏ khi thay đổi. TTL và chính sách cache phải phù hợp loại dữ liệu; không cache vô hạn hoặc lấy cache thay quyết định quyền nghiệp vụ."
+  ],
+  [
+    335,
+    "Một ưu điểm nổi bật của MongoDB là khả năng mở rộng theo chiều ngang (horizontal scaling). Hệ quản trị này hỗ trợ sharding, cho phép phân tán dữ liệu trên nhiều máy chủ khác nhau, từ đó tăng khả năng xử lý và đáp ứng tốt với các hệ thống có khối lượng dữ liệu lớn. Ngoài ra, MongoDB còn cung cấp cơ chế replication giúp sao lưu dữ liệu và đảm bảo tính sẵn sàng cao.",
+    "Dữ liệu hiện diện chỉ phản ánh phiên còn hiệu lực, không phải thống kê toàn bộ lịch sử truy cập. Số người trực tuyến cần phân biệt người dùng với số tab hoặc kết nối."
+  ],
+  [
+    336,
+    "MongoDB cũng được tối ưu cho các thao tác đọc và ghi với tốc độ cao, đặc biệt khi làm việc với dữ liệu lớn hoặc dữ liệu dạng phi cấu trúc. Việc truy vấn dữ liệu được thực hiện thông qua các câu lệnh linh hoạt, gần với cú pháp JSON, giúp lập trình viên dễ dàng thao tác và xử lý dữ liệu.",
+    "Không lưu mật khẩu, khóa ký hoặc cấu hình bí mật trong dữ liệu trả về client. Các khóa tạm được tổ chức theo phạm vi chức năng và vòng đời cụ thể."
+  ],
+  [
+    337,
+    "Tuy nhiên, do không áp dụng chặt chẽ các ràng buộc như trong cơ sở dữ liệu quan hệ, MongoDB không phải lúc nào cũng phù hợp với các bài toán yêu cầu tính toàn vẹn dữ liệu cao hoặc các mối quan hệ phức tạp. Vì vậy, MongoDB thường được sử dụng kết hợp với các hệ quản trị quan hệ để tận dụng ưu điểm của cả hai mô hình.",
+    "Việc dùng Redis giúp tách dữ liệu tạm khỏi dữ liệu bền vững; kết quả hiệu năng cần được đo dưới tải thực tế."
+  ],
+  [
+    339,
+    "1.4.7. Công nghệ Google Gemini: Giải pháp sinh nội dung thông minh",
+    "1.4.7. Google Gemini trong tích hợp tạo sinh"
+  ],
+  [
+    341,
+    "Google Gemini là mô hình trí tuệ nhân tạo thuộc nhóm Large Language Model (LLM), có khả năng hiểu và xử lý ngôn ngữ tự nhiên để tạo ra nội dung văn bản từ dữ liệu đầu vào. Công nghệ này hỗ trợ xử lý nhiều loại dữ liệu như văn bản, hình ảnh và ngữ cảnh, giúp tăng khả năng tương tác thông minh giữa người dùng và hệ thống.",
+    "Google Gemini được tích hợp qua adapter của AI Service. Provider và model đang dùng được resolver xác định từ cấu hình runtime; chỉ có adapter không đồng nghĩa provider đang sẵn sàng ở mọi môi trường."
+  ],
+  [
+    342,
+    "Gemini có khả năng sinh nội dung tự động như tóm tắt, mô tả và gợi ý thông tin, giúp giảm thời gian xử lý thủ công. Ngoài ra, mô hình còn có khả năng phân tích ngữ cảnh và đưa ra phản hồi phù hợp trong các hệ thống chatbot, hỗ trợ người dùng và xử lý dữ liệu văn bản.",
+    "Yêu cầu tạo sinh định nghĩa số câu, nội dung nguồn, phân loại kiến thức và các điều kiện đầu ra. Hệ thống kiểm tra JSON và quy tắc câu hỏi trước khi coi job thành công."
+  ],
+  [
+    343,
+    "Bên cạnh đó, Gemini có thể tích hợp vào hệ thống thông qua API, cho phép backend giao tiếp và nhận kết quả xử lý linh hoạt. Nhờ khả năng tự động hóa và xử lý ngôn ngữ hiệu quả, Google Gemini góp phần nâng cao tính thông minh cho các hệ thống phần mềm hiện đại.",
+    "Model không có thẩm quyền phê duyệt câu hỏi. Kết quả được lưu dưới dạng ứng viên và tiếp tục workflow chuyên môn tại Question Service."
+  ],
+  [
+    344,
+    "1.4.8. Công nghệ Mistral AI: Tối ưu hóa xử lý và trích xuất tài liệu",
+    "1.4.8. OpenAI GPT và cấu hình model"
+  ],
+  [
+    345,
+    "Hình 1.9. Hình ảnh logo Mistral AI",
+    "Hình 1.9. Luồng chọn provider và model tại AI Service"
+  ],
+  [
+    346,
+    "Mistral AI là công ty phát triển các mô hình trí tuệ nhân tạo (LLM) có hiệu năng cao và tối ưu tài nguyên. Các mô hình của Mistral được thiết kế để cân bằng giữa tốc độ xử lý, độ chính xác và khả năng triển khai trong thực tế.",
+    "OpenAI GPT là provider tạo sinh thứ hai bên cạnh Gemini. Các adapter nằm sau port của ứng dụng, giúp controller và domain không phụ thuộc trực tiếp giao thức gọi API bên ngoài."
+  ],
+  [
+    347,
+    "Mistral AI nổi bật ở khả năng phân tích và trích xuất thông tin từ dữ liệu văn bản. Hệ thống có thể đọc hiểu tài liệu, xác định nội dung quan trọng và chuyển đổi thành dữ liệu có cấu trúc để phục vụ lưu trữ và xử lý. Ngoài ra, Mistral AI hỗ trợ xử lý các tài liệu như PDF và văn bản thô, giúp tự động hóa việc tìm kiếm, tổng hợp và phân tích thông tin. Công nghệ này cũng có ưu điểm về hiệu năng cao và chi phí tài nguyên thấp, phù hợp để tích hợp vào các hệ thống backend xử lý dữ liệu lớn. Nhờ khả năng xử lý dữ liệu nhanh và chính xác, Mistral AI góp phần nâng cao hiệu quả tự động hóa và hỗ trợ xây dựng các hệ thống phần mềm thông minh.",
+    "Cấu hình model được lưu theo cơ chế hiện có và được sử dụng bởi runtime resolver. Cần kiểm chứng bằng job thực tế khi thay model; không suy model hoạt động chỉ từ giá trị dropdown. API key không được hiển thị trong báo cáo hoặc frontend."
+  ],
+  [
+    349,
+    "1.5.1. Keycloak và OAuth2/PKCE",
+    "1.5.1. Xác thực nội bộ và vòng đời tài khoản"
+  ],
+  [
+    350,
+    "Hình 1.10. Hình ảnh logo Keycloak",
+    "Hình 1.10. Luồng xác thực và kiểm tra quyền trong HAU Exam"
+  ],
+  [
+    351,
+    "Keycloak là một hệ thống quản lý danh tính và truy cập (Identity and Access Management – IAM) mã nguồn mở, được phát triển bởi Red Hat. Công cụ này cung cấp các chức năng xác thực (authentication), phân quyền (authorization) và quản lý người dùng một cách tập trung, giúp đơn giản hóa việc triển khai bảo mật trong các hệ thống hiện đại.",
+    "Auth Service quản lý credential, BCrypt, JWT, refresh token và OTP đặt lại mật khẩu. Tài khoản đăng ký mới ở trạng thái PENDING_APPROVAL và chỉ đăng nhập khi được kích hoạt theo quy trình duyệt."
+  ],
+  [
+    352,
+    "Keycloak hỗ trợ nhiều chuẩn xác thực phổ biến như OAuth2, OpenID Connect và SAML. Trong đó, OAuth2 là một giao thức cho phép cấp quyền truy cập tài nguyên mà không cần chia sẻ trực tiếp thông tin đăng nhập. Thay vì gửi username và password cho mỗi dịch vụ, người dùng sẽ được cấp một access token để truy cập các tài nguyên được cho phép.",
+    "User Service quản lý hồ sơ, vai trò, khoa và trạng thái nghiệp vụ. Các thay đổi được đồng bộ sang projection bảo mật của Auth qua luồng sự kiện; không truy cập database chéo service."
+  ],
+  [
+    353,
+    "Trong quá trình xác thực, Keycloak đóng vai trò là máy chủ xác thực trung tâm. Khi người dùng đăng nhập, hệ thống sẽ chuyển hướng đến Keycloak để xác thực thông tin. Sau khi xác thực thành công, Keycloak sẽ cấp token cho client (ứng dụng web hoặc mobile), từ đó client sử dụng token này để gọi các API backend.",
+    "Client đăng nhập bằng mã giảng viên và mật khẩu. Sau xác thực, client sử dụng access JWT để gọi API; refresh token phục vụ làm mới phiên theo quy tắc của Auth."
+  ],
+  [
+    354,
+    "Bên cạnh OAuth2, cơ chế PKCE (Proof Key for Code Exchange) được sử dụng nhằm tăng cường bảo mật, đặc biệt trong các ứng dụng công khai như mobile hoặc SPA (Single Page Application). PKCE hoạt động bằng cách tạo ra một cặp giá trị gồm code verifier và code challenge. Khi thực hiện quá trình cấp token, hệ thống sẽ kiểm tra tính hợp lệ của hai giá trị này để đảm bảo rằng yêu cầu token đến từ đúng client ban đầu, từ đó ngăn chặn các cuộc tấn công như đánh cắp mã ủy quyền (authorization code interception).",
+    "Quên mật khẩu dùng OTP có TTL trong Redis và gửi email qua sự kiện tới Notification. Không diễn giải chức năng đặt lại mật khẩu thành xác thực hai yếu tố cho mọi lần đăng nhập."
+  ],
+  [
+    355,
+    "Việc kết hợp Keycloak với OAuth2 và PKCE giúp hệ thống đạt được mức độ bảo mật cao hơn, giảm thiểu rủi ro liên quan đến việc lộ thông tin đăng nhập và đảm bảo quá trình xác thực diễn ra an toàn. Đồng thời, mô hình xác thực tập trung còn giúp dễ dàng quản lý người dùng, phân quyền và tích hợp với nhiều ứng dụng khác nhau trong cùng một hệ thống.",
+    "Gateway kiểm JWT và định tuyến; service nghiệp vụ tiếp tục xác thực và kiểm tra quyền sở hữu, role, faculty. Không sử dụng Keycloak hoặc luồng đăng nhập OAuth2 Authorization Code/PKCE trong kiến trúc hiện tại."
+  ],
+  [
+    357,
+    "JWT (JSON Web Token) là một chuẩn mở (RFC 7519) dùng để truyền tải thông tin một cách an toàn giữa các bên dưới dạng một đối tượng JSON. Thông tin trong JWT được mã hóa và ký số, giúp đảm bảo tính toàn vẹn và có thể được xác thực mà không cần lưu trạng thái trên server.",
+    "JWT (JSON Web Token) mang các claim dưới dạng JSON được mã hóa biểu diễn Base64url và ký để kiểm tra tính toàn vẹn. JWT có chữ ký không đồng nghĩa payload được mã hóa bí mật; tránh đưa mật khẩu, OTP hoặc secret vào token."
+  ],
+  [
+    358,
+    "Một JWT thường bao gồm ba phần chính: header, payload và signature. Header chứa thông tin về loại token và thuật toán ký (ví dụ HMAC hoặc RSA). Payload chứa các dữ liệu cần truyền tải, thường là thông tin người dùng như id, username, role và thời gian hết hạn. Signature được tạo ra bằng cách mã hóa header và payload cùng với một khóa bí mật hoặc khóa riêng, giúp đảm bảo token không bị thay đổi trong quá trình truyền.",
+    "JWT thường gồm header, payload và signature. Chữ ký được tạo theo thuật toán và khóa cấu hình; bên nhận kiểm tra chữ ký và các claim thời gian, issuer/audience nếu áp dụng. Client gửi token qua Authorization: Bearer."
+  ],
+  [
+    362,
+    "Tuy nhiên, JWT cũng tồn tại một số hạn chế. Do token chứa thông tin được mã hóa nhưng không được mã hóa hoàn toàn (chỉ được encode), nên không nên lưu các dữ liệu nhạy cảm trong payload. Ngoài ra, việc thu hồi token trước thời hạn (revocation) khá khó khăn nếu không có cơ chế bổ sung như blacklist hoặc sử dụng refresh token.",
+    "Thu hồi trước hạn và làm mới phiên cần cơ chế bổ sung phù hợp. Không xem việc xóa token phía giao diện là bằng chứng token đó đã bị vô hiệu hóa ở backend."
+  ],
+  [
+    367,
+    "RBAC giúp đơn giản hóa việc quản lý phân quyền, giảm sai sót và tăng tính nhất quán trong hệ thống. Mô hình này thường được áp dụng với các vai trò như Admin, Manager và User, tương ứng với các mức quyền khác nhau. Trong các hệ thống hiện đại, RBAC thường được kết hợp với JWT để lưu thông tin vai trò trong token và kiểm tra quyền truy cập ở phía backend. Nhờ tính đơn giản và hiệu quả, RBAC là giải pháp phân quyền phổ biến trong nhiều hệ thống phần mềm hiện nay.",
+    "HAU Exam dùng đúng ba role SYSTEM_ADMIN, SUBJECT_ADMIN và USER; kết hợp quyền sở hữu và phạm vi khoa ở service nghiệp vụ. Không xây permission matrix động hoặc role STUDENT cho luồng làm bài trực tuyến."
+  ],
+  [
+    405,
+    "Quá trình input sanitization thường bao gồm hai bước chính là validation và filtering. Validation là việc kiểm tra dữ liệu có đúng định dạng và thỏa mãn các điều kiện yêu cầu hay không, ví dụ như kiểm tra email có đúng định dạng, số điện thoại có đủ ký tự hoặc giá trị nhập vào có nằm trong khoảng cho phép. Filtering là quá trình loại bỏ hoặc thay thế các ký tự đặc biệt có thể gây nguy hiểm, chẳng hạn như các thẻ <script> hoặc các ký tự có thể bị lợi dụng trong câu lệnh SQL.",
+    "Validation kiểm tra định dạng, kiểu, độ dài và business rule. Chống SQL Injection dựa trên truy vấn tham số hóa; chống XSS cần xử lý nội dung HTML và encode đầu ra đúng ngữ cảnh. Không dùng thao tác xóa mọi ký tự đặc biệt để thay thế các cơ chế này."
+  ],
+  [
+    411,
+    "Mặc định, trình duyệt áp dụng chính sách cùng nguồn (Same-Origin Policy), nghĩa là chỉ cho phép các request được thực hiện trong cùng một origin. Tuy nhiên, trong các hệ thống hiện đại, frontend và backend thường được triển khai trên các domain hoặc port khác nhau. Do đó, cần cấu hình CORS để cho phép các request hợp lệ từ các nguồn khác truy cập vào hệ thống.",
+    "Chính sách cùng nguồn giới hạn việc script đọc phản hồi cross-origin; không ngăn mọi loại request đi tới server. CORS không phải cơ chế xác thực hoặc thay thế kiểm tra quyền ở backend."
+  ],
+  [
+    428,
+    "Quản trị viên hệ thống là người có quyền hạn cao nhất trong toàn bộ hệ thống. Đây là những cán bộ kỹ thuật hoặc nhân viên IT của nhà trường, chịu trách nhiệm vận hành và duy trì hệ thống hoạt động ổn định. Quản trị viên hệ thống có toàn quyền truy cập vào tất cả các chức năng, bao gồm quản lý tài khoản người dùng, phân quyền, cấu hình hệ thống và theo dõi nhật ký hoạt động. Đối tượng này yêu cầu có kiến thức kỹ thuật nhất định để quản lý hạ tầng và xử lý các sự cố phát sinh trong quá trình vận hành.",
+    "SYSTEM_ADMIN quản lý tài khoản, role, khoa, cấu hình và giám sát. Vai trò này không được mặc định có quyền xét duyệt chuyên môn hoặc quản lý mọi ngân hàng câu hỏi; thẩm quyền đó thuộc SUBJECT_ADMIN trong phạm vi khoa."
+  ],
+  [
+    437,
+    "Quản lý danh mục hệ thống: cần thiết lập và duy trì danh mục khoa, ngành học, môn học và đề cương chi tiết các môn thi trắc nghiệm của Đại học Kiến trúc Hà Nội làm nền tảng cho toàn bộ hệ thống.",
+    "Danh mục khoa do User Service sở hữu; môn học và cấu trúc kiến thức do Question Service sở hữu, với kiểm tra phạm vi chuyên môn."
+  ],
+  [
+    453,
+    "Đăng nhập: Hệ thống cho phép người dùng đăng nhập bằng tài khoản và mật khẩu thông qua cơ chế xác thực tập trung Keycloak theo giao thức OAuth2. Sau khi xác thực thành công, hệ thống cấp phát JWT Token để người dùng truy cập các tài nguyên được phép.",
+    "Đăng nhập bằng lecturerCode và mật khẩu qua Auth Service. Auth kiểm credential và trạng thái, cấp access JWT cùng refresh token theo contract; không chuyển hướng tới Keycloak."
+  ],
+  [
+    457,
+    "- \tXác thực hai yếu tố: Hệ thống hỗ trợ xác thực hai yếu tố qua OTP gửi về email cho các tài khoản có quyền hạn cao như Quản trị viên hệ thống và Quản trị viên chuyên môn.",
+    "Quên mật khẩu: OTP có TTL và quy trình xác minh/đặt lại mật khẩu. Không khẳng định có MFA cho tài khoản quản trị nếu chưa có implementation tương ứng."
+  ],
+  [
+    459,
+    "Quản lý ngành học: Hệ thống cho phép thêm, sửa, xóa và xem danh sách các ngành học tại Đại học Kiến trúc Hà Nội như Xây dựng dân dụng và công nghiệp, Kiến trúc, Kỹ thuật môi trường đô thị và các ngành khác.",
+    "Quản lý khoa tại User Service và môn học trong Question Service. Không mô tả một module ngành học độc lập khi chưa có contract dữ liệu tương ứng."
+  ],
+  [
+    461,
+    "Quản lý đề cương chi tiết: Hệ thống lưu trữ cấu trúc đề cương của từng môn học theo hình cây phân cấp gồm Môn học, Chương và Chủ đề kiến thức. Đây là cơ sở để tính toán độ bao phủ kiến thức của ngân hàng đề thi.",
+    "Cấu trúc phân cấp là môn học → chương → chủ đề → đơn vị kiến thức. Quan hệ cha con và thứ tự được kiểm tra ở backend."
+  ],
+  [
+    468,
+    "-\tGắn nhãn câu hỏi: Giảng viên có thể gắn thẻ từ khóa cho câu hỏi để phân loại và tìm kiếm nhanh hơn.",
+    "Phân loại câu hỏi theo môn, chương, chủ đề, đơn vị kiến thức, độ khó, nguồn và trạng thái. Không giả định có module tag tùy ý nếu chưa được triển khai."
+  ],
+  [
+    470,
+    "Tải lên tài liệu PDF: Giảng viên tải lên file PDF bài giảng hoặc giáo trình chuyên ngành. Hệ thống hỗ trợ các tài liệu chuyên ngành phức tạp có chứa hình ảnh, sơ đồ kỹ thuật đặc thù của các ngành tại HAU.",
+    "Tải học liệu theo định dạng và giới hạn của backend. PDFBox/POI trích xuất nội dung; kết quả có thể thiếu công thức, bảng hoặc thứ tự đọc và cần kiểm tra."
+  ],
+  [
+    471,
+    "Trích xuất nội dung từ PDF: Hệ thống sử dụng Mistral AI để bóc tách và phân tích nội dung văn bản từ file PDF bài giảng một cách tự động thông qua pipeline xử lý bất đồng bộ với RabbitMQ.",
+    "PDF được đọc bằng PDFBox; Word, Excel, PowerPoint dùng Apache POI. Tài liệu PDF không có lớp chữ có thể cần OCR ngoài đường trích xuất hiện tại."
+  ],
+  [
+    472,
+    "Sinh câu hỏi trắc nghiệm tự động: Dựa trên nội dung đã trích xuất, hệ thống sử dụng Google Gemini kết hợp với kỹ thuật Few-shot Prompting để sinh ra các câu hỏi trắc nghiệm có chất lượng sư phạm cao, bám sát nội dung tài liệu và sử dụng đúng thuật ngữ chuyên ngành.",
+    "GPT/Gemini nhận prompt và ngữ cảnh để sinh đối tượng câu hỏi. Backend kiểm định cấu trúc và rule; chuyên gia quyết định tính đúng và độ phù hợp."
+  ],
+  [
+    480,
+    "Phân tích độ bao phủ theo chương: Hệ thống tự động tính toán tỉ lệ phần trăm số câu hỏi đã có trong ngân hàng đề so với yêu cầu tối thiểu của từng chương trong đề cương chi tiết.",
+    "Độ bao phủ kiến thức bằng số đơn vị kiến thức có ít nhất một câu APPROVED chia tổng đơn vị kiến thức của môn. Khi tổng bằng không phải xử lý rõ trạng thái, không tự kết luận đủ kiến thức."
+  ],
+  [
+    481,
+    "Phân tích độ bao phủ theo chủ đề: hệ thống xác định các chủ đề kiến thức chưa có câu hỏi hoặc chưa đủ số lượng câu hỏi theo từng mức độ khó, giúp quản trị viên chuyên môn nhận diện các vùng kiến thức còn thiếu hụt trong ngân hàng đề.",
+    "Số câu và chỉ tiêu dễ/trung bình/khó được báo cáo riêng theo cấu trúc. Câu nháp, chờ duyệt hoặc lưu trữ không được tính như câu APPROVED đang sử dụng."
+  ],
+  [
+    482,
+    "-\tHiển thị báo cáo trực quan: kết quả phân tích được hiển thị dưới dạng biểu đồ trực quan như biểu đồ radar hoặc biểu đồ cột, giúp người dùng dễ dàng nhận biết các vùng kiến thức cần bổ sung thêm câu hỏi.",
+    "Giao diện hiển thị phần kiến thức còn thiếu và phân bố câu hỏi từ dữ liệu backend. Không khẳng định có loại biểu đồ hoặc xuất báo cáo chưa được xác minh."
+  ],
+  [
+    489,
+    "Thời gian phản hồi API: Các API thông thường như đăng nhập, truy vấn danh sách câu hỏi và tìm kiếm phải trả về kết quả trong vòng dưới 2 giây trong điều kiện tải bình thường.",
+    "Thời gian phản hồi API cần được đo theo endpoint, tải, cấu hình môi trường và phân vị. Mốc dưới 2 giây là mục tiêu tham khảo, không phải kết quả đo đã đạt."
+  ],
+  [
+    490,
+    "Xử lý bất đồng bộ: Các tác vụ nặng như trích xuất nội dung từ file PDF bài giảng và gọi API AI để sinh câu hỏi phải được xử lý hoàn toàn bất đồng bộ thông qua RabbitMQ, không được làm chậm hoặc gián đoạn các luồng nghiệp vụ khác trong hệ thống.",
+    "Job AI được tiếp nhận bất đồng bộ; việc dùng hàng đợi không bảo đảm mọi endpoint đều non-blocking hoặc không tranh chấp tài nguyên."
+  ],
+  [
+    491,
+    "Khả năng chịu tải đồng thời: Hệ thống phải đảm bảo hoạt động ổn định khi có ít nhất 100 người dùng truy cập đồng thời, đặc biệt trong các giai đoạn cao điểm như trước kỳ thi hoặc khi có nhiều giảng viên cùng upload PDF.",
+    "Chưa có kết quả tải 100 người dùng đồng thời để công bố. Cần quy định kịch bản, thời gian thử, cấu hình và tỷ lệ lỗi trước đánh giá."
+  ],
+  [
+    492,
+    "-\tTốc độ sinh câu hỏi AI: Quá trình trích xuất PDF và sinh câu hỏi từ một tài liệu bài giảng thông thường phải hoàn tất trong vòng tối đa 5 phút, đảm bảo giảng viên không phải chờ đợi quá lâu.",
+    "Thời gian tạo sinh phụ thuộc tài liệu, model, số câu, retry và quota provider. Không cam kết mọi tài liệu hoàn tất dưới 5 phút khi chưa có phép đo."
+  ],
+  [
+    494,
+    "Xác thực tập trung: Toàn bộ quá trình xác thực người dùng phải được thực hiện thông qua Keycloak theo giao thức OAuth2 với luồng Authorization Code Flow kết hợp PKCE, đảm bảo không có mật khẩu nào được lưu trữ trực tiếp trong cơ sở dữ liệu của hệ thống.",
+    "Auth lưu password_hash BCrypt, không lưu mật khẩu dạng rõ. Spring Security kiểm JWT; không có Keycloak/PKCE hoặc yêu cầu mọi mật khẩu được ủy thác ra IdP ngoài."
+  ],
+  [
+    495,
+    "Phân quyền chặt chẽ: Mọi request gửi đến hệ thống phải được kiểm tra JWT Token và phân quyền theo vai trò tại API Gateway trước khi được điều hướng đến các service nội bộ. Không có service nào được phép truy cập trực tiếp từ bên ngoài mà không qua API Gateway.",
+    "Gateway kiểm JWT ở cổng vào; service nghiệp vụ kiểm tra lại và áp dụng rule theo dữ liệu. Gateway không có database nghiệp vụ hoặc quyết định quyền sở hữu câu hỏi."
+  ],
+  [
+    497,
+    "Chống XSS và CSRF: Hệ thống phải thực hiện làm sạch và mã hóa toàn bộ dữ liệu đầu vào tại API Gateway và giao diện ReactJS, đồng thời cấu hình chính sách CORS chặt chẽ chỉ cho phép các domain được xác nhận là nova.io.vn và api.nova.io.vn truy cập vào API.",
+    "Bảo vệ XSS bằng xử lý nội dung rich text và encode hiển thị; CORS chỉ cho origin phù hợp cấu hình. Cấu hình CSRF phải gắn với cơ chế gửi credential; không tuyên bố bật CSRF token khi security chain thực tế vô hiệu hóa CSRF."
+  ],
+  [
+    498,
+    "Mã hóa truyền tải: Toàn bộ giao tiếp giữa client và server, cũng như giữa các microservice với nhau, phải được mã hóa bằng giao thức SSL/TLS để ngăn chặn nghe lén dữ liệu trên đường truyền.",
+    "HTTPS bảo vệ giao tiếp ngoài khi triển khai phù hợp. Không khẳng định tất cả REST nội bộ hoặc message broker đều đã dùng TLS/mTLS nếu chưa được cấu hình và kiểm chứng."
+  ],
+  [
+    534,
+    "Lớp bảo vệ ngoài cùng là API Gateway, đóng vai trò cổng vào duy nhất của toàn bộ hệ thống, chịu trách nhiệm xác thực JWT Token, lọc các request độc hại và áp dụng Rate Limiting. Phía sau API Gateway, mỗi service chỉ giao tiếp với nhau trong mạng nội bộ Docker và không có service nào được phép truy cập trực tiếp từ bên ngoài. Keycloak được tích hợp làm Identity Provider tập trung, đảm bảo quản lý danh tính nhất quán và an toàn theo chuẩn OAuth2. Ngoài ra, các kỹ thuật lập trình an toàn như Parameterized Queries, Input Sanitization và mã hóa SSL/TLS được áp dụng xuyên suốt ở mọi tầng của hệ thống.",
+    "Bảo vệ theo chiều sâu gồm Gateway, Spring Security tại service, validation và authorization trong application/domain. JWT được cấp bởi Auth; JWKS đến từ Auth theo cấu hình, không từ Keycloak. Không có API Gateway truy cập database hoặc gánh business logic."
+  ],
+  [
+    537,
+    "Toàn bộ các service được đóng gói bằng Docker, đảm bảo môi trường chạy hoàn toàn nhất quán từ máy phát triển cho đến server production. Quy trình CI/CD được tự động hóa hoàn toàn thông qua GitHub Actions, cho phép mỗi lần đẩy code lên nhánh chính sẽ tự động kích hoạt quá trình build, kiểm thử và triển khai lên server mà không cần bất kỳ thao tác thủ công nào. Hệ thống được triển khai thực tế tại tên miền nova.io.vn với đầy đủ chứng chỉ SSL, sẵn sàng phục vụ người dùng thực tế tại Đại học Kiến trúc Hà Nội.",
+    "Repository có Docker Compose cho local và workflow build/push image lên GHCR, deploy tới K3s qua self-hosted runner. Cấu hình hiện có không được trình bày thành bằng chứng mọi lần push đều vượt test hoặc có cổng duyệt production."
+  ],
+  [
+    539,
+    "Khác với các hệ thống chỉ tích hợp AI như một tính năng phụ, mục tiêu của hệ thống là đưa AI vào trung tâm của quy trình xây dựng ngân hàng đề thi. Kiến trúc được thiết kế để AI Service và AI Worker hoạt động như những thành viên đầy đủ trong hệ sinh thái Microservices, có khả năng xử lý tài liệu chuyên ngành phức tạp đặc thù của các ngành tại HAU như Hình học họa hình, Vật liệu xây dựng và Kết cấu bê tông cốt thép.",
+    "AI Service sở hữu tài liệu, job, adapter và consumer. Không tách AI Worker deployable hoặc File Service. Question giữ taxonomy, quyền sở hữu câu hỏi và xét duyệt theo khoa."
+  ],
+  [
+    540,
+    "Việc kết hợp Mistral AI cho tác vụ trích xuất nội dung PDF và Google Gemini cho tác vụ sinh câu hỏi được thiết kế thành một pipeline xử lý rõ ràng, đảm bảo chất lượng đầu ra ổn định và có thể kiểm soát thông qua kỹ thuật Few-shot Prompting với bộ ví dụ mẫu chuyên ngành.",
+    "Trích xuất dùng PDFBox/POI; chuẩn bị ngữ cảnh và adapter GPT/Gemini phục vụ tạo sinh. Hệ thống lưu kết quả có cấu trúc và metadata; chưa có phép đo để khẳng định chất lượng đầu ra ổn định với mọi học liệu."
+  ],
+  [
+    543,
+    "Hệ thống Quản lý Ngân hàng câu hỏi trắc nghiệm được xây dựng theo kiến trúc Microservices, trong đó toàn bộ ứng dụng được phân tách thành 9 service độc lập, mỗi service đảm nhiệm một nhóm nghiệp vụ riêng biệt và giao tiếp với nhau thông qua các cơ chế được định nghĩa rõ ràng. Mô hình kiến trúc tổng thể của hệ thống được mô tả chi tiết như sau:",
+    "Kiến trúc gồm đúng tám Spring services: Eureka, Gateway, Auth, User, Question, Exam, AI, Notification. Trong đó Eureka/Gateway là hạ tầng ứng dụng; sáu service còn lại sở hữu các phần nghiệp vụ và database theo phạm vi trách nhiệm."
+  ],
+  [
+    545,
+    "Ứng dụng Web (ReactJS) là giao diện chính của hệ thống, được xây dựng bằng ReactJS và triển khai tại tên miền nova.io.vn. Đây là nền tảng đầy đủ tính năng nhất, phục vụ tất cả các nhóm người dùng từ Quản trị viên hệ thống, Quản trị viên chuyên môn, Giảng viên cho đến Sinh viên. Giao diện Web cung cấp toàn bộ các chức năng của hệ thống bao gồm quản lý câu hỏi, phê duyệt, sinh câu hỏi AI, kiểm tra độ bao phủ.",
+    "React/Vite là giao diện web chính cho ba role. Địa chỉ triển khai được cung cấp là https://exam.nova.io.vn/. Không có role sinh viên làm bài trong phạm vi hiện tại."
+  ],
+  [
+    546,
+    "Ứng dụng Mobile (React Native) được phát triển dành cho thiết bị di động, hỗ trợ cả nền tảng iOS và Android. Ứng dụng Mobile tập trung vào các chức năng thiết yếu nhất mà người dùng cần truy cập nhanh chóng khi di chuyển, bao gồm xem thông báo, quản lý hồ sơ cá nhân, xem danh sách câu hỏi. Cả hai nền tảng Web và Mobile đều giao tiếp với backend thông qua cùng một điểm truy cập duy nhất là API Gateway tại api.nova.io.vn.",
+    "Mobile React Native/Expo sử dụng cùng API qua Gateway và có điều hướng theo role. Chức năng và mức ổn định trên Android/iOS cần kiểm tra trên thiết bị, không suy ngang bằng web từ cấu trúc thư mục."
+  ],
+  [
+    548,
+    "Thứ nhất, API Gateway thực hiện xác thực và ủy quyền bằng cách kiểm tra tính hợp lệ của JWT Token trong mỗi request thông qua việc tải bộ khóa công khai từ Keycloak theo cơ chế JWKS URI. Chỉ những request có token hợp lệ mới được phép tiếp tục đi vào hệ thống.",
+    "Gateway kiểm chữ ký và claim JWT bằng cấu hình JWKS của Auth, áp dụng CORS và các cơ chế bảo vệ cổng vào. Quyền chuyên môn vẫn được kiểm tra tại service sở hữu domain."
+  ],
+  [
+    549,
+    "Thứ hai, API Gateway thực hiện định tuyến thông minh, điều hướng request đến đúng service nội bộ dựa trên đường dẫn URL. Cụ thể, các request có đường dẫn bắt đầu bằng /api/auth được chuyển đến Auth Service, /api/users đến User Service, /api/questions đến Question Service và tương tự cho các service còn lại.",
+    "API sử dụng prefix /api/v1, chẳng hạn /api/v1/auth, /api/v1/users và /api/v1/questions. Service nội bộ dùng discovery/direct REST theo contract, không vòng qua Gateway cho mọi lời gọi."
+  ],
+  [
+    550,
+    "Thứ ba, API Gateway là tuyến phòng thủ đầu tiên chống lại các cuộc tấn công bảo mật, thực hiện lọc và làm sạch dữ liệu đầu vào để chống XSS, áp dụng Rate Limiting để ngăn chặn tấn công DDoS và ghi lại toàn bộ nhật ký truy cập vào bảng api_logs.",
+    "Gateway hỗ trợ rate limit, correlation ID và logging an toàn theo cấu hình. Không có bảng api_logs nghiệp vụ tại Gateway; tránh mô tả mọi XSS đều được xử lý bằng một bộ lọc tại cổng vào."
+  ],
+  [
+    551,
+    "Tầng Dịch vụ (Service Layer) bao gồm 8 microservice nghiệp vụ, mỗi service hoạt động độc lập và có trách nhiệm rõ ràng:",
+    "Sáu service nghiệp vụ phối hợp qua REST và sự kiện, cùng Eureka/Gateway tạo thành tám Spring services:"
+  ],
+  [
+    552,
+    "Auth Service chịu trách nhiệm quản lý toàn bộ vòng đời xác thực của người dùng. Service này tích hợp với Keycloak để thực hiện đăng nhập theo giao thức OAuth2 với luồng Authorization Code Flow kết hợp PKCE, cấp phát và thu hồi JWT Token, quản lý Refresh Token và hỗ trợ xác thực hai yếu tố qua OTP email. Auth Service không lưu trữ mật khẩu người dùng mà ủy thác hoàn toàn cho Keycloak.",
+    "Auth Service sở hữu credential, BCrypt, access JWT, refresh token, OTP và projection bảo mật cần thiết. Nó không sở hữu đầy đủ hồ sơ, avatar hoặc danh mục khoa."
+  ],
+  [
+    553,
+    "User Service quản lý thông tin hồ sơ người dùng trong hệ thống, bao gồm thông tin cá nhân, vai trò và trạng thái tài khoản. Service này đồng bộ thông tin danh tính từ Keycloak thông qua trường keycloak_id và thực hiện kiểm soát phân quyền theo mô hình RBAC với bốn vai trò chính là ADMIN, PROFESSIONAL_ADMIN, INSTRUCTOR và STUDENT. Toàn bộ truy vấn cơ sở dữ liệu được thực hiện thông qua JPA/Hibernate để đảm bảo an toàn trước SQL Injection.",
+    "User Service sở hữu hồ sơ, lecturerCode, fullName, khoa, vai trò và trạng thái. Các role chính thức là SYSTEM_ADMIN, SUBJECT_ADMIN, USER; thay đổi hồ sơ/quyền được đồng bộ bằng contract hiện có."
+  ],
+  [
+    554,
+    "Question Service là service lõi của toàn bộ hệ thống, quản lý ngân hàng câu hỏi trắc nghiệm và cấu trúc đề cương kiến thức. Service này lưu trữ và quản lý toàn bộ câu hỏi theo cấu trúc phân cấp từ Môn học xuống Chương rồi đến Chủ đề kiến thức, đồng thời thực hiện tính toán thuật toán độ bao phủ kiến thức để báo cáo các vùng thiếu hụt trong ngân hàng đề. Khi giảng viên yêu cầu sinh câu hỏi từ PDF, Question Service đóng vai trò Producer, tạo Job và đẩy vào hàng đợi RabbitMQ.",
+    "Question Service quản lý môn, chương, chủ đề, đơn vị kiến thức, câu hỏi, lựa chọn, phân công, coverage và lịch sử xét duyệt. AI job được tạo ở AI Service, không tại Question."
+  ],
+  [
+    555,
+    "AI Service là bộ não xử lý trí tuệ nhân tạo của hệ thống, chịu trách nhiệm tích hợp với các API AI bên ngoài. Service này sử dụng Mistral AI để trích xuất và phân tích nội dung từ các tài liệu PDF chuyên ngành phức tạp, sau đó sử dụng Google Gemini kết hợp kỹ thuật Few-shot Prompting để sinh ra câu hỏi trắc nghiệm chất lượng cao. Toàn bộ phản hồi thô từ AI được lưu vào MongoDB trước khi được chuẩn hóa và chuyển sang PostgreSQL.",
+    "AI Service quản lý học liệu, trích xuất, truy hồi/ngữ cảnh, GPT/Gemini, kết quả và bản ghi xử lý. Dữ liệu bền vững của module nằm trong PostgreSQL; storage giữ tệp và database giữ metadata."
+  ],
+  [
+    556,
+    "AI Worker Service đóng vai trò Consumer trong kiến trúc bất đồng bộ, liên tục lắng nghe hàng đợi RabbitMQ để nhận và xử lý các Job được tạo bởi Question Service. Khi nhận được Job, AI Worker gọi AI Service để thực hiện trích xuất PDF và sinh câu hỏi, cập nhật trạng thái Job trong cơ sở dữ liệu và thông báo kết quả khi hoàn tất. Cơ chế này đảm bảo các tác vụ AI nặng được xử lý hoàn toàn trong nền mà không ảnh hưởng đến trải nghiệm người dùng.",
+    "Consumer xử lý job nằm trong infrastructure/rabbitmq của AI Service. Consumer nhận event, kiểm tra xử lý trùng, cập nhật job và thực hiện luồng AI; không triển khai AI Worker service riêng."
+  ],
+  [
+    558,
+    "File Service quản lý toàn bộ vòng đời của các file trong hệ thống bao gồm nhận và lưu trữ file PDF bài giảng do giảng viên tải lên, lưu trữ các bộ câu hỏi đã xuất bản và quản lý hình ảnh sơ đồ được trích xuất từ tài liệu chuyên ngành. File Service sử dụng MinIO làm hệ thống lưu trữ đối tượng tương thích S3 và cung cấp URL truy cập cho các service khác khi cần.",
+    "Exam Service quản lý ma trận, mẫu, đề và phiên bản; lấy ứng viên từ Question qua API và chỉ dùng câu đủ điều kiện APPROVED. Lưu trữ tệp được đóng gói trong module/service hiện có, không tạo File Service."
+  ],
+  [
+    559,
+    "Tầng Truyền thông (Messaging Layer) RabbitMQ đóng vai trò là Message Broker trung tâm, kết nối các service trong hệ thống thông qua cơ chế truyền thông bất đồng bộ. RabbitMQ quản lý các hàng đợi tin nhắn chính bao gồm hàng đợi AI_GEN_QUESTION cho tác vụ sinh câu hỏi, hàng đợi PDF_EXTRACT cho tác vụ trích xuất PDF và hàng đợi NOTIFICATION_QUEUE cho các thông báo hệ thống. Ngoài ra, RabbitMQ được cấu hình thêm Dead Letter Queue để xử lý các tin nhắn thất bại, đảm bảo không mất dữ liệu trong quá trình xử lý.",
+    "Ví dụ topology thực tế của AI: ai.exchange, routing key ai.generation.requested, queue ai.generation.queue, retry queue ai.generation.retry.queue và DLQ ai.generation.dlq. Phân biệt publisher confirm với consumer ACK; idempotency vẫn cần khi redelivery."
+  ],
+  [
+    561,
+    "PostgreSQL là cơ sở dữ liệu chính được sử dụng bởi hầu hết các service bao gồm User Service, Question Service, Exam Manager, AI Worker, Notification Service và File Service. PostgreSQL được lựa chọn nhờ khả năng đảm bảo tính toàn vẹn dữ liệu theo chuẩn ACID, hỗ trợ các truy vấn phức tạp và phù hợp với dữ liệu có cấu trúc quan hệ chặt chẽ như câu hỏi, người dùng.",
+    "PostgreSQL có thể dùng chung một server development nhưng tách database logic theo Auth, User, Question, Exam, AI và Notification. Quan hệ nội bộ có foreign key; ID xuyên service là logical reference."
+  ],
+  [
+    562,
+    "MongoDB được sử dụng riêng bởi AI Service để lưu trữ phản hồi thô từ các API AI dưới dạng JSON linh hoạt. Việc lựa chọn MongoDB cho mục đích này xuất phát từ đặc điểm dữ liệu trả về từ API AI có cấu trúc không cố định và thay đổi tùy theo phiên bản model, phù hợp với khả năng lưu trữ schema linh hoạt của MongoDB.",
+    "Redis phục vụ dữ liệu tạm/cache. Tệp và ảnh được xử lý bởi adapter storage của module tương ứng, có quy ước Cloudinary/local theo cấu hình. Không có MongoDB, MinIO bắt buộc hoặc File Service trong kiến trúc được chốt."
+  ],
+  [
+    567,
+    "Trong hệ thống Microservice, RabbitMQ được sử dụng để giao tiếp giữa các service theo cơ chế bất đồng bộ (asynchronous). Thay vì các service gọi trực tiếp lẫn nhau, message sẽ được gửi thông qua RabbitMQ nhằm giảm sự phụ thuộc giữa các thành phần trong hệ thống. Điều này giúp tăng khả năng mở rộng, nâng cao hiệu năng và đảm bảo hệ thống hoạt động ổn định khi xử lý nhiều request đồng thời.",
+    "RabbitMQ dùng cho sự kiện và tác vụ nền; REST vẫn dùng cho query/command cần kết quả ngay. Phát sự kiện giảm sự phụ thuộc về thời điểm xử lý nhưng không tự loại bỏ mọi liên kết hoặc mọi failure mode của hệ phân tán."
+  ],
+  [
+    571,
+    "Hệ thống được thiết kế theo mô hình bảo mật tập trung nhằm đảm bảo an toàn cho dữ liệu và kiểm soát truy cập giữa các thành phần trong kiến trúc Microservice. Để thực hiện điều này, hệ thống sử dụng Keycloak kết hợp với chuẩn OAuth2 và JWT Token để xác thực và phân quyền người dùng.",
+    "Xác thực do Auth Service quản lý; User là nguồn dữ liệu hồ sơ/quyền/khoa; Gateway và các resource service kiểm token, còn application/domain kiểm rule theo dữ liệu."
+  ],
+  [
+    572,
+    "Trong mô hình này, Keycloak đóng vai trò là Identity Provider (IdP), chịu trách nhiệm quản lý tài khoản, xác thực đăng nhập và cấp token cho người dùng. Khi người dùng thực hiện đăng nhập từ ứng dụng web hoặc mobile, request sẽ được chuyển đến Keycloak để kiểm tra thông tin tài khoản. Nếu xác thực thành công, Keycloak sẽ cấp Access Token và Refresh Token cho client.",
+    "Client gửi lecturerCode và mật khẩu tới endpoint đăng nhập. Sau khi kiểm BCrypt và trạng thái, Auth trả phiên theo contract. Không có chuyển hướng đăng nhập qua IdP ngoài."
+  ],
+  [
+    574,
+    "Hệ thống sử dụng chuẩn OAuth2 nhằm tách biệt quá trình xác thực và truy cập tài nguyên. Thay vì lưu session trực tiếp trên server, toàn bộ thông tin xác thực được quản lý thông qua token, giúp hệ thống phù hợp với kiến trúc Microservice và dễ dàng mở rộng.",
+    "Access JWT dùng cho API; refresh token dùng cho làm mới theo chính sách của Auth. Trạng thái token và projection quyền cần đồng bộ; không suy rằng JWT luôn không cần bất kỳ dữ liệu server nào."
+  ],
+  [
+    575,
+    "Ngoài xác thực, hệ thống còn áp dụng cơ chế phân quyền RBAC (Role-Based Access Control). Trong Keycloak, người dùng được gán các role như: Admin, Lecturer, Student. ",
+    "Ba role SYSTEM_ADMIN, SUBJECT_ADMIN và USER được xử lý theo RBAC cùng faculty scope. Thông tin nhận từ client phải được đối chiếu danh tính đã xác thực."
+  ],
+  [
+    577,
+    "Admin có quyền quản lý toàn bộ hệ thống ",
+    "SYSTEM_ADMIN quản lý tài khoản, khoa, cấu hình và giám sát; không xét duyệt chuyên môn."
+  ],
+  [
+    578,
+    "Lecturer có quyền tạo và phê duyệt câu hỏi ",
+    "SUBJECT_ADMIN xét duyệt câu hỏi và quản lý nội dung trong khoa được phân công; không có quyền mặc định với khoa khác."
+  ],
+  [
+    579,
+    "Student chỉ được phép xem hoặc làm bài kiểm tra ",
+    "USER tạo và quản lý nội dung của mình, nhận phân công, sử dụng AI và gửi duyệt; không có luồng sinh viên làm bài trực tuyến."
+  ],
+  [
+    580,
+    "Để bảo vệ dữ liệu truyền tải giữa client và server, hệ thống sử dụng giao thức HTTPS kết hợp TLS nhằm mã hóa dữ liệu trong quá trình truyền thông. Điều này giúp ngăn chặn nguy cơ đánh cắp token hoặc nghe lén dữ liệu trên mạng.",
+    "HTTPS được sử dụng ở cổng truy cập triển khai khi có chứng chỉ phù hợp. Bảo vệ các kết nối nội bộ là hạng mục phải kiểm tra theo cấu hình thực tế, không mặc nhiên có mTLS."
+  ],
+  [
+    587,
+    "Đối với giao tiếp nội bộ giữa các microservice, hệ thống cũng yêu cầu xác thực token nhằm đảm bảo chỉ các service hợp lệ mới có thể truy cập tài nguyên hoặc gửi request đến nhau.",
+    "REST nội bộ sử dụng xác thực theo contract từng endpoint (JWT hoặc internal service token theo cấu hình). Không in giá trị token, khóa mã hóa hoặc mật khẩu trong log và báo cáo."
+  ],
+  [
+    596,
+    "Tích hợp bảo mật, xác thực và phân quyền người dùng bằng Keycloak, OAuth2 và JWT Token. ",
+    "Bảo vệ xác thực bằng Auth/Spring Security, JWT, BCrypt, role và khoa; đồng thời kiểm tra quyền tại backend, không chỉ giao diện."
+  ],
+  [
+    76,
+    "Điểm nổi bật của đề tài này là hướng tới yếu tố \"AI thực chiến\". Thay vì chỉ dừng lại ở các module trí tuệ nhân tạo đơn giản, hệ thống tích hợp mô hình Google Gemini và Mistral AI để tự động thiết kế câu hỏi, phân tích độ khó và đặc biệt là kiểm tra độ bao phủ kiến thức dựa trên đề cương chi tiết thực tế của HAU. Bên cạnh đó, yếu tố kỹ thuật lập trình an toàn được đặt lên hàng đầu nhằm bảo vệ hệ thống trước các nguy cơ tấn công như SQL Injection, XSS hay CSRF, đảm bảo tính toàn vẹn và bảo mật dữ liệu trong môi trường mạng.",
+    "Giải pháp sử dụng GPT/Gemini cho tạo sinh, các bộ trích xuất PDFBox/POI cho học liệu và Question Service cho quản lý nội dung. Tính đúng và chất lượng sư phạm được xem xét qua quy trình chuyên môn, không mặc định được bảo đảm bởi model hoặc tỷ lệ bao phủ."
+  ],
+  [
+    221,
+    "Xuất phát từ những lý do trên, em quyết định thực hiện đề tài: “Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội”. Đồ án hướng tới việc xây dựng một giải pháp kỹ thuật hiện đại, bám sát nghiệp vụ thực tế của nhà trường, đảm bảo tính thực chiến và an toàn tuyệt đối cho hệ thống",
+    "Xuất phát từ các nhu cầu quản lý trên, em thực hiện đề tài về RabbitMQ, AI và lập trình an toàn trong HAU Exam. Phạm vi triển khai và các kết quả kiểm thử được trình bày riêng; những tác động về hiệu năng hoặc chất lượng chưa được đo không được xem là kết quả đã đạt."
+  ],
+  [
+    338,
+    "Với khả năng lưu trữ linh hoạt, hiệu năng cao và dễ dàng mở rộng, MongoDB là lựa chọn phù hợp cho các hệ thống cần xử lý dữ liệu lớn, dữ liệu phi cấu trúc hoặc các ứng dụng yêu cầu thay đổi schema thường xuyên.",
+    "Redis chỉ phục vụ dữ liệu có thể tái tạo và có vòng đời phù hợp. PostgreSQL theo service giữ dữ liệu bền vững; việc lựa chọn cache cần đối chiếu tải đọc và cơ chế làm mới thực tế."
+  ],
+  [
+    340,
+    "Hình 1.8. Hình ảnh logo Google Gemini",
+    "Hình 1.8. Luồng tích hợp provider tạo sinh"
+  ],
+  [
+    502,
+    "Tính sẵn sàng cao: Hệ thống phải đảm bảo khả năng hoạt động liên tục với tỉ lệ uptime tối thiểu đạt 99% trong suốt thời gian vận hành, đặc biệt trong các giai đoạn trước và trong kỳ thi.",
+    "Tính sẵn sàng là yêu cầu vận hành cần có giám sát và lịch sử đo. Báo cáo chưa có dữ liệu uptime đủ để xác nhận mức 99%; backup và khôi phục cũng phải có kiểm tra thực tế."
+  ],
+  [
+    503,
+    "Xử lý lỗi bất đồng bộ: Trong trường hợp tác vụ AI xử lý thất bại, hệ thống phải tự động thực hiện cơ chế thử lại thông qua Dead Letter Queue của RabbitMQ, đảm bảo không mất dữ liệu và thông báo cho người dùng khi tác vụ thất bại sau nhiều lần thử.",
+    "Lỗi có thể thử lại được đưa qua cơ chế retry có giới hạn và độ trễ; hết giới hạn chuyển DLQ. Queue durable, ACK và idempotency xử lý những failure mode khác nhau, không tự bảo đảm không mất/trùng trong mọi sự cố. [2]"
+  ],
+  [
+    504,
+    "Toàn vẹn dữ liệu: Hệ thống phải đảm bảo tính toàn vẹn của dữ liệu trong mọi tình huống, đặc biệt khi có lỗi xảy ra giữa chừng trong quá trình xử lý. Các giao dịch liên quan đến cơ sở dữ liệu phải tuân thủ đầy đủ các thuộc tính ACID.",
+    "Transaction bảo vệ tính nhất quán trong một database theo ranh giới xử lý. Giữa các service, sự kiện tạo ra đồng bộ theo thời gian và cần idempotency; không có một ACID transaction toàn cục cho toàn bộ hệ thống."
+  ],
+  [
+    527,
+    "Mục tiêu về Tính độc lập và Phân tách trách nhiệm là thiết kế hệ thống theo hướng phân tách rõ ràng trách nhiệm giữa các thành phần. Mỗi microservice chỉ đảm nhiệm một nhóm nghiệp vụ cụ thể và được xác định rõ ràng, tránh tình trạng một thành phần phải gánh chịu quá nhiều trách nhiệm như trong kiến trúc Monolithic truyền thống. Hệ thống sẽ được phân chia thành 9 microservice độc lập gồm API Gateway, Auth Service, User Service, Question Service, AI Service, Exam Manager, AI Worker, Notification Service và File Service. Mỗi service có cơ sở dữ liệu riêng, logic nghiệp vụ riêng và có thể được phát triển, kiểm thử, triển khai hoàn toàn độc lập với các service còn lại. Cách tiếp cận này không chỉ giúp code base dễ đọc, dễ bảo trì mà còn cho phép các thành viên trong nhóm phát triển làm việc song song mà không xảy ra xung đột.",
+    "Hệ thống chia trách nhiệm thành tám Spring services: Eureka, Gateway, Auth, User, Question, Exam, AI và Notification. Sáu service nghiệp vụ sở hữu dữ liệu riêng; Eureka và Gateway không có database nghiệp vụ. REST và sự kiện là hợp đồng phối hợp, không phải truy cập chéo database. [1]"
+  ],
+  [
+    531,
+    "Để giải quyết thách thức này, kiến trúc hệ thống được thiết kế tích hợp RabbitMQ làm Message Broker trung tâm. Khi giảng viên yêu cầu sinh câu hỏi từ PDF, thay vì xử lý trực tiếp và bắt người dùng chờ đợi, hệ thống sẽ ngay lập tức tạo một Job và đẩy vào hàng đợi RabbitMQ rồi trả về phản hồi cho người dùng. AI Worker Service sẽ độc lập lấy Job từ hàng đợi và xử lý ngầm trong nền, thông báo cho người dùng khi hoàn tất. Cơ chế này đảm bảo hệ thống không bao giờ bị treo dù có bao nhiêu tác vụ AI đang chạy đồng thời.",
+    "AI Service tiếp nhận yêu cầu, tạo job, phát message và trả định danh để client theo dõi. Consumer nằm trong AI Service nhận message và xử lý nền. Tải thực tế còn phụ thuộc provider, cấu hình concurrency, tài nguyên và queue backlog; không khẳng định hệ thống không thể bị nghẽn."
+  ],
+  [
+    466,
+    "Xóa câu hỏi: Hệ thống cho phép xóa câu hỏi ở trạng thái Nháp hoặc Bị từ chối. Các câu hỏi đã được phê duyệt không thể xóa trực tiếp mà cần thực hiện qua quy trình yêu cầu thay đổi.",
+    "Lưu trữ chuyển câu hỏi sang ARCHIVED theo quyền và state machine, không hard delete ngân hàng đã duyệt. Khôi phục sử dụng trạng thái trước lưu trữ và vẫn phải được backend cho phép."
+  ],
+  [
+    474,
+    "-\tXem xét câu hỏi AI: Sau khi AI sinh xong, giảng viên có thể xem lại toàn bộ câu hỏi được sinh ra, lựa chọn giữ lại những câu hỏi phù hợp và loại bỏ những câu không đạt yêu cầu trước khi gửi lên để phê duyệt.",
+    "Kết quả AI được kiểm định và chuyển theo event contract thành câu nháp. Người dùng kiểm tra nội dung, chỉnh sửa và gửi duyệt theo trạng thái; không giả định mọi lô đều có bước chọn thủ công trước khi nhập."
+  ],
+  [
+    478,
+    "-\tTừ chối và yêu cầu chỉnh sửa: Trong trường hợp câu hỏi chưa đạt yêu cầu, quản trị viên chuyên môn có thể từ chối kèm theo ghi chú lý do để giảng viên chỉnh sửa và gửi lại.",
+    "NEED_REVISION yêu cầu người biên soạn chỉnh sửa và gửi lại theo rule; REJECTED là quyết định riêng. Lý do và lịch sử chuyển trạng thái được lưu, không gộp mọi kết quả không duyệt thành một hành động."
+  ],
+  [
+    485,
+    "Thông báo qua email: Đối với các sự kiện quan trọng, hệ thống gửi thêm thông báo qua email để đảm bảo người dùng không bỏ lỡ thông tin.",
+    "Thông báo có thể đi qua in-app, WebSocket hoặc email theo loại sự kiện và cấu hình. Không giả định mọi sự kiện đều gửi email; SMTP cần được xác minh độc lập với việc lưu thông báo."
+  ],
+  [
+    507,
+    "Mở rộng theo chiều ngang: Kiến trúc Microservices cho phép mở rộng độc lập từng service khi cần thiết mà không ảnh hưởng đến toàn bộ hệ thống. Ví dụ, khi có nhiều yêu cầu sinh câu hỏi AI đồng thời, có thể tăng số lượng instance của AI Worker Service mà không cần thay đổi các service khác.",
+    "Khi cần, tăng instance hoặc consumer concurrency của AI Service, kèm kiểm soát tài nguyên và quota provider. Không có AI Worker service riêng; mở rộng cần đo tác động tới database, broker và chi phí."
+  ],
+  [
+    509,
+    "-\tHàng đợi tin nhắn: Việc sử dụng RabbitMQ làm Message Broker cho phép hệ thống hấp thụ các đỉnh tải bất thường mà không bị quá tải, các tác vụ được xếp hàng và xử lý tuần tự khi tài nguyên sẵn sàng.",
+    "Hàng đợi giữ backlog và phân phối công việc theo cấu hình consumer. Tài nguyên broker vẫn hữu hạn; consumer có thể chạy đồng thời và không có bảo đảm thứ tự toàn cục cho mọi nghiệp vụ."
+  ],
+  [
+    512,
+    "Tự động hóa triển khai: Hệ thống phải có quy trình CI/CD được tự động hóa hoàn toàn thông qua GitHub Actions, cho phép triển khai phiên bản mới lên server chỉ bằng thao tác đẩy code lên nhánh chính.",
+    "Workflow hiện có build/push image và deploy K3s theo trigger được khai báo. Sự tồn tại của workflow không chứng minh một commit cụ thể đã test hoặc triển khai thành công; cần kiểm tra kết quả từng run."
+  ],
+  [
+    514,
+    "-\tGhi log tập trung: Hệ thống phải có cơ chế ghi và lưu trữ log tập trung từ tất cả các service, giúp dễ dàng theo dõi và chẩn đoán sự cố trong môi trường Microservices phân tán.",
+    "Ghi log có correlation ID để truy vết; không in password, JWT, OTP hoặc API key. Hệ thống log tập trung đầy đủ là hạng mục cần xác minh, không tự suy từ việc dùng SLF4J/Logback."
+  ],
+  [
+    517,
+    "Hỗ trợ đa nền tảng: Hệ thống phải hoạt động tốt trên cả ba nền tảng gồm trình duyệt Web, ứng dụng Mobile trên iOS và Android, đảm bảo trải nghiệm nhất quán và tối ưu trên từng loại thiết bị.",
+    "Mục tiêu hỗ trợ web và mobile Android/iOS theo API chung. Cần nghiệm thu responsive và thiết bị riêng trước khi kết luận trải nghiệm tương đương hoặc hoàn toàn ổn định."
+  ],
+  [
+    521,
+    "2.1.5. Biểu đồ Use Case tổng quát",
+    "2.1.5. Tổng hợp use case và tác nhân"
+  ],
+  [
+    523,
+    "Hình 2.1. Biểu đồ usercase tổng quát",
+    "Hình 2.1. Sơ đồ tác nhân và phạm vi chức năng"
+  ],
+  [
+    611,
+    "Mô tả: Use Case này mô tả quá trình cho phép các tác nhân thực hiện chức năng đăng ký, đăng nhập và đăng xuất hệ thống.",
+    "Mô tả: người dùng thuộc ba vai trò đăng nhập bằng mã giảng viên, làm mới phiên và đăng xuất theo contract của Auth. Đăng ký mới vẫn phải qua quy trình chờ duyệt."
+  ],
+  [
+    613,
+    "Bảng 2.12 Bảng kịch bản use-case đăng nhập",
+    "Bảng 2.12. Kịch bản use case đăng xuất"
+  ],
+  [
+    621,
+    "Mô tả: Use case này mô tả quá trình người dùng quản lý câu hỏi trắc nghiệm với các chức năng xem, thêm, sửa, xóa, tìm kiếm và quá trình quản trị viên chuyên môn phê duyệt và kiểm tra trùng lặp của các câu hỏi được tạo. ",
+    "Mô tả: giảng viên quản lý câu hỏi của mình và gửi duyệt; quản trị viên chuyên môn xử lý trong phạm vi khoa. Lưu trữ và khôi phục tuân thủ trạng thái, không đồng nghĩa hard delete."
+  ],
+  [
+    627,
+    "2.3.4. Thiết kế chức năng quản lý môn học",
+    ""
+  ],
+  [
+    631,
+    "Mô tả: Use case này cho phép người dùng quản lý môn học bao gồm các chức năng thêm, sửa, xóa, tìm kiếm",
+    "Mô tả: SUBJECT_ADMIN quản lý môn và cấu trúc kiến thức trong phạm vi được phép; backend kiểm tra code, quan hệ cha con và thứ tự."
+  ],
+  [
+    641,
+    "Mô tả: ",
+    "Mô tả: người nhận đọc thông báo của mình, đánh dấu đã đọc và nhận realtime. Chức năng phát thông báo hệ thống hoặc broadcast có kiểm tra role và phạm vi riêng."
+  ],
+  [
+    651,
+    "Mô tả: Usecase này cho phép người dùng quản lý đề thi với các chức năng xem, thêm, sửa, xóa, tìm kiếm.",
+    "Mô tả: SUBJECT_ADMIN quản lý ma trận, mẫu, phiên bản đề và export trong khoa. Không có chức năng sinh viên làm bài hoặc chấm điểm trực tuyến."
+  ],
+  [
+    658,
+    "Hình 2.14. Hình ảnh biểu đồ Use Case trích xuất dữ liệu đề thi từ file",
+    "Hình 2.14. Use case xử lý học liệu"
+  ],
+  [
+    659,
+    "Mô tả: Use Case này cho phép người dùng trích xuất dữ liệu đề thi từ file.",
+    "Mô tả: người có quyền tải và kiểm tra học liệu; backend trích xuất theo định dạng. Không mặc định mọi tệp đề hoặc bản quét đều được biến đổi chính xác thành câu hỏi."
+  ],
+  [
+    660,
+    "Bảng 2.8. Bảng kịch bản use-case trích xuất dữ liệu đề thi từ file",
+    "Bảng 2.16. Kịch bản xử lý học liệu"
+  ],
+  [
+    664,
+    "Hình 2.15. Hình ảnh biểu đồ tuần tự chức năng trích xuất dữ liệu đề thi từ file",
+    "Hình 2.15. Luồng trích xuất và kiểm tra học liệu"
+  ],
+  [
+    669,
+    "Mô tả: Use Case này cho phép người dùng sinh đề thi bằng AI. ",
+    "Mô tả: Exam Service chọn từ ngân hàng câu hỏi APPROVED theo ma trận, kiểm tra đủ nguồn câu và tạo phiên bản. Luồng này không gọi AI để thay thuật toán chọn câu."
+  ],
+  [
+    679,
+    "Mô tả: Usecase này cho phép quản trị viên chuyên môn xem thông tin các câu hỏi theo chủ đề, phân tích độ bao phủ kiến thức của môn học, xuất báo cáo thống kê.",
+    "Mô tả: SUBJECT_ADMIN xem độ phủ theo đơn vị kiến thức có câu APPROVED và chỉ tiêu độ khó. Không diễn giải chỉ số này là bằng chứng nội dung mọi câu hỏi đều đúng."
+  ],
+  [
+    809,
+    "3.2.1 Chức năng đăng ký",
+    "3.2.1. Đăng ký và duyệt tài khoản"
+  ],
+  [
+    810,
+    "3.2.2 Chức năng đăng nhập",
+    "3.2.2. Đăng nhập và quản lý phiên"
+  ],
+  [
+    811,
+    "3.2.3 Chức năng dashboard",
+    "3.2.3. Dashboard theo vai trò"
+  ],
+  [
+    812,
+    "3.2.4 Chức năng yêu cầu thay đổi câu hỏi",
+    "3.2.4. Vòng đời và yêu cầu chỉnh sửa câu hỏi"
+  ],
+  [
+    813,
+    "3.2.5 Chức năng quản lý danh mục hệ thống",
+    "3.2.5. Danh mục khoa và kiến thức"
+  ],
+  [
+    814,
+    "3.2.6 Chức năng quản lý người dùng",
+    "3.2.6. Người dùng và quản trị viên chuyên môn"
+  ],
+  [
+    815,
+    "3.2.7 Chức năng phân quyền",
+    "3.2.7. Phân quyền nghiệp vụ"
+  ],
+  [
+    816,
+    "3.2.8 Chức năng thông báo",
+    "3.2.8. Thông báo và liên hệ"
+  ],
+  [
+    817,
+    "3.2.9 Chức năng chatbot hỏi đáp thông tin cơ bản",
+    "3.2.9. Trợ lý Kute"
+  ],
+  [
+    818,
+    "3.2.10 Chức năng upload file câu hỏi trắc nghiệm",
+    "3.2.10. Học liệu và trích xuất"
+  ],
+  [
+    819,
+    "3.2.11 Chức năng sinh câu hỏi trắc nghiệm tự động",
+    "3.2.11. Tạo sinh và truy hồi bằng chứng"
+  ],
+  [
+    820,
+    "3.2.12 Chức năng phê duyệt câu hỏi AI",
+    "3.2.12. Xét duyệt câu hỏi AI"
+  ],
+  [
+    821,
+    "3.2.13 Chức năng kiểm tra độ bao phủ kiến thức",
+    "3.2.13. Phân công và độ bao phủ"
+  ],
+  [
+    823,
+    "3.3.1 Chức năng đăng nhập, đăng ký",
+    "3.3.1. Đăng nhập và điều hướng theo vai trò"
+  ],
+  [
+    824,
+    "3.3.2 Chức năng thông báo",
+    "3.3.2. Thông báo và cập nhật dữ liệu"
+  ],
+  [
+    825,
+    "3.3.3 Chức năng hồ sơ cá nhân",
+    "3.3.3. Hồ sơ và nhận diện hiển thị"
+  ],
+  [
+    826,
+    "3.3.4 Chức năng danh sách câu hỏi trắc nghiệm",
+    "3.3.4. Câu hỏi và công việc được giao"
+  ],
+  [
+    827,
+    "3.3.5 Chức năng chatbot hỏi đáp thông tin cơ bản",
+    "3.3.5. Kute và API dùng chung"
+  ],
+  [
+    828,
+    "3.4. Kiểm thử và triển khai hệ thống",
+    "3.4. Kiểm thử và triển khai hệ thống"
+  ],
+  [
+    607,
+    "2.3.2. Thiết kế chức năng đăng nhập, đăng xuất",
+    "2.3.3. Thiết kế chức năng đăng nhập và đăng xuất"
+  ],
+  [
+    608,
+    "2.3.2.1. Biểu đồ Use Case đăng nhập, đăng xuất ",
+    "2.3.3.1. Biểu đồ use case đăng nhập và đăng xuất"
+  ],
+  [
+    614,
+    "2.3.2.2. Biểu đồ tuần tự chức năng đăng nhập",
+    "2.3.3.2. Luồng xác thực và quản lý phiên"
+  ],
+  [
+    617,
+    "2.3.3. Thiết kế chức năng quản lý câu hỏi trắc nghiệm",
+    "2.3.4. Thiết kế chức năng quản lý câu hỏi"
+  ],
+  [
+    618,
+    "2.3.3.1. Biểu đồ Use Case quản lý câu hỏi trắc nghiệm",
+    "2.3.4.1. Biểu đồ use case quản lý câu hỏi"
+  ],
+  [
+    624,
+    "2.3.3.2. Biểu đồ tuần tự chức năng quản lý câu hỏi trắc nghiệm",
+    "2.3.4.2. Luồng xử lý câu hỏi"
+  ],
+  [
+    628,
+    "2.3.4.1. Biểu đồ Use Case quản lý môn học",
+    "2.3.5.1. Biểu đồ use case quản lý môn học"
+  ],
+  [
+    634,
+    "2.3.4.2. Biểu đồ tuần tự chức năng quản lý môn học",
+    "2.3.5.2. Luồng kiểm tra cấu trúc kiến thức"
+  ],
+  [
+    637,
+    "2.3.5. Thiết kế chức năng quản lý thông báo",
+    "2.3.6. Thiết kế chức năng thông báo"
+  ],
+  [
+    638,
+    "2.3.5.1. Biểu đồ Use Case quản lý thông báo",
+    "2.3.6.1. Biểu đồ use case thông báo"
+  ],
+  [
+    644,
+    "2.3.6.2. Biểu đồ tuần tự chức năng quản lý thông báo",
+    "2.3.6.2. Luồng sự kiện và chuyển phát"
+  ],
+  [
+    647,
+    "2.3.6. Thiết kế chức năng quản lý đề thi",
+    "2.3.7. Thiết kế quản lý ma trận và bộ đề"
+  ],
+  [
+    648,
+    "2.3.6.1. Biểu đồ Use Case quản lý đề thi",
+    "2.3.7.1. Use case quản lý ma trận và bộ đề"
+  ],
+  [
+    654,
+    "2.3.6.2. Biểu đồ tuần tự chức năng quản lý đề thi",
+    "2.3.7.2. Luồng chọn câu hỏi đủ điều kiện"
+  ],
+  [
+    656,
+    "2.3.8. Thiết kế chức năng trích xuất dữ liệu đề thi từ file  ",
+    "2.3.8. Thiết kế xử lý học liệu"
+  ],
+  [
+    657,
+    "2.3.8.1. Biểu đồ Use Case trích xuất dữ liệu đề thi từ file",
+    "2.3.8.1. Use case xử lý học liệu"
+  ],
+  [
+    662,
+    "2.3.8.2. Biểu đồ tuần tự chức năng trích xuất dữ liệu đề thi từ file ",
+    "2.3.8.2. Luồng trích xuất và kiểm tra nguồn"
+  ],
+  [
+    665,
+    "2.3.9. Thiết kế chức năng sinh đề thi   ",
+    "2.3.9. Thiết kế sinh phiên bản đề"
+  ],
+  [
+    666,
+    "2.3.9.1. Biểu đồ Use Case sinh đề thi",
+    "2.3.9.1. Use case sinh phiên bản đề"
+  ],
+  [
+    672,
+    "2.3.9.2. Biểu đồ tuần tự chức năng sinh đề thi",
+    "2.3.9.2. Luồng tạo sinh bộ đề từ ma trận"
+  ],
+  [
+    675,
+    "2.3.8. Thiết kế chức năng kiểm tra độ bao phủ kiến thức",
+    "2.3.10. Thiết kế kiểm tra độ bao phủ"
+  ],
+  [
+    676,
+    "2.3.8.1. Biểu đồ Use Case kiểm tra độ bao phủ kiến thức",
+    "2.3.10.1. Use case kiểm tra độ bao phủ"
+  ],
+  [
+    682,
+    "2.3.8.2. Biểu đồ tuần tự chức năng kiểm tra độ bao phủ kiến thức",
+    "2.3.10.2. Luồng tính độ bao phủ"
+  ],
+  [
+    2,
+    "------------०੦०------------",
+    ""
+  ],
+  [
+    20,
+    "------------०੦०------------",
+    ""
+  ],
+  [
+    0,
+    "TRƯỜNG ĐẠI HỌC KIẾN TRÚC",
+    "TRƯỜNG ĐẠI HỌC KIẾN TRÚC HÀ NỘI"
+  ],
+  [
+    18,
+    "\tTRƯỜNG ĐẠI HỌC KIẾN TRÚC",
+    "TRƯỜNG ĐẠI HỌC KIẾN TRÚC HÀ NỘI"
+  ]
+]

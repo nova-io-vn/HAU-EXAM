@@ -1,0 +1,29 @@
+# blind_id|document_id|physical search range or OCR filename@window|interpretation for intended answer|local search fragment|paraphrase
+P006|S06|51-54|SUPPORTS|trước khi quân đồng minh|Tân Trào ra quyết định tổng khởi nghĩa trước khi Đồng minh vào Đông Dương.
+P025|S06|51-54|SUPPORTS|hồ chí minh và trường chinh chủ trì|Đoạn thuật hội nghị xác nhận người chủ trì và địa điểm.
+P034|S09|OCR:scan-source-drainage.txt@27–30|SUPPORTS|cứng hay mềm|Đoạn thoát nước nêu kiểm loại nước và tác nhân có thể làm hại vật liệu.
+P040|S07|46|SUPPORTS|tạo ra nguy cơ không nhất trí|Giáo trình liên hệ trao đổi qua tiền với việc tách mua và bán, làm xuất hiện khả năng khủng hoảng.
+P057|S06|93-95|SUPPORTS|20-12-1960|Mốc thành lập mặt trận ở Bến Tre không đúng. Đoạn nguồn nêu địa điểm Tân Lập, Tây Ninh.
+P062|S09|OCR:scan-source-drainage.txt@27–30|SUPPORTS|đáy rộng từ0,5 + 0,6m|Cửa sổ OCR giữ khoảng bề rộng 0,5–0,6 m và độ sâu 0,5–1 m.
+P069|S06|92|RELATED|hội nghị trung ương lần thứ 15|Trang 92 hỗ trợ vế nghị quyết về miền Nam. Cần đối chiếu thêm Đại hội III ở trang 94 để chứng minh cả câu.
+P077|S09|OCR:scan-source-drainage.txt@27–30|SUPPORTS|10 cm dưới mặt nước ngầm|Đoạn chỉ dẫn xác định mốc đo từ dưới mặt nước ngầm.
+P117|S07|42|SUPPORTS|tăng năng suất lao động làm cho giá trị|Giáo trình phân biệt giảm giá trị đơn vị khi tăng năng suất với trường hợp tăng cường độ.
+P123|S06|90|CONTRADICTS|hội nghị lần thứ 14|Đoạn nguồn ghi Hội nghị 14 tháng 11/1958, trái cách ghi Hội nghị 15 trong câu hỏi.
+P141|S03|156|SUPPORTS|được tổ chức thành 5 khối|Mô hình quản trị nguồn lực thông tin trong giáo trình chia thành đúng năm khối.
+P147|S09|OCR:scan-source-drainage.txt@27–30|SUPPORTS|lưới cứng và thô hơn|Lớp lưới ngoài có chức năng bảo vệ lớp lọc khi hạ hoặc rút.
+P150|S06|93|CONTRADICTS|lãnh đạo ở huyện mỏ cày|Nguồn ghi Mỏ Cày là nơi bùng nổ khi mô tả Đồng Khởi Bến Tre, còn các huyện được nêu trong phương án là địa bàn lan đến.
+P158|S07|46|SUPPORTS|mua bán tách rời nhau|Đoạn nguồn về phương tiện lưu thông giải thích vì sao có thể tách giao dịch mua và giao dịch bán.
+P159|S06|28|SUPPORTS|ngày 6-1 đến ngày 7-2-1930|Trang ghi khoảng thời gian hội nghị và phân biệt với ngày kỷ niệm 3/2.
+P160|S06|90|CONTRADICTS|chủ trương cải tạo hòa bình|Đoạn mô tả Hội nghị 14 và chủ trương cải tạo hòa bình, không phải Hội nghị 15.
+P180|S04|21|SUPPORTS|tốt hơn nhiều hơn vùng châu phi cận sahara|Đoạn thảo luận riêng châu Á–Thái Bình Dương và đối chiếu với châu Phi cận Sahara.
+P182|S06|92|SUPPORTS|nghị quyết về cách mạng miền nam|Trang gắn Hội nghị 15 với cách mạng miền Nam và phương thức bạo lực cách mạng.
+P200|S08|188|SUPPORTS|tỉ lệ lạm phát thực tế thấp hơn tỉ lệ lạm phát kỳ vọng|Đúng với định nghĩa thiểu phát của nguồn đã dùng. Nguồn phân biệt giảm phát và giảm lạm phát.
+P219|S03|80|RELATED|mạng dựa trên quan hệ hình cây|Đoạn nguồn mô tả mô hình mạng viễn thông truyền thống. Không đủ để khái quát đặc trưng bắt buộc của mọi mạng viễn thông hiện đại.
+P228|S06|92|CONTRADICTS|tháng 1-1959, hội nghị trung ương lần thứ 15|Định danh và mốc 1/1959 mâu thuẫn tiền đề tháng 4/1960.
+P236|S08|188|SUPPORTS|mức giá chung của nền kinh tế tăng lên nhưng chậm hơn|Học liệu định nghĩa giảm lạm phát bằng tăng giá với tốc độ thấp hơn.
+P267|S07|42|CONTRADICTS|giá trị của một đơn vị hàng hóa vẫn không đổi|Mô tả về cường độ cho thấy một phương án không ảnh hưởng đến giá trị đơn vị ngoài phương án giá thị trường.
+P275|S03|156|SUPPORTS|giám sát tiến độ của những dự án httt lớn|Nguồn phân công các nhà quản lý cấp trung gian giám sát dự án hệ thống thông tin lớn.
+P276|S03|80|RELATED|các thiết bị thông minh|Đoạn giáo trình mô tả đầu cuối LAN tự xử lý. Các thiết bị thông minh có thể tham gia cả LAN và mạng diện rộng hiện đại.
+P281|S07|42|SUPPORTS|giá trị của một đơn vị hàng hóa vẫn không đổi|Nguồn phân biệt tăng năng suất làm giảm giá trị đơn vị với tăng cường độ làm hao phí và sản lượng cùng tăng.
+P289|S07|46|SUPPORTS|có thể mua mà chưa bán|Nguồn nêu khả năng mục đích và thời điểm mua không trùng với mục đích và thời điểm bán.
+P309|S09|OCR:scan-source-drainage.txt@27–30|RELATED|van hình cầu, van hình vành khuyên và bộphận xói đất|Đoạn xác định ba cấu kiện của thân kim lọc. Cần giới hạn câu hỏi ở thân kim vì hệ thống hoàn chỉnh còn có bơm.

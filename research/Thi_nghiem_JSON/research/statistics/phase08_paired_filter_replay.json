@@ -1,0 +1,44 @@
+{
+  "V0": {
+    "total": 8,
+    "kept": 8,
+    "key_defect_total": 2,
+    "key_defect_kept": 2,
+    "key_valid_rejected": 0
+  },
+  "V1": {
+    "total": 8,
+    "kept": 7,
+    "key_defect_total": 2,
+    "key_defect_kept": 1,
+    "key_valid_rejected": 0
+  },
+  "V2": {
+    "total": 8,
+    "kept": 6,
+    "key_defect_total": 2,
+    "key_defect_kept": 1,
+    "key_valid_rejected": 1
+  },
+  "V3": {
+    "total": 8,
+    "kept": 0,
+    "key_defect_total": 2,
+    "key_defect_kept": 0,
+    "key_valid_rejected": 6
+  },
+  "V4": {
+    "total": 8,
+    "kept": 6,
+    "key_defect_total": 2,
+    "key_defect_kept": 0,
+    "key_valid_rejected": 0
+  },
+  "V5": {
+    "total": 8,
+    "kept": 0,
+    "key_defect_total": 2,
+    "key_defect_kept": 0,
+    "key_valid_rejected": 6
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "tokenizer_snapshot": "5617a9f61b028005a4858fdac845db406aefb181",
+  "transformers": "4.57.6",
+  "summary": {
+    "128": {
+      "BGE-M3": {
+        "found": 6,
+        "available": 19,
+        "mean_tokens": 78.625
+      },
+      "BM25+BGE-M3-RRF": {
+        "found": 7,
+        "available": 19,
+        "mean_tokens": 91.625
+      },
+      "BM25_RAG": {
+        "found": 7,
+        "available": 19,
+        "mean_tokens": 105.25
+      },
+      "COVERAGE_RAG": {
+        "found": 6,
+        "available": 19,
+        "mean_tokens": 80.875
+      },
+      "MMR": {
+        "found": 7,
+        "available": 19,
+        "mean_tokens": 107.375
+      },
+      "RAG": {
+        "found": 4,
+        "available": 19,
+        "mean_tokens": 78.5
+      }
+    },
+    "192": {
+      "BGE-M3": {
+        "found": 7,
+        "available": 19,
+        "mean_tokens": 136.75
+      },
+      "BM25+BGE-M3-RRF": {
+        "found": 8,
+        "available": 19,
+        "mean_tokens": 137.5
+      },
+      "BM25_RAG": {
+        "found": 8,
+        "available": 19,
+        "mean_tokens": 126.875
+      },
+      "COVERAGE_RAG": {
+        "found": 9,
+        "available": 19,
+        "mean_tokens": 134
+      },
+      "MMR": {
+        "found": 8,
+        "available": 19,
+        "mean_tokens": 129
+      },
+      "RAG": {
+        "found": 5,
+        "available": 19,
+        "mean_tokens": 131.625
+      }
+    },
+    "256": {
+      "BGE-M3": {
+        "found": 9,
+        "available": 19,
+        "mean_tokens": 184
+      },
+      "BM25+BGE-M3-RRF": {
+        "found": 12,
+        "available": 19,
+        "mean_tokens": 199.5
+      },
+      "BM25_RAG": {
+        "found": 12,
+        "available": 19,
+        "mean_tokens": 202.5
+      },
+      "COVERAGE_RAG": {
+        "found": 10,
+        "available": 19,
+        "mean_tokens": 172.125
+      },
+      "MMR": {
+        "found": 13,
+        "available": 19,
+        "mean_tokens": 186.75
+      },
+      "RAG": {
+        "found": 9,
+        "available": 19,
+        "mean_tokens": 189.75
+      }
+    }
+  }
+}

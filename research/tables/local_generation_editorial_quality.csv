@@ -1,0 +1,7 @@
+﻿model,mode,requested,valid,correct_unique,ready_content
+qwen2.5-0.5b-q4,BM25_RAG,6,0,0,0
+qwen2.5-0.5b-q4,COVERAGE_RAG,6,0,0,0
+qwen2.5-0.5b-q4,NO_CONTEXT,6,0,0,0
+qwen3-4b-q4,BM25_RAG,6,1,0,0
+qwen3-4b-q4,COVERAGE_RAG,6,3,2,0
+qwen3-4b-q4,NO_CONTEXT,6,3,0,0

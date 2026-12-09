@@ -19,4 +19,6 @@ Giữ bí mật khi cấp cấu hình runtime, bao gồm tài khoản bootstrap,
 
 - Docker Compose cấp cấu hình Cloudinary cho User, Question và Notification. Các biến `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` thuộc backend.
 - User Service dùng `VERCEL_ANALYTICS_TOKEN`, `VERCEL_ANALYTICS_PROJECT_ID` và `VERCEL_ANALYTICS_TEAM_ID` tùy chọn để đọc số liệu truy cập. Giữ token ở backend.
+- Exam Service gọi Question Service và User Service qua Eureka (`http://question-service`, `http://user-service`). Có thể ghi đè bằng `EXAM_QUESTION_SERVICE_URL`, `EXAM_USER_SERVICE_URL`. Không đặt `localhost` vì RestClient `@LoadBalanced` coi host là tên service.
+- Image Exam Service cài `fonts-liberation` và `fonts-dejavu-core` để PDF hiển thị đủ tiếng Việt. Ảnh trong đề chỉ được tải từ host trong thuộc tính `exam.pdf.image-hosts` (biến môi trường `EXAM_PDF_IMAGEHOSTS`, mặc định `res.cloudinary.com`), qua HTTPS, tối đa 10 MB và 15 giây mỗi ảnh.
 - Môi trường phát triển có thể dùng nhóm biến `BOOTSTRAP_ADMIN_*` để khởi tạo Quản trị viên hệ thống. Xem `.env.example` để biết tên biến.

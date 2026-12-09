@@ -1,0 +1,17 @@
+﻿population,model,condition,returned,A,B,C,D,other
+Thí nghiệm so sánh,GPT-4.1 mini,Không ngữ cảnh,24,16,6,2,0,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Không ngữ cảnh,24,10,8,6,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,Toàn văn,24,19,5,0,0,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Toàn văn,21,5,11,5,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,Cosine trên véc-tơ băm,24,15,9,0,0,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Cosine trên véc-tơ băm,24,6,15,3,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,BM25,24,18,5,1,0,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,BM25,21,6,11,4,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,Theo khía cạnh,24,19,4,0,1,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Theo khía cạnh,21,4,11,6,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,Yêu cầu căn cứ,24,18,6,0,0,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Yêu cầu căn cứ,24,12,9,3,0,0
+Thí nghiệm so sánh,GPT-4.1 mini,Tổng,144,105,35,3,1,0
+Thí nghiệm so sánh,Gemini 3.1 Flash-Lite,Tổng,135,43,65,27,0,0
+Sinh câu trên HAU EXAM,GPT-4.1 mini,Tổng,264,187,56,16,5,0
+Sinh câu trên HAU EXAM,Gemini 3.1 Flash-Lite,Tổng,76,17,43,15,1,0

@@ -1,0 +1,424 @@
+% This is samplepaper.tex, a sample chapter demonstrating the
+% LLNCS macro package for Springer Computer Science proceedings;
+% Version 2.25 of 2026/09/03
+%
+\documentclass[runningheads]{llncs}
+%
+\usepackage[T5,T1]{fontenc}
+% T1 fonts will be used to generate the final print and online PDFs,
+% so please use T1 fonts in your manuscript whenever possible.
+% Other font encondings may result in incorrect characters.
+%
+
+\usepackage{newtxtext}       % 
+\usepackage[varvw]{newtxmath}       % selects Times Roman as basic font
+
+
+\usepackage{graphicx}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following two lines
+% to display URLs in blue roman font according to Springer's eBook style:
+%\usepackage{color}
+%\renewcommand\UrlFont{\color{blue}\rmfamily}
+%\urlstyle{rm}
+%
+
+\usepackage{iftex,booktabs,tabularx,array,amsmath,xurl,xcolor,float}
+\usepackage[hidelinks]{hyperref}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+\urlstyle{rm}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+% Set Vietnamese names in an encoding that preserves their diacritics.
+\ifPDFTeX
+  \newcommand{\viet}[1]{{\fontencoding{T5}\fontfamily{cmr}\selectfont#1}}
+\else
+  \newcommand{\viet}[1]{#1}
+\fi
+% Suppress automatically inserted hyphens without changing the text area.
+\AtBeginDocument{\hyphenpenalty=10000\relax\setlength{\emergencystretch}{3em}}
+\begin{document}
+\raggedbottom
+\title{Evaluating Retrieval-Augmented Generation for Multiple-Choice Question Writing from Vietnamese Learning Materials}
+\titlerunning{RAG for Vietnamese Multiple-Choice Question Writing}
+\renewcommand{\lastandname}{,}
+\author{Bao Dinh Quoc\inst{1} \and Tuan Pham Trong\inst{1} \and Trung Tran\inst{2*}}
+\authorrunning{B. Q. Dinh et al.}
+\institute{Faculty of Information Technology, Hanoi Architectural University, Hanoi, Vietnam \and
+Faculty of Computing and Digital Technologies for Energy, Electric Power University, Hanoi, Vietnam\\
+\email{dqbao.dev@gmail.com}\\
+\email{tuanpt@hau.edu.vn}\\
+\email{trungt@epu.edu.vn}\\
+\textsuperscript{*}Corresponding Author}
+\maketitle
+
+\begin{abstract}
+We examine how retrieving learning materials affects the quality and cost of generating multiple-choice questions in Vietnamese. Using HAU EXAM, we compared six context conditions on eight tasks with GPT-4.1 mini and Gemini 3.1 Flash-Lite. The models returned 279 of the 288 requested questions. The consolidated instructor assessment, which the authors confirmed, found that 162 questions met the criteria for use without revision, representing 56.25\% of the questions requested and 58.06\% of those returned. Aspect-aware retrieval reduced input tokens by nearly 90\% compared with full extracted text on the matched tasks. BM25 yielded 31/48 ready-to-use questions, compared with 24/48 for aspect-aware retrieval. Testing across four source families did not establish a clear difference in readiness. Missing assumptions and quotations attributed to the wrong event show why item content and evidence supporting the answer need separate checks.
+
+\keywords{Retrieval-augmented generation \and Multiple-choice questions \and Vietnamese learning materials \and Source evidence \and API cost}
+\end{abstract}
+
+\section{Introduction}
+When writing questions from instructional materials, instructors need to know whether each item supplies the necessary information and has exactly one correct answer. A language model may return four options yet mark the wrong one as correct. It may also quote the source accurately while attributing a claim to the wrong event. Supplying retrieved passages can shorten the prompt, while leaving out assumptions or facts that lie outside the selected passages.
+
+HAU EXAM helps instructors write questions from learning materials and manage an item bank. The bank stores questions for subject-matter review before use. We use its question-generation workflow to conduct a controlled comparison. Sect.~\ref{sec:deployment} describes the operational data.
+
+We ask four research questions. \textbf{RQ1} examines how many reference facts are retained under different context budgets. \textbf{RQ2} compares the proportions of questions with a single correct answer that matches the key and of questions that meet the criteria for use without revision. \textbf{RQ3} measures token use, generation cost, and cost per ready-to-use question. \textbf{RQ4} examines whether quotations support the marked answers, how many errors automated checks detect, and how many correct items those checks reject. We compare six context conditions on the same tasks, report separate measures of quality, and document cases where retrieval saves money without improving the resulting questions.
+
+\section{Related Work and Research Gap}
+Retrieval-augmented generation (RAG) supplies external evidence for knowledge-intensive tasks \cite{lewis}. Guinet et al.\ used automatically generated multiple-choice exams to evaluate retrieval-augmented question answering \cite{examgen}. Tyndall et al.\ compared models with and without retrieval as they generated and took exams based on a university textbook, using text similarity measures \cite{tyndall}. QGEval evaluates generated questions along several dimensions, including clarity and answerability \cite{qgeval}. Feng et al.\ found that mathematically valid distractors can still fail to reflect misconceptions that students commonly hold \cite{feng}. This work supports evaluating the key, the stem, and the distractors separately when deciding whether a question belongs in an item bank \cite{haladyna,distractors}.
+
+For Vietnamese, UITeduQ investigated multiple-choice question generation with language models and RAG \cite{uiteduq}. We verified its bibliographic record. \viet{Ngọ Văn Sơn} et al.\ used BM25 to ground questions in a textbook and had two models cross-grade 40 questions aligned with course learning outcomes and Bloom's taxonomy \cite{ngo}. Nguyen and Quan compared Vietnamese retrieval methods across domains for question answering \cite{vietir}. In retrieval-augmented question answering, ARES distinguishes context relevance from answer faithfulness. S2G-RAG retrieves additional material when the evidence chain is incomplete \cite{ares,s2g}.
+
+We hold eight Vietnamese question-writing tasks fixed to compare the number of reference facts retained, the number of questions that meet the readiness criteria in the instructor assessments, and the cost per ready-to-use question. This design tests whether reducing context also improves question quality. BM25 and maximal marginal relevance (MMR) serve as baselines \cite{bm25,mmr}. The aspect-aware selector is a scoring variant that rewards passages for covering parts of the query that the selected passages have yet to cover.
+
+\section{Study Workflow and Retrieval Methods}
+\begin{figure}[!htb]
+\centering
+\begingroup\small
+\setlength{\fboxsep}{1.5pt}
+\newcommand{\stage}[1]{\fcolorbox{black!45}{black!4}{\parbox[c]{.95\linewidth}{\centering#1}}}
+\begin{tabular}{@{}c@{}}
+\stage{\textbf{Learning materials and eight tasks}\\Extract text, define the source scope, and split the text into passages}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Six context conditions}\\No retrieved context, full extracted text, hashed cosine, BM25, aspect-aware retrieval, and evidence prompting}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Question generation via API}\\Two models, one run per combination, three questions requested per run}\\[-1pt]
+$\downarrow$\\[-1pt]
+\stage{\textbf{Evaluation and comparison}\\Structural checks, token logs, content review, evidence checks, and task-level statistics}
+\end{tabular}
+\endgroup
+\Description{Flowchart from learning materials and eight tasks through six context conditions and API generation to evaluation.}
+\caption{Workflow for the controlled comparison.}
+\label{fig:design}
+\end{figure}
+
+\subsection{Sources and Segmentation}
+Figure~\ref{fig:design} summarizes the experiment. The \viet{Tân Trào} and \viet{Đồng Khởi} tasks use Vietnamese Party history materials \cite{historydoc}. The cache-aside and RabbitMQ tasks use technical notes written by the authors. The Bayes and Bernoulli tasks draw on \viet{Lê Anh Vũ}'s lecture notes \cite{uelmath}, and the tasks on third normal form (3NF) and Boyce--Codd normal form (BCNF) draw on a database textbook \cite{nludb}. We used Apache POI to extract text from DOCX files and PDFBox for PDFs with a text layer.
+
+The main retrieval conditions use windows of 100 whitespace-delimited units, a stride of 85 units (15 units of overlap), and at most two passages. In Vietnamese, a unit may be a syllable within a word. The common prompt requests three medium-difficulty, single-answer questions, each with four options and a short explanation. The mathematics tasks also require concrete numerical information and a formula in the explanation. The full extracted text condition receives all the text prepared for the task. The condition with no retrieved context still receives the topic and output requirements. Evidence prompting uses the same passages as hashed cosine and requests a verbatim quotation of at least 20 consecutive characters and a rationale for each of the four options.
+
+\subsection{Passage Selection}
+The three lexical selectors lowercase text, split it at characters other than letters and digits, and preserve Vietnamese diacritics. Hashed cosine aggregates counts into 256 dimensions using \(\operatorname{floorMod}(h(t),256)\), where \(h(t)\) is Java's string hash, then applies \(L_2\) normalization. BM25 also applies Unicode NFC normalization, uses distinct query units, and sets \(k_1=1.2\) and \(b=0.75\). Its IDF weight is \(\ln(1+(N-\mathrm{df}+0.5)/(\mathrm{df}+0.5))\), where \(N\) is the number of passages for the task and \(\mathrm{df}\) is the number containing the unit. The aspect-aware selector also applies NFC normalization. It uses TF--IDF for single units and adjacent pairs, with \(\mathrm{TF}=1+\ln(\mathrm{tf})\), \(\mathrm{IDF}=1+\ln((N+1)/(\mathrm{df}+1))\), and \(L_2\) normalization. Semicolons and line breaks delimit up to 20 query aspects.
+
+Let \(F\) be the set of query aspects and \(S\) the set of selected passages. Given the cosine similarity \(s(d,f)\) between passage \(d\) and aspect \(f\), current coverage is \(c_f(S)=\max_{d'\in S}s(d',f)\), with \(c_f(S)=0\) for an empty \(S\). The selector scores candidate passages as
+\begin{align}
+G(d\mid S)&=\frac{1}{|F|}\sum_{f\in F}\max\{0,s(d,f)-c_f(S)\},\\
+U(d\mid S)&=0.75G(d\mid S)+0.25R(d)-0.25D(d,S).
+\end{align}
+Here \(R(d)=\max_{f\in F}s(d,f)\), and \(D(d,S)\) is the maximum cosine similarity to any selected passage, or zero when \(S\) is empty. The selector takes the candidate with the highest \(U\) among those with \(R>0\) and \(U>0\). It stops after selecting two passages or when no candidate qualifies. Ties are broken by document order.
+
+MMR ranks passages with positive cosine similarity to the full query using \(0.8R_q(d)-0.2D(d,S)\), where \(R_q(d)\) is the TF--IDF cosine similarity to the full query. This implementation can retain a second passage even when its combined score is zero or negative. BGE-M3 (\texttt{BAAI/bge-m3}, revision \texttt{5617a9f6}) ranks passages by cosine similarity between \(L_2\)-normalized CLS vectors. Reciprocal rank fusion (RRF) sums the scores \(1/(60+r)\) from the BM25 and BGE-M3 rankings, with \(r\) starting at 1. The study uses these three methods only in the retrieval evaluation \cite{mmr,bgem3,rrf}.
+
+\paragraph{Illustrative example.}
+Consider a query on Bayes' formula and its conditions of application. Suppose a passage containing the formula has already been selected, yielding current aspect scores of \((0.9,0.1)\). A second passage that repeats the formula scores \((0.8,0.1)\), with a redundancy score of \(0.8\). Its coverage gain and utility are both zero. Another passage explains the conditions for applying the formula. It scores \((0.2,0.7)\), with a redundancy score of \(0.2\). Its average coverage gain is \(0.3\), giving \(U=0.35\), so the selector prefers it. These values illustrate the calculation.
+
+\subsection{Additional Configurations}
+The additional analysis used one topic from each of the ten operational learning-material files. With the aspect-aware selector, the \(100/15\) setting retained a median of 200 units in two passages, and the \(350/60\) setting retained a median of 350 units in one passage. The outcome measured was the amount of text retained. The production service defaults to \(500/80\) when the request does not specify these settings.
+
+The ablation also included a 150-unit cap across the eight tasks. This cap typically accommodates only one complete 100-unit passage. Redundancy can therefore be zero simply because there is no pair of selected passages. We report this as a consequence of the context limit.
+
+\section{Evaluation Design}
+\subsection{Units of Analysis}
+We ran eight tasks with six context conditions on GPT-4.1 mini and Gemini 3.1 Flash-Lite. For each combination, we made one request for three questions at temperature \(0.2\) and capped the output at 2,400 tokens. The planned denominators were 288 overall, 144 per model, 48 per condition, and 24 per model--condition combination. Questions that were missing, that failed structural checks, or whose answer could not be determined remained in the planned denominator. Analyses of returned questions, source evidence, and screening errors use the denominators stated for those analyses.
+
+\subsection{Structural and Content Review}
+A question passes structural checks if it includes a stem, an explanation, a medium-difficulty label, four distinct options labeled A--D, and a valid answer label. The answer key is the option marked by the model. The reference answer is the set of correct options recorded on the assessment form. A question counts as \emph{ready to use} if it passes structural checks, its key identifies the only correct option, the stem provides sufficient information, and the form recommends using the question without revision.
+Three instructors used separate forms to assess the same 709 items, comprising 279 returned experimental questions and 430 item-bank entries. Each form records the set of correct options, whether the question supplies enough information, item quality, and the recommendation for use. A fourth instructor consolidated the assessments, adopting labels agreed on by at least two instructors and comparing answer sets as a whole. Blank and not-applicable entries were disregarded. If all three valid ordinal scores differed, the middle score was used. Items with an unresolved answer or recommendation were marked for verification. The authors reviewed and confirmed the consolidated assessment.
+
+For 241 of the 279 experimental questions, all three forms identified the same correct options or agreed that no option was correct. After the readiness criteria were applied to each form, all three assessments agreed on readiness for 173 questions. At least one item displayed the original key on the form. Agreement was calculated directly from the three individual forms.
+
+\subsection{Evidence, Cost, and Uncertainty}
+After the consolidated assessment was checked against the original learning materials, 18 of the 23 reference facts had sufficient support. Four were partially supported, and one could not be located. A fact counts as retained if the context contains at least one of its identified reference passages. At the 128-, 192-, and 256-token caps, the evaluation considers up to two previously selected passages in ranked order and skips a passage if it does not fit in the remaining budget. The BGE-M3 tokenizer counts tokens in the concatenated text before source tags and special tokens are added.
+
+Let \(N_{\mathrm{in}},N_{\mathrm{cache}},N_{\mathrm{out}}\) denote input, cached input, and output tokens, respectively. The estimated GPT generation cost is
+\begin{equation}
+\widehat{C}=\frac{(N_{\mathrm{in}}-N_{\mathrm{cache}})\pi_{\mathrm{in}}+
+N_{\mathrm{cache}}\pi_{\mathrm{cache}}+N_{\mathrm{out}}\pi_{\mathrm{out}}}{10^6}.
+\end{equation}
+The GPT rates per million tokens are USD 0.40 for uncached input, USD 0.10 for cached input, and USD 1.60 for output \cite{openaiprice}. The corresponding standard Gemini rates are USD 0.25, USD 0.025, and USD 1.50 \cite{geminiprice}. The formula covers question generation through the API. Readiness is based on the instructor assessment described above.
+
+The 95\% bootstrap intervals and two-sided sign-flip tests preserve pairing across conditions. The eight tasks belong to four source families spanning history, technical notes, probability, and databases. At the source-family level, the bootstrap considers all \(4^4\) ordered resamples and the test considers all \(2^4\) sign assignments. The task-level analysis uses the corresponding \(8^8\) resamples and \(2^8\) sign assignments. The tests are exploratory and assume that the signs of the differences are exchangeable under the null. The analyses contain few clusters, and the \(p\)-values are unadjusted for multiple comparisons.
+
+\section{Results}
+\subsection{Returned Questions and Structural Validity}
+The models returned 279/288 requested questions. Of these, 275 passed structural checks, corresponding to 275/288 of the requested questions and 275/279 of those returned. GPT returned all 144 requested questions. Gemini fell nine questions short across three requests: two returned HTTP 503 and one returned an empty array. Table~\ref{tab:yield} retains these requests in the denominator.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Returned and structurally valid questions as fractions of the number requested in each condition.}
+\label{tab:yield}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}&\multicolumn{2}{c}{Combined}\\
+Condition & Returned & Valid & Returned & Valid & Returned & Valid\\\midrule
+No retrieved context & 24/24 & 24/24 & 24/24 & 23/24 & 48/48 & 47/48\\
+Full extracted text & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Hashed cosine & 24/24 & 24/24 & 24/24 & 24/24 & 48/48 & 48/48\\
+BM25 & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Aspect-aware retrieval & 24/24 & 24/24 & 21/24 & 21/24 & 45/48 & 45/48\\
+Evidence prompting & 24/24 & 24/24 & 24/24 & 21/24 & 48/48 & 45/48\\
+\midrule
+Total & 144/144 & 144/144 & 135/144 & 131/144 & 279/288 & 275/288\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Content Quality}
+The consolidated assessment determined the correct answer set for 271/279 returned questions. The marked key was correct for 247/288 questions and identified the only correct option for 237/288. The assessment recommended using 165 questions without revision, making minor revisions to 62, making major revisions to 39, and verifying 13. Three of the questions recommended for immediate use had an original key that differed from the agreed answer. After applying all readiness criteria, 162/288 questions were ready to use, including 79/144 for GPT and 83/144 for Gemini. The corresponding proportion among returned questions was 162/279.
+
+BM25 yielded 31/48 ready-to-use questions, compared with 24/48 for aspect-aware retrieval. Across the four source families, aspect-aware retrieval minus BM25 was \(-14.58\) percentage points, with a 95\% bootstrap interval from \(-25.00\) to \(0.00\) and \(p=0.250\). At the eight-task level, \(p=0.125\). The observed difference is subject to substantial uncertainty when generalized (Table~\ref{tab:paired}).
+
+\begin{table}[!htbp]
+\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
+\caption{Quality by condition. Correct keys identify the only correct answer. Ready questions meet all readiness criteria. The 95\% intervals use four source families.}
+\label{tab:quality}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}&\multicolumn{4}{c}{Combined}\\
+Condition & Correct & Ready & Correct & Ready & Correct & 95\% & Ready & 95\%\\\midrule
+No retrieved context & 19/24 & 12/24 & 21/24 & 12/24 & 40/48 & 70.8--95.8 & 24/48 & 37.5--62.5\\
+Full extracted text & 20/24 & 14/24 & 20/24 & 14/24 & 40/48 & 56.2--100.0 & 28/48 & 35.4--81.2\\
+Hashed cosine & 19/24 & 12/24 & 22/24 & 17/24 & 41/48 & 77.1--95.8 & 29/48 & 45.8--81.2\\
+BM25 & 18/24 & 15/24 & 21/24 & 16/24 & 39/48 & 66.7--95.8 & 31/48 & 41.7--87.5\\
+Aspect-aware retrieval & 19/24 & 13/24 & 19/24 & 11/24 & 38/48 & 62.5--95.8 & 24/48 & 33.3--62.5\\
+Evidence prompting & 21/24 & 13/24 & 18/24 & 13/24 & 39/48 & 60.4--95.8 & 26/48 & 20.8--87.5\\
+Total & 116/144 & 79/144 & 121/144 & 83/144 & 237/288 & -- & 162/288 & --\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Aspect-aware retrieval minus each baseline, in percentage points. The 95\% bootstrap intervals use four source families.}
+\label{tab:paired}
+\begin{tabularx}{\linewidth}{@{}YYrrcc@{}}\toprule
+Baseline & Outcome & Diff. & 95\% interval & \(p\), 4 families & \(p\), 8 tasks\\\midrule
+Full extracted text & Correct and unique & $-$4.17 & [\ensuremath{-}18.8, 10.4] & 0.750 & 0.812\\
+Full extracted text & Ready to use & $-$8.33 & [\ensuremath{-}33.3, 16.7] & 0.750 & 0.586\\
+No retrieved context & Correct and unique & $-$4.17 & [\ensuremath{-}20.8, 14.6] & 1.000 & 0.875\\
+No retrieved context & Ready to use & 0.00 & [\ensuremath{-}20.8, 16.7] & 1.000 & 1.000\\
+BM25 & Correct and unique & $-$2.08 & [\ensuremath{-}6.2, 0.0] & 1.000 & 1.000\\
+BM25 & Ready to use & $-$14.58 & [\ensuremath{-}25.0, 0.0] & 0.250 & 0.125\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Answer-Position Distribution}
+Table~\ref{tab:keys} and Fig.~\ref{fig:positions} show the answer positions marked by the models before review, including outputs that failed structural checks. GPT marked A in 105/144 questions (72.9\%). Gemini most often marked B (65/135). Prior work shows that models can be sensitive to option order when answering questions \cite{order}. Here, the outcome is the position marked during question generation. If the options are shuffled, the key needs to follow the option content.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Marked answer positions in the returned questions.}
+\label{tab:keys}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+Model & A & B & C & D & Returned\\\midrule
+GPT-4.1 mini & 105 & 35 & 3 & 1 & 144\\
+Gemini 3.1 Flash-Lite & 43 & 65 & 27 & 0 & 135\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=.86\linewidth]{figures/en/answer_positions.pdf}
+\Description{Horizontal bars show the distribution of marked answer positions. GPT most often marked A, while Gemini most often marked B.}
+\caption{Proportion of returned questions marked at each answer position, by model.}
+\label{fig:positions}
+\end{figure}
+
+\subsection{Evidence Retention and the Redundancy Penalty}
+The natural-join example on PDF pages 109--110 shows that the join produces spurious tuples and establishes that one of the two relations is in BCNF \cite{nludb}. The passage only partially supports the stronger claim that this can happen when both relations are in BCNF. Table~\ref{tab:retrieval} therefore uses 18 adequately supported reference facts. Recalculation did not change the number of facts retained by any selector at any cap.
+
+MMR retained 14/18 facts under the two-passage limit alone and 13/18 at 256 tokens, one more than BM25 in both settings. At 192 tokens, aspect-aware retrieval retained 9/18 facts, and MMR and BM25 each retained 8/18. For cache-aside and RabbitMQ, MMR retained the same two passages as BM25. In each task, the aspect-aware selector stopped after one passage. The second passage supplied one additional fact for cache-aside and two for RabbitMQ. This illustrates the effect of retaining an extra passage. The design does not isolate the effects of ranking and stopping. For MMR, the experiment measured retrieval of facts only.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Facts retained out of 18 adequately supported reference facts. Each setting allows at most two passages.}
+\label{tab:retrieval}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Passage selector & \shortstack[r]{No shared\\token cap} & 128 & 192 & 256\\\midrule
+Hashed cosine & 9 & 4 & 5 & 9\\
+BM25 & 13 & 7 & 8 & 12\\
+Aspect-aware retrieval & 10 & 6 & 9 & 10\\
+MMR & 14 & 7 & 8 & 13\\
+BGE-M3 & 9 & 6 & 7 & 9\\
+BM25 + BGE-M3 (RRF) & 12 & 7 & 8 & 12\\
+\bottomrule\end{tabularx}
+\end{table}
+
+Across the same eight tasks, removing the redundancy penalty increased median similarity between passages from 0.056 to 0.174 and raised the lexical coverage score by approximately 0.005 (Table~\ref{tab:ablation}). The lexical coverage score uses the same representation as the selector. These results show how changing the score changes the selected passages. Table~\ref{tab:retrieval} evaluates whether the passages contain the required facts.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Ablation across the eight tasks. Both medians are on a \(0\)--\(1\) scale.}
+\label{tab:ablation}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}\toprule
+Configuration & Lexical coverage & Passage similarity\\\midrule
+$G+R$ & 0.152 & 0.174\\
+$G+R-D$ & 0.147 & 0.056\\
+MMR & 0.144 & 0.143\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Token Use and Cost per Ready-to-Use Question}
+Table~\ref{tab:tokens} and Fig.~\ref{fig:tokens} summarize token counts for 48/48 GPT requests and 46/48 Gemini requests. Both Gemini requests without token counts returned HTTP 503 (BM25 on BCNF and aspect-aware retrieval on Bernoulli). The full-text Bayes request returned no questions but still recorded token use. On the six tasks with both returned questions and token counts under both conditions for both models, aspect-aware retrieval reduced input tokens relative to full extracted text by 88.8\% for GPT and 89.5\% for Gemini. Across all eight GPT tasks, the estimated cost fell by 53.9\% (95\% task-level bootstrap interval, 43.0\% to 60.4\%).
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Token totals for runs with recorded API usage.}
+\label{tab:tokens}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+&\multicolumn{2}{c}{GPT}&\multicolumn{2}{c}{Gemini}\\
+Condition & Input & Output & Input & Output\\\midrule
+No retrieved context & 1\,618 & 5\,205 & 1\,446 & 6\,527\\
+Full extracted text & 32\,114 & 6\,076 & 33\,046 & 6\,966\\
+Hashed cosine & 3\,889 & 5\,701 & 3\,708 & 6\,680\\
+BM25 & 4\,037 & 5\,626 & 3\,408 & 5\,746\\
+Aspect-aware retrieval & 3\,543 & 5\,610 & 2\,919 & 5\,652\\
+Evidence prompting & 4\,889 & 9\,535 & 4\,732 & 11\,514\\
+\midrule
+Total & 50\,090 & 37\,753 & 49\,259 & 43\,085\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=.92\linewidth]{figures/en/token_usage_by_model.pdf}
+\Description{Two grouped bar panels compare input and output token totals for GPT and Gemini across six context conditions. Full text has the largest input total for both models.}
+\caption{Input and output tokens by condition and model. The panels use different horizontal scales.}
+\label{fig:tokens}
+\end{figure}
+
+OpenAI's per-minute API usage report matched the experimental log for the 48 GPT requests. These requests used 50\,090 input tokens and 37\,753 output tokens. The report recorded zero input tokens billed at the cached rate. Applying the API prices gives an estimated generation cost of USD 0.080441 for the 48 requests.
+
+For GPT, BM25 had an estimated generation cost of USD 0.010616 and yielded 15 ready-to-use questions. Aspect-aware retrieval cost approximately USD 0.010393 and yielded 13 ready-to-use questions. Dividing total cost by the number of ready-to-use questions gives USD 0.0007078 and USD 0.0007995 per question, respectively. The lower average cost for BM25 reflects the greater number of items meeting the criteria in this sample.
+
+According to the study records, Gemini ran within the free tier. The Gemini amounts in Table~\ref{tab:cost} estimate what the 46 requests with token counts would have cost at standard rates.
+
+\begin{table}[!htb]
+\centering\small\setlength{\tabcolsep}{2.4pt}
+\caption{Estimated generation cost at standard API rates (USD). Cost per question divides the condition total by the number of ready-to-use questions.}
+\label{tab:cost}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+&\multicolumn{3}{c}{GPT, 48 requests}&\multicolumn{3}{c}{Gemini, 46 with token counts}\\
+Condition & Total & Ready & Cost/item & Total & Ready & Cost/item\\\midrule
+No retrieved context & 0.008975 & 12 & 0.0007479 & 0.010152 & 12 & 0.0008460\\
+Full extracted text & 0.022567 & 14 & 0.0016119 & 0.018710 & 14 & 0.0013365\\
+Hashed cosine & 0.010677 & 12 & 0.0008898 & 0.010947 & 17 & 0.0006439\\
+BM25 & 0.010616 & 15 & 0.0007078 & 0.009471 & 16 & 0.0005919\\
+Aspect-aware retrieval & 0.010393 & 13 & 0.0007995 & 0.009208 & 11 & 0.0008371\\
+Evidence prompting & 0.017212 & 13 & 0.0013240 & 0.018454 & 13 & 0.0014195\\
+Total & 0.080441 & 79 & 0.0010182 & 0.076942 & 83 & 0.0009270\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{Source Evidence and Screening}
+Of the 48 questions generated with evidence prompting, 37 included a quotation that matched the context sent to the model. Of these 37 quotations, 20 supported the key, two contradicted it, 14 provided insufficient evidence, and one remained unresolved. Verbatim matching helps trace a quotation to its source. Support for the key was assessed separately based on what the quotation said.
+
+Screening was evaluated on the 45/48 questions for which the correct answer set could be determined. Of these, 39 had a unique correct answer matching the key and six had a key or uniqueness error. Quotation-based evidence screening requires a structurally valid item, a matching quotation, and a rationale for all four options. It detected 2/6 errors and rejected 12/39 questions with a unique correct answer matching the key. Randomly rejecting the same 14/45 questions would yield expected error-detection and false-rejection rates of 31.1\%. The comparison is exploratory, with six reference errors.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Screening outcomes. Retention is measured on all 48 questions. Error detection and rejection of correct items are evaluated on the 45 questions with determinate answers.}
+\label{tab:filter}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Rule & Retained & Errors found & Correct rejected & Random\\\midrule
+Keep all & 48 & 0/6 & 0/39 & 0.0\%\\
+Structural checks & 45 & 0/6 & 0/39 & 0.0\%\\
+Quotation-based screening & 31 & 2/6 & 12/39 & 31.1\%\\
+\bottomrule\end{tabularx}
+\end{table}
+
+\subsection{HAU EXAM Operational Data}
+\label{sec:deployment}
+The operational log contains 83 jobs and 368 requested questions from the ten files in Table~\ref{tab:materials}. GPT returned 264/280 questions, of which 263/264 passed structural checks. One question contained two options that were identical after case normalization. Gemini returned 76/88 questions, and all 76/76 passed under the same rule. The topics and the number of questions requested differed between the two models.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{The ten learning-material files and numbers of requested and returned questions in the operational log. The two Calculus II editions belong to the same source family.}
+\label{tab:materials}
+\begin{tabularx}{\linewidth}{@{}lYrr@{}}\toprule
+ID & Learning material & Requested & Returned\\\midrule
+S01 & Calculus II, 2017 edition & 40 & 28\\
+S02 & Calculus II, 2009 edition & 28 & 28\\
+S03 & Management information systems & 56 & 56\\
+S04 & Information and communication technology for development & 40 & 40\\
+S05 & Advanced mathematics & 36 & 36\\
+S06 & Party history textbook, 2019 edition & 36 & 36\\
+S07 & Marxist--Leninist political economy & 36 & 36\\
+S08 & Macroeconomics lecture notes & 36 & 36\\
+S09 & Construction methods, scanned copy & 24 & 24\\
+S10 & Party history, thematic DOCX & 36 & 20\\
+\midrule
+Total &  & 368 & 340\\
+\bottomrule\end{tabularx}
+\end{table}
+
+The instructor account showed 430 item-bank entries, including 340 outputs from the ten-file log, 60 from repeat jobs, three from one job outside that set, and 27 manually entered items. Some entries matched the content of several outputs and could not be assigned to a unique generation job. Content normalization yielded 424 distinct items. The consolidated assessment determined the answer for 418/430 entries. Among these, 401 had a correct key and 390 had a unique correct answer matching the key under the single-answer criterion. Overall, 297/430 entries met the readiness criteria for their item type. The operational data describe stored items separately from the comparison based on 288 requested questions.
+
+\section{Error Analysis}
+\paragraph{Retrieved facts and domain assumptions.}
+BM25 retained more reference facts than aspect-aware retrieval on cache-aside, 3NF, and RabbitMQ. Those three tasks account for five of the seven additional ready-to-use questions under BM25. On RabbitMQ, the aspect-aware selector kept a passage about when to send an ACK but omitted the reference passages on redelivery after a connection closes and on idempotent processing. One generated item predicted redelivery when a consumer had not sent an ACK, without specifying that the connection had closed. On 3NF, the selector omitted the reference passage on transitive dependencies. One question asked which attributes were transitively dependent based on a column list alone, without specifying the functional dependencies needed to infer the answer. These examples show how content errors can coincide with facts missing from the selected passages. This comparison helps locate possible gaps, but the retrieval annotations are at the task level and do not establish the evidence needed for every question.
+
+Among task--model pairs with complete outputs in both conditions, BM25 yielded 29/42 ready-to-use questions and aspect-aware retrieval yielded 24/42. Both yielded 36/42 questions with a unique correct answer matching the key. The selectors sometimes retained the same facts and yielded different numbers of ready-to-use questions, as in the \viet{Đồng Khởi} task. These cases show why key correctness and readiness for use without revision should be tracked separately.
+
+\paragraph{Incorrect keys and equivalent options.}
+A Bernoulli question asks for the probability of exactly three successes in five independent trials with \(p=0.9\). Its explanation correctly gives \(\binom{5}{3}(0.9)^3(0.1)^2=0.0729\), which corresponds to A, but the stored key marks B. Another question uses \(\binom{7}{5}\) and \(\binom{7}{2}\) in two options with otherwise identical factors. The options are mathematically equivalent. The first case requires checking the key against the explanation. The second requires checking the values of all four options.
+
+\paragraph{Verbatim quotation, wrong event.}
+In the \viet{Đồng Khởi} task, a Gemini question attributes the completion and unification of the general policy line to the 15th Central Committee Plenum. The quotation appears in the source, where the supplied passage attributes that claim to the Third Party Congress \cite{historydoc}. The relevant evidence was already present in the question's context. The model used it to support a claim about the wrong event.
+
+\subsection{Diagnostic Analysis of Formula Extraction}
+Of the eight formula blocks selected for visual inspection, two were directly readable in the PDFBox output and one in the PyMuPDF output. Extraction often separated numerators, exponents, or bounds from the corresponding expressions. One operational question used continuity of \(f\) to assert that
+\[
+ \frac{\mathrm{d}}{\mathrm{d}y}\int_a^b f(x,y)\,\mathrm{d}x
+ = \int_a^b \partial_y f(x,y)\,\mathrm{d}x .
+\]
+For \(f(x,y)=|y|\) on \([a,b]\times[-1,1]\) with \(b>a\), the left-hand side has no derivative at \(y=0\). One way to repair the question is to require \(\partial_y f\) to be continuous on \([a,b]\times[c,d]\) and consider \(y\in(c,d)\) \cite{dieumath}. When a question relies on a theorem, its context needs to preserve the assumptions along with the formula.
+
+\section{Discussion and Limitations}
+\textbf{RQ1.} MMR retained the most facts at the 256-token cap and under the two-passage limit alone. The aspect-aware selector retained the most at 192 tokens. The rankings change with the context cap, so comparisons should state the budget.
+
+\textbf{RQ2.} No retrieved context and aspect-aware retrieval each yielded 24/48 ready-to-use questions on the requested denominator. Among pairs with complete outputs, they yielded 37/45 and 38/45 questions with a unique correct answer matching the key, and 23/45 and 24/45 ready-to-use questions, respectively. Both models received the topic instructions. The results cannot distinguish the contribution of the models' prior knowledge from that of the learning materials or establish equivalence between the two conditions.
+
+\textbf{RQ3.} Retrieval reduced input tokens and estimated GPT costs relative to full extracted text. Aspect-aware retrieval had a small advantage over BM25 in total GPT cost, while BM25 cost less per ready-to-use GPT question in this experiment. The providers use different prices and tokenizers. These findings describe the individual configurations and models tested.
+
+\textbf{RQ4.} Matching quotations help trace the source. Whether a quotation supports the key depends on its content. The screening rule's error-detection and false-rejection rates were close to those expected from random screening at the same rejection count. The small sample limits the precision of this comparison.
+
+Eight tasks and one generation run per combination limit generalization. The three outputs from a run share the same context. Results per requested question reflect both output quality and API availability. Comparisons under the same token cap measure which reference facts retrieval retains. The quality assessment uses the amount of context selected by each condition, making it difficult to isolate the effects of ranking and context length.
+
+Agreement across the three forms was higher for answer sets than for readiness decisions. Readiness also requires sufficient information in the stem and suitability for use as written. Student response data were unavailable to validate item difficulty or discrimination. The four-source-family analysis shows sensitivity to the clustering level. Generalization to new sources requires more source families and generation runs.
+
+\section{Conclusion}
+Across eight Vietnamese question-writing tasks, aspect-aware retrieval reduced input tokens and estimated GPT costs compared with sending the full extracted text. The consolidated assessment found that 162/288 requested questions met the readiness criteria. BM25 yielded more ready-to-use questions in this sample and had a lower cost per ready-to-use GPT question. The analysis across the four source families did not establish a clear difference in readiness.
+
+Checking the source helps identify omitted facts and cases in which the model misattributes evidence that was already available. Before use, each single-answer item needs enough information and one correct option that matches the key. If a quotation is required, it must support the key. The available evidence is insufficient to establish a general advantage for any particular passage selector.
+
+\section{Reproducibility}
+The reproducibility records include retrieval settings, prompts, the exact contexts sent, API logs, assessment forms, and the code used to recalculate the results. The APIs reported \texttt{gpt-4.1-mini-2025-04-14} and \texttt{gemini-3.1-flash-lite}. We checked GPT token counts against OpenAI's per-minute API usage report. References \cite{historydoc,dieumath} link to the exact versions of those learning materials used in the study. Redistribution rights for these two materials have yet to be confirmed. The detailed assessment forms are held in the internal study records.
+
+% Before submission, confirm any funding, competing-interest, and AI-use
+% declarations required by the conference.
+
+\begin{thebibliography}{99}
+\bibitem{lewis} Lewis, P., et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. In: NeurIPS 33, pp. 9459--9474 (2020). \url{https://arxiv.org/abs/2005.11401}
+\bibitem{examgen} Guinet, G., Omidvar-Tehrani, B., Deoras, A., Callot, L.: Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation. In: ICML, PMLR 235, pp. 16773--16801 (2024). \url{https://proceedings.mlr.press/v235/guinet24a.html}
+\bibitem{tyndall} Tyndall, E., Gayheart, C., Some, A., Genz, J., Wagner, T., Langhals, B.: Impact of retrieval augmented generation and large language model complexity on undergraduate exams created and taken by AI agents. Data \& Policy 7, e57 (2025). \doi{10.1017/dap.2025.10024}
+\bibitem{qgeval} Fu, W., et al.: QGEval: Benchmarking Multi-dimensional Evaluation for Question Generation. In: EMNLP, pp. 11783--11803 (2024). \url{https://aclanthology.org/2024.emnlp-main.658/}
+\bibitem{feng} Feng, W., et al.: Exploring Automated Distractor Generation for Math Multiple-choice Questions via Large Language Models. In: Findings of NAACL, pp. 3067--3082 (2024). \doi{10.18653/v1/2024.findings-naacl.193}
+\bibitem{haladyna} Haladyna, T.M., Downing, S.M., Rodriguez, M.C.: A Review of Multiple-Choice Item-Writing Guidelines for Classroom Assessment. Applied Measurement in Education 15(3), 309--334 (2002). \doi{10.1207/S15324818AME1503_5}
+\bibitem{distractors} Benedetto, L., Taslimipoor, S., Buttery, P.: A Survey on Automated Distractor Evaluation in Multiple-Choice Tasks. In: BEA, pp. 55--69 (2025). \doi{10.18653/v1/2025.bea-1.5}
+\bibitem{uiteduq} \viet{Trịnh Trọng Tín}, \viet{Ngô Hoàng Lan Anh}, \viet{Nguyễn Hoàng Tú Trinh}, \viet{Lý Doãn Duy Khanh}: UITeduQ: Automatic Vietnamese Multiple-Choice Question Generation with LLM and RAG. In: Application of Automation Technology and Artificial Intelligence in Education to Meet Requirements of Digital Transformation (2024). ISBN 978-604-489-446-1. \href{https://khcn.uit.edu.vn/cbkhcn/loaibai/baibao/3?page=4}{UIT publication record}.
+\bibitem{ngo} \viet{Ngọ Văn Sơn}, \viet{Bùi Anh Tuấn}, \viet{Nguyễn Quang Ánh}: \viet{Tạo sinh câu hỏi trắc nghiệm theo chuẩn đầu ra học phần dựa trên mô hình ngôn ngữ lớn và thang nhận thức Bloom}. Journal of Science Hanoi Open University, special issue 16A (2026). \doi{10.59266/houjs.2026.1437}
+\bibitem{vietir} Nguyen, L.S.T., Quan, T.T.: Which Works Best for Vietnamese? A Practical Study of Information Retrieval Methods across Domains. In: Findings of EACL, pp. 2098--2119 (2026). \doi{10.18653/v1/2026.findings-eacl.110}
+\bibitem{ares} Saad-Falcon, J., et al.: ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems. In: NAACL, pp. 338--354 (2024). \url{https://aclanthology.org/2024.naacl-long.20/}
+\bibitem{s2g} Li, M., Zou, J., Lv, X., Zhang, C., Zhou, G.: S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA. In: ACL, pp. 25846--25862 (2026). \doi{10.18653/v1/2026.acl-long.1185}
+\bibitem{bm25} Robertson, S., Zaragoza, H.: The Probabilistic Relevance Framework: BM25 and Beyond. Foundations and Trends in Information Retrieval 3(4), 333--389 (2009). \doi{10.1561/1500000019}
+\bibitem{mmr} Carbonell, J., Goldstein, J.: The use of MMR, diversity-based reranking for reordering documents and producing summaries. In: SIGIR, pp. 335--336 (1998). \doi{10.1145/290941.291025}
+\bibitem{historydoc} \viet{Lịch sử Đảng}. Vietnamese-language material for the \viet{Tân Trào} and \viet{Đồng Khởi} tasks, DOCX version. \url{https://docs.google.com/document/d/1HCNvzdHVpwAbIV0CBTaBh2jXPLzxP97A/edit}.
+\bibitem{uelmath} \viet{Lê Anh Vũ}: \viet{Bài giảng tóm lược ôn thi tuyển sinh sau đại học 2015}. University of Economics and Law (2015), PDF pp.~8--11. \url{https://psdh.uel.edu.vn/Resources/Docs/SubDomain/psdh/ThongBao/TuyenSinh/2017/ON%20THI%20toan%20TS%20CAO%20HOC%202015.pdf}
+\bibitem{nludb} \viet{Sở Bưu chính Viễn thông Thành phố Hà Nội}: \viet{Giáo trình Cơ sở dữ liệu} (2CD3). Hanoi (2005), PDF pp.~103--111. Hosted by Nong Lam University. \url{https://hcmuaf.edu.vn/giangvien/data/trandacphihung/GiaoTrinhCSDL.pdf}
+\bibitem{bgem3} Chen, J., Xiao, S., Zhang, P., Luo, K., Lian, D., Liu, Z.: M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation. In: Findings of ACL (2024). \url{https://aclanthology.org/2024.findings-acl.137/}
+\bibitem{rrf} Cormack, G.V., Clarke, C.L.A., B{\"u}ttcher, S.: Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods. In: SIGIR, pp. 758--759 (2009). \doi{10.1145/1571941.1572114}
+\bibitem{openaiprice} OpenAI. GPT-4.1 mini, API model and text-token pricing. \url{https://developers.openai.com/api/docs/models/gpt-4.1-mini}
+\bibitem{geminiprice} Google. Gemini API Pricing, Gemini 3.1 Flash-Lite standard tier. \url{https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite}
+\bibitem{order} Pezeshkpour, P., Hruschka, E.: Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions. In: Findings of NAACL, pp. 2006--2017 (2024). \doi{10.18653/v1/2024.findings-naacl.130}
+\bibitem{dieumath} \viet{Bùi Xuân Diệu}: \viet{Bài giảng Giải tích II}. School of Applied Mathematics and Informatics, Hanoi University of Science and Technology. Updated 28 August 2017, internal circulation, PDF pp.~7--24, 93--124, 145--166. \href{https://bktoanthu.com/wp-content/uploads/2025/12/GT2-1.pdf}{PDF used for verification}.
+\end{thebibliography}
+\end{document}

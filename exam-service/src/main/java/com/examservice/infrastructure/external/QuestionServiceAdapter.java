@@ -1,7 +1,7 @@
 package com.examservice.infrastructure.external;
 
 import com.examservice.application.port.out.QuestionCatalogPort;
-import com.examservice.domain.exception.DomainException;
+import com.examservice.domain.exception.UpstreamServiceException;
 import com.examservice.domain.model.Difficulty;
 import java.util.ArrayList;
 import java.util.List;
@@ -49,7 +49,7 @@ public class QuestionServiceAdapter implements QuestionCatalogPort {
                 String raw = client.get().uri(uri).headers(headers -> headers.setBearerAuth(token)).retrieve().body(String.class);
                 JsonNode data = mapper.readTree(raw).at("/data");
                 JsonNode items = data.get("items");
-                if (items == null || !items.isArray()) throw new DomainException("Invalid Question Service response");
+                if (items == null || !items.isArray()) throw new UpstreamServiceException("Invalid Question Service response");
                 for (JsonNode question : items) {
                     QuestionCandidate candidate = candidate(question);
                     if (matches(candidate, facultyId, subjectId, chapterId, topicId, knowledgeItemId, difficulty))
@@ -60,11 +60,11 @@ public class QuestionServiceAdapter implements QuestionCatalogPort {
             } while (page < totalPages);
             return result;
         } catch (RestClientException exception) {
-            throw new DomainException("Question Service unavailable");
-        } catch (DomainException exception) {
+            throw new UpstreamServiceException("Question Service unavailable");
+        } catch (UpstreamServiceException exception) {
             throw exception;
         } catch (Exception exception) {
-            throw new DomainException("Invalid Question Service response");
+            throw new UpstreamServiceException("Invalid Question Service response");
         }
     }
 
@@ -74,23 +74,24 @@ public class QuestionServiceAdapter implements QuestionCatalogPort {
                     .headers(headers -> headers.setBearerAuth(token)).retrieve().body(String.class);
             JsonNode question = mapper.readTree(raw).at("/data");
             if (question.isMissingNode() || question.get("content") == null)
-                throw new DomainException("Invalid Question Service response");
+                throw new UpstreamServiceException("Invalid Question Service response");
             List<Option> options = new ArrayList<>();
             JsonNode values = question.get("options");
             if (values != null && values.isArray()) {
                 for (JsonNode option : values) {
                     options.add(new Option(UUID.fromString(option.get("id").asText()), option.path("label").asText(),
                             option.path("content").asText(), option.path("correct").asBoolean(),
-                            option.path("sortOrder").asInt()));
+                            option.path("sortOrder").asInt(), text(option, "imageUrl")));
                 }
             }
-            return new QuestionDetails(id, question.path("type").asText(), question.get("content").asText(), options);
+            return new QuestionDetails(id, question.path("type").asText(), question.get("content").asText(), options,
+                    text(question, "imageUrl"));
         } catch (RestClientException exception) {
-            throw new DomainException("Question Service unavailable");
-        } catch (DomainException exception) {
+            throw new UpstreamServiceException("Question Service unavailable");
+        } catch (UpstreamServiceException exception) {
             throw exception;
         } catch (Exception exception) {
-            throw new DomainException("Invalid Question Service response");
+            throw new UpstreamServiceException("Invalid Question Service response");
         }
     }
 
@@ -113,5 +114,10 @@ public class QuestionServiceAdapter implements QuestionCatalogPort {
 
     private static UUID uuid(JsonNode node) {
         return node == null || node.isNull() ? null : UUID.fromString(node.asText());
+    }
+
+    private static String text(JsonNode node, String field) {
+        JsonNode value = node.get(field);
+        return value == null || value.isNull() ? null : value.asText();
     }
 }

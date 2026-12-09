@@ -1,0 +1,15 @@
+{
+  "reviewed": 20,
+  "correct": 17,
+  "correct_unique": 17,
+  "structural_pass": 20,
+  "decisions": {
+    "MINOR_REVISION": 8,
+    "ACCEPT": 9,
+    "MAJOR_REVISION": 3
+  },
+  "false_or_nonunique": 3,
+  "v1_missed_false_or_nonunique": 3,
+  "v1_rejected_correct_unique": 0,
+  "reviewer": "AI-assisted; same assistant, source review before original keys revealed"
+}

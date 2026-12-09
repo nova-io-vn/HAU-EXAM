@@ -60,6 +60,22 @@ class NotificationEmailDigestTest {
         verifyNoInteractions(store, contacts, email);
     }
 
+    @Test
+    void skipsUsersWhoSwitchedEmailOff() {
+        UUID user = UUID.randomUUID();
+        when(settings.get()).thenReturn(settings(true));
+        when(store.unreadCounts(any(), any(), any(), any()))
+                .thenReturn(List.of(new UnreadCount(user, NotificationType.QUESTION_APPROVED, 3)));
+        var channels = mock(com.notificationservice.application.port.out.ChannelPreferenceStore.class);
+        when(channels.get(user)).thenReturn(new com.notificationservice.application.dto.ChannelPreferences(false, true));
+        digest.setChannelPreferences(channels);
+
+        digest.sendDaily();
+
+        verifyNoInteractions(email);
+        verify(store, never()).claim(any(), any());
+    }
+
     private static EmailSettingsResponse settings(boolean enabled) {
         return new EmailSettingsResponse("", 587, "", false, "", "", EmailSecurity.STARTTLS, enabled);
     }

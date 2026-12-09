@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="2050" viewBox="0 0 2500 2050"><rect width="100%" height="100%" fill="white"/>
+<text x="1250" y="65.0" font-family="Times New Roman,serif" font-size="48" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">CẤU HÌNH TRIỂN KHAI HAU EXAM</text>
+<rect x="150" y="145" width="950" height="155" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="625.0" y="199.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Website React / Vite</text>
+<text x="625.0" y="247.5" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Container web · Truy cập: exam.nova.io.vn</text>
+<rect x="1400" y="145" width="950" height="155" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1875.0" y="199.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Mobile React Native / Expo</text>
+<text x="1875.0" y="247.5" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chạy riêng ngoài Docker Compose</text>
+<polyline points="625,300 625,360 1250,360 1250,465" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1250,465 1240.430758249553,445.1901637482411 1259.569241750447,445.1901637482411" fill="#134d8b"/>
+<polyline points="1875,300 1875,360 1250,360" fill="none" stroke="#134d8b" stroke-width="3"/>
+<rect x="70" y="410" width="2360" height="1500" rx="10" fill="white" stroke="#134d8b" stroke-width="4"/>
+<text x="1250" y="440.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">DOCKER COMPOSE · MẠNG hau-exam-network</text>
+<rect x="550" y="490" width="1050" height="150" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1075.0" y="544.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">API Gateway</text>
+<text x="1075.0" y="590.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">REST API · WebSocket · Kiểm tra JWT</text>
+<rect x="1810" y="490" width="510" height="150" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2065.0" y="544.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Eureka</text>
+<text x="2065.0" y="590.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Khám phá dịch vụ</text>
+<polyline points="2065,640 2065,690 2300,690 2300,760" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="2300,760 2290.430758249553,740.1901637482412 2309.569241750447,740.1901637482412" fill="#64748b"/>
+<polyline points="1075,640 1075,710 1250,710 1250,760" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1250,760 1240.430758249553,740.1901637482412 1259.569241750447,740.1901637482412" fill="#134d8b"/>
+<rect x="135" y="760" width="2230" height="520" rx="10" fill="white" stroke="#a4b1c0" stroke-width="3"/>
+<text x="1250" y="800.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">SÁU DỊCH VỤ NGHIỆP VỤ</text>
+<rect x="190" y="860" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="515.0" y="914.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Auth</text>
+<text x="515.0" y="965.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xác thực · Token · OTP</text>
+<rect x="925" y="860" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1250.0" y="914.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">User</text>
+<text x="1250.0" y="965.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hồ sơ · Vai trò · Khoa</text>
+<rect x="1660" y="860" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1985.0" y="914.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Question</text>
+<text x="1985.0" y="965.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Câu hỏi · Duyệt · Độ phủ</text>
+<rect x="190" y="1070" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="515.0" y="1124.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Exam</text>
+<text x="515.0" y="1175.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ma trận · Bộ đề · PDF</text>
+<rect x="925" y="1070" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1250.0" y="1124.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">AI</text>
+<text x="1250.0" y="1175.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Học liệu · AI job · RAG</text>
+<rect x="1660" y="1070" width="650" height="160" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1985.0" y="1124.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Notification</text>
+<text x="1985.0" y="1175.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Thông báo · Chat · Email</text>
+<polyline points="1250,1280 1250,1350" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1250,1350 1240.430758249553,1330.190163748241 1259.569241750447,1330.190163748241" fill="#134d8b"/>
+<text x="1250" y="1320.0" font-family="Times New Roman,serif" font-size="31" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kết nối hạ tầng theo trách nhiệm từng dịch vụ</text>
+<rect x="160" y="1380" width="700" height="255" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="510.0" y="1434.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">PostgreSQL</text>
+<text x="510.0" y="1492.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">auth_db · user_db</text>
+<text x="510.0" y="1532.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">question_db · exam_db</text>
+<text x="510.0" y="1572.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ai_db · notification_db</text>
+<rect x="900" y="1380" width="700" height="255" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1250.0" y="1434.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">RabbitMQ</text>
+<text x="1250.0" y="1492.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sự kiện liên dịch vụ</text>
+<text x="1250.0" y="1532.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tác vụ AI bất đồng bộ</text>
+<text x="1250.0" y="1572.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Consumer nằm trong dịch vụ</text>
+<rect x="1640" y="1380" width="700" height="255" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1990.0" y="1434.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Redis</text>
+<text x="1990.0" y="1492.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">OTP · TTL</text>
+<text x="1990.0" y="1532.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Giới hạn truy cập</text>
+<text x="1990.0" y="1572.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trạng thái hiện diện</text>
+<rect x="240" y="1720" width="2020" height="115" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1250.0" y="1777.5" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Volume: postgres_data · rabbitmq_data · ai_documents</text>
+<text x="1250" y="1940.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">12 thành phần trong Compose: 1 web + 8 Spring services + 3 hạ tầng.</text>
+<text x="1250" y="1980.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sơ đồ mô tả cấu hình, không xác nhận trạng thái container đang chạy.</text>
+</svg>

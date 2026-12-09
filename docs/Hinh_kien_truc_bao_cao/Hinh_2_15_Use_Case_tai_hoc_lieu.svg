@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1155" viewBox="0 0 2400 1155"><rect width="100%" height="100%" fill="white"/>
+<text x="1200" y="70.0" font-family="Times New Roman,serif" font-size="46" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">USE CASE TẢI HỌC LIỆU PHỤC VỤ AI</text>
+<rect x="650" y="175" width="1610" height="825" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<circle cx="290" cy="405.5" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="290,443.5 290,557.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="210,485.5 370,485.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="290,557.5 225,637.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="290,557.5 355,637.5" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="290" y="675.5" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Giảng viên</text>
+<text x="290" y="719.5" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">USER</text>
+<ellipse cx="1450" cy="340" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="340.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chọn và tải học liệu lên</text>
+<polyline points="370,485.5 860,340" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1450" cy="585" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="585.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem danh sách tài liệu của mình</text>
+<polyline points="370,485.5 860,585" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1450" cy="830" rx="590.0" ry="75.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="830.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sử dụng tài liệu trong yêu cầu AI</text>
+<polyline points="370,485.5 860,830" fill="none" stroke="#64748b" stroke-width="3"/>
+<text x="1450" y="1055.0" font-family="Times New Roman,serif" font-size="31" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tải tệp chỉ lưu tài liệu; trích xuất được thực hiện khi xử lý tác vụ AI.</text>
+</svg>

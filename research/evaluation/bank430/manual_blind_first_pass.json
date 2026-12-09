@@ -1,0 +1,191 @@
+﻿[
+  {
+    "number": 1,
+    "solver": "A",
+    "verdict": "ACCEPT",
+    "reason": "Tối ưu phù hợp trở ngại đã đo. Tách tỷ lệ theo vùng kiểm tra đúng nhóm bị ảnh hưởng.",
+    "distractors": "B xóa phân tổ cần thiết. C tăng chi phí băng thông. D thay chỉ tiêu thực hiện bằng chỉ số lượt xem."
+  },
+  {
+    "number": 2,
+    "solver": "B",
+    "verdict": "ACCEPT",
+    "reason": "Trước–sau có nhóm đối chiếu giúp phân biệt thay đổi do bối cảnh chung.",
+    "distractors": "A chỉ có số sau triển khai. C thiên lệch chọn mẫu. D là ý kiến đầu vào, thiếu đối chiếu."
+  },
+  {
+    "number": 3,
+    "solver": "A",
+    "verdict": "ACCEPT",
+    "reason": "Đo chênh lệch giá của cùng nhóm sản phẩm trực tiếp nhận diện mục tiêu.",
+    "distractors": "B–D lần lượt đo hoạt động, thiết bị và truyền thông."
+  },
+  {
+    "number": 4,
+    "solver": "C",
+    "verdict": "MINOR_REVISION",
+    "reason": "Tìm nhu cầu của nhóm hưởng lợi trước khi chọn công nghệ.",
+    "distractors": "A–B chọn theo công cụ. D không liên quan. Cần phương án nhiễu sát quy trình lập dự án hơn."
+  },
+  {
+    "number": 5,
+    "solver": "D",
+    "verdict": "MINOR_REVISION",
+    "reason": "Nguồn lực và mục tiêu khác nhau ảnh hưởng quyết định triển khai.",
+    "distractors": "A, B và C giả định đồng nhất không có căn cứ; cả ba đều có dạng quá tuyệt đối."
+  },
+  {
+    "number": 6,
+    "solver": "B",
+    "verdict": "MINOR_REVISION",
+    "reason": "ICT hỗ trợ đạt mục tiêu phát triển.",
+    "distractors": "A nhầm công cụ với một mục tiêu bắt buộc. C thu hẹp phạm vi. D loại sai vai trò chính sách."
+  },
+  {
+    "number": 7,
+    "solver": "D",
+    "verdict": "ACCEPT",
+    "reason": "Ràng buộc giữ tính hợp lệ của dữ liệu. Nhật ký định danh hỗ trợ truy vết.",
+    "distractors": "A cấp quyền quá mức. B bỏ truy vết. C thay giao diện chứ không kiểm dữ liệu."
+  },
+  {
+    "number": 8,
+    "solver": "B",
+    "verdict": "ACCEPT",
+    "reason": "Tách nhiệm vụ và kiểm soát người duyệt khác người nhập ngăn tự duyệt.",
+    "distractors": "A chỉ là tài liệu kèm. C làm mất định danh. D không kiểm soát phân quyền."
+  },
+  {
+    "number": 9,
+    "solver": "D",
+    "verdict": "ACCEPT",
+    "reason": "Bản sao ngoài máy chủ với chu kỳ tối đa 24 giờ và diễn tập kiểm tra khả năng phục hồi.",
+    "distractors": "A chung điểm lỗi. B không phục hồi bản ghi đã mất. C không đáp ứng giới hạn thời gian."
+  },
+  {
+    "number": 10,
+    "solver": "A",
+    "verdict": "MINOR_REVISION",
+    "reason": "Báo cáo tổng doanh thu theo tháng cung cấp số tổng hợp cho quyết định.",
+    "distractors": "B–D là dữ liệu thô trong ngữ cảnh câu, mặc dù có thể hữu ích nếu nhiệm vụ cụ thể khác."
+  },
+  {
+    "number": 11,
+    "solver": "D",
+    "verdict": "MINOR_REVISION",
+    "reason": "Giao dịch hằng ngày thuộc cấp tác nghiệp.",
+    "distractors": "A–C thiên về quản trị và chiến lược. D đúng nhưng ba phương án nhiễu cùng nghiêng một tầng."
+  },
+  {
+    "number": 12,
+    "solver": "B",
+    "verdict": "MINOR_REVISION",
+    "reason": "Giá trị trước tổng hợp là dữ liệu đầu vào qua xử lý báo cáo.",
+    "distractors": "A và D là đầu ra. C là quyết định dùng thông tin."
+  },
+  {
+    "number": 13,
+    "solver": "C",
+    "verdict": "ACCEPT",
+    "reason": "Phân kỳ bằng 3. Thông lượng bằng 3 nhân thể tích cầu 4π/3, tức 4π.",
+    "distractors": "A không đúng vì phân kỳ dương. B nhầm thể tích hoặc hệ số. D chỉ là thể tích."
+  },
+  {
+    "number": 14,
+    "solver": "B",
+    "verdict": "ACCEPT",
+    "reason": "Theo Green, ∂x/∂x − ∂(−y)/∂y = 2. Diện tích đĩa bằng π nên tích phân là 2π.",
+    "distractors": "A ngầm bỏ cả hai hạng. C dùng hệ số 1. D đảo định hướng."
+  },
+  {
+    "number": 15,
+    "solver": "A",
+    "verdict": "ACCEPT",
+    "reason": "Đuôi tích phân bằng e^(−tR)/t, nhỏ hơn hoặc bằng e^(−R) với t thuộc [1,2].",
+    "distractors": "B, C và D bỏ qua chặn đuôi đồng đều theo tham số."
+  },
+  {
+    "number": 16,
+    "solver": "A",
+    "verdict": "ACCEPT",
+    "reason": "I(t)=3t²/2, nên đạo hàm là 3t.",
+    "distractors": "B chỉ một phần của công thức Leibniz. C thiếu số hạng đạo hàm trong miền. D là I(t)."
+  },
+  {
+    "number": 17,
+    "solver": "D",
+    "verdict": "ACCEPT",
+    "reason": "Phân kỳ bằng 2+1+3=6, thể tích bằng 6, thông lượng bằng 36.",
+    "distractors": "C chỉ dùng một trong hai thừa số 6. A, B không tính đủ phân kỳ và thể tích."
+  },
+  {
+    "number": 18,
+    "solver": "D",
+    "verdict": "ACCEPT",
+    "reason": "Gradient của x²y+y²z khớp cả ba thành phần, và giá trị tại gốc bằng 0.",
+    "distractors": "A sai từng đạo hàm. B cho ∂u/∂x=y². C cho ∂u/∂z=2yz."
+  },
+  {
+    "number": 19,
+    "solver": "C",
+    "verdict": "ACCEPT",
+    "reason": "2xy+2yz+2zx tại (1,2,3) bằng 4+12+6=22.",
+    "distractors": "A bỏ hạng 4. B chỉ là một hạng. D không bằng tổng ba hạng."
+  },
+  {
+    "number": 20,
+    "solver": "A",
+    "verdict": "ACCEPT",
+    "reason": "Đạo hàm tại gốc bằng 0, tiếp tuyến qua gốc là y=0.",
+    "distractors": "B và C có độ dốc sai. D thẳng đứng."
+  },
+  {
+    "number": 21,
+    "solver": "D",
+    "verdict": "ACCEPT",
+    "reason": "f′(2)=2×2=4.",
+    "distractors": "A là độ dốc ở gốc. B dùng hệ số thừa. C dùng hoành độ thay cho đạo hàm."
+  },
+  {
+    "number": 22,
+    "solver": "D",
+    "verdict": "MINOR_REVISION",
+    "reason": "Hệ số góc của tiếp tuyến bằng đạo hàm tại hoành độ điểm.",
+    "distractors": "A là tung độ. B là hiệu tọa độ. C là hoành độ. Nhiễu cần gần hơn về khái niệm."
+  },
+  {
+    "number": 23,
+    "solver": "C",
+    "verdict": "MINOR_REVISION",
+    "reason": "Sau khi bỏ 2 và 5 rồi thêm 11,13, lần lấy tiếp bỏ 8. Hai lượt sau trả 11 rồi 13.",
+    "distractors": "A lấy lại phần tử đã bỏ. B giữ sai 8. D đảo FIFO. Bỏ nhãn QA trước khi dùng."
+  },
+  {
+    "number": 24,
+    "solver": "C",
+    "verdict": "MINOR_REVISION",
+    "reason": "Hai thao tác pop lần lượt bỏ 8 và 2, giữ 4 ở đỉnh.",
+    "distractors": "A và B đã bị loại. D bỏ nhầm phần tử 4. Bỏ nhãn QA trước khi dùng."
+  },
+  {
+    "number": 25,
+    "solver": "D",
+    "verdict": "MINOR_REVISION",
+    "reason": "FIFO lấy mục vào sớm nhất.",
+    "distractors": "A, B nhầm hàng đợi ưu tiên. C là LIFO. Bỏ nhãn QA trước khi dùng."
+  },
+  {
+    "number": 26,
+    "solver": "A",
+    "verdict": "MINOR_REVISION",
+    "reason": "FIFO lấy mục vào sớm nhất.",
+    "distractors": "B chọn tùy ý. C là LIFO. D là ưu tiên giá trị. Viết lại có dấu và bỏ nhãn QA."
+  },
+  {
+    "number": 27,
+    "solver": "",
+    "verdict": "REJECT",
+    "reason": "Cụm «Ai là gì» không xác định thuật ngữ hoặc mục tiêu câu nhiều lựa chọn.",
+    "distractors": "Nếu định hỏi viết tắt AI thì A là nghĩa dự kiến; B và C là phản hồi, không phải phương án chuyên môn."
+  }
+]

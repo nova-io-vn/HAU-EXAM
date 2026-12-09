@@ -1,0 +1,67 @@
+{
+  "AI": {
+    "total": 403,
+    "reviewed": 403,
+    "resolved_keys": 396,
+    "no_review": 0,
+    "unreconciled": 7,
+    "correct": 366,
+    "correct_unique": 353,
+    "reviewed_decisions": {
+      "MINOR_REVISION": 171,
+      "MAJOR_REVISION": 48,
+      "ACCEPT": 48,
+      "NEEDS_HUMAN_REVIEW": 136
+    },
+    "editorial_decisions": {
+      "MINOR_REVISION": 171,
+      "MAJOR_REVISION": 48,
+      "ACCEPT": 178,
+      "NEEDS_HUMAN_REVIEW": 6
+    }
+  },
+  "MANUAL": {
+    "total": 27,
+    "reviewed": 27,
+    "resolved_keys": 27,
+    "no_review": 0,
+    "unreconciled": 0,
+    "correct": 26,
+    "correct_unique": 26,
+    "reviewed_decisions": {
+      "ACCEPT": 15,
+      "MINOR_REVISION": 11,
+      "REJECT": 1
+    },
+    "editorial_decisions": {
+      "ACCEPT": 15,
+      "MINOR_REVISION": 11,
+      "REJECT": 1
+    }
+  },
+  "ALL": {
+    "total": 430,
+    "reviewed": 430,
+    "resolved_keys": 423,
+    "no_review": 0,
+    "unreconciled": 7,
+    "correct": 392,
+    "correct_unique": 379,
+    "reviewed_decisions": {
+      "MINOR_REVISION": 182,
+      "MAJOR_REVISION": 48,
+      "ACCEPT": 63,
+      "NEEDS_HUMAN_REVIEW": 136,
+      "REJECT": 1
+    },
+    "editorial_decisions": {
+      "MINOR_REVISION": 182,
+      "MAJOR_REVISION": 48,
+      "ACCEPT": 193,
+      "NEEDS_HUMAN_REVIEW": 6,
+      "REJECT": 1
+    }
+  },
+  "distinct_assessed_contents": 424,
+  "distinct_resolved_contents": 417
+}

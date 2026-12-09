@@ -15,9 +15,14 @@ public interface QuestionCatalogPort {
     record QuestionCandidate(UUID id, String facultyId, UUID subjectId, UUID chapterId, UUID topicId,
                              UUID knowledgeItemId, Difficulty difficulty, String status) { }
 
-    record QuestionDetails(UUID id, String type, String content, List<Option> options) {
+    record QuestionDetails(UUID id, String type, String content, List<Option> options, String imageUrl) {
         public QuestionDetails {
             options = List.copyOf(options == null ? List.of() : options);
+            imageUrl = imageUrl == null || imageUrl.isBlank() ? null : imageUrl.trim();
+        }
+
+        public QuestionDetails(UUID id, String type, String content, List<Option> options) {
+            this(id, type, content, options, null);
         }
 
         public boolean answerShuffleAllowed() {
@@ -25,5 +30,13 @@ public interface QuestionCatalogPort {
         }
     }
 
-    record Option(UUID id, String label, String content, boolean correct, int sortOrder) { }
+    record Option(UUID id, String label, String content, boolean correct, int sortOrder, String imageUrl) {
+        public Option {
+            imageUrl = imageUrl == null || imageUrl.isBlank() ? null : imageUrl.trim();
+        }
+
+        public Option(UUID id, String label, String content, boolean correct, int sortOrder) {
+            this(id, label, content, correct, sortOrder, null);
+        }
+    }
 }

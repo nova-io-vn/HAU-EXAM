@@ -1,0 +1,39 @@
+{
+  "A": {
+    "rows": 279,
+    "reviewed": 27,
+    "correct": 23,
+    "correct_unique": 21,
+    "decisions": {
+      "MINOR_REVISION": 5,
+      "REJECT": 1,
+      "MAJOR_REVISION": 5,
+      "ACCEPT": 16
+    },
+    "original_key_positions": {
+      "A": 148,
+      "B": 100,
+      "C": 30,
+      "D": 1
+    },
+    "known_wrong_keys_passing_structure": 3
+  },
+  "C": {
+    "rows": 340,
+    "reviewed": 40,
+    "correct": 34,
+    "correct_unique": 32,
+    "decisions": {
+      "ACCEPT": 16,
+      "MINOR_REVISION": 16,
+      "MAJOR_REVISION": 8
+    },
+    "original_key_positions": {
+      "A": 204,
+      "B": 99,
+      "C": 31,
+      "D": 6
+    },
+    "known_wrong_keys_passing_structure": 6
+  }
+}

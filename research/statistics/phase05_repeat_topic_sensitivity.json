@@ -1,0 +1,22 @@
+{
+  "effects": {
+    "blind_unique": {
+      "point": 0.13333333333333333,
+      "percentile_95": [
+        -0.13333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "blind_accept": {
+      "point": -0.06666666666666667,
+      "percentile_95": [
+        -0.39999999999999997,
+        0.19999999999999998
+      ]
+    }
+  },
+  "unit": "five topics",
+  "seed": 202612025,
+  "bootstrap_n": 10000,
+  "interpretation": "Descriptive sensitivity, no causal interpretation"
+}

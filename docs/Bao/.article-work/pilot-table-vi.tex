@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\caption{Ngữ cảnh và thời gian chờ phía máy khách trong pilot. Mỗi ô thời gian là một tác vụ.}\label{tab:pilot}
+\centering\small
+\begin{tabularx}{\textwidth}{@{}Yrrrr@{}}\toprule
+Điều kiện & Số đoạn & Số ký tự & Gemini (giây) & GPT (giây)\\\midrule
+Không ngữ cảnh & 0 & 0 & 28{,}57 & 4{,}26\\
+Toàn văn & 1 & 18209 & 6{,}68 & 4{,}67\\
+Hash-cosine & 3 & 7227 & 35{,}93 & 6{,}53\\
+BM25 & 3 & 7117 & 21{,}38 & 4{,}40\\
+Độ bao phủ & 1 & 2483 & 2{,}30 & 4{,}58\\
+Bằng chứng & 3 & 7227 & 43{,}78 & 6{,}88\\
+Kiểm tra lại & 3 & 7227 & 18{,}81 & 10{,}46\\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,490 @@
+{
+  "classification": "internal_research",
+  "faculty_summary": "research/Kết quả/Giang_vien_4_Cham_tong_hop.xlsx",
+  "faculty_summary_sha256": "6e310f9ea03486d4ea1e11b6800a17c1eec6e0f552f2c26284e99eee338fa5af",
+  "controlled_experiment": {
+    "tasks": 8,
+    "conditions": 6,
+    "models": 2,
+    "requests": 96,
+    "questions_requested": 288,
+    "returned": 279,
+    "structurally_valid": 275,
+    "faculty_ready_to_use": 162
+  },
+  "archive_inventory": [
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Bo_225_cau_moi.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "9a9befdb3a0ae535a667cc843b2984b9eb3e9cf77e8c545cef4c9aa5e58853e1"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Ket_qua_10_Hoc_Lieu.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "53ca326ef446ecacc60d02d564d91d0b2bb5f731c4988b9a78d336c842c838e2"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Mau_Du_Lieu_Doi_Chieu.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "8a6cdaafc886f9b11adc4a4dcc4783ceec271cf0aad0a010405eed91de6ae3c1"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_Production_Hoc_lieu_demo.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "23cc9b43f44f469b4860d6dda22872d87b0fcce1922c5e0958ea5e6185d618b5"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_va_cham_69_cau.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "f29082b0930f8e77caa39c0af4fa00ec7a20eea57cf493fa821c1b5d75dd7344"
+    },
+    {
+      "path": "docx/Bao/de-cuong-hoc-lieu-local-20261201.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "5099f9453bfb8dca69b36b0938abd7ceac6230b5257f232d21b2c716ae4e293c"
+    },
+    {
+      "path": "docx/Bao/ket-qua-ai-local-demo-20261201.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "a5f8f60819841ec5afe8d0f378152216c128fd9cad219fadd75c68db46d0352e"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-pdf-20261201.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "f38fdc93115708f879d60160858e7eb6c7abd98e252975f167c0c701b5cc9c68"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "role_in_export": "primary_generation_input",
+      "sha256": "951ee380503f565c52d789631beac36c5ae90ce7d2c976c7b2f90c04fbc1e877"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "role_in_export": "primary_generation_input",
+      "sha256": "1fd0ee33e3c1cbe7871eaf34ace800ce3ea1406fbf62ffa4a95f992923ca08f4"
+    },
+    {
+      "path": "docx/Bao/ket-qua-pilot-rag.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "ef6844e00e17d44304e8a1afadcae5166ca5b4733524ce98feedbd747065480f"
+    },
+    {
+      "path": "docx/Bao/ket-qua-rag-production-20261201.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "90a5d8c2e1ee52653b7761be56abb079b9b326984ea18525f7eb4bf3f70cac7a"
+    },
+    {
+      "path": "docx/Bao/ket-qua-rag-web.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "c512a17c37872d8d269c7b95fd2465b86a9bb6ac43786e2adf8e7e32807c2181"
+    },
+    {
+      "path": "docx/Bao/ket-qua-toan-mon-local-20261201.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "e2e14eddd17d3da7c2e9e39e6eedd300b2e1075f5f8e156a68ce7260037ca46a"
+    },
+    {
+      "path": "docx/Bao/ket-qua-toan-mon-production-20261201.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "d550d7ca385b4fae2dd91d10c71eddee01d82e90e90f9039fe6ece270a446431"
+    },
+    {
+      "path": "docx/Bao/ket-qua-truoc-sua-20261130-232328.json",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "a00de82c0cd73bf5cebc0c68d657a3c3e7e69b27c4de877aa058e2e485a61eda"
+    },
+    {
+      "path": "docx/Bao/kiem-tra-ai-vao-ngan-hang.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "f2a0c022a14067df4ccd5393c94095eeea7b1b6f615eea65260cbe33ecfe6a1f"
+    },
+    {
+      "path": "docx/Bao/phan-loai-va-do-phu-local-20261201.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "d4c3272ecd413f248b2240b7801f812b380ba08292d1cd109aebff98c7704c7b"
+    },
+    {
+      "path": "docx/Bao/phan-loai-va-do-phu-production-20261201.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "0d353951c8d1dac96abeabb5ce6c6160d3306626fdaea4b1dcd0d9fdd30f94f2"
+    },
+    {
+      "path": "research/data/dataset_manifest.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "64f0b12f5a9f3a5436d7ecee0467803d2fff9303da55c309bf630c69c2370bd2"
+    },
+    {
+      "path": "research/data/dataset_version_history.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "d7542fb25c41f87ff89320625b011408e7de65df0c6dc6e7c499240aa8e7b3e2"
+    },
+    {
+      "path": "research/data/production_bank_census_430.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "c928a80debb5d3a3e1b2b273c34689eb88acc58fd5a7cfb0a9880ea0adf27dd9"
+    },
+    {
+      "path": "research/data/production_bank_manifest_430.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "360173a51043206119ae220d4f9cd111aef94ecc5b7c4a1cc431ae4214e7bd59"
+    },
+    {
+      "path": "research/data/production_bank_read_reconciliation.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "2453fa439898d23b138078b24f1059b79b8a17450f0335301ed58c1f9614f26a"
+    },
+    {
+      "path": "research/data/production_job_reconciliation.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "939fb738f8668714af992cb91635aac3b14cc621b79388100f8da982fb083892"
+    },
+    {
+      "path": "research/data/production_new_question_lookup.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "0e2e426ea79490f9d31fb297352406e933e3e1325814464a14a70cd897cc5440"
+    },
+    {
+      "path": "research/evaluation/bank430/corrected_question_proposals.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "0d686451a13dc65fa9af1a2b1ff478b872934b84f3ecbb0be9738c99d4f2501f"
+    },
+    {
+      "path": "research/evaluation/bank430/manual_blind_first_pass.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "87202befba602c18f130b92c80ec00ec6780745eae74515c5b4249e430acd2ef"
+    },
+    {
+      "path": "research/evaluation/bank430/pilot_blind_first_pass.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "b0809197ee8d45de10751ab5870848176bf5700393fd3ac9ad391fb685cd990e"
+    },
+    {
+      "path": "research/evaluation/bank430/question_reviews.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "97abe4023ec658190dee9aac35db3f95b5741662e0249ab319d2228e2b9e55fe"
+    },
+    {
+      "path": "research/evaluation/bank430/rubric_review_completed_20261202.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "74baaad62e1b06f995fe84736935ee1a5a288859b558637c3b5f84cf576a6fb5"
+    },
+    {
+      "path": "research/evaluation/bank430/source_anchor_checks.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "104c27c702ad376217d747c3ce55ff7b65663d57f36205c6144e875542ffb73c"
+    },
+    {
+      "path": "research/evaluation/blind_production_C.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "8c13d87592e6b73b6d65c04fd616673d774f79f373b4d181b5753e1d1f84449a"
+    },
+    {
+      "path": "research/evaluation/blind_round_20261202/first_pass.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "59599f48b5def9acf3cba5744b46a6a211956fe490918a27ff22e9d0a11e1c30"
+    },
+    {
+      "path": "research/evaluation/blind_round_20261202/key_comparison.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "7c64b1d48739e42e44b794b39f1d050c1111e24ed84d28d25e4f5543442def61"
+    },
+    {
+      "path": "research/evaluation/blind_round_20261202/sample.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "b8b00630a50f15f38d48d8d3838728b1b019a7f9096e61bf1e96f23889213313"
+    },
+    {
+      "path": "research/evaluation/corrected_question_proposals.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "b18e788a8db89709cfd43d76f20418b4d87b2868e31cb4a44b18987a0bc8b3e7"
+    },
+    {
+      "path": "research/evaluation/followup_production_verification.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "9c4cce9d5083b0c97dd20c35bfd862606549964000f0d65549b9d00d8c053076"
+    },
+    {
+      "path": "research/evaluation/question_reviews.jsonl",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "0db705769008d71f2c28459e951677a064d7907fcd58935de9240e04a4dbad20"
+    },
+    {
+      "path": "research/experiments/local_20261202/base_cap.jsonl",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "3d57e076ed7b500508f760cd2a68fc5f45bb13e1070385ce0d2c0c1bd4e53af2"
+    },
+    {
+      "path": "research/experiments/local_20261202/base_generation.jsonl",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "89528f3f8b84d8aa966f4fb65ced5e7b060a48310fa5066d17740bd1d034a51c"
+    },
+    {
+      "path": "research/experiments/local_20261202/base_verification.jsonl",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "52dde5a9dafe9cde676f8f47f438dad80d455ff96d8a8986e49ca18f15a0d6e0"
+    },
+    {
+      "path": "research/experiments/local_20261202/qwen4b_cap.jsonl",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "f2ebdf6c04ba27ee66d022128b8f647ab535b903d3c35fcf0e34be0ef97c1501"
+    },
+    {
+      "path": "research/experiments/local_20261202/qwen4b_startup_unready.jsonl",
+      "role_in_export": "technical_metadata_exported",
+      "sha256": "dbf5ecaef189300e176455c37f058889030525a432228f390021d5b0e4a32c01"
+    },
+    {
+      "path": "research/experiments/phase07/evidence_units.json",
+      "role_in_export": "reference_mapping_used_in_retrieval_replay",
+      "sha256": "178702add810a088f586aa744b3308938f0e0a63b32036df0a455261eabb06a2"
+    },
+    {
+      "path": "research/experiments/phase08/assisted_filter_annotations.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "12a87a071bf6dd2000ddbabb4301c0c18ab2b91ef06c745929eda3d797086016"
+    },
+    {
+      "path": "research/statistics/bank430_rubric_symbolic_checks.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "10eca4034eb7ccfad8288b7e9f975634be81bf62c3dd801a1bc1497999aac712"
+    },
+    {
+      "path": "research/statistics/bank430_symbolic_manual_checks.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "87183558d4a1f8bc36a9a27e6ce7b6023418198f5d9096f14eef6bbf9d5e6290"
+    },
+    {
+      "path": "research/statistics/blind_round_20261202.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "cd3dc9662f1a550e886972e6bc44d044b5d8516a0d836c6f493ad3de5b4bd390"
+    },
+    {
+      "path": "research/statistics/evidence_gpt_cost_denominators.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "dae15be0d1348ed8f541cef7b72f4ac9e8f2982b6bc57983ea44c1b8dc37986e"
+    },
+    {
+      "path": "research/statistics/functional_dependency_checks.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "6f3cf3e959990d6f8cc1fffcd31f1eafdf21dfadfb062b39814e2f49fdd8a97a"
+    },
+    {
+      "path": "research/statistics/local_generation_controls.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "256f30b2f74dc05c199163e98f134b5148026fd9f63507b14e6172f04183199e"
+    },
+    {
+      "path": "research/statistics/local_generation_editorial_quality.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "9a7f4920e1a54c9f2ed213881916a067d9decfc488d8c8bb17bc33dc21180f89"
+    },
+    {
+      "path": "research/statistics/local_verifier_v0_v5.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "9b7225f81d5f5bcb4c63751a995e38d2542a9292b25d8c370a4bad9d9bf4e6a4"
+    },
+    {
+      "path": "research/statistics/paired_question_quality_a.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "7aa4489f5160a509ed27d5df1f4d392e74942f552813aec21f81e2d03350ae78"
+    },
+    {
+      "path": "research/statistics/paired_usage_effects.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "5029596e415d960afe255c3af1afef8e46dc96efccd8cf347e16262c161d72e5"
+    },
+    {
+      "path": "research/statistics/pdf_formula_probe.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "9739c6c8da88b67ff705949583ab45abfb6c3a64d500ac76a4cbb12e8bbf0392"
+    },
+    {
+      "path": "research/statistics/phase05_production_repetitions.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "b3389d83022270187e2da866a0fa4c080c160d49657ff40a18084eb4fe7d1a75"
+    },
+    {
+      "path": "research/statistics/phase05_repeat_topic_sensitivity.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "b339f53e2a23a48d8f611fdb6d5860d9e6ac3000e2888f8fe11aa2e28944b864"
+    },
+    {
+      "path": "research/statistics/phase07_dense_hybrid.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "bfd458772eb81f7921a1b14cbbb9878190600aae4b214572f743f58465d33979"
+    },
+    {
+      "path": "research/statistics/phase07_evidence_coverage.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "2bc67670a708f5646bf6a785a5ec3a6fe1130890e1e3dd41e97f9ef00e529d07"
+    },
+    {
+      "path": "research/statistics/phase07_fixed_budget_replay.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "041788e6898e9272270df37bfa8b7eb6df35de2da39e1ebb70b55af706f19c1d"
+    },
+    {
+      "path": "research/statistics/phase08_paired_filter_replay.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "4966b85bef813b36ab83ab68413edc448642c600cf606877a418749cdaaece21"
+    },
+    {
+      "path": "research/statistics/production_bank_review_430.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "d92334b484cca7830014eb96bebecfe6f8793d4e07cf820de562a2cde0a22513"
+    },
+    {
+      "path": "research/statistics/returned_review_709.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "f4962927522327b39d3485db488aab575ed91fe926e97c5f0b6642613b8af235"
+    },
+    {
+      "path": "research/statistics/review_coverage.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "37803449b00748613af35d024e82216782a218e2426a64e450ee34534bacac3f"
+    },
+    {
+      "path": "research/statistics/ten_sources_local_retrieval.json",
+      "role_in_export": "archived_source_not_copied",
+      "sha256": "bfe39339c5a340f4284bf1f0c3334fe20fa1389c7318a9525682288e1a0ecdd5"
+    }
+  ],
+  "primary_sessions": [
+    {
+      "source_log": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "request_count": 48,
+      "started": "2026-12-01T02:59:26.976Z",
+      "finished": "2026-12-01T03:03:16.573Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "request_count": 48,
+      "started": "2026-12-01T03:03:03.623Z",
+      "finished": "2026-12-01T03:07:43.021Z"
+    }
+  ],
+  "historical_sessions": [
+    {
+      "source_log": "docx/Bao/ket-qua-doi-chung-pdf-20261201.json",
+      "scope": "pilot_pdf",
+      "record_count": 16,
+      "started": "2026-12-01T06:16:33.392Z",
+      "finished": "2026-12-01T06:17:59.663Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-pilot-rag.json",
+      "scope": "pilot_rag",
+      "record_count": 14,
+      "startedAt": "2026-11-30T16:26:47.331Z",
+      "finishedAt": "2026-11-30T16:30:15.428Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-truoc-sua-20261130-232328.json",
+      "scope": "pilot_before_fix",
+      "record_count": 7,
+      "startedAt": "2026-11-30T16:20:25.605Z",
+      "finishedAt": "2026-11-30T16:22:17.289Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-rag-web.json",
+      "scope": "web_pilot",
+      "record_count": 0,
+      "started": "2026-12-01T02:56:24.118Z",
+      "finished": "2026-12-01T02:56:33.958Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-ai-local-demo-20261201.json",
+      "scope": "local_demo",
+      "record_count": 2
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-toan-mon-local-20261201.json",
+      "scope": "local_course",
+      "record_count": 29,
+      "start": "2026-12-01T06:42:31.234Z",
+      "finished": "2026-12-01T06:47:53.772Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-toan-mon-production-20261201.json",
+      "scope": "production_course",
+      "record_count": 32,
+      "start": "2026-12-01T08:05:47.642Z",
+      "finished": "2026-12-01T08:11:44.411Z"
+    },
+    {
+      "source_log": "docx/Bao/ket-qua-rag-production-20261201.json",
+      "scope": "production_rag",
+      "record_count": 5,
+      "collectedAt": "2026-12-01T06:16:35.094Z"
+    },
+    {
+      "source_log": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_Production_Hoc_lieu_demo.json",
+      "scope": "production_material_pilot",
+      "record_count": 42,
+      "startedAt": "2026-12-01T14:40:35.111Z",
+      "finishedAt": "2026-12-01T14:55:17.906Z",
+      "plannedJobs": 42,
+      "plannedQuestions": 168
+    },
+    {
+      "source_log": "docs/Bao/15 trang/HAU_RAG_Ket_qua_10_Hoc_Lieu.json",
+      "scope": "production_ten_materials",
+      "record_count": 83
+    },
+    {
+      "source_log": "research/experiments/local_20261202/base_cap.jsonl",
+      "scope": "local_base_cap",
+      "record_count": 18
+    },
+    {
+      "source_log": "research/experiments/local_20261202/base_generation.jsonl",
+      "scope": "local_base_generation",
+      "record_count": 15
+    },
+    {
+      "source_log": "research/experiments/local_20261202/base_verification.jsonl",
+      "scope": "local_base_verification",
+      "record_count": 166
+    },
+    {
+      "source_log": "research/experiments/local_20261202/qwen4b_cap.jsonl",
+      "scope": "local_qwen4b_cap",
+      "record_count": 18
+    },
+    {
+      "source_log": "research/experiments/local_20261202/qwen4b_startup_unready.jsonl",
+      "scope": "local_qwen4b_startup_unready",
+      "record_count": 3
+    }
+  ],
+  "artifact_checksums": [
+    {
+      "file": "01_96_luot_goi_api.jsonl",
+      "sha256": "2578d45da77d32c31f95b046dd8a85a09deaaa934075313a145ecf72b65cc378"
+    },
+    {
+      "file": "02_279_cau_va_danh_gia_giang_vien.jsonl",
+      "sha256": "ef76e9314f1c230a007c459b99005be43ea62f719a880b7d65609c954ea2ed6a"
+    },
+    {
+      "file": "03_can_cu_va_du_kien_tham_chieu.json",
+      "sha256": "50e5eca5098b340fb864ff2c2c01be3a8433e4a2d36867708ec49858d9271ac3"
+    },
+    {
+      "file": "04_ket_qua_tong_hop_bai_bao.json",
+      "sha256": "36715191da6c8f79c8091ddd2ef9635d2bff56f292ebb1500efc0df7a4f2cbce"
+    },
+    {
+      "file": "05_cau_hinh_thi_nghiem.json",
+      "sha256": "abd31b0443e07111898196a7a355f4052af30b28bcf82f737ff94041179b958d"
+    },
+    {
+      "file": "06_nhat_ky_ky_thuat_cac_luot_khac.jsonl",
+      "sha256": "b7c3d4506beb25a14c619d41a61c133b149b3155eeb4fe72c6644aa8b567baaf"
+    },
+    {
+      "file": "07_430_muc_ngan_hang_giang_vien.jsonl",
+      "sha256": "62839cc975ed3bc3c45597b34bfd25f4e069e90cc1acbaa78ab617c5d3604a08"
+    }
+  ]
+}

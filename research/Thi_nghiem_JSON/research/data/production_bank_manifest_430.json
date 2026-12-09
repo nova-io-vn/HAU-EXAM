@@ -1,0 +1,30 @@
+{
+  "version": "production-bank-v2-b78f8353aa76",
+  "observed_at": "2026-12-01T17:22:36.263Z",
+  "scope": "production lecturer Question API",
+  "count": 430,
+  "content_matching_method": "NFC normalized, HTML decoded, excludes option order, includes correct answer text",
+  "groups": {
+    "A": "historical experimental benchmark; no bank ID assumed",
+    "B": "legacy production subset of C",
+    "C": 340,
+    "known_repetitions_outside_C": 60,
+    "AI_outside_ten_books": 3,
+    "manual": 27,
+    "D_eligible_at_snapshot": 0
+  },
+  "inputs": [
+    {
+      "file": "production_bank_inventory_430.csv",
+      "sha256": "a388b69954c24a821d791e9b0fc48eb1d6aa48f87cad01efe777ff8a2ea7143e"
+    },
+    {
+      "file": "production_bank_census_430.json",
+      "sha256": "c928a80debb5d3a3e1b2b273c34689eb88acc58fd5a7cfb0a9880ea0adf27dd9"
+    },
+    {
+      "file": "production_non_c_job_metadata.csv",
+      "sha256": "fe7a659a5b71c496c49a2b2ed6f022364996cffdda40ae96f4a4eb12df9cd4a6"
+    }
+  ]
+}

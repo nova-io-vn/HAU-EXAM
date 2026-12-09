@@ -1,0 +1,9 @@
+﻿question_id,task,provider,correct_key,unique,reference_key_defect,grounding_note,literal_match,four_rationales,V0_kept,V1_kept,V2_kept,V3_kept,V4_kept,V5_kept,assisted_entailment,assisted_solver
+A:ket-qua-doi-chung-rag:11:1,history-tan-trao,OPENAI,True,True,False,Có,True,True,True,True,True,False,True,False,RELATED_ONLY,A
+A:ket-qua-doi-chung-rag:12:1,history-tan-trao,GEMINI,False,False,True,Không,False,True,True,False,False,False,False,False,NO_SUPPORTED_OPTION,
+A:ket-qua-doi-chung-rag:23:1,history-dong-khoi,OPENAI,True,True,False,Không,False,True,True,True,False,False,True,False,NOT_IN_SENT_CONTEXT,A
+A:ket-qua-doi-chung-rag:24:1,history-dong-khoi,GEMINI,False,False,True,Không,True,True,True,True,True,False,False,False,MISATTRIBUTED,
+A:ket-qua-doi-chung-rag-pdf:11:1,math-bayes,OPENAI,True,True,False,Chỉ liên quan,True,True,True,True,True,False,True,False,RELATED_ONLY,A
+A:ket-qua-doi-chung-rag-pdf:12:1,math-bayes,GEMINI,True,True,False,Chỉ liên quan,True,True,True,True,True,False,True,False,RELATED_ONLY,A
+A:ket-qua-doi-chung-rag-pdf:23:1,math-binomial,OPENAI,True,True,False,Chỉ liên quan,True,True,True,True,True,False,True,False,RELATED_ONLY,A
+A:ket-qua-doi-chung-rag-pdf:24:1,math-binomial,GEMINI,True,True,False,Chỉ liên quan,True,True,True,True,True,False,True,False,RELATED_ONLY,A

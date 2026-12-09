@@ -1,0 +1,7124 @@
+{
+  "rows": {
+    "T001": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:1:1",
+      "paired_review_id": "S15",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T002": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:1:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T003": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:1:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T004": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:2:1",
+      "paired_review_id": "S90",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T005": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:2:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T006": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:2:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T007": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:3:1",
+      "paired_review_id": "S29",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T008": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:3:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T009": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:3:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T010": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:4:1",
+      "paired_review_id": "S67",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T011": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:4:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T012": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:4:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T013": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:5:1",
+      "paired_review_id": "S68",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T014": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:5:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T015": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:5:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T016": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:6:1",
+      "paired_review_id": "S84",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T017": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:6:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T018": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:6:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T019": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:7:1",
+      "paired_review_id": "S39",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T020": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:7:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T021": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:7:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T022": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:8:1",
+      "paired_review_id": "S81",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T023": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:8:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T024": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:8:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T025": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:9:1",
+      "paired_review_id": "S75",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T026": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:9:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T027": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:9:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T028": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:10:1",
+      "paired_review_id": "S24",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T029": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:10:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T030": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:10:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T031": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:11:1",
+      "paired_review_id": "S36",
+      "verifier_review_id": "V14",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T032": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:11:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V19",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T033": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:11:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V15",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T034": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:12:1",
+      "paired_review_id": "S08",
+      "verifier_review_id": "V04",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "A",
+      "structure_valid": false
+    },
+    "T035": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:12:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V25",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": false
+    },
+    "T036": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:12:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V18",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-tan-trao",
+      "original_key": "B",
+      "structure_valid": false
+    },
+    "T037": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:13:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T038": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:13:2",
+      "paired_review_id": "S16",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T039": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:13:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T040": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:14:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T041": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:14:2",
+      "paired_review_id": "S87",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T042": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:14:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T043": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:15:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T044": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:15:2",
+      "paired_review_id": "S55",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T045": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:15:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T046": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:16:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T047": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:16:2",
+      "paired_review_id": "S22",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T048": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:16:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T049": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:17:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T050": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:17:2",
+      "paired_review_id": "S48",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T051": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:17:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T052": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:18:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T053": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:18:2",
+      "paired_review_id": "S30",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T054": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:18:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T055": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:19:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T056": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:19:2",
+      "paired_review_id": "S92",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T057": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:19:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T058": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:20:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T059": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:20:2",
+      "paired_review_id": "S49",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T060": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:20:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T061": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:21:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T062": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:21:2",
+      "paired_review_id": "S74",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T063": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:21:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T064": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:22:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T065": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:22:2",
+      "paired_review_id": "S17",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T066": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:22:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T067": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:23:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V29",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T068": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:23:2",
+      "paired_review_id": "S44",
+      "verifier_review_id": "V37",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T069": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:23:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V26",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T070": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:24:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V17",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T071": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:24:2",
+      "paired_review_id": "S02",
+      "verifier_review_id": "V10",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T072": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:24:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V32",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "history-dong-khoi",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T073": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:25:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T074": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:25:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T075": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:25:3",
+      "paired_review_id": "S28",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T076": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:26:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T077": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:26:2",
+      "paired_review_id": "S54",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T078": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:26:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T079": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:27:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T080": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:27:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T081": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:27:3",
+      "paired_review_id": "S58",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T082": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:28:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T083": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:28:2",
+      "paired_review_id": "S80",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T084": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:28:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T085": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:29:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T086": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:29:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T087": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:29:3",
+      "paired_review_id": "S95",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T088": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:30:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T089": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:30:2",
+      "paired_review_id": "S11",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T090": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:30:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T091": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:31:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T092": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:31:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T093": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:31:3",
+      "paired_review_id": "S91",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T094": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:32:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T095": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:32:2",
+      "paired_review_id": "S37",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T096": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:32:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "cache",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T097": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:33:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T098": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:33:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T099": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:33:3",
+      "paired_review_id": "S09",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T100": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:34:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T101": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:34:2",
+      "paired_review_id": "S04",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T102": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:34:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "cache",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T103": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:35:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V21",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T104": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:35:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V35",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T105": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:35:3",
+      "paired_review_id": "S21",
+      "verifier_review_id": "V22",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T106": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:36:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V08",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T107": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:36:2",
+      "paired_review_id": "S82",
+      "verifier_review_id": "V13",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T108": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:36:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V42",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "cache",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T109": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:37:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T110": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:37:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T111": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:37:3",
+      "paired_review_id": "S35",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T112": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:38:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T113": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:38:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T114": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:38:3",
+      "paired_review_id": "S43",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T115": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:39:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T116": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:39:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T117": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:39:3",
+      "paired_review_id": "S06",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T118": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:40:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T119": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:40:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T120": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:40:3",
+      "paired_review_id": "S57",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T121": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:41:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T122": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:41:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T123": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:41:3",
+      "paired_review_id": "S42",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T124": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:42:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T125": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:42:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T126": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:42:3",
+      "paired_review_id": "S34",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T127": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:43:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T128": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:43:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T129": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:43:3",
+      "paired_review_id": "S18",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T130": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:44:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T131": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:44:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T132": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:44:3",
+      "paired_review_id": "S93",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "queue",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T133": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:45:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T134": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:45:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T135": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:45:3",
+      "paired_review_id": "S40",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T136": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:46:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T137": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:46:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T138": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:46:3",
+      "paired_review_id": "S19",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T139": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:47:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V28",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T140": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:47:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V03",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T141": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:47:3",
+      "paired_review_id": "S07",
+      "verifier_review_id": "V27",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T142": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:48:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V06",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T143": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:48:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V23",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T144": {
+      "experiment_id": "A:ket-qua-doi-chung-rag:48:3",
+      "paired_review_id": "S83",
+      "verifier_review_id": "V33",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "queue",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T145": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:1:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T146": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:1:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T147": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:1:3",
+      "paired_review_id": "S94",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T148": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:2:1",
+      "paired_review_id": "S31",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": false
+    },
+    "T149": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:2:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T150": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:2:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T151": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:3:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T152": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:3:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T153": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:3:3",
+      "paired_review_id": "S46",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T154": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:5:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T155": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:5:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T156": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:5:3",
+      "paired_review_id": "S89",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T157": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:6:1",
+      "paired_review_id": "S38",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T158": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:6:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T159": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:6:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T160": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:7:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T161": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:7:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T162": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:7:3",
+      "paired_review_id": "S10",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T163": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:8:1",
+      "paired_review_id": "S77",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T164": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:8:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T165": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:8:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-bayes",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T166": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:9:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T167": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:9:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T168": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:9:3",
+      "paired_review_id": "S23",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T169": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:10:1",
+      "paired_review_id": "S85",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T170": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:10:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T171": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:10:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-bayes",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T172": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:11:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V30",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T173": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:11:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V36",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T174": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:11:3",
+      "paired_review_id": "S01",
+      "verifier_review_id": "V39",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T175": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:12:1",
+      "paired_review_id": "S32",
+      "verifier_review_id": "V47",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T176": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:12:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V12",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T177": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:12:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V24",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-bayes",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T178": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:13:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T179": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:13:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T180": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:13:3",
+      "paired_review_id": "S96",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T181": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:14:1",
+      "paired_review_id": "S12",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T182": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:14:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T183": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:14:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "math-binomial",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T184": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:15:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T185": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:15:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T186": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:15:3",
+      "paired_review_id": "S78",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T187": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:16:1",
+      "paired_review_id": "S05",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T188": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:16:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T189": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:16:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T190": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:17:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T191": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:17:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T192": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:17:3",
+      "paired_review_id": "S27",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T193": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:18:1",
+      "paired_review_id": "S76",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T194": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:18:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T195": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:18:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T196": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:19:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T197": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:19:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T198": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:19:3",
+      "paired_review_id": "S25",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T199": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:20:1",
+      "paired_review_id": "S64",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T200": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:20:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T201": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:20:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "math-binomial",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T202": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:21:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T203": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:21:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T204": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:21:3",
+      "paired_review_id": "S62",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T205": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:23:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V02",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T206": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:23:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V07",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T207": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:23:3",
+      "paired_review_id": "S51",
+      "verifier_review_id": "V44",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T208": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:24:1",
+      "paired_review_id": "S50",
+      "verifier_review_id": "V16",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T209": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:24:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V38",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T210": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:24:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V43",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "math-binomial",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T211": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:25:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T212": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:25:2",
+      "paired_review_id": "S88",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T213": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:25:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T214": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:26:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T215": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:26:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T216": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:26:3",
+      "paired_review_id": "S13",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T217": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:27:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T218": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:27:2",
+      "paired_review_id": "S03",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T219": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:27:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T220": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:28:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T221": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:28:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T222": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:28:3",
+      "paired_review_id": "S26",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-3nf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T223": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:29:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T224": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:29:2",
+      "paired_review_id": "S60",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T225": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:29:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T226": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:30:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T227": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:30:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T228": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:30:3",
+      "paired_review_id": "S65",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T229": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:31:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T230": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:31:2",
+      "paired_review_id": "S56",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T231": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:31:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T232": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:32:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T233": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:32:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T234": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:32:3",
+      "paired_review_id": "S52",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "BM25_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T235": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:33:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T236": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:33:2",
+      "paired_review_id": "S20",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "D",
+      "structure_valid": true
+    },
+    "T237": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:33:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T238": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:34:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T239": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:34:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T240": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:34:3",
+      "paired_review_id": "S63",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T241": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:35:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V45",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T242": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:35:2",
+      "paired_review_id": "S41",
+      "verifier_review_id": "V11",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T243": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:35:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V46",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T244": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:36:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V20",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T245": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:36:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V34",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T246": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:36:3",
+      "paired_review_id": "S59",
+      "verifier_review_id": "V41",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-3nf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T247": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:37:1",
+      "paired_review_id": "S66",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T248": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:37:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T249": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:37:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T250": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:38:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T251": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:38:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T252": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:38:3",
+      "paired_review_id": "S45",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "NO_CONTEXT",
+      "task": "db-bcnf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T253": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:39:1",
+      "paired_review_id": "S72",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T254": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:39:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T255": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:39:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T256": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:40:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T257": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:40:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T258": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:40:3",
+      "paired_review_id": "S14",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "FULL_DOCUMENT",
+      "task": "db-bcnf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T259": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:41:1",
+      "paired_review_id": "S53",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T260": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:41:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T261": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:41:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T262": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:42:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T263": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:42:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T264": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:42:3",
+      "paired_review_id": "S69",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "RAG",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T265": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:43:1",
+      "paired_review_id": "S71",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T266": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:43:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T267": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:43:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "BM25_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T268": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:45:1",
+      "paired_review_id": "S79",
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T269": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:45:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T270": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:45:3",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "OPENAI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T271": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:46:1",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T272": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:46:2",
+      "paired_review_id": null,
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T273": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:46:3",
+      "paired_review_id": "S70",
+      "verifier_review_id": null,
+      "provider": "GEMINI",
+      "condition": "COVERAGE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T274": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:47:1",
+      "paired_review_id": "S86",
+      "verifier_review_id": "V48",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T275": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:47:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V09",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T276": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:47:3",
+      "paired_review_id": null,
+      "verifier_review_id": "V05",
+      "provider": "OPENAI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "T277": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:48:1",
+      "paired_review_id": null,
+      "verifier_review_id": "V40",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "B",
+      "structure_valid": true
+    },
+    "T278": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:48:2",
+      "paired_review_id": null,
+      "verifier_review_id": "V01",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "C",
+      "structure_valid": true
+    },
+    "T279": {
+      "experiment_id": "A:ket-qua-doi-chung-rag-pdf:48:3",
+      "paired_review_id": "S33",
+      "verifier_review_id": "V31",
+      "provider": "GEMINI",
+      "condition": "EVIDENCE_RAG",
+      "task": "db-bcnf",
+      "original_key": "A",
+      "structure_valid": true
+    },
+    "B001": {
+      "bank_id": "41aa980a-13f6-48e0-a6f3-5c9751d34d1f",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B002": {
+      "bank_id": "40612b6f-beee-4163-a8e2-31fe79d81c72",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B003": {
+      "bank_id": "d3146b24-cde3-4e40-99e1-37f93ae063ae",
+      "bank_review_id": "P199",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B004": {
+      "bank_id": "7c4d07b6-3de0-4788-bbf4-2cc1251fe0d4",
+      "bank_review_id": "P264",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B005": {
+      "bank_id": "896a1a8e-2de7-4a17-8ec8-99cd9f858af5",
+      "bank_review_id": "P132",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B006": {
+      "bank_id": "4adc0084-951d-434c-ba0f-1ec1f1dee4e3",
+      "bank_review_id": "P221",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B007": {
+      "bank_id": "9e12a1a7-f9b2-4031-9fed-97cb7d6fc2fc",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B008": {
+      "bank_id": "38410693-1521-403e-af03-d6a9d676cac8",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B009": {
+      "bank_id": "3bcce7c9-1089-49b4-a897-4f1197e07e31",
+      "bank_review_id": "P217",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B010": {
+      "bank_id": "e35e4053-3634-4a4f-93d7-75042e8f806e",
+      "bank_review_id": "P105",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B011": {
+      "bank_id": "c01e5027-6123-424b-9488-6f74a6f2b3e1",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B012": {
+      "bank_id": "38f4728b-2511-490a-8292-92bb987c3be6",
+      "bank_review_id": "P184",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B013": {
+      "bank_id": "5617a209-86f3-4455-898f-fd31a2fa3c30",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B014": {
+      "bank_id": "0b668d1c-6ad5-453a-a78e-10c47b7213db",
+      "bank_review_id": "P068",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B015": {
+      "bank_id": "80f67f08-6686-439b-895d-4e95aac1884c",
+      "bank_review_id": "P205",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B016": {
+      "bank_id": "eabd6774-93e0-402b-8373-eea19e9b8e68",
+      "bank_review_id": "P218",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B017": {
+      "bank_id": "b2b401c0-1691-4ab6-9670-c9bfd6b5b802",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B018": {
+      "bank_id": "f1e5485a-0485-4f36-8dda-1fdb945b88f9",
+      "bank_review_id": "P134",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B019": {
+      "bank_id": "3eafcc1a-01f3-4951-92c3-6e9026eb51a4",
+      "bank_review_id": "P104",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B020": {
+      "bank_id": "95f62eb9-4d55-4910-a1d6-9cb3f301b3f4",
+      "bank_review_id": "P287",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B021": {
+      "bank_id": "a0e97bdd-60c5-4fb7-99db-07c6ee3d40a7",
+      "bank_review_id": "P120",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B022": {
+      "bank_id": "9f2f19bd-5fc5-448a-a7b0-11039dc32429",
+      "bank_review_id": "P299",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B023": {
+      "bank_id": "62f4194b-a28a-4ff4-97bb-25a81cefb1d4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B024": {
+      "bank_id": "151d429d-df6c-44b5-b8b8-cf4111425ab4",
+      "bank_review_id": "P168",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B025": {
+      "bank_id": "38deb77f-53e1-46b8-89c2-f698a1c2cb9d",
+      "bank_review_id": "P170",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B026": {
+      "bank_id": "c10219c2-af62-485d-b23a-39f702f1b9ec",
+      "bank_review_id": "P236",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B027": {
+      "bank_id": "2cbf8c82-4cb1-4b27-a3bc-27e01591807f",
+      "bank_review_id": "P081",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B028": {
+      "bank_id": "3e77912c-ec79-49db-969e-31b8a7887d1f",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B029": {
+      "bank_id": "4839636b-952f-4897-84c4-dfb9e7580191",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B030": {
+      "bank_id": "895bf36e-d4e0-40ab-9931-95856b4977ed",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B031": {
+      "bank_id": "600e245b-eec8-4716-b42c-ab281bb8b2b4",
+      "bank_review_id": "P207",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B032": {
+      "bank_id": "c18948a3-fb6f-49e7-8772-733fd9c34810",
+      "bank_review_id": "P192",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B033": {
+      "bank_id": "b2b441f4-d735-4f40-b975-4a5dbada9d21",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B034": {
+      "bank_id": "2f0afd29-c7c1-40aa-aa52-7c13ec792c06",
+      "bank_review_id": "P047",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B035": {
+      "bank_id": "47e925c2-5507-472d-bf95-7e8f2a0472d6",
+      "bank_review_id": "P043",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B036": {
+      "bank_id": "de8fc6e4-ae4b-4b7d-8afb-c1123c45767d",
+      "bank_review_id": "P194",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B037": {
+      "bank_id": "9c5fac6c-01d1-4744-bf8f-69ae8fba7269",
+      "bank_review_id": "P278",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B038": {
+      "bank_id": "1ffccc34-2c94-4a74-8cb9-cb994f302022",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B039": {
+      "bank_id": "f58e27f8-c9da-424d-a6bc-eaed0a82e795",
+      "bank_review_id": "P079",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B040": {
+      "bank_id": "3835aa52-82a7-411d-97b9-5d5e05bf4f87",
+      "bank_review_id": "P103",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B041": {
+      "bank_id": "e1872b40-de1f-403e-bb09-da2795cc0903",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B042": {
+      "bank_id": "3692b259-6fba-41c2-86f3-6bf83ca2e59b",
+      "bank_review_id": "P222",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B043": {
+      "bank_id": "55f46287-d84a-4817-9ab4-dc5c0ae6f1c2",
+      "bank_review_id": "P083",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B044": {
+      "bank_id": "467cc584-365f-4e6c-8dd0-d087d16610e5",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B045": {
+      "bank_id": "c73205f2-3b39-4e74-9cc2-61f1259c0291",
+      "bank_review_id": "P061",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B046": {
+      "bank_id": "47b5a2e8-bb80-48be-a529-d01e0919639c",
+      "bank_review_id": "P111",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B047": {
+      "bank_id": "057df293-5a53-4654-949c-2206436bd8a0",
+      "bank_review_id": "P191",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B048": {
+      "bank_id": "6082a536-d8fd-4f13-9cff-b272da53ccbb",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B049": {
+      "bank_id": "2d07e006-8681-49a1-8077-b948f17c3f3a",
+      "bank_review_id": "P055",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B050": {
+      "bank_id": "8e66029a-e890-45e6-a4df-03eec53fa4d6",
+      "bank_review_id": "P046",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B051": {
+      "bank_id": "ffc16032-8d25-4daa-9da4-b7b80b93494b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B052": {
+      "bank_id": "40be3469-3c54-4369-be78-5d45ca280f32",
+      "bank_review_id": "P171",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B053": {
+      "bank_id": "0f481638-3537-47e0-a51c-868c19427fef",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B054": {
+      "bank_id": "5b6be6e8-f005-4c88-87b0-a59f689fcd64",
+      "bank_review_id": "P019",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B055": {
+      "bank_id": "77f9fb56-1410-4c40-8e41-6b0619267c56",
+      "bank_review_id": "P010",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B056": {
+      "bank_id": "697d71cf-a3d2-4ad9-abba-b1e794e7dea3",
+      "bank_review_id": "P012",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B057": {
+      "bank_id": "7451c058-8b7f-459c-b0a6-3ccc377cd6ed",
+      "bank_review_id": "P054",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B058": {
+      "bank_id": "72596e10-a366-4005-ab2c-8b5ae67a3540",
+      "bank_review_id": "P031",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B059": {
+      "bank_id": "9ae0c2d9-8061-4436-bed0-bdac6c1595cb",
+      "bank_review_id": "P126",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B060": {
+      "bank_id": "548ada10-ccdc-4c9b-a916-b82ebb30557a",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B061": {
+      "bank_id": "763ccbcc-694c-4508-b288-8b49f44ca615",
+      "bank_review_id": "P045",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B062": {
+      "bank_id": "2db5845c-9c6c-4e93-a06c-f0dff7e489e1",
+      "bank_review_id": "P109",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B063": {
+      "bank_id": "0f1364a3-1937-41d2-9e21-2e10dc458d17",
+      "bank_review_id": "P131",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B064": {
+      "bank_id": "d3ec1bec-4d65-41b6-a6e2-d7aee0fd0e04",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B065": {
+      "bank_id": "7dc7113c-5f95-42f4-baf3-ece0c17a9579",
+      "bank_review_id": "P189",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B066": {
+      "bank_id": "20785596-6172-4325-8596-cf6672844784",
+      "bank_review_id": "P258",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B067": {
+      "bank_id": "c55e69d7-d805-4c7f-bce8-4eae61f4e3fa",
+      "bank_review_id": "P008",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B068": {
+      "bank_id": "15b31508-d842-4c09-9ab4-dc165240f6c4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B069": {
+      "bank_id": "cd26f814-bdfe-4bd8-896b-4293a5a19f20",
+      "bank_review_id": "P214",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B070": {
+      "bank_id": "f64c814b-a0ba-49a7-afa8-b75a179bcff8",
+      "bank_review_id": "P200",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B071": {
+      "bank_id": "018a0696-48c7-4828-ba64-ee92e97d75ce",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B072": {
+      "bank_id": "a65e5c66-e7c4-4ea1-9aa5-be648321767b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B073": {
+      "bank_id": "2027e724-178f-4798-b67b-6ebff901256b",
+      "bank_review_id": "P110",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B074": {
+      "bank_id": "400492c2-392e-4e90-913f-f0a369e52b48",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B075": {
+      "bank_id": "e488ed3b-3ae8-4bb0-8c98-cdb34ce1f7ae",
+      "bank_review_id": "P094",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B076": {
+      "bank_id": "33fde615-1a6f-465e-b54f-f4db1ec609e4",
+      "bank_review_id": "P037",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B077": {
+      "bank_id": "8ee5f4d5-2e90-478c-ae75-ba85f2d26f8b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B078": {
+      "bank_id": "0d8958e8-d625-40d2-b2fc-fc91f22066d7",
+      "bank_review_id": "P093",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B079": {
+      "bank_id": "eba547eb-02c5-47d3-8420-de23aa36dd15",
+      "bank_review_id": "P261",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B080": {
+      "bank_id": "07934291-d90a-4ee9-a402-863fb905581d",
+      "bank_review_id": "P279",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B081": {
+      "bank_id": "f51f95c4-efff-41b9-b28c-d6361853c1a6",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B082": {
+      "bank_id": "db032850-2980-4c0c-babd-277436273c4c",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B083": {
+      "bank_id": "2449ccb8-274a-4f0d-b28e-93cd20fd00c8",
+      "bank_review_id": "P268",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B084": {
+      "bank_id": "c832558a-8de4-47a6-ba7c-efb72721a946",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B085": {
+      "bank_id": "010eaa64-c899-4ae0-98d7-1f8b4f53fbba",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B086": {
+      "bank_id": "ae41185b-14e0-4f20-9ea5-bbc905f8ee68",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B087": {
+      "bank_id": "05ce5d3c-786e-4874-b165-01e653e84f9f",
+      "bank_review_id": "P203",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B088": {
+      "bank_id": "2bc938e9-b7ec-4e5d-abc4-42c1fd0eef92",
+      "bank_review_id": "P101",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B089": {
+      "bank_id": "eed4b205-0c12-479b-8af2-eb69cce39f52",
+      "bank_review_id": "P181",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B090": {
+      "bank_id": "497a98ac-07d0-4723-ab34-d1c0d8155653",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B091": {
+      "bank_id": "fc009eda-f271-4843-8883-292ea07570b8",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B092": {
+      "bank_id": "f68af1cb-4551-452e-adb4-0b0330d1a5ff",
+      "bank_review_id": "P208",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B093": {
+      "bank_id": "52fb1c73-8b27-4451-8b94-b9307bea63b9",
+      "bank_review_id": "P085",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B094": {
+      "bank_id": "a9bf9c5c-99ae-4e8f-9f34-8c7749392923",
+      "bank_review_id": "P021",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B095": {
+      "bank_id": "6681e117-988d-4b41-ac4e-9c4bb02fc969",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B096": {
+      "bank_id": "c074f1bf-e97b-4bc4-b72a-8da6df6638ed",
+      "bank_review_id": "P262",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B097": {
+      "bank_id": "403b1792-9d1d-4428-8040-9b1cfaa59707",
+      "bank_review_id": "P125",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B098": {
+      "bank_id": "43f76bbd-d5bb-42fd-b198-5c048f7ecaad",
+      "bank_review_id": "P179",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B099": {
+      "bank_id": "fad3446f-a520-472c-8b4e-11835705675f",
+      "bank_review_id": "P285",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B100": {
+      "bank_id": "03d1f16c-1ec6-47ec-a532-d77cd264b102",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B101": {
+      "bank_id": "a5f063d9-a4e7-4047-af45-94ee23b9a299",
+      "bank_review_id": "P040",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B102": {
+      "bank_id": "f367dc3d-8679-420b-9953-afe161e855fd",
+      "bank_review_id": "P293",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B103": {
+      "bank_id": "31ad7009-f78a-40e1-89c4-8dc2d6747b4e",
+      "bank_review_id": "P016",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B104": {
+      "bank_id": "fb2326b1-dd07-4c48-8a9a-aaf70e683de8",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B105": {
+      "bank_id": "b79e680b-9a12-44a2-8886-ab376f5e321b",
+      "bank_review_id": "P213",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B106": {
+      "bank_id": "dcf68e8c-7412-40d1-b5fb-63a6773a20e7",
+      "bank_review_id": "P223",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B107": {
+      "bank_id": "3171ffab-c213-4d33-9394-4d7625966c1b",
+      "bank_review_id": "P135",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B108": {
+      "bank_id": "411f428a-9f73-4dd0-a44d-94248bb7c34c",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B109": {
+      "bank_id": "95f02ad3-1a05-4aca-9c48-fd4be7e57f41",
+      "bank_review_id": "P133",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B110": {
+      "bank_id": "f08eb31e-a9b4-4fa9-8aa4-3abaa28b01f2",
+      "bank_review_id": "P297",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B111": {
+      "bank_id": "96cbea22-020f-4237-ac18-26d1321dbccd",
+      "bank_review_id": "P119",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B112": {
+      "bank_id": "94b6836e-6823-4350-a36e-ced29a5215c2",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B113": {
+      "bank_id": "871ae19f-6c15-4591-a355-e9278d17b896",
+      "bank_review_id": "P163",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B114": {
+      "bank_id": "993a4ca4-6c23-4e52-96ad-e3ac5e40ea57",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B115": {
+      "bank_id": "a966b506-63ee-480d-bdd4-22ed4e9821f7",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B116": {
+      "bank_id": "70360a02-5f61-458f-8577-b0e3f2fb3a1f",
+      "bank_review_id": "P186",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B117": {
+      "bank_id": "392447a4-2f6c-400c-9bdc-d52674afabec",
+      "bank_review_id": "P034",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B118": {
+      "bank_id": "525b3db4-ebc1-4493-af5e-093fdf4d64bd",
+      "bank_review_id": "P309",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B119": {
+      "bank_id": "7dbb158f-ef0b-40df-aa51-2541b7a7a53d",
+      "bank_review_id": "P026",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B120": {
+      "bank_id": "af3863ea-46b5-491d-8a38-49cf0f9b0953",
+      "bank_review_id": "P077",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B121": {
+      "bank_id": "4a146541-2216-4aa6-9f6e-ce1ddb0c1e69",
+      "bank_review_id": "P027",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B122": {
+      "bank_id": "47347e3b-6a70-4976-af9e-a77b4311fa8a",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B123": {
+      "bank_id": "b84163c6-bf43-4416-b6d3-d840c65c795a",
+      "bank_review_id": "P294",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B124": {
+      "bank_id": "cf0432f2-ecb2-45ab-84f5-383792ef4319",
+      "bank_review_id": "P148",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B125": {
+      "bank_id": "0397d7f4-ef11-4801-852b-84a44392164f",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B126": {
+      "bank_id": "64ad8124-6ae5-4af7-b52c-fde77f5c5b30",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B127": {
+      "bank_id": "c58fa2cf-e8cc-4562-9f73-f9f7b66e5d60",
+      "bank_review_id": "P062",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B128": {
+      "bank_id": "62d6b3fe-b0ad-4766-a495-0b044d69b5d2",
+      "bank_review_id": "P167",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B129": {
+      "bank_id": "572f700e-9463-4737-b124-45082458dcd2",
+      "bank_review_id": "P097",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B130": {
+      "bank_id": "998b01d2-65ab-465c-825c-2e91db74fa62",
+      "bank_review_id": "P147",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B131": {
+      "bank_id": "242d15e0-6289-4dca-aad8-d1dc4f848a8e",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B132": {
+      "bank_id": "ef6b3bd8-c8ed-4c7b-a8de-0f5c5b4071c0",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B133": {
+      "bank_id": "4b384f2e-bc0f-44d8-b1dc-5ce24e88dee2",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B134": {
+      "bank_id": "9710a82d-fbbd-43e1-9981-927642f1dd43",
+      "bank_review_id": "P018",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B135": {
+      "bank_id": "c9216beb-2987-4a6e-b2a0-8a6fa8f74493",
+      "bank_review_id": "P060",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B136": {
+      "bank_id": "6265003a-9553-4081-8e95-b08bb6a7d48e",
+      "bank_review_id": "P020",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B137": {
+      "bank_id": "5657f66b-276d-487f-b837-78fea5b4b143",
+      "bank_review_id": "P183",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B138": {
+      "bank_id": "f4a1b586-1857-422c-8ebd-8b0e7bbd523a",
+      "bank_review_id": "P211",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B139": {
+      "bank_id": "bb7f56df-38bb-4b90-a7ab-0785531313da",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B140": {
+      "bank_id": "3d660496-6b9a-4415-8408-b5638a570d20",
+      "bank_review_id": "P064",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B141": {
+      "bank_id": "1b9a7edd-e3b9-42bf-a3ad-c5e75c6e594a",
+      "bank_review_id": "P007",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B142": {
+      "bank_id": "58484e4e-0b09-4e1f-a9d1-8b0eb1f03cd9",
+      "bank_review_id": "P231",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B143": {
+      "bank_id": "181d7f40-8eeb-4205-9fc4-6e67ab428332",
+      "bank_review_id": "P050",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B144": {
+      "bank_id": "af9b960b-7191-4e77-8fa2-47a9b345bfee",
+      "bank_review_id": "P001",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B145": {
+      "bank_id": "0e18e7a6-59c9-4f6f-9489-8b9ab257ec2b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B146": {
+      "bank_id": "6cf3449c-22fb-410c-b315-bd2d73e31913",
+      "bank_review_id": "P193",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B147": {
+      "bank_id": "2f9b7bcc-87a9-408d-b25f-c7e7253c7d4b",
+      "bank_review_id": "P296",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B148": {
+      "bank_id": "9a66489b-4e11-4931-9e24-636372d775aa",
+      "bank_review_id": "P292",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B149": {
+      "bank_id": "7bd55a81-2631-4a70-adbc-ee018a445c27",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B150": {
+      "bank_id": "caf37007-4eb3-4742-968f-f2da90fbc397",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B151": {
+      "bank_id": "80829e68-bf17-4e14-b6df-04b496666a68",
+      "bank_review_id": "P058",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B152": {
+      "bank_id": "86a74fd7-72e1-4b31-802f-ac213234c4f0",
+      "bank_review_id": "P128",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B153": {
+      "bank_id": "081788e4-b72c-46f5-a127-a772715720f4",
+      "bank_review_id": "P289",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B154": {
+      "bank_id": "0e4569ef-55ed-4160-a614-c3bbb1dc2d44",
+      "bank_review_id": "P166",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B155": {
+      "bank_id": "3515df1c-e144-4e2c-9648-54801b5bcf54",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B156": {
+      "bank_id": "c697a48a-76dd-4723-9bab-6cae2bf68143",
+      "bank_review_id": "P033",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B157": {
+      "bank_id": "ca50b109-5cb8-43e9-b3a0-5ba908b25d2c",
+      "bank_review_id": "P078",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B158": {
+      "bank_id": "ffad53b2-0e05-4400-b702-60ce9a76d686",
+      "bank_review_id": "P158",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B159": {
+      "bank_id": "9e6c525a-fb32-4d8a-ba51-3264b01fbf01",
+      "bank_review_id": "P177",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B160": {
+      "bank_id": "ee2b8aac-1bfe-4e78-9094-7806bb4a99ac",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B161": {
+      "bank_id": "85bdc2de-b690-48d1-b031-445b4ea80eeb",
+      "bank_review_id": "P283",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B162": {
+      "bank_id": "c04300d5-5ee1-4436-ac18-2ec0e1be2ce5",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B163": {
+      "bank_id": "b6f42011-b3dd-4952-8abc-68112a188c1f",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B164": {
+      "bank_id": "079584a8-1b0f-4bb1-9113-58d29969e120",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B165": {
+      "bank_id": "ef55f4e9-b643-409c-b782-a2dad16ed4ea",
+      "bank_review_id": "P281",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B166": {
+      "bank_id": "9458e8f6-fb33-4057-8527-c864465eee90",
+      "bank_review_id": "P065",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B167": {
+      "bank_id": "18195fea-9ee5-445a-a083-111fc4049933",
+      "bank_review_id": "P041",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B168": {
+      "bank_id": "a58b93f6-2661-44fa-b1e6-19f98a2615b4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B169": {
+      "bank_id": "09698c5b-78f3-46b3-a931-ab2b4c62d4ae",
+      "bank_review_id": "P269",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B170": {
+      "bank_id": "e7b94623-cc6f-46c0-ab29-147e1016d647",
+      "bank_review_id": "P267",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B171": {
+      "bank_id": "b5985e0c-c6d0-4e13-9de3-4604c75e35f1",
+      "bank_review_id": "P073",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B172": {
+      "bank_id": "d38512ca-db52-4e8b-9d14-52f2098216b0",
+      "bank_review_id": "P091",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B173": {
+      "bank_id": "3994edfa-e8ca-4908-93fb-3a3031d4e06c",
+      "bank_review_id": "P145",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B174": {
+      "bank_id": "d8a63f74-659b-45d8-9176-69a20c1afe52",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B175": {
+      "bank_id": "dda4dc50-6e78-4767-aa96-aac767b0a0f7",
+      "bank_review_id": "P272",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B176": {
+      "bank_id": "03b2d7e9-c798-4d02-ad28-87b200536946",
+      "bank_review_id": "P117",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B177": {
+      "bank_id": "20b17a44-6e8b-4faa-981c-27f0dd0c3a6a",
+      "bank_review_id": "P069",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B178": {
+      "bank_id": "d0af4da0-1bec-43e1-bf1c-4700fffa1470",
+      "bank_review_id": "P057",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B179": {
+      "bank_id": "ee27e09d-68ef-45c4-bebe-75d3168341c4",
+      "bank_review_id": "P165",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B180": {
+      "bank_id": "c7afb4c4-f5c2-4df1-8c75-640f02d076b1",
+      "bank_review_id": "P182",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B181": {
+      "bank_id": "d4ea0bad-103f-4af0-8dfd-67da8e43e39d",
+      "bank_review_id": "P243",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B182": {
+      "bank_id": "53652639-8f58-4f9e-aafc-7d4c64430c41",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B183": {
+      "bank_id": "3aeb3e3a-e4a7-4761-97ac-69cbe075e088",
+      "bank_review_id": "P188",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B184": {
+      "bank_id": "d831e87e-3b1f-409c-bfcf-31fae11ed5d3",
+      "bank_review_id": "P228",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B185": {
+      "bank_id": "a1bcded9-e7d7-44b8-8681-260bf9763f68",
+      "bank_review_id": "P160",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B186": {
+      "bank_id": "71254813-95dd-4326-9386-b1c37a059346",
+      "bank_review_id": "P123",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B187": {
+      "bank_id": "3137df32-bad1-4ecb-b1af-c2495d42dc30",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B188": {
+      "bank_id": "b78a81c8-d33e-4efa-b877-a6ce82ed154c",
+      "bank_review_id": "P150",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B189": {
+      "bank_id": "ed46e826-bc82-4190-a514-e2d646423f53",
+      "bank_review_id": "P242",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B190": {
+      "bank_id": "43aa7c7e-9069-4efb-b691-1870c45d0416",
+      "bank_review_id": "P025",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B191": {
+      "bank_id": "9e061d76-e018-49d8-a284-66d1a0a9e669",
+      "bank_review_id": "P106",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B192": {
+      "bank_id": "d615e0e7-12a2-45a5-b7ea-0948a291f05d",
+      "bank_review_id": "P149",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B193": {
+      "bank_id": "9ee114ce-321d-4500-9063-41a06991f978",
+      "bank_review_id": "P307",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B194": {
+      "bank_id": "7a60f278-3714-454a-83db-4ecb3879bacf",
+      "bank_review_id": "P006",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B195": {
+      "bank_id": "3a9043e5-1a13-4526-bbb1-f2dc8e0ba189",
+      "bank_review_id": "P056",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B196": {
+      "bank_id": "03e6569c-c8b7-4e5f-b48f-996952663be4",
+      "bank_review_id": "P053",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B197": {
+      "bank_id": "2df90612-a079-483f-a20d-450062f9924a",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B198": {
+      "bank_id": "86472c8d-2d2a-4058-a57d-539c1018e042",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B199": {
+      "bank_id": "7d42ca1d-f55b-404b-b535-0249354bf17c",
+      "bank_review_id": "P226",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B200": {
+      "bank_id": "886ac06b-7b7f-402a-aa17-38bf0f1bed7a",
+      "bank_review_id": "P139",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B201": {
+      "bank_id": "5b1e6284-dbdd-4626-b45a-f1b32bc6509c",
+      "bank_review_id": "P306",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": true
+    },
+    "B202": {
+      "bank_id": "3d9e8bff-9537-48b2-b9a0-dfe56bbfc0fe",
+      "bank_review_id": "P311",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B203": {
+      "bank_id": "abb5069a-8bad-4f64-9465-c2ec6afee430",
+      "bank_review_id": "P238",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B204": {
+      "bank_id": "7c0d1654-0f1e-4896-84f7-d11747de063a",
+      "bank_review_id": "P159",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B205": {
+      "bank_id": "b0600843-f67a-4893-9f38-b7f82de0477a",
+      "bank_review_id": "P196",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B206": {
+      "bank_id": "2d9e649c-b371-4259-8fdc-68b662ea0c82",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B207": {
+      "bank_id": "db2cf996-b84a-42f7-99ec-36dd10a43135",
+      "bank_review_id": "P076",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B208": {
+      "bank_id": "54d7556d-d6cd-4fe6-ae24-aa603102ffd6",
+      "bank_review_id": "P121",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B209": {
+      "bank_id": "6eaa0d7c-eb9f-4515-bbe5-b41ec53b431c",
+      "bank_review_id": "P241",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B210": {
+      "bank_id": "7c5fc44a-e70c-4b83-a8c9-a51a3d2ed4a1",
+      "bank_review_id": "P185",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B211": {
+      "bank_id": "daf7242e-2556-46d3-892d-02e331315850",
+      "bank_review_id": "P023",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B212": {
+      "bank_id": "1b66ac3f-2a9d-427e-9930-9e7c5a5feca5",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B213": {
+      "bank_id": "d619c84d-92cb-4804-a39e-9157c155d5bf",
+      "bank_review_id": "P084",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B214": {
+      "bank_id": "d8d161fa-37f3-4fa2-b476-373c2b2af3ae",
+      "bank_review_id": "P142",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B215": {
+      "bank_id": "4550880f-3e7b-42c2-adfb-8a170e305fb9",
+      "bank_review_id": "P113",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B216": {
+      "bank_id": "4b579742-2663-4a79-833d-762203e09c90",
+      "bank_review_id": "P017",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B217": {
+      "bank_id": "50d0ec5b-41ed-4007-925c-d8c48401d6a8",
+      "bank_review_id": "P304",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B218": {
+      "bank_id": "0b9a259b-6b04-4c2f-bb59-1f0c6b251c0c",
+      "bank_review_id": "P173",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B219": {
+      "bank_id": "f8a2c75c-bcbd-4bac-9bd4-b3b8e035cb4e",
+      "bank_review_id": "P252",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B220": {
+      "bank_id": "45c1ff87-eadb-4e54-95c6-f631fac574af",
+      "bank_review_id": "P063",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B221": {
+      "bank_id": "cc73c9df-f24c-4a3a-8567-fd119621c4e7",
+      "bank_review_id": "P284",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B222": {
+      "bank_id": "9cba468a-3134-45ba-a86a-08db525bd807",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B223": {
+      "bank_id": "755217f3-f68d-4dc6-a671-fd909b087dfd",
+      "bank_review_id": "P099",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B224": {
+      "bank_id": "93cb283b-0b57-4029-a4a0-69823f59684b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B225": {
+      "bank_id": "313b94ac-2d1f-4171-94d2-c0c2ca559881",
+      "bank_review_id": "P216",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B226": {
+      "bank_id": "1384c50f-2d86-49dc-a0e0-24f3c3a2d25a",
+      "bank_review_id": "P210",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B227": {
+      "bank_id": "deaa19d2-46bd-461f-8835-f33ad4a84070",
+      "bank_review_id": "P301",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B228": {
+      "bank_id": "81a45cef-3e6d-4439-8bd6-50ccbd780663",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B229": {
+      "bank_id": "c149f339-42cf-43eb-83dc-79f6b6cd9ef4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B230": {
+      "bank_id": "3442ef22-4a00-4eb2-add4-d3b3d29ca5b7",
+      "bank_review_id": "P009",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B231": {
+      "bank_id": "edeb38b3-368f-4578-aabf-26462afff06f",
+      "bank_review_id": "P086",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B232": {
+      "bank_id": "8465eb52-814b-42f0-a60b-44650367094d",
+      "bank_review_id": "P154",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B233": {
+      "bank_id": "32cbf28c-321b-4dd2-9ebe-f52813e78853",
+      "bank_review_id": "P260",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B234": {
+      "bank_id": "3db3eb3a-3e91-466b-90b3-5eb7f86fa1ec",
+      "bank_review_id": "P136",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B235": {
+      "bank_id": "44221d2d-0304-424b-80a8-39f25abe9266",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B236": {
+      "bank_id": "c96ba79b-ebff-416c-8467-80706ded9a5b",
+      "bank_review_id": "P075",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B237": {
+      "bank_id": "aaa450fa-f829-41fd-9f8d-de1f4a43ee7e",
+      "bank_review_id": "P107",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B238": {
+      "bank_id": "43f3c9f5-f1b5-4f49-82c6-f69db3588a16",
+      "bank_review_id": "P288",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B239": {
+      "bank_id": "f7a0883a-e79d-45de-b58f-02e79ed67ab3",
+      "bank_review_id": "P195",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B240": {
+      "bank_id": "bf634a5b-fc97-4b63-8056-8768d9ffdf92",
+      "bank_review_id": "P240",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B241": {
+      "bank_id": "e3dc29f3-fc55-4d85-8743-240b856d3134",
+      "bank_review_id": "P162",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B242": {
+      "bank_id": "171cdda3-db69-4d46-b122-83727d43e1fb",
+      "bank_review_id": "P116",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B243": {
+      "bank_id": "243c52a7-7da7-4069-8f4c-5887a2dc5ae1",
+      "bank_review_id": "P114",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B244": {
+      "bank_id": "92cf9a41-2cff-4da8-8d6c-5518e0dc6cbf",
+      "bank_review_id": "P161",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B245": {
+      "bank_id": "4e776068-2445-4ea9-8d87-88f6412a9003",
+      "bank_review_id": "P302",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B246": {
+      "bank_id": "d421f917-9548-4848-9644-ea6f19063699",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B247": {
+      "bank_id": "a4139757-59e3-4b84-8331-10f4766e76ae",
+      "bank_review_id": "P229",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B248": {
+      "bank_id": "d2785ee3-c80f-4e41-a185-76277355f119",
+      "bank_review_id": "P266",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B249": {
+      "bank_id": "789afa36-cf3b-414e-8a3d-e6e4023739b2",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B250": {
+      "bank_id": "7f92a253-f7a9-4f5c-992d-e1838006f642",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B251": {
+      "bank_id": "abc06012-56ae-4798-a4ba-28114764ad10",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B252": {
+      "bank_id": "437675a8-4ba8-458e-9bfb-df62731082a9",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B253": {
+      "bank_id": "f9eb7952-72b6-474c-9fbd-094a42218f7c",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B254": {
+      "bank_id": "9dae83cd-8d42-413a-8207-a0dfed54b5e5",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B255": {
+      "bank_id": "2cbeab95-0d0c-4c5b-8cf5-5140a2c5de87",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B256": {
+      "bank_id": "b39052bf-fa68-4cba-b90e-ed8406816600",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B257": {
+      "bank_id": "441f9ea4-d1af-44db-81ea-fb3ec1cacf9c",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B258": {
+      "bank_id": "d2a41b51-7de4-4e64-a694-f25b0faa11c9",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B259": {
+      "bank_id": "a31cfeca-23e8-4556-907c-ebdfa66d27ac",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B260": {
+      "bank_id": "8c8ca550-2264-4db5-8f45-898270ba8e49",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B261": {
+      "bank_id": "7caa9cd8-b73f-4f30-b4ca-1c87e53738b5",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B262": {
+      "bank_id": "29d15eaa-8ef5-4504-97e2-034ef905ebe6",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B263": {
+      "bank_id": "fe1b1d01-df09-477a-825b-58cf7c798c86",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B264": {
+      "bank_id": "a99d8cf4-3f3f-4410-bffa-e3e2b6a99c06",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B265": {
+      "bank_id": "f1c9a6d7-0ada-4bd5-91f2-f7c7b52832b7",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B266": {
+      "bank_id": "12a3aeb0-efe0-43ae-9ff2-e5a21173121d",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B267": {
+      "bank_id": "ea52d68f-d454-4df8-8352-52ecfbb7842e",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B268": {
+      "bank_id": "2ffe2310-8598-4f46-919e-4193522111a3",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B269": {
+      "bank_id": "546a0b58-13d8-412d-aee5-29f7986f6a87",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B270": {
+      "bank_id": "7b2f93d9-b4a1-4a35-9785-3cc9ce0a5437",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B271": {
+      "bank_id": "18f7eef2-a680-49eb-b344-2f3a89a05271",
+      "bank_review_id": "P247",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B272": {
+      "bank_id": "c7292101-20a2-4367-a3ca-a86732119b24",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B273": {
+      "bank_id": "805aa12d-3023-4811-8700-045d13fab797",
+      "bank_review_id": "P100",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B274": {
+      "bank_id": "76d3a84f-fc71-4a98-bf5c-6fa7fc1510ac",
+      "bank_review_id": "P230",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B275": {
+      "bank_id": "38f358f8-99fe-4179-bb79-0201d0ebd73f",
+      "bank_review_id": "P015",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": true
+    },
+    "B276": {
+      "bank_id": "73b4676a-afc1-4dbf-a52d-d6289ebaca16",
+      "bank_review_id": "P274",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B277": {
+      "bank_id": "14bf892f-c034-4fd5-9f2d-06bb0c1e1fa1",
+      "bank_review_id": "P249",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B278": {
+      "bank_id": "b4c6e4c9-83f6-4b56-94ee-086903b12038",
+      "bank_review_id": "P066",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B279": {
+      "bank_id": "866235ca-4fc5-4123-a41a-b7800986102f",
+      "bank_review_id": "P143",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B280": {
+      "bank_id": "bb9ce109-4e99-4793-8738-0ab0d3383211",
+      "bank_review_id": "P282",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B281": {
+      "bank_id": "069c8f8b-b0cd-4639-8ae6-12225789e50b",
+      "bank_review_id": "P201",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B282": {
+      "bank_id": "dc4d3246-3238-4047-821d-ef92577137f8",
+      "bank_review_id": "P254",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B283": {
+      "bank_id": "656e54e8-bfbc-4728-9911-846d7eaaef4b",
+      "bank_review_id": "P197",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B284": {
+      "bank_id": "d8c081d0-3ea4-4d2a-8cf3-98e54dc9f96a",
+      "bank_review_id": "P048",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B285": {
+      "bank_id": "d0771f88-051f-4284-9d28-0f1c9cd50f66",
+      "bank_review_id": "P044",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B286": {
+      "bank_id": "dbfb06e6-010e-4b4b-8269-be03229c98a7",
+      "bank_review_id": "P232",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B287": {
+      "bank_id": "121f45e8-64ea-45e9-aaf8-ee9e4a2a0bdc",
+      "bank_review_id": "P096",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B288": {
+      "bank_id": "e6f13e36-44ad-4488-8b2e-18cad0ffbf95",
+      "bank_review_id": "P089",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B289": {
+      "bank_id": "c6fcffa4-0259-4094-ac1c-2a766e34cf66",
+      "bank_review_id": "P030",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B290": {
+      "bank_id": "55e44765-ab0a-4f6b-86c3-0833ff6a5a7b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B291": {
+      "bank_id": "f8e85fd1-a19f-4d47-9209-c3ef893c8b9e",
+      "bank_review_id": "P251",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B292": {
+      "bank_id": "479cae3e-d3d5-49bc-acac-4689772175fb",
+      "bank_review_id": "P032",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B293": {
+      "bank_id": "04ade85d-06b7-4f6f-8b67-dd0363051fb8",
+      "bank_review_id": "P180",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B294": {
+      "bank_id": "83147610-abfb-4519-95b7-d23f08cb0f76",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B295": {
+      "bank_id": "52192952-6fd3-40ed-ba62-a98edbfdf650",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B296": {
+      "bank_id": "af1d81a3-3991-4226-b714-f4de0c22854b",
+      "bank_review_id": "P153",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B297": {
+      "bank_id": "e8713102-3bab-4b71-8c3b-84535c55e74f",
+      "bank_review_id": "P130",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B298": {
+      "bank_id": "362852bc-de1f-4c1a-b4f8-12000e33d153",
+      "bank_review_id": "P273",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B299": {
+      "bank_id": "62713d96-62f6-4c8e-b7c3-afcf6913329a",
+      "bank_review_id": "P108",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B300": {
+      "bank_id": "277870fe-e185-45c7-b1af-e70e6d439c95",
+      "bank_review_id": "P140",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B301": {
+      "bank_id": "b19648a3-dd6e-4616-b9ab-53c95ed1881c",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B302": {
+      "bank_id": "ab8eddc2-bfd4-4871-b6f2-e232e90d1cbb",
+      "bank_review_id": "P002",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": true
+    },
+    "B303": {
+      "bank_id": "e770fa29-a4ac-48ac-a611-d47b8704c557",
+      "bank_review_id": "P265",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B304": {
+      "bank_id": "e44a0d81-7ae1-49be-ab06-f4ddf19877b0",
+      "bank_review_id": "P074",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B305": {
+      "bank_id": "7ded3f82-daa2-47cc-a588-f412dcb67f17",
+      "bank_review_id": "P271",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B306": {
+      "bank_id": "155372d1-637e-4096-992d-2224b489ca8c",
+      "bank_review_id": "P052",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B307": {
+      "bank_id": "9a8a9e4a-1729-430f-942f-bb5506c65fa6",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B308": {
+      "bank_id": "f0513592-5ea7-4705-bdc4-292757694c1e",
+      "bank_review_id": "P124",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B309": {
+      "bank_id": "4574f6d6-0ef2-4335-9cf6-4bde2496e1b6",
+      "bank_review_id": "P004",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B310": {
+      "bank_id": "7e34ce81-83de-40f8-bffd-3f2b2e94df58",
+      "bank_review_id": "P039",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B311": {
+      "bank_id": "62f3d869-5826-45e4-b52c-5994e25ab9f2",
+      "bank_review_id": "P029",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B312": {
+      "bank_id": "4c7a1dab-14b8-4f0a-ab8a-01243eae0aba",
+      "bank_review_id": "P276",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B313": {
+      "bank_id": "d239d8e3-00dd-42be-a41c-badc5e764255",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B314": {
+      "bank_id": "527449f3-26ee-4b39-9437-91f65ea812fd",
+      "bank_review_id": "P005",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B315": {
+      "bank_id": "aa404f24-2f8d-42dd-b5ef-3f07658bee2b",
+      "bank_review_id": "P115",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B316": {
+      "bank_id": "4760e0df-b9d4-4eb5-a109-84fa65882237",
+      "bank_review_id": "P220",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B317": {
+      "bank_id": "9ff60d3c-7cc1-43fd-94dc-f2ee2d463eb2",
+      "bank_review_id": "P233",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B318": {
+      "bank_id": "7f8c7b19-dfb7-4749-aa08-e9081e226114",
+      "bank_review_id": "P070",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B319": {
+      "bank_id": "82625be8-c165-4779-9eaf-89aed7110316",
+      "bank_review_id": "P067",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B320": {
+      "bank_id": "19172cd2-856f-4139-af86-b25591618249",
+      "bank_review_id": "P011",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B321": {
+      "bank_id": "3cda6ffa-26b4-4252-bb2a-1aa3b7f10ac5",
+      "bank_review_id": "P022",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": true
+    },
+    "B322": {
+      "bank_id": "e2428225-4756-473c-9679-dfef4504fc70",
+      "bank_review_id": "P122",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B323": {
+      "bank_id": "77cd66e4-7e01-46cb-b0dd-07e2d6332610",
+      "bank_review_id": "P225",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B324": {
+      "bank_id": "3c9e7452-5348-45c4-9676-099155cfa9c2",
+      "bank_review_id": "P206",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B325": {
+      "bank_id": "1151c943-c856-4a33-a23e-a88e0f130eb1",
+      "bank_review_id": "P080",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B326": {
+      "bank_id": "f9035c23-2239-4a06-a732-f1a975419492",
+      "bank_review_id": "P028",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B327": {
+      "bank_id": "1b270fd6-701b-4b84-b70e-f009f3b942a4",
+      "bank_review_id": "P024",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B328": {
+      "bank_id": "9abe0eb0-3605-45e2-a9a5-f6abd3d59df0",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B329": {
+      "bank_id": "a1d2843e-1574-4d54-b16c-f1cc3bec5d8d",
+      "bank_review_id": "P152",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B330": {
+      "bank_id": "632a931e-e73d-410f-a99e-70ba43cd9cee",
+      "bank_review_id": "P155",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B331": {
+      "bank_id": "ebd3ebbb-cbd0-4901-82b9-1bebdb18d326",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B332": {
+      "bank_id": "a477de46-beb7-4664-bae4-4361eb36c949",
+      "bank_review_id": "P248",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B333": {
+      "bank_id": "85052a49-db80-4d61-a106-631b9770c736",
+      "bank_review_id": "P253",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B334": {
+      "bank_id": "05030dd6-64e4-41b5-b0dc-e5711332b212",
+      "bank_review_id": "P280",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B335": {
+      "bank_id": "989d0b7b-0141-445d-870d-7dd05ed8717d",
+      "bank_review_id": "P291",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B336": {
+      "bank_id": "3ff1b628-9a0c-4142-b373-e095a588a1af",
+      "bank_review_id": "P187",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B337": {
+      "bank_id": "86a69d9e-1f78-4635-b56a-8bc49c62a5cd",
+      "bank_review_id": "P051",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B338": {
+      "bank_id": "1f74a61f-3e7e-4f6c-b366-93435123a0df",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B339": {
+      "bank_id": "c5470a9b-0dc5-4a6f-89d8-7d431e3f73cb",
+      "bank_review_id": "P151",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B340": {
+      "bank_id": "4b0bc9b7-7725-4b59-a4c1-93cf2778978d",
+      "bank_review_id": "P137",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B341": {
+      "bank_id": "de2ee49f-e124-44b8-afbf-87e8e721667e",
+      "bank_review_id": "P157",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B342": {
+      "bank_id": "df58ab8e-9443-4bac-b65b-62e98da1f738",
+      "bank_review_id": "P036",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B343": {
+      "bank_id": "917f24ba-f670-43c9-9f58-dc955e32cc4b",
+      "bank_review_id": "P202",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B344": {
+      "bank_id": "58eb2758-ecd0-4e4e-9074-f36b501a7f09",
+      "bank_review_id": "P204",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B345": {
+      "bank_id": "7491af3a-16d6-4fae-9e1b-bf0184c484d4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B346": {
+      "bank_id": "42084ac2-3b82-4731-8ff1-f59ed0f95bec",
+      "bank_review_id": "P042",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B347": {
+      "bank_id": "60075b9b-0aed-421a-a255-64b30809c8fc",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B348": {
+      "bank_id": "97c218a4-e5a4-4a26-b569-d7b6c0393fa2",
+      "bank_review_id": "P246",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B349": {
+      "bank_id": "42caa415-7baa-467f-8b1b-5eae41237713",
+      "bank_review_id": "P256",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B350": {
+      "bank_id": "15c47f9b-8153-469a-893e-13f939930daa",
+      "bank_review_id": "P286",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B351": {
+      "bank_id": "bd718f53-e458-45d6-bfc1-33973d46a25b",
+      "bank_review_id": "P003",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B352": {
+      "bank_id": "26e76b53-1857-467d-a5f6-2ce0eb31715f",
+      "bank_review_id": "P059",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B353": {
+      "bank_id": "c046abed-5d7d-47b1-a483-cfd64b638d9e",
+      "bank_review_id": "P244",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B354": {
+      "bank_id": "ad237b2e-e809-47c6-81de-85b2fa9f56c6",
+      "bank_review_id": "P156",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B355": {
+      "bank_id": "28a20b81-1ac6-4099-82e6-12d99add2dfd",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B356": {
+      "bank_id": "cb4b4e7f-c2b3-4d8b-98bd-246a130cbef6",
+      "bank_review_id": "P212",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B357": {
+      "bank_id": "27495f0d-be4d-4201-a0e1-00c9b6177534",
+      "bank_review_id": "P175",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B358": {
+      "bank_id": "d6e14c4c-c3ae-4a25-b151-ff511384bacf",
+      "bank_review_id": "P092",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B359": {
+      "bank_id": "03cf68fa-7f02-4043-994d-397d0f7a5ec6",
+      "bank_review_id": "P270",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B360": {
+      "bank_id": "61eda514-afba-4f9d-a833-4d202ed26e42",
+      "bank_review_id": "P308",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B361": {
+      "bank_id": "86397fb1-b264-45e6-a279-3731674589ee",
+      "bank_review_id": "P146",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B362": {
+      "bank_id": "2cd6ed90-a44c-4b8e-afd8-c61be24a6cbc",
+      "bank_review_id": "P305",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B363": {
+      "bank_id": "c05889f2-eb9d-42cd-9276-e66eb3f9e5c9",
+      "bank_review_id": "P098",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B364": {
+      "bank_id": "3d046498-2c28-48bc-9b65-133d96b12691",
+      "bank_review_id": "P298",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B365": {
+      "bank_id": "25b539a4-4418-42c8-97c1-fd0ec9035302",
+      "bank_review_id": "P118",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B366": {
+      "bank_id": "cb7f5559-433c-44da-b202-20ff7b035000",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B367": {
+      "bank_id": "002b0cba-f1f6-4a89-b077-f51d8f844af0",
+      "bank_review_id": "P087",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B368": {
+      "bank_id": "59038b0a-63a3-4668-a4a9-0cc0a33dbd2d",
+      "bank_review_id": "P215",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "D"
+      ],
+      "prior_indeterminate": false
+    },
+    "B369": {
+      "bank_id": "2d479ae0-16fd-499e-8387-0af27e17c0e2",
+      "bank_review_id": "P035",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": true
+    },
+    "B370": {
+      "bank_id": "68c3631d-d880-473b-95b8-c580a7767482",
+      "bank_review_id": "P310",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B371": {
+      "bank_id": "f773e48b-dd69-47a2-bb99-8435237c3650",
+      "bank_review_id": "P275",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B372": {
+      "bank_id": "bfbd8410-7eda-4771-93af-720c0f447fef",
+      "bank_review_id": "P141",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B373": {
+      "bank_id": "a1b1a5f9-749b-4d29-a3db-5ca498a9c062",
+      "bank_review_id": "P295",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B374": {
+      "bank_id": "7569afde-eb8e-4f75-8f57-ca96e1d4be02",
+      "bank_review_id": "P071",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B375": {
+      "bank_id": "db010f01-7dd8-4c0c-ac29-dc246adbf67f",
+      "bank_review_id": "P257",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B376": {
+      "bank_id": "cfbc6563-9d7b-43b9-8980-498808a27495",
+      "bank_review_id": "P209",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B377": {
+      "bank_id": "5cb1cefd-61c1-471d-8461-a5af474dde60",
+      "bank_review_id": "P174",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B378": {
+      "bank_id": "7eb664b1-356f-455f-826f-dbf2adccc7ca",
+      "bank_review_id": "P259",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B379": {
+      "bank_id": "c6f2c608-ed88-4c0f-ac18-0ff088613338",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B380": {
+      "bank_id": "4385601b-e8b7-46dc-a3af-7d80d7832756",
+      "bank_review_id": "P129",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B381": {
+      "bank_id": "a172c602-dda3-4164-9fa2-04bd0509bdc8",
+      "bank_review_id": "P138",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B382": {
+      "bank_id": "e38b83a6-5816-429e-8af2-cb649d4b7e1c",
+      "bank_review_id": "P219",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B383": {
+      "bank_id": "a37067b4-093f-45d8-a9d1-4514818d9f70",
+      "bank_review_id": "P164",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B384": {
+      "bank_id": "afdb1b10-201d-40b9-ac56-2a8d22c04c36",
+      "bank_review_id": "P112",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B385": {
+      "bank_id": "1c5f7253-8122-43ac-8635-6eface4d8680",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B386": {
+      "bank_id": "cbea3287-22bd-4533-b388-84cf587b0801",
+      "bank_review_id": "P300",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B387": {
+      "bank_id": "5f14dd6f-6594-4e66-b4f1-6f271fe2c061",
+      "bank_review_id": "P277",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B388": {
+      "bank_id": "115852c4-3c7e-4e57-b53e-f5804b673cb7",
+      "bank_review_id": "P072",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B389": {
+      "bank_id": "290eb024-7474-4c77-99b9-7901b02fe2c7",
+      "bank_review_id": "P088",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B390": {
+      "bank_id": "c400a6b1-0a9c-49c0-bd1e-940fc20508ea",
+      "bank_review_id": "P234",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B391": {
+      "bank_id": "ba987680-c385-4b45-abb4-45a6804f9272",
+      "bank_review_id": "P172",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B392": {
+      "bank_id": "ed0d79a5-37d9-435f-b8fd-e050b34b7592",
+      "bank_review_id": "P090",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B393": {
+      "bank_id": "52173197-3978-40da-8a20-e58602f08e41",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B394": {
+      "bank_id": "c979ad4c-2407-4554-90b8-2aadbb97f5eb",
+      "bank_review_id": "P245",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B395": {
+      "bank_id": "c637b9fb-9807-4c3c-afb5-2e74c2e0b7c0",
+      "bank_review_id": "P102",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B396": {
+      "bank_id": "1ae6c87c-a61c-45b4-85bb-1e8edcc7cb22",
+      "bank_review_id": "P082",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B397": {
+      "bank_id": "fab384c2-18fb-4d03-acf9-9099fbcf63c0",
+      "bank_review_id": "P169",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B398": {
+      "bank_id": "51fb66ef-c869-41d1-ae83-d2e840a65f86",
+      "bank_review_id": "P144",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B399": {
+      "bank_id": "6f655689-2f45-4f2c-bc57-b1d4926f375c",
+      "bank_review_id": "P127",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B400": {
+      "bank_id": "93e7582f-86df-4f0d-bec6-364280b0d1f6",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B401": {
+      "bank_id": "356e6d65-840a-4740-aadb-45a860dfb05d",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B402": {
+      "bank_id": "aa33b9f2-d49b-4855-b41a-7f005f146efe",
+      "bank_review_id": "P290",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B403": {
+      "bank_id": "732f5aea-2f15-4d0b-9102-d735a63763b9",
+      "bank_review_id": "P049",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B404": {
+      "bank_id": "884aa6e7-62dc-42e7-bcc5-d439d5e13254",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B405": {
+      "bank_id": "677d6a5e-5d12-45b5-8a74-2ce18dedc46e",
+      "bank_review_id": "P235",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B406": {
+      "bank_id": "7d3d3b48-c235-49a3-9c64-d540de600c2e",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B407": {
+      "bank_id": "3147cb98-7d06-449d-8de6-d91b65274d6d",
+      "bank_review_id": "P224",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B408": {
+      "bank_id": "256a8fe9-b4dc-4b0f-9662-f32d1205c583",
+      "bank_review_id": "P239",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B409": {
+      "bank_id": "91715f5d-47d2-461f-b83b-b7583c718431",
+      "bank_review_id": "P190",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B410": {
+      "bank_id": "d9558450-6252-4cb9-abe2-a905902821ed",
+      "bank_review_id": "P014",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B411": {
+      "bank_id": "8f6257da-a93f-48e3-b586-7d502f3c24d2",
+      "bank_review_id": "P303",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B412": {
+      "bank_id": "092c9406-5626-422a-96d8-adb23360e921",
+      "bank_review_id": "P263",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B413": {
+      "bank_id": "fc8fd6db-5c22-44d8-843d-d3a7b3da8ec4",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B414": {
+      "bank_id": "0210f534-22af-4c26-9dd6-8931d62314df",
+      "bank_review_id": "P255",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B415": {
+      "bank_id": "e79ba7a3-d5fd-460d-8f95-7d441ac5fcf0",
+      "bank_review_id": "P013",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B416": {
+      "bank_id": "d45d8b2c-149d-468d-9383-37be974c0bd3",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B417": {
+      "bank_id": "38a0e8f1-ffd9-46c5-89aa-c65cfbabe145",
+      "bank_review_id": "P095",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B418": {
+      "bank_id": "12d4023b-86eb-4e21-8470-3c21bea48b27",
+      "bank_review_id": "P237",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B419": {
+      "bank_id": "58bf1b87-3087-4364-bc71-566c7204d333",
+      "bank_review_id": "P038",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B420": {
+      "bank_id": "58a6d24e-27ba-4fe9-afae-e64ff8826df4",
+      "bank_review_id": "P250",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B421": {
+      "bank_id": "ea91169c-3c5b-4cbe-a53b-c72bbc1db0c2",
+      "bank_review_id": "P227",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B422": {
+      "bank_id": "50805aa9-ae98-4a9e-b95a-6b7bc688ff76",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B423": {
+      "bank_id": "ee7f38a3-860f-425b-947c-476195fbd74d",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B424": {
+      "bank_id": "d2e12755-fc2e-42a6-b55a-629517cb115b",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "B"
+      ],
+      "prior_indeterminate": false
+    },
+    "B425": {
+      "bank_id": "a26af2dc-8d46-474a-b83c-7311f35f107e",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B426": {
+      "bank_id": "de85adad-e3e2-4c4d-b0e3-78ba83e87012",
+      "bank_review_id": null,
+      "question_type": "SINGLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    },
+    "B427": {
+      "bank_id": "bee84894-6575-4686-bdec-a1ace217a97e",
+      "bank_review_id": "P198",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": true
+    },
+    "B428": {
+      "bank_id": "1928378c-b40e-4364-86a9-efacbbcdbfd7",
+      "bank_review_id": "P178",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "C"
+      ],
+      "prior_indeterminate": false
+    },
+    "B429": {
+      "bank_id": "e8204d00-4077-40ae-9b13-1f06eec4c225",
+      "bank_review_id": "P176",
+      "question_type": "SINGLE_CHOICE",
+      "source": "AI",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": true
+    },
+    "B430": {
+      "bank_id": "f48c530a-c763-4669-82d2-d5b2f478aa36",
+      "bank_review_id": null,
+      "question_type": "MULTIPLE_CHOICE",
+      "source": "MANUAL",
+      "original_key": [
+        "A"
+      ],
+      "prior_indeterminate": false
+    }
+  },
+  "paired_slots_without_output": [
+    "A:ket-qua-doi-chung-rag-pdf:44:3",
+    "A:ket-qua-doi-chung-rag-pdf:4:1",
+    "A:ket-qua-doi-chung-rag-pdf:22:1"
+  ],
+  "reference_fact_ids": {
+    "D01": "H1",
+    "D02": "H2",
+    "D03": "H3",
+    "D04": "H4",
+    "D05": "H5",
+    "D06": "T1",
+    "D07": "T2",
+    "D08": "T3",
+    "D09": "T4",
+    "D10": "T5",
+    "D11": "T6",
+    "D12": "M1",
+    "D13": "M2",
+    "D14": "M3",
+    "D15": "M4",
+    "D16": "M5",
+    "D17": "M6",
+    "D18": "D1",
+    "D19": "D2",
+    "D20": "D3",
+    "D21": "D4",
+    "D22": "D5",
+    "D23": "D6"
+  }
+}

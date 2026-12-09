@@ -1,0 +1,29 @@
+claim,experiment_id,source,script,limitation
+96 lượt đối chứng trả 279 và 275 đạt cấu trúc,A,data/dataset_manifest.json,scripts/audit_retained_data.py,Cấu trúc không đo tính đúng
+368 yêu cầu và 340 đầu ra trên 10 học liệu,C,data/dataset_manifest.json,scripts/audit_retained_data.py,Đầu ra tác vụ khác với bản ghi ngân hàng
+83 tác vụ C xuất hiện trên production,PROD_READ,data/production_job_reconciliation.json,,Phạm vi danh sách API tại thời điểm đọc
+188 đầu ra C khớp nội dung với 191 mục ngân hàng,PROD_BANK_READ,data/production_bank_read_reconciliation.json,,Phép khớp câu dẫn phương án và khóa không phải khóa quan hệ tác vụ
+Khía cạnh giảm 89 phần trăm token và 53.9 phần trăm phí so với toàn văn,A_COST,statistics/paired_usage_effects.json,scripts/analyze_retained_usage.py,Tám nhiệm vụ ghép cặp và hóa đơn chưa xác nhận
+Lợi thế phí so với BM25 còn bất định,A_COST,statistics/paired_usage_effects.json,scripts/analyze_retained_usage.py,Khoảng bootstrap thăm dò bao gồm 0
+Replay đúng thứ tự 8 nhiệm vụ và trung vị proxy bằng nhau dưới trần 150,A_ABLATION,tables/offline_ablation.csv,scripts/offline_ablation.py,Proxy từ vựng có chung thành phần với hàm mục tiêu
+Pilot truy hồi đủ 10 tệp và 60 kết quả,C_TEN_OFFLINE,tables/ten_sources_local_retrieval.csv,scripts/run_ten_sources_local.py,Một nhiệm vụ mỗi tệp chưa sinh câu mới
+32 trên 40 khóa đúng và duy nhất trong mẫu C,C_REVIEW,statistics/review_coverage.json,scripts/screen_question_rows.py,Chấm có hỗ trợ AI và chưa xác nhận độc lập
+V1 bỏ sót 8 câu sai khóa hoặc không duy nhất trong mẫu C,C_FILTER,tables/retrospective_structure_filter.csv,scripts/figures_and_filter_audit.py,Kết quả hậu nghiệm trên mẫu có nhãn
+PDF thi công thiếu lớp chữ trên 253 trang,C_PDF,data/document_inventory.csv,scripts/inventory_documents.py,Đo lớp văn bản không phải độ chính xác OCR
+BM25 giữ 13 và truy hồi theo khía cạnh giữ 10 trên 19 đơn vị căn cứ đã xác nhận,A_EVIDENCE_UNITS,tables/phase07_evidence_coverage.csv,scripts/analyze_evidence_units.py,Nhãn thăm dò của AI có đọc nguồn sau thực nghiệm và chưa ghép ngân sách
+17 trên 20 câu giải mù có khóa đúng và duy nhất,C_BLIND_20261202,evaluation/blind_round_20261202/key_comparison.jsonl,scripts/reconcile_blind_round.py,Hai câu mỗi nguồn và một lượt giải có hỗ trợ AI
+V1 bỏ sót ba ca lỗi trong mẫu giải mù,C_FILTER_20261202,statistics/blind_round_20261202.json,scripts/reconcile_blind_round.py,20 câu đều đạt kiểm tra cấu trúc
+V2 còn giữ một trong hai câu lỗi khóa hoặc tính duy nhất,A_V2_REPLAY,tables/phase08_paired_filter_replay.csv,scripts/replay_evidence_filters.py,Tám đầu ra có nhãn lịch sử và kiểm theo nhật ký
+BGE-M3 giữ 9 và RRF giữ 12 trên 19 đơn vị căn cứ,A_DENSE_HYBRID,tables/phase07_dense_hybrid.csv,scripts/run_dense_hybrid.py,Top-2 với nhãn thăm dò và chưa đánh giá lớp sinh câu
+V3 và V5 giữ 0 trong khi V4 giữ 6 trên 8 câu,A_ASSISTED_FILTER_REPLAY,tables/phase08_paired_filter_replay.csv,scripts/replay_evidence_filters.py,Phát lại có nhận xét AI và không đại diện cho bộ lọc production
+430 mục gồm 403 AI và 27 thủ công và đa tập AI khớp 340 C + 60 chạy lặp + 3 ngoài phạm vi,PROD_CENSUS_430,data/production_bank_inventory_430.csv,scripts/audit_production_bank.py,11 mục có nhiều nguồn ứng viên cùng chữ ký trong phạm vi Giảng viên
+119 ID có nhận xét trong mốc lịch sử sau kiểm kê,PROD_BANK430_REVIEW_PREVIOUS,reports/02_production_bank_review_430_vi.md,scripts/production_bank_review_ledger.py,Báo cáo trước lượt bổ sung 311 câu
+15 cặp tác vụ lặp đã xác minh cùng cấu hình và 120 đầu ra,PROD_REPEAT_PILOT,tables/phase05_paired_production_repetitions.csv,scripts/analyze_production_repetitions.py,Năm chủ đề và một câu mỗi lượt được chấm
+Tại trần 192 token khía cạnh giữ 9 và BM25 giữ 8 trên 19 căn cứ,A_FIXED_CAP,tables/phase07_fixed_budget_replay.csv,scripts/replay_fixed_token_budget.py,Token cục bộ và được phép thấp hơn giới hạn
+430 ID có phiếu trong đó 423 kết luận được khóa và 379 đúng duy nhất,BANK430_RUBRIC_FINAL,statistics/production_bank_review_430.json,scripts/production_bank_review_ledger.py,Nhãn AI theo nhiều lượt và bảy ID thiếu căn cứ
+Theo khía cạnh và toàn văn đều có 12 khóa đúng duy nhất trên 16 vị trí,A_MATCHED_EDITORIAL,tables/paired_question_quality_a.csv,scripts/analyze_a_paired_quality.py,Chấm hỗ trợ AI một vị trí mỗi lượt với tám nhiệm vụ
+Theo khía cạnh có 4 câu dùng ngay về nội dung so với 9 của toàn văn ở mẫu 16 vị trí,A_MATCHED_EDITORIAL_READY,tables/paired_question_quality_a_effects.csv,scripts/analyze_a_paired_quality.py,Chỉ số biên tập thăm dò không phải kết quả phê duyệt ngân hàng
+V5 phát hiện 9 lỗi và loại 31 câu đúng duy nhất trong mẫu có nhãn,LOCAL_V0_V5,tables/local_verifier_v0_v5.csv,scripts/analyze_local_rag_followup.py,Mô hình Qwen 0.5B cục bộ và không hiệu chỉnh qua giảng viên
+Phí sinh GPT ước tính trên mỗi câu khóa đúng duy nhất tăng khi lọc V5,A_GPT_EVIDENCE_COST,statistics/evidence_gpt_cost_denominators.json,scripts/analyze_a_paired_quality.py,Phí API ước tính chưa gồm thời gian chỉnh sửa hay tài nguyên máy cục bộ
+PDFBox giữ được hai và PyMuPDF giữ được một trong tám khối công thức,PDF_FORMULA_PROBE,tables/pdf_formula_probe.csv,scripts/summarize_pdf_formula_probe.py,Mẫu chủ đích và chưa đo hiệu lực OCR có công thức
+Pilot 36 lượt giữ 7 đầu ra đúng cấu trúc và hai có khóa đúng duy nhất,LOCAL_GENERATION_CAP_256,tables/local_generation_editorial_quality.csv,scripts/local_generation_quality.py,Hai nhiệm vụ và trần đầu ra 270 token

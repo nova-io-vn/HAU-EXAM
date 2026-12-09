@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1900" viewBox="0 0 2600 1900"><rect width="100%" height="100%" fill="white"/>
+<text x="1300" y="65.0" font-family="Times New Roman,serif" font-size="46" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">USE CASE QUẢN LÝ CÂU HỎI</text>
+<rect x="580" y="180" width="1640" height="1600" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<circle cx="230" cy="618" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="230,656 230,770" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="150,698 310,698" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="230,770 165,850" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="230,770 295,850" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="230" y="888.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Giảng viên</text>
+<text x="230" y="932.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">USER</text>
+<circle cx="2410" cy="618" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="2410,656 2410,770" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2330,698 2490,698" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2410,770 2345,850" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2410,770 2475,850" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="2410" y="888.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản trị chuyên môn</text>
+<text x="2410" y="932.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">SUBJECT_ADMIN</text>
+<ellipse cx="1000" cy="420" rx="360.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1000" y="420.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tạo / sửa câu hỏi của mình</text>
+<polyline points="310,698 640,420" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1000" cy="740" rx="360.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1000" y="740.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Gửi câu hỏi xét duyệt</text>
+<polyline points="310,698 640,740" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1000" cy="1060" rx="360.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1000" y="1060.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xóa bản nháp của mình</text>
+<polyline points="310,698 640,1060" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1810" cy="420" rx="360.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1810" y="420.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Phê duyệt / từ chối</text>
+<polyline points="2330,698 2170,420" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1810" cy="740" rx="360.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1810" y="740.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Yêu cầu chỉnh sửa</text>
+<polyline points="2330,698 2170,740" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1400" cy="1350" rx="715.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1400" y="1350.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tra cứu câu hỏi / xem lịch sử theo quyền</text>
+<polyline points="310,698 520,698 520,1350 685,1350" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2490,698 2570,698 2570,1350 2115,1350" fill="none" stroke="#64748b" stroke-width="3"/>
+<ellipse cx="1400" cy="1630" rx="715.0" ry="80.0" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1400" y="1630.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu trữ / khôi phục theo phạm vi và trạng thái</text>
+<polyline points="310,698 520,698 520,1630 685,1630" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2490,698 2570,698 2570,1630 2115,1630" fill="none" stroke="#64748b" stroke-width="3"/>
+<text x="1300" y="1840.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">USER không tự phê duyệt; SUBJECT_ADMIN chỉ xét duyệt trong phạm vi khoa.</text>
+</svg>

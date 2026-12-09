@@ -44,6 +44,7 @@ public class NotificationEmailDigest {
     private final Clock clock;
     private final ZoneId zone;
     private final String notificationsUrl;
+    private com.notificationservice.application.port.out.ChannelPreferenceStore channels;
 
     public NotificationEmailDigest(EmailDigestStore store, UserContactResolver contacts,
             EmailSettingsService settings, EmailSender email, Clock clock,
@@ -57,6 +58,10 @@ public class NotificationEmailDigest {
         this.zone = ZoneId.of(timezone);
         this.notificationsUrl = websiteUrl.replaceAll("/+$", "") + "/notifications";
     }
+
+    /** Users who switched email off get no digest. Optional so tests can build the digest without it. */
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    void setChannelPreferences(com.notificationservice.application.port.out.ChannelPreferenceStore store) { this.channels = store; }
 
     @Scheduled(cron = "${notification.digest-cron}", zone = "${notification.digest-timezone}")
     public void sendDaily() {
@@ -74,6 +79,7 @@ public class NotificationEmailDigest {
 
     private void send(UUID user, LocalDate date, EnumMap<Category, Long> counts) {
         try {
+            if (channels != null && !channels.get(user).email()) return;
             var contact = contacts.resolve(user);
             if (contact == null || contact.email() == null || contact.email().isBlank() || !store.claim(user, date)) return;
 

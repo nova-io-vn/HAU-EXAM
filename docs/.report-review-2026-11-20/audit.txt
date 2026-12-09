@@ -1,0 +1,1637 @@
+P0000 [Normal] TRƯỜNG ĐẠI HỌC KIẾN TRÚC
+P0001 [Normal] KHOA CÔNG NGHỆ THÔNG TIN
+P0002 [Normal] ------------०੦०------------
+P0003 [Normal] 
+P0004 [Normal] 
+P0005 [Normal]  
+P0006 [Normal]       ĐỒ ÁN TỐT NGHIỆP KỸ SƯ
+P0007 [Normal] NGÀNH: CÔNG NGHỆ THÔNG TIN
+P0008 [Normal] 		  MÃ NGÀNH: 7480201
+P0009 [Normal] KHÓA : 2022 – 2027
+P0010 [Normal] ĐỀ TÀI:
+P0011 [Normal] NGHIÊN CỨU NỀN TẢNG QUẢN LÝ THÔNG ĐIỆP RABBITMQ KẾT HỢP AI HIỆN ĐẠI VỚI CÁC KỸ THUẬT LẬP TRÌNH AN TOÀN TRONG PHÁT TRIỂN HỆ THỐNG THÔNG TIN HỖ TRỢ TẠO SINH, QUẢN LÝ NGÂN HÀNG ĐỀ THI TRẮC NGHIỆM CHO SINH VIÊN ĐẠI HỌC KIẾN TRÚC HÀ NỘI
+P0012 [Normal] 
+P0013 [Normal] 
+P0014 [Normal] 					 
+P0015 [Normal] 
+P0016 [Normal] HÀ NỘI 02 – 2027
+P0017 [Normal] 
+P0018 [Normal] 	TRƯỜNG ĐẠI HỌC KIẾN TRÚC
+P0019 [Normal] KHOA CÔNG NGHỆ THÔNG TIN
+P0020 [Normal] ------------०੦०------------
+P0021 [Normal] 
+P0022 [Normal] 
+P0023 [Normal]  
+P0024 [Normal]       ĐỒ ÁN TỐT NGHIỆP KỸ SƯ
+P0025 [Normal] NGÀNH: CÔNG NGHỆ THÔNG TIN
+P0026 [Normal] 		  MÃ NGÀNH: 7480201
+P0027 [Normal] KHÓA : 2022 – 2027
+P0028 [Normal] ĐỀ TÀI:
+P0029 [Normal] NGHIÊN CỨU NỀN TẢNG QUẢN LÝ THÔNG ĐIỆP RABBITMQ KẾT HỢP AI HIỆN ĐẠI VỚI CÁC KỸ THUẬT LẬP TRÌNH AN TOÀN TRONG PHÁT TRIỂN HỆ THỐNG THÔNG TIN HỖ TRỢ TẠO SINH, QUẢN LÝ NGÂN HÀNG ĐỀ THI TRẮC NGHIỆM CHO SINH VIÊN ĐẠI HỌC KIẾN TRÚC HÀ NỘI
+P0030 [Normal] 
+P0031 [Normal] 
+P0032 [Normal] 					 
+P0033 [Normal] 
+P0034 [Normal] HÀ NỘI 02 – 2027
+P0035 [Normal] 
+P0036 [Normal] 
+P0037 [Heading 1] LỜI CẢM ƠN
+P0038 [Normal] Trong suốt quá trình học tập và thực hiện đồ án tốt nghiệp với đề tài: “Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội”, em đã nhận được rất nhiều sự giúp đỡ, chỉ bảo tận tình và sự động viên quý báu từ thầy cô, gia đình và bạn bè.
+P0039 [Normal] Trước hết, em xin bày tỏ lòng biết ơn sâu sắc tới TS. Trần Trung, người đã trực tiếp hướng dẫn, định hướng và hỗ trợ em tận tình trong suốt quá trình thực hiện đề tài. Thầy không chỉ truyền đạt cho em những kiến thức chuyên môn quý báu về hệ thống thông tin và AI thực chiến mà còn rèn luyện cho em tinh thần nghiên cứu khoa học nghiêm túc, cẩn trọng trong từng chi tiết để hoàn thiện một sản phẩm mang tính thực tiễn cao.
+P0040 [Normal] Em cũng xin gửi lời cảm ơn chân thành đến Ban Giám hiệu, cùng toàn thể quý thầy cô trong Khoa Công nghệ Thông tin – Trường Đại học Kiến trúc Hà Nội, những người đã tận tình giảng dạy và tạo mọi điều kiện thuận lợi cho em trong suốt quá trình học tập và nghiên cứu tại trường.
+P0041 [Normal] Bên cạnh đó, em xin gửi lời tri ân tới gia đình và bạn bè đã luôn ở bên cạnh động viên, chia sẻ và giúp đỡ em vượt qua những khó khăn, thách thức trong suốt thời gian thực hiện đồ án tốt nghiệp này.
+P0042 [Normal] Cuối cùng, dù đã có nhiều cố gắng nhưng đồ án chắc chắn khó tránh khỏi những thiếu sót. Em rất mong nhận được những ý kiến đóng góp quý báu từ quý thầy cô để em có cơ hội học hỏi và hoàn thiện kiến thức của mình hơn trong tương lai.
+P0043 [Normal] Em xin chân thành cảm ơn!
+P0044 [Normal] 
+P0045 [Normal] 
+P0046 [Normal] 
+P0047 [Normal] 
+P0048 [Normal] 
+P0049 [Normal] 
+P0050 [Normal] 
+P0051 [Normal] 
+P0052 [Normal] 
+P0053 [Heading 1] LỜI CAM ĐOAN
+P0054 [Normal] Em xin cam đoan rằng đồ án tốt nghiệp với đề tài “Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội” là kết quả nghiên cứu và thực hiện của riêng em dưới sự hướng dẫn khoa học của TS Trần Trung.
+P0055 [Normal] 	Các nội dung, số liệu, kết quả trình bày trong đồ án đều được em tìm hiểu, tổng hợp từ các nguồn tài liệu có uy tín, được trích dẫn rõ ràng trong phần tài liệu tham khảo. Những phần nội dung, hình ảnh, hoặc kết quả nghiên cứu của người khác (nếu có sử dụng) đều được ghi chú và trích dẫn đầy đủ theo đúng quy định.
+P0056 [Normal] 	Em hoàn toàn chịu trách nhiệm về tính trung thực và chính xác của toàn bộ nội dung trong đồ án này.
+P0057 [Normal] 	Em xin cam đoan rằng đồ án chưa từng được nộp hay công bố trong bất kỳ công trình nào khác.
+P0058 [Normal] 	Em xin chân thành cảm ơn!
+P0059 [Normal] 
+P0060 [Normal] Hà Nội, ngày … tháng … năm 2027
+P0061 [Normal] 	Sinh viên
+P0062 [Normal] 
+P0063 [Normal] 
+P0064 [Normal] 
+P0065 [Normal]   			       				Đinh Quốc Bảo
+P0066 [Normal] 
+P0067 [Normal] 
+P0068 [Normal] 
+P0069 [Normal] 
+P0070 [Normal] 
+P0071 [Normal] 
+P0072 [Normal] 
+P0073 [Heading 1] LỜI NÓI ĐẦU
+P0074 [Normal] Trong bối cảnh cuộc Cách mạng Công nghiệp 4.0 đang diễn ra mạnh mẽ, ngành giáo dục tại Việt Nam đang đẩy nhanh lộ trình chuyển đổi số nhằm nâng cao chất lượng đào tạo và quản lý. Một trong những thách thức lớn đối với các cơ sở đào tạo đại học, đặc biệt là các trường có tính đặc thù cao như Trường Đại học Kiến trúc Hà Nội (HAU), chính là việc số hóa và quản lý hiệu quả nguồn học liệu, đặc biệt là ngân hàng câu hỏi trắc nghiệm chuyên ngành.
+P0075 [Normal] Các hệ thống quản lý truyền thống theo kiến trúc nguyên khối (Monolithic) thường bộc lộ những hạn chế về khả năng mở rộng và hiệu suất khi xử lý các tác vụ nặng. Chính vì vậy, việc ứng dụng kiến trúc Microservices kết hợp với nền tảng quản lý thông điệp RabbitMQ là một hướng đi chiến lược. Giải pháp này không chỉ giúp hệ thống vận hành linh hoạt, độc lập mà còn đảm bảo khả năng xử lý bất đồng bộ các tác vụ phức tạp như trích xuất dữ liệu từ file bài giảng PDF chuyên ngành hay tạo sinh câu hỏi tự động mà không làm nghẽn hệ thống.
+P0076 [Normal] Điểm nổi bật của đề tài này là hướng tới yếu tố "AI thực chiến". Thay vì chỉ dừng lại ở các module trí tuệ nhân tạo đơn giản, hệ thống tích hợp mô hình Google Gemini và Mistral AI để tự động thiết kế câu hỏi, phân tích độ khó và đặc biệt là kiểm tra độ bao phủ kiến thức dựa trên đề cương chi tiết thực tế của HAU. Bên cạnh đó, yếu tố kỹ thuật lập trình an toàn được đặt lên hàng đầu nhằm bảo vệ hệ thống trước các nguy cơ tấn công như SQL Injection, XSS hay CSRF, đảm bảo tính toàn vẹn và bảo mật dữ liệu trong môi trường mạng.
+P0077 [Normal] Với những mục tiêu đó, đồ án “Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội” đã được em lựa chọn thực hiện. Nội dung đồ án được tổ chức thành 4 chương chính:
+P0078 [List Paragraph] Chương 1: Cơ sở lý thuyết 
+P0079 [List Paragraph] Chương 2: Phân tích và thiết kế hệ thống
+P0080 [List Paragraph] Chương 3: Xây dựng ứng dụng
+P0081 [List Paragraph] Chương 4: Kết luận và hướng phát triển
+P0082 [Heading 1] MỤC LỤC
+P0083 [Normal] 
+P0084 [Normal] 
+P0085 [Normal] 
+P0086 [Normal] 
+P0087 [Normal] 
+P0088 [Normal] 
+P0089 [Normal] 
+P0090 [Normal] 
+P0091 [Normal] 
+P0092 [Normal] 
+P0093 [Normal] 
+P0094 [Normal] 
+P0095 [Normal] 
+P0096 [Normal] 
+P0097 [Normal] 
+P0098 [Normal] 
+P0099 [Normal] 
+P0100 [Normal] 
+P0101 [Normal] 
+P0102 [Normal] 
+P0103 [Normal] 
+P0104 [Heading 1] 
+P0105 [Normal] 
+P0106 [Heading 1] DANH MỤC VIẾT TẮT
+P0107 [Normal] 
+P0108 [Normal] 
+P0109 [Normal] 
+P0110 [Normal] 
+P0111 [Normal] 
+P0112 [Normal] 
+P0113 [Normal] 
+P0114 [Normal] 
+P0115 [Normal] 
+P0116 [Normal] 
+P0117 [Normal] 
+P0118 [Normal] 
+P0119 [Normal] 
+P0120 [Normal] 
+P0121 [Heading 1] DANH MỤC HÌNH ẢNH
+P0122 [table of figures] Hình 1.1. Hình ảnh kiến trúc của Microservices	7
+P0123 [table of figures] Hình 1.2. Sơ đồ vận chuyển message trong RabbitMQ	9
+P0124 [table of figures] Hình 1.3. Hình ảnh logo Spring Boot	10
+P0125 [table of figures] Hình 1.4. Hình ảnh logo ReactJS	11
+P0126 [table of figures] Hình 1.5. Hình ảnh logo React Native	12
+P0127 [table of figures] Hình 1.6. Hình ảnh logo PostgreSQL	12
+P0128 [table of figures] Hình 1.7. Hình ảnh logo MongoDB	13
+P0129 [table of figures] Hình 1.8. Hình ảnh logo Google Gemini	14
+P0130 [table of figures] Hình 1.9. Hình ảnh logo Mistral AI	15
+P0131 [table of figures] Hình 1.10. Hình ảnh logo Keycloak	15
+P0132 [table of figures] Hình 1.11. Hình ảnh logo Docker	19
+P0133 [table of figures] Hình 2.1. Biểu đồ usercase tổng quát	36
+P0134 [table of figures] Hình 2.2. Hình ảnh mô hình kiến trúc tổng thể của hệ thống	43
+P0135 [table of figures] Hình 2.3. Hình ảnh sơ đồ phân cấp chức năng hệ thống	47
+P0136 [table of figures] Hình 2.4 Hình ảnh Use Case đăng nhập, đăng xuất	49
+P0137 [table of figures] Hình 2.5. Hình ảnh biểu đồ tuần tự chức năng đăng nhập	51
+P0138 [table of figures] Hình 2.6. Hình ảnh Use Case quản lý câu hỏi trắc nghiệm	51
+P0139 [table of figures] Hình 2.7. Hình ảnh biểu đồ tuần tự chức năng quản lý câu hỏi trắc nghiệm	53
+P0140 [table of figures] Hình 2.8. Hình ảnh biểu đồ Use Case chức năng quản lý môn học	53
+P0141 [table of figures] Hình 2.9. Hình ảnh biểu đồ tuần tự chức năng quản lý môn học	55
+P0142 [table of figures] Hình 2.10. Hình ảnh biểu đồ use case quản lý thông báo	55
+P0143 [table of figures] Hình 2.11. Hình ảnh biểu đồ tuần tự chức năng quản lý thông báo	57
+P0144 [table of figures] Hình 2.12. Hình ảnh biểu đồ use case quản lý đề thi	58
+P0145 [table of figures] Hình 2.14. Hình ảnh biểu đồ Use Case trích xuất dữ liệu đề thi từ file	60
+P0146 [table of figures] Hình 2.15. Hình ảnh biểu đồ tuần tự chức năng trích xuất dữ liệu đề thi từ file	62
+P0147 [table of figures] Hình 2.15. Hình ảnh biểu đồ Use Case sinh đề thi	62
+P0148 [table of figures] Hình 2.16. Hình ảnh biểu đồ tuần tự chức năng sinh đề thi	64
+P0149 [table of figures] Hình 2.17. Hình ảnh biểu đồ Usecasse kiểm tra độ bao phủ kiến thức	64
+P0150 [table of figures] Hình 2.18. Hình ảnh biểu đồ tuần tự chức năng kiểm tra độ bao phủ kiến thức	66
+P0151 [table of figures] Hình 3.1. Hình ảnh sơ đồ kiến trúc hệ thống	87
+P0152 [Normal] 
+P0153 [Normal] 
+P0154 [Normal] 
+P0155 [Normal] 
+P0156 [Normal] 
+P0157 [Normal] 
+P0158 [Heading 1] DANH MỤC BẢNG BIỂU
+P0159 [table of figures] Bảng 1.1. Bảng so sánh Microservice và Monolithic	8
+P0160 [table of figures] Bảng 2.1. Bảng tóm tắt thông tin về các nhóm đối tượng sử dụng hệ thống	26
+P0161 [table of figures] Bảng 2.2. Bảng tổng hợp nhu cầu chính của từng nhóm đối tượng người dùng	28
+P0162 [table of figures] Bảng 2.3. Bảng tổng hợp các yêu cầu chức năng theo nhóm và đối tượng sử dụng	31
+P0163 [table of figures] Bảng 2.4. Bảng tổng hợp các yêu cầu phi chức năng theo nhóm và mức độ ưu tiên	35
+P0164 [table of figures] Bảng 2.5.Bảng mô tả usercase tổng quát	36
+P0165 [table of figures] Bảng 2.7. Bảng tóm tắt các mục tiêu thiết kế kiến trúc và giải pháp kỹ thuật	39
+P0166 [table of figures] Bảng 2.8. Bảng tổng hợp các thành phần trong mô hình kiến trúc tổng thể	43
+P0167 [table of figures] Bảng 2.9. Thiết kế luồng truyền thông điệp RabbitMQ giữa các Microservice	45
+P0168 [table of figures] Bảng 2.10. Bảng ma trận phân quyền hệ thống	47
+P0169 [table of figures] Bảng 2.11 Bảng kịch bản use-case đăng nhập	49
+P0170 [table of figures] Bảng 2.12 Bảng kịch bản use-case đăng nhập	50
+P0171 [table of figures] Bảng 2.13. Bảng kịch bản use case quản lý câu hỏi	52
+P0172 [table of figures] Bảng 2.14. Bảng kịch bản Use case quản lý môn học	53
+P0173 [table of figures] Bảng 2.15. Bảng kịch bản use case quản lý thông báo	56
+P0174 [table of figures] Bảng 2.16. Bảng kịch bản Use case quản lý đề thi	58
+P0175 [table of figures] Bảng 2.8. Bảng kịch bản use-case trích xuất dữ liệu đề thi từ file	60
+P0176 [table of figures] Bảng 2.19. Bảng kịch bản use-case sinh đề thi	63
+P0177 [table of figures] Bảng 2.20. Bảng kịch bản Use case kiểm tra độ bao phủ kiến thức	65
+P0178 [Normal] 
+P0179 [Normal] 
+P0180 [Normal] 
+P0181 [Normal] 
+P0182 [Normal] 
+P0183 [Normal] 
+P0184 [Normal] 
+P0185 [Normal] 
+P0186 [Normal] 
+P0187 [Normal] 
+P0188 [Normal] 
+P0189 [Normal] 
+P0190 [Normal] 
+P0191 [Normal] 
+P0192 [Normal] 
+P0193 [Normal] 
+P0194 [Normal] 
+P0195 [Normal] 
+P0196 [Normal] 
+P0197 [Normal] 
+P0198 [Normal] 
+P0199 [Normal] 
+P0200 [Normal] 
+P0201 [Normal] 
+P0202 [Normal] 
+P0203 [Normal] 
+P0204 [Normal] 
+P0205 [Normal] 
+P0206 [Normal] 
+P0207 [Normal] 
+P0208 [Normal] 
+P0209 [Normal] 
+P0210 [Normal] 
+P0211 [Normal] 
+P0212 [Normal] 
+P0213 [Heading 1] CHƯƠNG 1: CƠ SỞ LÝ THUYẾT
+P0214 [Heading 2] 1.1. Tổng quan về đề tài
+P0215 [Heading 3] 1.1.1. Đặt vấn đề
+P0216 [Normal] Trong bối cảnh cuộc Cách mạng Công nghiệp 4.0, chuyển đổi số trong giáo dục đại học không còn là xu hướng mà đã trở thành yêu cầu cấp thiết để nâng cao chất lượng đào tạo và quản lý. Một trong những mắt xích quan trọng của quá trình này là việc số hóa và quản lý ngân hàng đề thi. Tuy nhiên, qua khảo sát thực tế và nghiên cứu các giải pháp hiện hữu, em nhận thấy nhiều vấn đề còn tồn đọng như sau:
+P0217 [Normal] Thứ nhất, sự hạn chế của các hệ thống quản lý truyền thống. Hầu hết các phần mềm hiện nay vẫn được phát triển theo kiến trúc nguyên khối (Monolithic), dẫn đến khó khăn trong việc bảo trì, nâng cấp và mở rộng khi số lượng người dùng tăng cao. Đặc biệt, khi xử lý các tác vụ nặng như trích xuất dữ liệu từ bài giảng hay gọi các mô hình AI lớn, hệ thống dễ rơi vào tình trạng quá tải hoặc treo máy nếu không có cơ chế xử lý bất đồng bộ hiệu quả.
+P0218 [Normal] Thứ hai, khoảng cách giữa AI "đồ chơi" và "AI thực chiến" trong giáo dục đại học. Mặc dù AI đã được ứng dụng để tạo câu hỏi trắc nghiệm, nhưng phần lớn mới dừng lại ở mức độ phổ thông, nội dung chung chung và thiếu tính chuyên sâu sư phạm. Tại một ngôi trường có tính đặc thù cao như Đại học Kiến trúc Hà Nội, các môn học chuyên ngành (như Vật liệu xây dựng, Kết cấu bê tông, Kiến trúc dân dụng...) đòi hỏi câu hỏi phải bám sát đề cương chi tiết và có độ chính xác cao về mặt thuật ngữ chuyên môn. Việc tạo câu hỏi rời rạc mà không kiểm soát được độ bao phủ kiến thức (Knowledge Coverage) dẫn đến tình trạng ngân hàng đề "vùng trắng, vùng lõm", không đảm bảo tính công bằng và toàn diện trong đánh giá sinh viên.
+P0219 [Normal] Thứ ba, thách thức về an toàn thông tin và bảo mật dữ liệu. Khi chuyển dịch lên môi trường trực tuyến theo kiến trúc Microservices, việc truyền tải thông tin giữa các dịch vụ và quản lý quyền truy cập trở nên phức tạp hơn. Các nguy cơ tấn công như SQL Injection, XSS, CSRF luôn tiềm tàng, đe dọa đến tính toàn vẹn của ngân hàng đề thi – vốn là tài sản trí tuệ quan trọng của nhà trường.
+P0220 [Normal] Cuối cùng là yêu cầu về một Hệ thống Thông tin Quản lý thực thụ. Thay vì tập trung vào việc tổ chức thi hay chấm điểm trực tuyến đơn thuần, nhu cầu thực tế của các Khoa tại HAU hiện nay là một công cụ mạnh mẽ hỗ trợ Giảng viên tạo sinh học liệu thông minh, quản lý ma trận đề bài và kiểm soát chất lượng câu hỏi một cách khoa học trước khi xuất bản.
+P0221 [Normal] Xuất phát từ những lý do trên, em quyết định thực hiện đề tài: “Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội”. Đồ án hướng tới việc xây dựng một giải pháp kỹ thuật hiện đại, bám sát nghiệp vụ thực tế của nhà trường, đảm bảo tính thực chiến và an toàn tuyệt đối cho hệ thống
+P0222 [Heading 3] 1.1.2. Mục tiêu xây dựng ứng dụng
+P0223 [Normal] Mục tiêu tổng quát: nghiên cứu và hiện thực hóa một hệ thống thông tin quản lý hiện đại dựa trên kiến trúc Microservices, tích hợp nền tảng quản lý thông điệp RabbitMQ và trí tuệ nhân tạo (AI) để hỗ trợ giảng viên trong việc tạo sinh học liệu và quản lý ngân hàng đề thi trắc nghiệm chuyên ngành. Hệ thống tập trung vào việc đảm bảo tính chính xác, độ bao phủ kiến thức bám sát thực tế đào tạo tại Đại học Kiến trúc Hà Nội và áp dụng các tiêu chuẩn lập trình an toàn tuyệt đối. Hệ thống tập trung hoàn toàn vào khâu Quản lý và Tạo sinh học liệu, tuyệt đối không bao gồm các chức năng tổ chức thi, làm bài hay chấm điểm trực tuyến để đảm bảo đúng phạm vi nghiên cứu của một Hệ thống thông tin chuyên sâu
+P0224 [Normal] Mục tiêu cụ thể:
+P0225 [List Paragraph] Về mặt hạ tầng và kiến trúc:
+P0226 [Normal] Xây dựng hệ thống theo kiến trúc Microservices sử dụng Spring Boot, giúp các dịch vụ hoạt động độc lập, dễ dàng mở rộng và bảo trì.
+P0227 [Normal] Tích hợp thành công RabbitMQ làm Message Broker để xử lý bất đồng bộ các tác vụ nặng như trích xuất dữ liệu từ PDF bài giảng hoặc gọi API AI, đảm bảo hệ thống vận hành mượt mà, không bị treo (non-blocking).
+P0228 [Normal] Triển khai thực tế hệ thống trên môi trường Docker và thiết lập quy trình CI/CD tự động để tối ưu hóa việc vận hành tại địa chỉ nova.io.vn
+P0229 [List Paragraph] Về mặt nghiệp vụ hệ thống thông tin (Trọng tâm của đề tài):
+P0230 [Normal] Phát triển công cụ quản lý ma trận kiến thức (Knowledge Matrix), cho phép số hóa đề cương chi tiết các môn học thực tế tại HAU.
+P0231 [Normal] Xây dựng thuật toán kiểm tra tính chính xác và độ bao phủ (Coverage Analysis) để thống kê, đánh giá chất lượng ngân hàng đề, đảm bảo câu hỏi phủ đủ các chủ đề kiến thức theo yêu cầu của nhà trường.
+P0232 [Normal] Cung cấp tính năng quản lý ngân hàng đề tập trung với quy trình phê duyệt chặt chẽ, phân định rõ vai trò giữa Giảng viên (tác nhân tạo) và Quản trị viên chuyên môn (tác nhân kiểm soát).
+P0233 [List Paragraph] Về mặt ứng dụng AI :
+P0234 [Normal] Tích hợp Mistral AI để bóc tách cấu trúc và nội dung từ các file PDF bài giảng chuyên ngành có đặc thù phức tạp.
+P0235 [Normal] Sử dụng Google Gemini để tự động thiết kế câu hỏi, tạo các phương án nhiễu logic và phân tích độ khó dựa trên bộ ví dụ mẫu (Few-shot prompting) bám sát văn phong sư phạm đại học.
+P0236 [List Paragraph] Về mặt an toàn thông tin:
+P0237 [Normal] Áp dụng cơ chế xác thực và phân quyền tập trung thông qua Keycloak kết hợp giao thức OAuth2.
+P0238 [Normal] Triển khai các kỹ thuật lập trình an toàn nhằm chống lại các lỗ hổng bảo mật phổ biến như SQL Injection, XSS, và CSRF, bảo vệ tài sản trí tuệ của giảng viên và nhà trường.
+P0239 [Heading 3] 1.1.3. Đối tượng nghiên cứu
+P0240 [List Paragraph] Nghiên cứu nền tảng RabbitMQ để xử lý các tác vụ bất đồng bộ và hỗ trợ hệ thống Microservices hoạt động ổn định. 
+P0241 [List Paragraph] Nghiên cứu ứng dụng AI (Google Gemini, Mistral AI) trong việc tạo câu hỏi trắc nghiệm và xử lý nội dung từ file PDF. 
+P0242 [List Paragraph] Nghiên cứu phương pháp quản lý đề cương môn học và kiểm soát chất lượng ngân hàng câu hỏi bằng ma trận kiến thức. 
+P0243 [List Paragraph] Nghiên cứu các kỹ thuật bảo mật hệ thống như xác thực, phân quyền bằng Keycloak và phòng chống các lỗi OWASP Top 10. 
+P0244 [List Paragraph] Nghiên cứu kiến trúc Microservices kết hợp Spring Boot, Docker và CI/CD để triển khai hệ thống thực tế.
+P0245 [Heading 3] 1.1.4. Phạm vi nghiên cứu
+P0246 [Normal] Phạm vi nghiên cứu của đề tài tập trung vào việc xây dựng một hệ thống thông tin quản lý học liệu thông minh, tối ưu hóa quy trình tạo sinh và kiểm soát chất lượng ngân hàng đề, thay vì tập trung vào các nghiệp vụ thi cử thông thường.
+P0247 [List Paragraph] Về mặt nội dung và nghiệp vụ:
+P0248 [Normal] Quản lý ma trận kiến thức: Nghiên cứu quy trình số hóa đề cương chi tiết các môn học thực tế tại HAU (Ví dụ: môn Hình học họa hình, Vật liệu xây dựng...) theo cấu trúc phân cấp: môn học, chương, chủ đề kiến thức.
+P0249 [Normal] Trí tuệ nhân tạo: Tập trung nghiên cứu khả năng của AI (Gemini, Mistral) trong việc trích xuất nội dung từ file PDF bài giảng chuyên ngành và tự động thiết kế câu hỏi trắc nghiệm có tính sư phạm đại học.
+P0250 [Normal] Kiểm soát chất lượng: Xây dựng thuật toán thống kê và phân tích độ bao phủ kiến thức (Coverage Analysis) để nhận diện các "vùng lõm" trong ngân hàng đề so với yêu cầu của đề cương môn học.
+P0251 [Normal] Phân hoạch tác nhân: Nghiên cứu quy trình phê duyệt chặt chẽ, tách biệt giữa Giảng viên (người tạo nội dung) và Quản trị viên chuyên môn (người duyệt chất lượng và tính chính xác).
+P0252 [List Paragraph] Về mặt kỹ thuật và hạ tầng:
+P0253 [Normal] Kiến trúc Microservices: Nghiên cứu và triển khai hệ thống dựa trên kiến trúc 8 dịch vụ độc lập sử dụng Spring Boot và Spring Cloud Gateway.
+P0254 [Normal] Xử lý bất đồng bộ: Ứng dụng nền tảng RabbitMQ để quản lý thông điệp và xử lý ngầm các tác vụ nặng (quét PDF, gọi API AI) nhằm đảm bảo hiệu năng hệ thống.
+P0255 [Normal] Lập trình an toàn: Nghiên cứu áp dụng cơ chế xác thực Keycloak (OAuth2) và ngăn chặn các lỗ hổng bảo mật phổ biến như SQL Injection, XSS, CSRF.
+P0256 [Normal] Triển khai thực tế: Đóng gói hệ thống bằng Docker và thiết lập quy trình CI/CD (GitHub Actions) để vận hành trên môi trường hosting thực tế tại tên miền nova.io.vn.
+P0257 [List Paragraph] Phạm vi loại trừ (Exclusions):
+P0258 [List Paragraph] Không tổ chức các kỳ thi trực tuyến.
+P0259 [List Paragraph] Không thực hiện chấm điểm bài làm của sinh viên.
+P0260 [List Paragraph] Hệ thống chỉ dừng lại ở khâu quản lý, phê duyệt và xuất bản học liệu (bộ đề mẫu) phục vụ việc giảng viên có thể đánh giá chất lượng giảng dạy.
+P0261 [Heading 3] 1.1.5. Phương pháp nghiên cứu
+P0262 [Normal] Đề tài sử dụng phương pháp nghiên cứu kết hợp giữa lý thuyết và thực nghiệm nhằm đảm bảo tính ứng dụng thực tế tại Đại học Kiến trúc Hà Nội. Cụ thể gồm các phương pháp sau:
+P0263 [List Paragraph] Phương pháp nghiên cứu lý thuyết:
+P0264 [List Paragraph] Thu thập và phân tích tài liệu về kiến trúc Microservices, Spring Boot và RabbitMQ.
+P0265 [List Paragraph] Tìm hiểu cơ chế hoạt động của Google Gemini, Mistral AI trong xử lý ngôn ngữ và trích xuất dữ liệu PDF.
+P0266 [List Paragraph] Nghiên cứu các giải pháp bảo mật như OAuth2, Keycloak và OWASP Top 10.
+P0267 [List Paragraph] Phương pháp nghiên cứu thực nghiệm:
+P0268 [List Paragraph] Thiết kế và triển khai hệ thống gồm nhiều microservices giao tiếp qua API Gateway và RabbitMQ.
+P0269 [List Paragraph] Xây dựng quy trình xử lý tài liệu và tự động sinh câu hỏi bằng AI.
+P0270 [List Paragraph] Số hóa đề cương môn học để xây dựng ma trận kiến thức và phân tích độ bao phủ câu hỏi.
+P0271 [List Paragraph] Phương pháp khảo sát và đánh giá:
+P0272 [List Paragraph] Khảo sát cấu trúc đề thi và môn học tại Đại học Kiến trúc Hà Nội để đảm bảo dữ liệu thực tế.
+P0273 [List Paragraph] Kiểm thử chức năng, hiệu năng hệ thống bằng Postman và triển khai trên Docker với tên miền nova.io.vn để đánh giá tính ổn định, bảo mật.
+P0274 [Heading 3] 1.1.6. Ý nghĩa khoa học và thực tiễn
+P0275 [Normal] Ý nghĩa khoa học: đề tài góp phần nghiên cứu và làm rõ khả năng ứng dụng của kiến trúc Microservices kết hợp cùng nền tảng quản lý thông điệp RabbitMQ trong việc xây dựng các hệ thống thông tin giáo dục có độ phức tạp cao. Nghiên cứu đề xuất một mô hình tích hợp đồng bộ giữa xử lý bất đồng bộ (Asynchronous Processing), trí tuệ nhân tạo (Gemini, Mistral AI) và các kỹ thuật lập trình an toàn (Keycloak, OAuth2). Kết quả của đồ án cung cấp cơ sở học thuật về việc tối ưu hóa hiệu năng hệ thống khi xử lý các tác vụ nặng như trích xuất dữ liệu phi cấu trúc từ PDF và tạo sinh nội dung thông minh, đồng thời làm rõ mối quan hệ giữa tính bao phủ kiến thức và chất lượng của ngân hàng đề thi trong môi trường đại học. Đây là nguồn tài liệu tham khảo có giá trị cho các nghiên cứu tiếp theo về hệ thống thông tin quản lý học liệu và an toàn bảo mật trong kiến trúc phân tán.
+P0276 [Normal] Ý nghĩa thực tiễn: đề tài trực tiếp giải quyết bài toán số hóa và quản lý học liệu cho giảng viên và cán bộ tại Đại học Kiến trúc Hà Nội thông qua các giá trị cụ thể sau:
+P0277 [List Paragraph] Xây dựng hệ thống học liệu AI: hệ thống có khả năng xử lý các file bài giảng PDF chuyên ngành nặng của các Khoa như Xây dựng, Kiến trúc, CNTT để tạo sinh câu hỏi trắc nghiệm bám sát đề cương chi tiết.
+P0278 [List Paragraph] Đảm bảo chất lượng sư phạm qua thuật toán độ phủ: thuật toán này giúp quản trị viên chuyên môn nhận diện chính xác các "vùng lõm" kiến thức trong ngân hàng đề, đảm bảo bộ đề xuất bản luôn phủ đủ các chủ đề trong chương trình đào tạo của nhà trường.
+P0279 [List Paragraph] Nâng cao năng suất và hiệu quả quản lý giúp giảng viên tiết kiệm tối đa thời gian trong khâu ra đề, phê duyệt và xuất bản học liệu (PDF/Docx) nhờ pipeline xử lý ngầm của RabbitMQ, tránh tình trạng block hệ thống khi có nhiều người dùng đồng thời.
+P0280 [List Paragraph] An toàn và bảo mật dữ liệu, các kỹ thuật lập trình an toàn giúp bảo vệ tài sản trí tuệ là ngân hàng đề thi của giảng viên, ngăn chặn các nguy cơ tấn công mạng và đảm bảo tính minh bạch trong việc đánh giá học tập của sinh viên.
+P0281 [Heading 2] 1.2. Tổng quan về kiến trúc Microservice
+P0282 [Heading 3] 1.2.1. Khái niệm Microservice
+P0283 [Normal] Microservice (hay kiến trúc vi dịch vụ) là một phương pháp xây dựng phần mềm trong đó hệ thống được chia thành nhiều dịch vụ nhỏ, mỗi dịch vụ đảm nhiệm một chức năng nghiệp vụ cụ thể và hoạt động độc lập. Các dịch vụ này có thể được phát triển, triển khai và mở rộng riêng biệt, đồng thời giao tiếp với nhau thông qua các giao thức nhẹ như HTTP/REST hoặc message queue.
+P0284 [Heading 5] Hình 1.1. Hình ảnh kiến trúc của Microservices
+P0285 [Normal] Mỗi microservice thường sở hữu cơ sở dữ liệu riêng và có thể được xây dựng bằng các công nghệ khác nhau tùy theo yêu cầu cụ thể. Điều này giúp tăng tính linh hoạt trong phát triển và cho phép các nhóm phát triển làm việc song song mà không phụ thuộc lẫn nhau quá nhiều.
+P0286 [Heading 3] 1.2.2. Mục tiêu và lợi ích của Microservice
+P0287 [Normal] Kiến trúc Microservice hướng đến việc chia hệ thống thành các dịch vụ nhỏ, độc lập và dễ quản lý. Mỗi service đảm nhiệm một chức năng riêng, giúp giảm sự phụ thuộc giữa các thành phần và dễ dàng nâng cấp, mở rộng hệ thống.
+P0288 [Normal] Microservice cho phép nhiều nhóm phát triển làm việc song song trên các service khác nhau, từ đó tăng tốc độ phát triển phần mềm. Ngoài ra, mỗi service có thể sử dụng công nghệ phù hợp với chức năng của mình để tối ưu hiệu quả hoạt động.
+P0289 [Normal] Bên cạnh đó, các service có thể được triển khai và bảo trì độc lập, giúp giảm thời gian downtime và dễ dàng xử lý lỗi. Hệ thống cũng có khả năng mở rộng linh hoạt theo nhu cầu thực tế và tăng độ ổn định vì khi một service gặp sự cố, các service khác vẫn có thể tiếp tục hoạt động.
+P0290 [Heading 3] 1.2.3. So sánh Microservice với kiến trúc Monolithic
+P0291 [Heading 6] Bảng 1.1. Bảng so sánh Microservice và Monolithic
+P0292 [Heading 2] 1.3. Tổng quan về RabbitMQ
+P0293 [Heading 3] 1.3.1. Khái quát về RabbitMQ
+P0294 [Normal] RabbitMQ là một hệ thống message broker mã nguồn mở, được sử dụng để trung gian truyền tải thông điệp giữa các thành phần trong hệ thống. Nó hoạt động dựa trên giao thức AMQP (Advanced Message Queuing Protocol), cho phép các ứng dụng gửi và nhận dữ liệu dưới dạng message thông qua hàng đợi (queue).
+P0295 [Heading 5] Hình 1.2. Sơ đồ vận chuyển message trong RabbitMQ
+P0296 [Normal] Trong RabbitMQ, các ứng dụng gửi message (producer) sẽ không gửi trực tiếp đến ứng dụng nhận (consumer), mà sẽ gửi đến một thành phần trung gian gọi là exchange. Từ đó, message sẽ được phân phối đến các queue phù hợp dựa trên các quy tắc định tuyến. Cách hoạt động này giúp các thành phần trong hệ thống không cần biết trực tiếp về nhau, từ đó giảm sự phụ thuộc và tăng khả năng mở rộng. RabbitMQ thường được sử dụng trong các hệ thống phân tán, đặc biệt là Microservice, để xử lý các tác vụ bất đồng bộ như gửi email, xử lý đơn hàng, ghi log hoặc xử lý dữ liệu lớn.
+P0297 [Heading 3] 1.3.2. Thành phần chính của RabbitMQ
+P0298 [Normal] RabbitMQ gồm các thành phần chính giúp truyền tải message hiệu quả trong hệ thống. Producer là thành phần gửi message vào RabbitMQ thông qua Exchange thay vì gửi trực tiếp đến Queue.
+P0299 [Normal] Exchange có nhiệm vụ nhận message từ Producer và định tuyến đến Queue phù hợp theo các quy tắc cấu hình. Queue là nơi lưu trữ message trước khi được xử lý theo cơ chế FIFO. Binding đóng vai trò liên kết giữa Exchange và Queue để xác định hướng truyền message.
+P0300 [Normal] Consumer là thành phần nhận và xử lý message từ Queue. Ngoài ra, RabbitMQ còn hỗ trợ cơ chế Acknowledgement giúp xác nhận message đã được xử lý thành công và tránh mất dữ liệu.
+P0301 [Heading 2] 1.4. Công nghệ sử dụng trong đề tài
+P0302 [Heading 3] 1.4.1. Tổng quan về phát triển ứng dụng đa nền tảng
+P0303 [Normal] Phát triển ứng dụng đa nền tảng là phương pháp xây dựng phần mềm có thể hoạt động trên nhiều môi trường khác nhau như web, Android và iOS mà không cần viết lại toàn bộ mã nguồn cho từng nền tảng. Mục tiêu của phương pháp này là giảm chi phí phát triển, tiết kiệm thời gian và đảm bảo tính nhất quán về chức năng cũng như giao diện.
+P0304 [Normal] Trong bối cảnh hiện nay, người dùng thường truy cập hệ thống từ nhiều thiết bị khác nhau, do đó việc hỗ trợ đa nền tảng là một yêu cầu cần thiết. Các công nghệ như ReactJS và React Native cho phép chia sẻ logic và một phần mã nguồn giữa các nền tảng, giúp tối ưu quá trình phát triển và bảo trì hệ thống.
+P0305 [Heading 3] 1.4.2. Công nghệ backend: Java với framework Spring
+P0306 [Heading 5] Hình 1.3. Hình ảnh logo Spring Boot
+P0307 [Normal] Java là ngôn ngữ lập trình phổ biến trong phát triển backend nhờ tính ổn định, bảo mật cao và khả năng chạy đa nền tảng. Với hệ sinh thái thư viện phong phú, Java phù hợp để xây dựng các hệ thống lớn và xử lý nghiệp vụ phức tạp.
+P0308 [Normal] Spring Boot là framework thuộc hệ sinh thái Spring, giúp đơn giản hóa quá trình phát triển ứng dụng Java thông qua cơ chế cấu hình tự động và tích hợp sẵn server. Framework này hỗ trợ xây dựng RESTful API bằng Spring MVC, giúp backend dễ dàng giao tiếp với frontend và ứng dụng mobile thông qua dữ liệu JSON.
+P0309 [Normal] Ngoài ra, Spring Data JPA hỗ trợ thao tác cơ sở dữ liệu hiệu quả theo cơ chế ORM, còn Spring Security cung cấp các chức năng xác thực và phân quyền nhằm tăng cường bảo mật hệ thống. Spring Boot cũng hỗ trợ xây dựng hệ thống Microservices và tích hợp với nhiều công nghệ như RabbitMQ, cache và Docker.
+P0310 [Normal] Nhờ đó, Java kết hợp với Spring Boot là lựa chọn phù hợp để xây dựng các hệ thống backend có hiệu năng cao, dễ mở rộng và dễ bảo trì.
+P0311 [Heading 3] 1.4.3. Giao diện website: ReactJS
+P0312 [Normal] ReactJS là thư viện JavaScript mã nguồn mở được phát triển bởi Meta, dùng để xây dựng giao diện người dùng cho ứng dụng web. ReactJS hoạt động theo mô hình component, giúp dễ dàng tái sử dụng và quản lý mã nguồn.
+P0313 [Normal] 
+P0314 [Heading 5] Hình 1.4. Hình ảnh logo ReactJS
+P0315 [Normal] Một trong những điểm nổi bật của ReactJS là cơ chế Virtual DOM, giúp tối ưu hiệu năng bằng cách chỉ cập nhật những phần giao diện cần thay đổi. ReactJS cũng hỗ trợ xây dựng ứng dụng SPA (Single Page Application), mang lại trải nghiệm nhanh và mượt mà cho người dùng.
+P0316 [Normal] Ngoài ra, ReactJS hỗ trợ quản lý dữ liệu thông qua state và props, đồng thời có thể kết hợp với Redux hoặc Context API trong các hệ thống lớn. Việc giao tiếp với backend được thực hiện thông qua REST API bằng Axios hoặc Fetch API.
+P0317 [Normal] Nhờ tính linh hoạt, hiệu năng cao và cộng đồng phát triển mạnh, ReactJS là một trong những công nghệ phổ biến để xây dựng giao diện web hiện đại.
+P0318 [Heading 3] 1.4.4. Ứng dụng di động: React Native
+P0319 [Normal] React Native là framework mã nguồn mở do Meta phát triển, cho phép xây dựng ứng dụng di động đa nền tảng bằng JavaScript. Framework này kế thừa mô hình component từ ReactJS, giúp dễ học và tái sử dụng mã nguồn hiệu quả.
+P0320 [Normal] Khác với ứng dụng web, React Native sử dụng các thành phần giao diện native của hệ điều hành, giúp ứng dụng có hiệu năng tốt và trải nghiệm gần giống ứng dụng native trên Android và iOS. Một ưu điểm nổi bật của React Native là cho phép phát triển một codebase dùng chung cho nhiều nền tảng, giúp tiết kiệm thời gian và chi phí phát triển.
+P0321 [Heading 5] Hình 1.5. Hình ảnh logo React Native
+P0322 [Normal] Ngoài ra, React Native hỗ trợ Hot Reload giúp cập nhật giao diện nhanh trong quá trình lập trình, đồng thời cho phép truy cập các chức năng phần cứng như camera, GPS và thông báo. Framework này cũng dễ dàng giao tiếp với backend thông qua REST API và dữ liệu JSON.
+P0323 [Normal] Nhờ tính linh hoạt, hiệu năng tốt và khả năng phát triển nhanh, React Native là giải pháp phù hợp để xây dựng các ứng dụng di động hiện đại.
+P0324 [Heading 3] 1.4.5. Hệ quản trị cơ sở dữ liệu: PostgreSQL
+P0325 [Heading 5] Hình 1.6. Hình ảnh logo PostgreSQL
+P0326 [Normal] PostgreSQL là hệ quản trị cơ sở dữ liệu quan hệ mã nguồn mở, nổi bật với tính ổn định, bảo mật và khả năng mở rộng cao. Hệ quản trị này được sử dụng phổ biến trong các hệ thống yêu cầu xử lý dữ liệu phức tạp và đảm bảo tính toàn vẹn dữ liệu.
+P0327 [Heading 5] 
+P0328 [Normal] PostgreSQL lưu trữ dữ liệu dưới dạng bảng và hỗ trợ quản lý mối quan hệ giữa các bảng thông qua khóa chính và khóa ngoại. Ngoài ra, hệ quản trị này hỗ trợ transaction theo tiêu chuẩn ACID, giúp đảm bảo an toàn và chính xác khi xử lý dữ liệu.
+P0329 [Normal] Bên cạnh đó, PostgreSQL cung cấp nhiều tính năng như indexing, trigger, stored procedure và hỗ trợ kiểu dữ liệu JSON, giúp tối ưu hiệu năng và tăng tính linh hoạt trong lưu trữ dữ liệu. Hệ quản trị này cũng có khả năng mở rộng tốt để đáp ứng nhu cầu xử lý dữ liệu lớn.
+P0330 [Normal] Nhờ những ưu điểm trên, PostgreSQL là lựa chọn phù hợp cho các hệ thống yêu cầu hiệu năng ổn định, dữ liệu chặt chẽ và khả năng mở rộng cao.
+P0331 [Heading 3] 1.4.6. Hệ quản trị cơ sở dữ liệu: MongoDB
+P0332 [Normal] MongoDB là một hệ quản trị cơ sở dữ liệu NoSQL, được thiết kế theo mô hình lưu trữ dữ liệu dạng document. Khác với các hệ quản trị cơ sở dữ liệu quan hệ, MongoDB không lưu trữ dữ liệu dưới dạng bảng mà sử dụng các document có cấu trúc tương tự JSON, giúp việc biểu diễn dữ liệu trở nên linh hoạt và dễ mở rộng.
+P0333 [Heading 5] Hình 1.7. Hình ảnh logo MongoDB
+P0334 [Normal] Trong MongoDB, dữ liệu được tổ chức thành các collection, mỗi collection chứa nhiều document. Các document trong cùng một collection không bắt buộc phải có cấu trúc giống nhau, cho phép thay đổi schema một cách linh hoạt mà không cần thực hiện các thao tác chỉnh sửa phức tạp như trong hệ quản trị quan hệ. Điều này đặc biệt phù hợp với các hệ thống có dữ liệu thay đổi thường xuyên hoặc không có cấu trúc cố định.
+P0335 [Normal] Một ưu điểm nổi bật của MongoDB là khả năng mở rộng theo chiều ngang (horizontal scaling). Hệ quản trị này hỗ trợ sharding, cho phép phân tán dữ liệu trên nhiều máy chủ khác nhau, từ đó tăng khả năng xử lý và đáp ứng tốt với các hệ thống có khối lượng dữ liệu lớn. Ngoài ra, MongoDB còn cung cấp cơ chế replication giúp sao lưu dữ liệu và đảm bảo tính sẵn sàng cao.
+P0336 [Normal] MongoDB cũng được tối ưu cho các thao tác đọc và ghi với tốc độ cao, đặc biệt khi làm việc với dữ liệu lớn hoặc dữ liệu dạng phi cấu trúc. Việc truy vấn dữ liệu được thực hiện thông qua các câu lệnh linh hoạt, gần với cú pháp JSON, giúp lập trình viên dễ dàng thao tác và xử lý dữ liệu.
+P0337 [Normal] Tuy nhiên, do không áp dụng chặt chẽ các ràng buộc như trong cơ sở dữ liệu quan hệ, MongoDB không phải lúc nào cũng phù hợp với các bài toán yêu cầu tính toàn vẹn dữ liệu cao hoặc các mối quan hệ phức tạp. Vì vậy, MongoDB thường được sử dụng kết hợp với các hệ quản trị quan hệ để tận dụng ưu điểm của cả hai mô hình.
+P0338 [Normal] Với khả năng lưu trữ linh hoạt, hiệu năng cao và dễ dàng mở rộng, MongoDB là lựa chọn phù hợp cho các hệ thống cần xử lý dữ liệu lớn, dữ liệu phi cấu trúc hoặc các ứng dụng yêu cầu thay đổi schema thường xuyên.
+P0339 [Heading 3] 1.4.7. Công nghệ Google Gemini: Giải pháp sinh nội dung thông minh
+P0340 [Heading 5] Hình 1.8. Hình ảnh logo Google Gemini
+P0341 [Normal] Google Gemini là mô hình trí tuệ nhân tạo thuộc nhóm Large Language Model (LLM), có khả năng hiểu và xử lý ngôn ngữ tự nhiên để tạo ra nội dung văn bản từ dữ liệu đầu vào. Công nghệ này hỗ trợ xử lý nhiều loại dữ liệu như văn bản, hình ảnh và ngữ cảnh, giúp tăng khả năng tương tác thông minh giữa người dùng và hệ thống.
+P0342 [Normal] Gemini có khả năng sinh nội dung tự động như tóm tắt, mô tả và gợi ý thông tin, giúp giảm thời gian xử lý thủ công. Ngoài ra, mô hình còn có khả năng phân tích ngữ cảnh và đưa ra phản hồi phù hợp trong các hệ thống chatbot, hỗ trợ người dùng và xử lý dữ liệu văn bản.
+P0343 [Normal] Bên cạnh đó, Gemini có thể tích hợp vào hệ thống thông qua API, cho phép backend giao tiếp và nhận kết quả xử lý linh hoạt. Nhờ khả năng tự động hóa và xử lý ngôn ngữ hiệu quả, Google Gemini góp phần nâng cao tính thông minh cho các hệ thống phần mềm hiện đại.
+P0344 [Heading 3] 1.4.8. Công nghệ Mistral AI: Tối ưu hóa xử lý và trích xuất tài liệu
+P0345 [Heading 5] Hình 1.9. Hình ảnh logo Mistral AI
+P0346 [Normal] Mistral AI là công ty phát triển các mô hình trí tuệ nhân tạo (LLM) có hiệu năng cao và tối ưu tài nguyên. Các mô hình của Mistral được thiết kế để cân bằng giữa tốc độ xử lý, độ chính xác và khả năng triển khai trong thực tế.
+P0347 [Normal] Mistral AI nổi bật ở khả năng phân tích và trích xuất thông tin từ dữ liệu văn bản. Hệ thống có thể đọc hiểu tài liệu, xác định nội dung quan trọng và chuyển đổi thành dữ liệu có cấu trúc để phục vụ lưu trữ và xử lý. Ngoài ra, Mistral AI hỗ trợ xử lý các tài liệu như PDF và văn bản thô, giúp tự động hóa việc tìm kiếm, tổng hợp và phân tích thông tin. Công nghệ này cũng có ưu điểm về hiệu năng cao và chi phí tài nguyên thấp, phù hợp để tích hợp vào các hệ thống backend xử lý dữ liệu lớn. Nhờ khả năng xử lý dữ liệu nhanh và chính xác, Mistral AI góp phần nâng cao hiệu quả tự động hóa và hỗ trợ xây dựng các hệ thống phần mềm thông minh.
+P0348 [Heading 2] 1.5. Tổng quan về bảo mật hệ thống
+P0349 [Heading 3] 1.5.1. Keycloak và OAuth2/PKCE
+P0350 [Heading 5] Hình 1.10. Hình ảnh logo Keycloak
+P0351 [Normal] Keycloak là một hệ thống quản lý danh tính và truy cập (Identity and Access Management – IAM) mã nguồn mở, được phát triển bởi Red Hat. Công cụ này cung cấp các chức năng xác thực (authentication), phân quyền (authorization) và quản lý người dùng một cách tập trung, giúp đơn giản hóa việc triển khai bảo mật trong các hệ thống hiện đại.
+P0352 [Normal] Keycloak hỗ trợ nhiều chuẩn xác thực phổ biến như OAuth2, OpenID Connect và SAML. Trong đó, OAuth2 là một giao thức cho phép cấp quyền truy cập tài nguyên mà không cần chia sẻ trực tiếp thông tin đăng nhập. Thay vì gửi username và password cho mỗi dịch vụ, người dùng sẽ được cấp một access token để truy cập các tài nguyên được cho phép.
+P0353 [Normal] Trong quá trình xác thực, Keycloak đóng vai trò là máy chủ xác thực trung tâm. Khi người dùng đăng nhập, hệ thống sẽ chuyển hướng đến Keycloak để xác thực thông tin. Sau khi xác thực thành công, Keycloak sẽ cấp token cho client (ứng dụng web hoặc mobile), từ đó client sử dụng token này để gọi các API backend.
+P0354 [Normal] Bên cạnh OAuth2, cơ chế PKCE (Proof Key for Code Exchange) được sử dụng nhằm tăng cường bảo mật, đặc biệt trong các ứng dụng công khai như mobile hoặc SPA (Single Page Application). PKCE hoạt động bằng cách tạo ra một cặp giá trị gồm code verifier và code challenge. Khi thực hiện quá trình cấp token, hệ thống sẽ kiểm tra tính hợp lệ của hai giá trị này để đảm bảo rằng yêu cầu token đến từ đúng client ban đầu, từ đó ngăn chặn các cuộc tấn công như đánh cắp mã ủy quyền (authorization code interception).
+P0355 [Normal] Việc kết hợp Keycloak với OAuth2 và PKCE giúp hệ thống đạt được mức độ bảo mật cao hơn, giảm thiểu rủi ro liên quan đến việc lộ thông tin đăng nhập và đảm bảo quá trình xác thực diễn ra an toàn. Đồng thời, mô hình xác thực tập trung còn giúp dễ dàng quản lý người dùng, phân quyền và tích hợp với nhiều ứng dụng khác nhau trong cùng một hệ thống.
+P0356 [Heading 3] 1.5.2. JWT Token
+P0357 [Normal] JWT (JSON Web Token) là một chuẩn mở (RFC 7519) dùng để truyền tải thông tin một cách an toàn giữa các bên dưới dạng một đối tượng JSON. Thông tin trong JWT được mã hóa và ký số, giúp đảm bảo tính toàn vẹn và có thể được xác thực mà không cần lưu trạng thái trên server.
+P0358 [Normal] Một JWT thường bao gồm ba phần chính: header, payload và signature. Header chứa thông tin về loại token và thuật toán ký (ví dụ HMAC hoặc RSA). Payload chứa các dữ liệu cần truyền tải, thường là thông tin người dùng như id, username, role và thời gian hết hạn. Signature được tạo ra bằng cách mã hóa header và payload cùng với một khóa bí mật hoặc khóa riêng, giúp đảm bảo token không bị thay đổi trong quá trình truyền.
+P0359 [Normal] JWT được sử dụng phổ biến trong các hệ thống xác thực hiện đại, đặc biệt là khi kết hợp với OAuth2. Sau khi người dùng đăng nhập thành công, hệ thống sẽ cấp một access token dưới dạng JWT. Token này sẽ được gửi kèm trong mỗi request (thường thông qua header Authorization) để xác thực người dùng khi truy cập các API.
+P0360 [Normal] Một ưu điểm quan trọng của JWT là tính stateless, nghĩa là server không cần lưu trữ phiên đăng nhập (session). Điều này giúp hệ thống dễ dàng mở rộng và phù hợp với kiến trúc Microservice. Mỗi service chỉ cần kiểm tra tính hợp lệ của token mà không cần truy vấn đến hệ thống xác thực trung tâm.
+P0361 [Normal] Ngoài ra, JWT còn hỗ trợ cơ chế phân quyền thông qua việc lưu trữ thông tin role hoặc quyền hạn trong payload. Khi nhận request, hệ thống có thể dựa vào thông tin này để quyết định cho phép hay từ chối truy cập tài nguyên.
+P0362 [Normal] Tuy nhiên, JWT cũng tồn tại một số hạn chế. Do token chứa thông tin được mã hóa nhưng không được mã hóa hoàn toàn (chỉ được encode), nên không nên lưu các dữ liệu nhạy cảm trong payload. Ngoài ra, việc thu hồi token trước thời hạn (revocation) khá khó khăn nếu không có cơ chế bổ sung như blacklist hoặc sử dụng refresh token.
+P0363 [Normal] Nhìn chung, JWT là một giải pháp hiệu quả cho việc xác thực và truyền tải thông tin trong các hệ thống phân tán, giúp tăng hiệu năng và giảm phụ thuộc vào trạng thái phía server.
+P0364 [Heading 3] 1.5.3. RBAC (Role-Based Access Control)
+P0365 [Normal] RBAC (Role-Based Access Control) là mô hình kiểm soát truy cập dựa trên vai trò, trong đó quyền của người dùng được xác định thông qua role được gán. Thay vì cấp quyền trực tiếp cho từng người dùng, hệ thống sẽ quản lý quyền theo từng vai trò để dễ kiểm soát và quản lý hơn.
+P0366 [Normal] Trong RBAC có ba thành phần chính gồm người dùng (User), vai trò (Role) và quyền (Permission). Mỗi người dùng có thể được gán một hoặc nhiều vai trò, và mỗi vai trò sẽ chứa các quyền truy cập khác nhau. Khi người dùng thực hiện thao tác, hệ thống sẽ kiểm tra role để xác định quyền truy cập phù hợp.
+P0367 [Normal] RBAC giúp đơn giản hóa việc quản lý phân quyền, giảm sai sót và tăng tính nhất quán trong hệ thống. Mô hình này thường được áp dụng với các vai trò như Admin, Manager và User, tương ứng với các mức quyền khác nhau. Trong các hệ thống hiện đại, RBAC thường được kết hợp với JWT để lưu thông tin vai trò trong token và kiểm tra quyền truy cập ở phía backend. Nhờ tính đơn giản và hiệu quả, RBAC là giải pháp phân quyền phổ biến trong nhiều hệ thống phần mềm hiện nay.
+P0368 [Heading 3] 1.5.4. OWASP Top 10 (SQL Injection, XSS, CSRF)
+P0369 [Normal] OWASP Top 10 là danh sách các lỗ hổng bảo mật phổ biến và nguy hiểm nhất trong các ứng dụng web, được cập nhật định kỳ nhằm giúp lập trình viên nhận diện và phòng tránh rủi ro. Trong đó, các lỗ hổng như SQL Injection, XSS và CSRF là những vấn đề thường gặp và có ảnh hưởng nghiêm trọng đến an toàn hệ thống.
+P0370 [Normal] SQL Injection (SQLi) là lỗ hổng xảy ra khi ứng dụng không kiểm soát chặt chẽ dữ liệu đầu vào, cho phép kẻ tấn công chèn các câu lệnh SQL độc hại vào truy vấn. Điều này có thể dẫn đến việc truy cập trái phép dữ liệu, sửa đổi hoặc xóa dữ liệu trong cơ sở dữ liệu. Nguyên nhân chủ yếu là do xây dựng câu lệnh SQL bằng cách nối chuỗi trực tiếp từ input người dùng. Để phòng tránh, cần sử dụng prepared statement hoặc ORM (như JPA), đồng thời kiểm tra và ràng buộc dữ liệu đầu vào.
+P0371 [Normal] Cross-Site Scripting (XSS) là lỗ hổng cho phép kẻ tấn công chèn mã JavaScript độc hại vào trang web, từ đó thực thi trên trình duyệt của người dùng. Hậu quả có thể bao gồm đánh cắp thông tin đăng nhập, cookie hoặc thực hiện các hành động giả mạo người dùng. XSS thường xảy ra khi ứng dụng hiển thị dữ liệu đầu vào mà không được kiểm tra hoặc encode đúng cách. Biện pháp phòng chống bao gồm validate dữ liệu đầu vào, encode output và sử dụng các cơ chế bảo vệ như Content Security Policy (CSP).
+P0372 [Normal] Cross-Site Request Forgery (CSRF) là lỗ hổng xảy ra khi một người dùng đã đăng nhập bị lừa thực hiện các hành động không mong muốn trên hệ thống mà họ có quyền truy cập. Kẻ tấn công sẽ lợi dụng phiên đăng nhập hợp lệ để gửi yêu cầu giả mạo đến server. Để phòng chống CSRF, hệ thống cần sử dụng CSRF token, kiểm tra nguồn request (origin/referrer) và áp dụng các cơ chế xác thực bổ sung.
+P0373 [Normal] Việc nhận diện và phòng tránh các lỗ hổng trong OWASP Top 10 giúp nâng cao mức độ an toàn cho hệ thống, giảm thiểu nguy cơ bị tấn công và đảm bảo dữ liệu người dùng được bảo vệ. Đây là một trong những yếu tố quan trọng trong quá trình thiết kế và phát triển các ứng dụng web hiện đại.
+P0374 [Heading 2] 1.6. Tổng quan về Docker và Containerization
+P0375 [Heading 3] 1.6.1. Docker là gì
+P0376 [Normal] Docker là nền tảng mã nguồn mở cho phép đóng gói và chạy ứng dụng dưới dạng container. Container chứa toàn bộ mã nguồn, thư viện và cấu hình cần thiết, giúp ứng dụng hoạt động nhất quán trên nhiều môi trường khác nhau.
+P0377 [Heading 5] Hình 1.11. Hình ảnh logo Docker
+P0378 [Normal] Khác với máy ảo, Docker sử dụng chung kernel của hệ điều hành nên container có kích thước nhỏ, khởi động nhanh và tiết kiệm tài nguyên hơn. Docker Image đóng vai trò là bản mẫu chứa ứng dụng và các dependency, còn Dockerfile giúp tự động hóa quá trình tạo image.
+P0379 [Normal] Docker giúp giảm lỗi do khác biệt môi trường triển khai và hỗ trợ tốt cho quá trình phát triển, kiểm thử và vận hành phần mềm. Ngoài ra, Docker rất phù hợp với kiến trúc Microservice khi mỗi service có thể chạy trong một container riêng và giao tiếp với nhau thông qua mạng nội bộ. Nhờ tính linh hoạt, khả năng triển khai nhanh và đảm bảo tính nhất quán, Docker đã trở thành công cụ quan trọng trong các hệ thống phần mềm hiện đại và môi trường DevOps.
+P0380 [Heading 3] 1.6.2. Docker Compose
+P0381 [Normal] Docker Compose là công cụ hỗ trợ quản lý nhiều container Docker thông qua một tệp cấu hình duy nhất. Công cụ này cho phép định nghĩa toàn bộ hệ thống gồm nhiều service như backend, database và message queue trong file docker-compose.yml.
+P0382 [Normal] Docker Compose giúp đơn giản hóa quá trình triển khai bằng cách gom toàn bộ cấu hình vào một nơi và cho phép khởi động hệ thống chỉ với một lệnh. Ngoài ra, các container có thể giao tiếp với nhau thông qua mạng nội bộ bằng tên service, giúp việc kết nối trở nên dễ dàng và ổn định hơn. Công cụ này đặc biệt hữu ích trong môi trường phát triển và kiểm thử khi cần chạy nhiều service cùng lúc. Docker Compose cũng hỗ trợ quản lý thứ tự khởi động và mở rộng số lượng container khi cần thiết. Nhờ khả năng quản lý tập trung và triển khai nhanh chóng, Docker Compose là công cụ quan trọng trong các hệ thống sử dụng kiến trúc Microservice.
+P0383 [Heading 3] 1.6.3. CI/CD với GitHub Actions
+P0384 [Normal] GitHub Actions là một công cụ tích hợp sẵn trong nền tảng GitHub, cho phép tự động hóa quy trình xây dựng, kiểm thử và triển khai phần mềm theo mô hình CI/CD (Continuous Integration / Continuous Deployment).
+P0385 [Normal] CI (Continuous Integration) là quá trình tích hợp liên tục mã nguồn từ nhiều lập trình viên vào cùng một repository. Mỗi khi có thay đổi (ví dụ: push code hoặc tạo pull request), hệ thống sẽ tự động thực hiện các bước như build và chạy test để đảm bảo mã nguồn mới không gây lỗi cho hệ thống. Điều này giúp phát hiện lỗi sớm và nâng cao chất lượng phần mềm.
+P0386 [Normal] CD (Continuous Deployment) là quá trình tự động triển khai ứng dụng sau khi đã vượt qua các bước kiểm thử. Nhờ đó, phiên bản mới của hệ thống có thể được đưa vào môi trường production hoặc staging một cách nhanh chóng và nhất quán, giảm thiểu thao tác thủ công.
+P0387 [Normal] GitHub Actions hoạt động dựa trên các workflow được định nghĩa trong các tệp YAML đặt trong thư mục .github/workflows. Mỗi workflow bao gồm nhiều job và step, trong đó mỗi step thực hiện một nhiệm vụ cụ thể như cài đặt môi trường, build ứng dụng, chạy test hoặc deploy. Các workflow này có thể được kích hoạt bởi nhiều sự kiện khác nhau như push code, tạo pull request hoặc theo lịch định sẵn.
+P0388 [Normal] Một điểm mạnh của GitHub Actions là khả năng tích hợp tốt với các công cụ khác trong hệ sinh thái DevOps. Ví dụ, hệ thống có thể tự động build Docker image, đẩy lên registry và triển khai lên server hoặc nền tảng cloud. Ngoài ra, GitHub Actions còn cung cấp các runner (máy thực thi) giúp chạy workflow trên nhiều môi trường khác nhau như Linux, Windows hoặc macOS.
+P0389 [Normal] Việc áp dụng CI/CD với GitHub Actions giúp tự động hóa quy trình phát triển phần mềm, giảm thiểu lỗi do thao tác thủ công và đảm bảo tính nhất quán giữa các môi trường. Đồng thời, nó còn giúp rút ngắn thời gian phát hành sản phẩm và nâng cao hiệu quả làm việc của nhóm phát triển.
+P0390 [Heading 2] 1.7. Kỹ thuật lập trình an toàn 
+P0391 [Heading 3] 1.7.1 Parameterized Queries
+P0392 [Normal] Parameterized Queries (truy vấn tham số hóa) là kỹ thuật xây dựng câu lệnh truy vấn cơ sở dữ liệu bằng cách tách riêng phần câu lệnh SQL và dữ liệu đầu vào của người dùng. Thay vì nối trực tiếp giá trị vào chuỗi truy vấn, các tham số sẽ được truyền vào thông qua cơ chế binding, giúp hệ quản trị cơ sở dữ liệu xử lý dữ liệu một cách an toàn.
+P0393 [Normal] Phương pháp này được sử dụng nhằm ngăn chặn các lỗ hổng bảo mật phổ biến như SQL Injection. Khi sử dụng truy vấn tham số hóa, dữ liệu đầu vào sẽ không được thực thi như một phần của câu lệnh SQL, mà chỉ được xem như giá trị thuần túy. Nhờ đó, kẻ tấn công không thể chèn các đoạn mã SQL độc hại để thao túng truy vấn.
+P0394 [Normal] Ví dụ, thay vì viết câu lệnh SQL bằng cách nối chuỗi:
+P0395 [Normal] SELECT * FROM users WHERE username = 'input' AND password = 'input';
+P0396 [Normal] việc sử dụng parameterized queries sẽ có dạng:
+P0397 [Normal] SELECT * FROM users WHERE username = ? AND password = ?;
+P0398 [Normal] Sau đó, các giá trị sẽ được truyền vào thông qua API của ngôn ngữ lập trình hoặc framework sử dụng. Điều này giúp đảm bảo rằng các ký tự đặc biệt trong dữ liệu đầu vào không làm thay đổi cấu trúc của câu lệnh SQL.
+P0399 [Normal] Trong các framework hiện đại như Spring Boot, việc sử dụng parameterized queries thường được thực hiện thông qua các công cụ như JDBC PreparedStatement hoặc các thư viện ORM như JPA/Hibernate. Các công cụ này tự động xử lý việc binding tham số, giúp giảm thiểu lỗi và tăng tính bảo mật cho hệ thống.
+P0400 [Normal] Ngoài việc tăng cường bảo mật, parameterized queries còn giúp cải thiện hiệu năng trong một số trường hợp. Hệ quản trị cơ sở dữ liệu có thể tái sử dụng kế hoạch thực thi (execution plan) cho các truy vấn có cùng cấu trúc, từ đó giảm thời gian xử lý.
+P0401 [Normal] Nhìn chung, việc sử dụng parameterized queries là một trong những kỹ thuật cơ bản nhưng quan trọng trong lập trình an toàn, giúp bảo vệ hệ thống khỏi các cuộc tấn công liên quan đến cơ sở dữ liệu và đảm bảo tính toàn vẹn của dữ liệu.
+P0402 [Heading 3] 1.7.2 Input Sanitization 
+P0403 [Normal] Input Sanitization (làm sạch dữ liệu đầu vào) là kỹ thuật kiểm tra và xử lý dữ liệu do người dùng cung cấp trước khi đưa vào hệ thống. Mục tiêu của kỹ thuật này là loại bỏ hoặc vô hiệu hóa các dữ liệu không hợp lệ, dữ liệu nguy hiểm hoặc có khả năng gây ra lỗi và lỗ hổng bảo mật.
+P0404 [Normal] Trong các ứng dụng web, dữ liệu đầu vào có thể đến từ nhiều nguồn như form nhập liệu, URL, header hoặc API. Nếu không được kiểm soát chặt chẽ, dữ liệu này có thể bị lợi dụng để thực hiện các cuộc tấn công như Cross-Site Scripting (XSS), SQL Injection hoặc chèn mã độc. Do đó, việc kiểm tra và làm sạch dữ liệu đầu vào là một bước quan trọng trong quá trình phát triển hệ thống an toàn.
+P0405 [Normal] Quá trình input sanitization thường bao gồm hai bước chính là validation và filtering. Validation là việc kiểm tra dữ liệu có đúng định dạng và thỏa mãn các điều kiện yêu cầu hay không, ví dụ như kiểm tra email có đúng định dạng, số điện thoại có đủ ký tự hoặc giá trị nhập vào có nằm trong khoảng cho phép. Filtering là quá trình loại bỏ hoặc thay thế các ký tự đặc biệt có thể gây nguy hiểm, chẳng hạn như các thẻ <script> hoặc các ký tự có thể bị lợi dụng trong câu lệnh SQL.
+P0406 [Normal] Một nguyên tắc quan trọng trong input sanitization là không tin tưởng bất kỳ dữ liệu nào từ phía người dùng. Tất cả dữ liệu đầu vào đều phải được kiểm tra ở cả phía client và server, trong đó kiểm tra phía server đóng vai trò quyết định vì client có thể bị thay đổi hoặc bỏ qua.
+P0407 [Normal] Trong các framework hiện đại như Spring Boot, việc kiểm tra dữ liệu đầu vào có thể được thực hiện thông qua các annotation như @Valid, @NotNull, @Email, kết hợp với các thư viện hỗ trợ validation. Ngoài ra, các thư viện xử lý HTML như encoder cũng có thể được sử dụng để ngăn chặn việc chèn mã độc vào giao diện.
+P0408 [Normal] Việc áp dụng input sanitization không chỉ giúp tăng cường bảo mật mà còn cải thiện độ ổn định của hệ thống, hạn chế các lỗi phát sinh do dữ liệu không hợp lệ. Đây là một trong những kỹ thuật cơ bản nhưng cần thiết trong lập trình an toàn, đặc biệt đối với các hệ thống có nhiều tương tác với người dùng.
+P0409 [Heading 3] 1.7.3 Cấu hình CORS 
+P0410 [Normal] CORS (Cross-Origin Resource Sharing) là một cơ chế bảo mật được trình duyệt áp dụng nhằm kiểm soát việc chia sẻ tài nguyên giữa các nguồn (origin) khác nhau. Một origin được xác định dựa trên ba yếu tố: giao thức (protocol), tên miền (domain) và cổng (port). Khi một ứng dụng web gửi request đến một origin khác, trình duyệt sẽ áp dụng chính sách CORS để quyết định có cho phép truy cập tài nguyên hay không.
+P0411 [Normal] Mặc định, trình duyệt áp dụng chính sách cùng nguồn (Same-Origin Policy), nghĩa là chỉ cho phép các request được thực hiện trong cùng một origin. Tuy nhiên, trong các hệ thống hiện đại, frontend và backend thường được triển khai trên các domain hoặc port khác nhau. Do đó, cần cấu hình CORS để cho phép các request hợp lệ từ các nguồn khác truy cập vào hệ thống.
+P0412 [Normal] CORS hoạt động dựa trên các header HTTP do server trả về, chẳng hạn như Access-Control-Allow-Origin, Access-Control-Allow-Methods, và Access-Control-Allow-Headers. Khi một request được gửi từ client, trình duyệt sẽ kiểm tra các header này để xác định xem request có được chấp nhận hay không. Trong một số trường hợp, trình duyệt sẽ gửi một preflight request (phương thức OPTIONS) để kiểm tra quyền truy cập trước khi gửi request chính.
+P0413 [Normal] Việc cấu hình CORS cần được thực hiện một cách cẩn thận để đảm bảo vừa cho phép các request cần thiết, vừa không tạo ra lỗ hổng bảo mật. Một số nguyên tắc quan trọng bao gồm: chỉ cho phép các origin đáng tin cậy, hạn chế các phương thức HTTP không cần thiết và không sử dụng ký tự đại diện (*) trong môi trường production nếu hệ thống yêu cầu bảo mật cao.
+P0414 [Normal] Trong các ứng dụng sử dụng Spring Boot, CORS có thể được cấu hình thông qua các annotation như @CrossOrigin hoặc cấu hình toàn cục trong lớp cấu hình. Điều này giúp kiểm soát linh hoạt quyền truy cập từ phía client đến các API backend.
+P0415 [Normal] Nhìn chung, CORS là một cơ chế cần thiết trong các hệ thống web hiện đại, giúp đảm bảo việc chia sẻ tài nguyên giữa các thành phần diễn ra an toàn và đúng quy định, đồng thời hỗ trợ triển khai kiến trúc tách biệt giữa frontend và backend.
+P0416 [Heading 3] 1.7.4 Mã hóa SSL/TLS 
+P0417 [Normal] SSL/TLS (Secure Sockets Layer / Transport Layer Security) là giao thức bảo mật dùng để mã hóa dữ liệu truyền giữa client và server. Hiện nay, TLS là phiên bản được sử dụng phổ biến do có độ bảo mật cao hơn SSL.
+P0418 [Normal] Mục tiêu của SSL/TLS là đảm bảo tính bảo mật, toàn vẹn và xác thực dữ liệu. Dữ liệu được mã hóa giúp ngăn chặn nghe lén, đồng thời chứng chỉ số (SSL Certificate) giúp xác thực danh tính của server và tăng độ tin cậy cho người dùng.
+P0419 [Normal] Quá trình kết nối SSL/TLS được thực hiện thông qua cơ chế handshake để thiết lập khóa mã hóa trước khi truyền dữ liệu. Trong thực tế, SSL/TLS thường được sử dụng thông qua giao thức HTTPS nhằm bảo vệ thông tin đăng nhập, token và dữ liệu cá nhân khỏi các cuộc tấn công như Man-in-the-Middle (MITM).
+P0420 [Normal] SSL/TLS thường được cấu hình trên server hoặc reverse proxy như Nginx và có thể sử dụng chứng chỉ từ Let's Encrypt. Việc triển khai đúng SSL/TLS giúp nâng cao tính bảo mật và độ tin cậy của hệ thống.
+P0421 [Heading 3] 1.7.5 Rate Limiting và API Logging
+P0422 [Normal] Trong các hệ thống web hiện đại, Rate Limiting và API Logging là hai kỹ thuật quan trọng giúp bảo vệ và giám sát hệ thống. Rate Limiting là cơ chế giới hạn số lượng request từ người dùng hoặc địa chỉ IP trong một khoảng thời gian nhất định nhằm ngăn chặn tình trạng spam request hoặc tấn công từ chối dịch vụ (DoS). Khi vượt quá giới hạn, hệ thống có thể từ chối hoặc tạm thời chặn request để bảo vệ tài nguyên.
+P0423 [Normal] API Logging là quá trình ghi lại thông tin request và response như thời gian truy cập, địa chỉ IP, endpoint và trạng thái phản hồi. Việc ghi log giúp hỗ trợ giám sát, phát hiện lỗi, truy vết sự cố và phân tích hành vi bất thường trong hệ thống. Tuy nhiên, hệ thống cần bảo vệ log và tránh lưu các thông tin nhạy cảm như mật khẩu hoặc token. Việc kết hợp Rate Limiting và API Logging giúp nâng cao tính bảo mật, ổn định và khả năng giám sát của hệ thống.
+P0424 [Heading 1] CHƯƠNG 2: PHÂN TÍCH VÀ THIẾT KẾ
+P0425 [Heading 2] 2.1. Khảo sát và phân tích yêu cầu hệ thống
+P0426 [Heading 3] 2.1.1. Đối tượng sử dụng
+P0427 [Normal] Hệ thống Quản lý Ngân hàng Đề thi trắc nghiệm được xây dựng nhằm phục vụ các nhóm đối tượng người dùng khác nhau tại Đại học Kiến trúc Hà Nội (HAU). Mỗi nhóm đối tượng có vai trò, quyền hạn và nhu cầu sử dụng riêng biệt trong hệ thống. Hệ thống hướng đến ba nhóm đối tượng chính như sau:
+P0428 [Normal] Quản trị viên hệ thống là người có quyền hạn cao nhất trong toàn bộ hệ thống. Đây là những cán bộ kỹ thuật hoặc nhân viên IT của nhà trường, chịu trách nhiệm vận hành và duy trì hệ thống hoạt động ổn định. Quản trị viên hệ thống có toàn quyền truy cập vào tất cả các chức năng, bao gồm quản lý tài khoản người dùng, phân quyền, cấu hình hệ thống và theo dõi nhật ký hoạt động. Đối tượng này yêu cầu có kiến thức kỹ thuật nhất định để quản lý hạ tầng và xử lý các sự cố phát sinh trong quá trình vận hành.
+P0429 [Normal] Quản trị viên chuyên môn là các tổ trưởng bộ môn hoặc cán bộ phụ trách khảo thí tại các khoa trong trường. Đây là nhóm đối tượng đóng vai trò kiểm soát chất lượng nội dung của ngân hàng đề thi có trách nhiệm xem xét, thẩm định và phê duyệt các câu hỏi trắc nghiệm do giảng viên tạo ra hoặc do hệ thống AI sinh ra trước khi đưa vào ngân hàng đề chính thức. Ngoài ra, quản trị viên chuyên môn còn có quyền theo dõi báo cáo độ bao phủ kiến thức và kiểm tra tính chính xác của nội dung câu hỏi, đảm bảo ngân hàng đề đáp ứng đúng yêu cầu đề cương chi tiết của từng môn học.
+P0430 [Normal] Giảng viên là nhóm người dùng chính và thường xuyên tương tác nhất với hệ thống. Đây là các giảng viên giảng dạy tại các khoa thuộc Đại học Kiến trúc Hà Nội. Giảng viên sử dụng hệ thống để thực hiện các công việc chuyên môn như tạo mới, chỉnh sửa và quản lý câu hỏi trắc nghiệm theo từng môn học mình phụ trách. Đặc biệt, giảng viên có thể tận dụng tính năng AI để tải lên tài liệu bài giảng dưới định dạng PDF và yêu cầu hệ thống tự động sinh câu hỏi trắc nghiệm, giúp tiết kiệm đáng kể thời gian và công sức trong quá trình xây dựng ngân hàng đề. 
+P0431 [Heading 6] Bảng 2.1. Bảng tóm tắt thông tin về các nhóm đối tượng sử dụng hệ thống
+P0432 [Normal] Việc phân chia rõ ràng các nhóm đối tượng sử dụng như trên là cơ sở quan trọng để thiết kế hệ thống phân quyền theo mô hình RBAC (Role-Based Access Control), đảm bảo mỗi người dùng chỉ được thực hiện các thao tác trong phạm vi quyền hạn được cấp phép, góp phần nâng cao tính bảo mật và an toàn cho toàn bộ hệ thống.
+P0433 [Heading 3] 2.1.2. Nhu cầu người dùng
+P0434 [Normal] Quản trị viên hệ thống cần một công cụ quản lý tập trung, cho phép kiểm soát toàn bộ hoạt động của hệ thống một cách hiệu quả. Các nhu cầu bao gồm:
+P0435 [List Paragraph] Quản lý tài khoản người dùng: cần có khả năng tạo mới, chỉnh sửa, vô hiệu hóa tài khoản và cấp phát quyền truy cập cho từng đối tượng người dùng trong hệ thống một cách nhanh chóng và an toàn.
+P0436 [List Paragraph] Giám sát hệ thống: cần theo dõi nhật ký hoạt động (API logs), phát hiện các truy cập bất thường, các hành vi đáng ngờ hoặc các cuộc tấn công tiềm ẩn vào hệ thống.
+P0437 [List Paragraph] Quản lý danh mục hệ thống: cần thiết lập và duy trì danh mục khoa, ngành học, môn học và đề cương chi tiết các môn thi trắc nghiệm của Đại học Kiến trúc Hà Nội làm nền tảng cho toàn bộ hệ thống.
+P0438 [Normal] -	Đảm bảo tính ổn định: cần hệ thống có khả năng xử lý các tác vụ nặng như trích xuất PDF và gọi API AI mà không ảnh hưởng đến hiệu năng tổng thể, thông qua cơ chế xử lý bất đồng bộ với RabbitMQ.
+P0439 [Normal] Quản trị viên chuyên môn đóng vai trò là người gác cổng chất lượng nội dung của ngân hàng câu hỏi. Các nhu cầu bao gồm:
+P0440 [List Paragraph] Phê duyệt câu hỏi hiệu quả: cần có giao diện trực quan để xem xét danh sách câu hỏi đang chờ duyệt, bao gồm cả câu hỏi do giảng viên tạo thủ công và câu hỏi do AI sinh ra, từ đó đưa ra quyết định phê duyệt hoặc yêu cầu chỉnh sửa một cách nhanh chóng.
+P0441 [List Paragraph] Theo dõi độ bao phủ kiến thức: cần một công cụ trực quan thể hiện rõ ràng mức độ bao phủ của ngân hàng đề so với đề cương chi tiết của từng môn học, chỉ ra các chương, chủ đề kiến thức còn thiếu câu hỏi hoặc chưa đủ số lượng theo yêu cầu.
+P0442 [List Paragraph] Báo cáo thống kê: cần có các báo cáo tổng hợp về số lượng câu hỏi theo môn học, theo mức độ khó, theo trạng thái phê duyệt, giúp đánh giá tổng thể chất lượng ngân hàng đề thi.
+P0443 [Normal] -	Kiểm tra tính chính xác: cần công cụ hỗ trợ đánh giá chất lượng nội dung câu hỏi, đảm bảo câu hỏi sử dụng đúng thuật ngữ chuyên ngành và phù hợp với yêu cầu học thuật của từng môn.
+P0444 [Normal] Giảng viên là nhóm người dùng có nhu cầu đa dạng và phong phú nhất trong hệ thống, bao gồm:
+P0445 [List Paragraph] Quản lý câu hỏi linh hoạt: cần có khả năng thêm, sửa, xóa và tìm kiếm câu hỏi trắc nghiệm theo nhiều tiêu chí như môn học, chương, chủ đề kiến thức, mức độ khó và trạng thái phê duyệt.
+P0446 [List Paragraph] Tạo sinh câu hỏi tự động bằng AI: đây là nhu cầu nổi bật nhất của giảng viên. Thay vì phải soạn thảo thủ công từng câu hỏi tốn nhiều thời gian và công sức, giảng viên cần một công cụ cho phép tải lên tài liệu bài giảng dưới định dạng PDF và hệ thống tự động trích xuất nội dung, sinh ra các câu hỏi trắc nghiệm chất lượng cao bám sát nội dung tài liệu.
+P0447 [Normal] -	Theo dõi tiến trình xử lý AI: khi hệ thống đang xử lý tác vụ trích xuất PDF và sinh câu hỏi, giảng viên cần được thông báo về tiến trình và kết quả xử lý theo thời gian thực.
+P0448 [Normal] 
+P0449 [Normal] 
+P0450 [Heading 6] Bảng 2.2. Bảng tổng hợp nhu cầu chính của từng nhóm đối tượng người dùng
+P0451 [Heading 3] 2.1.3. Yêu cầu chức năng
+P0452 [Normal] Nhóm chức năng Xác thực và Phân quyền là nhóm chức năng nền tảng, đảm bảo tính bảo mật cho toàn bộ hệ thống. Các yêu cầu cụ thể bao gồm:
+P0453 [List Paragraph] Đăng nhập: Hệ thống cho phép người dùng đăng nhập bằng tài khoản và mật khẩu thông qua cơ chế xác thực tập trung Keycloak theo giao thức OAuth2. Sau khi xác thực thành công, hệ thống cấp phát JWT Token để người dùng truy cập các tài nguyên được phép.
+P0454 [List Paragraph] Đăng xuất: Hệ thống hỗ trợ đăng xuất an toàn, thu hồi token hiện tại và kết thúc phiên làm việc của người dùng.
+P0455 [List Paragraph] Phân quyền theo vai trò: Hệ thống áp dụng mô hình RBAC, phân quyền truy cập dựa trên vai trò của từng người dùng. Mỗi vai trò chỉ được phép thực hiện các thao tác trong phạm vi quyền hạn được cấp phép.
+P0456 [List Paragraph] Quản lý tài khoản: Quản trị viên hệ thống có thể tạo mới, chỉnh sửa thông tin, vô hiệu hóa hoặc kích hoạt lại tài khoản người dùng trong hệ thống.
+P0457 [Normal] - 	Xác thực hai yếu tố: Hệ thống hỗ trợ xác thực hai yếu tố qua OTP gửi về email cho các tài khoản có quyền hạn cao như Quản trị viên hệ thống và Quản trị viên chuyên môn.
+P0458 [Normal] Nhóm chức năng Quản lý Danh mục Hệ thống phục vụ việc thiết lập dữ liệu nền tảng cho toàn bộ hệ thống.
+P0459 [List Paragraph] Quản lý ngành học: Hệ thống cho phép thêm, sửa, xóa và xem danh sách các ngành học tại Đại học Kiến trúc Hà Nội như Xây dựng dân dụng và công nghiệp, Kiến trúc, Kỹ thuật môi trường đô thị và các ngành khác.
+P0460 [List Paragraph] Quản lý môn học: Hệ thống quản lý danh sách các môn học theo từng ngành, bao gồm mã môn, tên môn và thông tin về hình thức thi. Đặc biệt, hệ thống xác định rõ các môn thi theo hình thức trắc nghiệm để phục vụ xây dựng ngân hàng đề.
+P0461 [List Paragraph] Quản lý đề cương chi tiết: Hệ thống lưu trữ cấu trúc đề cương của từng môn học theo hình cây phân cấp gồm Môn học, Chương và Chủ đề kiến thức. Đây là cơ sở để tính toán độ bao phủ kiến thức của ngân hàng đề thi.
+P0462 [Normal] -	Quản lý loại câu hỏi: Hệ thống phân loại câu hỏi theo mức độ khó gồm Dễ, Trung bình và Khó, phục vụ cho việc xây dựng ma trận đề thi cân bằng.
+P0463 [Normal] Nhóm chức năng Quản lý Ngân hàng Câu hỏi là nhóm chức năng cốt lõi của hệ thống, chiếm phần lớn nghiệp vụ chính:
+P0464 [List Paragraph] Thêm câu hỏi thủ công: Giảng viên có thể tạo mới câu hỏi trắc nghiệm bằng cách nhập trực tiếp nội dung câu hỏi, các phương án lựa chọn và đáp án đúng. Câu hỏi hỗ trợ cả nội dung dạng văn bản và hình ảnh, phù hợp với các môn học đặc thù như Hình học họa hình tại HAU.
+P0465 [List Paragraph] Chỉnh sửa câu hỏi: Giảng viên có thể chỉnh sửa nội dung câu hỏi đã tạo trong trường hợp câu hỏi chưa được phê duyệt hoặc bị yêu cầu chỉnh sửa bởi quản trị viên chuyên môn.
+P0466 [List Paragraph] Xóa câu hỏi: Hệ thống cho phép xóa câu hỏi ở trạng thái Nháp hoặc Bị từ chối. Các câu hỏi đã được phê duyệt không thể xóa trực tiếp mà cần thực hiện qua quy trình yêu cầu thay đổi.
+P0467 [List Paragraph] Tìm kiếm và lọc câu hỏi: Hệ thống cung cấp công cụ tìm kiếm và lọc câu hỏi theo nhiều tiêu chí như môn học, chương, chủ đề kiến thức, mức độ khó, trạng thái phê duyệt và nguồn gốc câu hỏi (thủ công hoặc AI).
+P0468 [Normal] -	Gắn nhãn câu hỏi: Giảng viên có thể gắn thẻ từ khóa cho câu hỏi để phân loại và tìm kiếm nhanh hơn.
+P0469 [Normal] Nhóm chức năng Tạo sinh Câu hỏi bằng AI là nhóm chức năng đặc trưng và nổi bật nhất của hệ thống, ứng dụng trí tuệ nhân tạo vào quy trình xây dựng ngân hàng đề:
+P0470 [List Paragraph] Tải lên tài liệu PDF: Giảng viên tải lên file PDF bài giảng hoặc giáo trình chuyên ngành. Hệ thống hỗ trợ các tài liệu chuyên ngành phức tạp có chứa hình ảnh, sơ đồ kỹ thuật đặc thù của các ngành tại HAU.
+P0471 [List Paragraph] Trích xuất nội dung từ PDF: Hệ thống sử dụng Mistral AI để bóc tách và phân tích nội dung văn bản từ file PDF bài giảng một cách tự động thông qua pipeline xử lý bất đồng bộ với RabbitMQ.
+P0472 [List Paragraph] Sinh câu hỏi trắc nghiệm tự động: Dựa trên nội dung đã trích xuất, hệ thống sử dụng Google Gemini kết hợp với kỹ thuật Few-shot Prompting để sinh ra các câu hỏi trắc nghiệm có chất lượng sư phạm cao, bám sát nội dung tài liệu và sử dụng đúng thuật ngữ chuyên ngành.
+P0473 [List Paragraph] Theo dõi tiến trình xử lý: Hệ thống cung cấp thông tin về trạng thái xử lý của từng tác vụ AI theo thời gian thực, thông báo cho giảng viên khi quá trình hoàn tất hoặc gặp lỗi.
+P0474 [Normal] -	Xem xét câu hỏi AI: Sau khi AI sinh xong, giảng viên có thể xem lại toàn bộ câu hỏi được sinh ra, lựa chọn giữ lại những câu hỏi phù hợp và loại bỏ những câu không đạt yêu cầu trước khi gửi lên để phê duyệt.
+P0475 [Normal] Nhóm chức năng Phê duyệt Câu hỏi
+P0476 [List Paragraph] Xem danh sách câu hỏi chờ duyệt: Quản trị viên chuyên môn có thể xem toàn bộ danh sách câu hỏi đang ở trạng thái chờ phê duyệt, được phân loại rõ ràng giữa câu hỏi do giảng viên tạo thủ công và câu hỏi do AI sinh ra.
+P0477 [List Paragraph] Phê duyệt câu hỏi: Quản trị viên chuyên môn xem xét nội dung từng câu hỏi và thực hiện phê duyệt để đưa câu hỏi vào ngân hàng đề chính thức với trạng thái Đã duyệt.
+P0478 [Normal] -	Từ chối và yêu cầu chỉnh sửa: Trong trường hợp câu hỏi chưa đạt yêu cầu, quản trị viên chuyên môn có thể từ chối kèm theo ghi chú lý do để giảng viên chỉnh sửa và gửi lại.
+P0479 [Normal] Nhóm chức năng Kiểm tra Độ bao phủ Kiến thức
+P0480 [List Paragraph] Phân tích độ bao phủ theo chương: Hệ thống tự động tính toán tỉ lệ phần trăm số câu hỏi đã có trong ngân hàng đề so với yêu cầu tối thiểu của từng chương trong đề cương chi tiết.
+P0481 [List Paragraph] Phân tích độ bao phủ theo chủ đề: hệ thống xác định các chủ đề kiến thức chưa có câu hỏi hoặc chưa đủ số lượng câu hỏi theo từng mức độ khó, giúp quản trị viên chuyên môn nhận diện các vùng kiến thức còn thiếu hụt trong ngân hàng đề.
+P0482 [Normal] -	Hiển thị báo cáo trực quan: kết quả phân tích được hiển thị dưới dạng biểu đồ trực quan như biểu đồ radar hoặc biểu đồ cột, giúp người dùng dễ dàng nhận biết các vùng kiến thức cần bổ sung thêm câu hỏi.
+P0483 [Normal] Nhóm chức năng Thông báo
+P0484 [List Paragraph] Thông báo trong hệ thống: Hệ thống gửi thông báo tự động đến người dùng khi có các sự kiện quan trọng như câu hỏi AI được sinh xong, câu hỏi được phê duyệt hoặc từ chối và bộ đề thi mới được xuất bản.
+P0485 [List Paragraph] Thông báo qua email: Đối với các sự kiện quan trọng, hệ thống gửi thêm thông báo qua email để đảm bảo người dùng không bỏ lỡ thông tin.
+P0486 [Heading 6] Bảng 2.3. Bảng tổng hợp các yêu cầu chức năng theo nhóm và đối tượng sử dụng
+P0487 [Heading 3] 2.1.4. Yêu cầu phi chức năng
+P0488 [Normal] Yêu cầu về Hiệu năng (Performance) là yếu tố then chốt quyết định trải nghiệm người dùng và khả năng vận hành ổn định của hệ thống trong điều kiện nhiều người dùng đồng thời.
+P0489 [List Paragraph] Thời gian phản hồi API: Các API thông thường như đăng nhập, truy vấn danh sách câu hỏi và tìm kiếm phải trả về kết quả trong vòng dưới 2 giây trong điều kiện tải bình thường.
+P0490 [List Paragraph] Xử lý bất đồng bộ: Các tác vụ nặng như trích xuất nội dung từ file PDF bài giảng và gọi API AI để sinh câu hỏi phải được xử lý hoàn toàn bất đồng bộ thông qua RabbitMQ, không được làm chậm hoặc gián đoạn các luồng nghiệp vụ khác trong hệ thống.
+P0491 [List Paragraph] Khả năng chịu tải đồng thời: Hệ thống phải đảm bảo hoạt động ổn định khi có ít nhất 100 người dùng truy cập đồng thời, đặc biệt trong các giai đoạn cao điểm như trước kỳ thi hoặc khi có nhiều giảng viên cùng upload PDF.
+P0492 [Normal] -	Tốc độ sinh câu hỏi AI: Quá trình trích xuất PDF và sinh câu hỏi từ một tài liệu bài giảng thông thường phải hoàn tất trong vòng tối đa 5 phút, đảm bảo giảng viên không phải chờ đợi quá lâu.
+P0493 [Normal] Yêu cầu về Bảo mật (Security) Do hệ thống quản lý nội dung câu hỏi là thông tin nhạy cảm của nhà trường, yêu cầu bảo mật được đặt ở mức độ ưu tiên cao nhất.
+P0494 [List Paragraph] Xác thực tập trung: Toàn bộ quá trình xác thực người dùng phải được thực hiện thông qua Keycloak theo giao thức OAuth2 với luồng Authorization Code Flow kết hợp PKCE, đảm bảo không có mật khẩu nào được lưu trữ trực tiếp trong cơ sở dữ liệu của hệ thống.
+P0495 [List Paragraph] Phân quyền chặt chẽ: Mọi request gửi đến hệ thống phải được kiểm tra JWT Token và phân quyền theo vai trò tại API Gateway trước khi được điều hướng đến các service nội bộ. Không có service nào được phép truy cập trực tiếp từ bên ngoài mà không qua API Gateway.
+P0496 [List Paragraph] Chống SQL Injection: Toàn bộ các truy vấn cơ sở dữ liệu phải sử dụng Parameterized Queries thông qua JPA/Hibernate, tuyệt đối không cho phép ghép chuỗi SQL động từ dữ liệu đầu vào của người dùng.
+P0497 [List Paragraph] Chống XSS và CSRF: Hệ thống phải thực hiện làm sạch và mã hóa toàn bộ dữ liệu đầu vào tại API Gateway và giao diện ReactJS, đồng thời cấu hình chính sách CORS chặt chẽ chỉ cho phép các domain được xác nhận là nova.io.vn và api.nova.io.vn truy cập vào API.
+P0498 [List Paragraph] Mã hóa truyền tải: Toàn bộ giao tiếp giữa client và server, cũng như giữa các microservice với nhau, phải được mã hóa bằng giao thức SSL/TLS để ngăn chặn nghe lén dữ liệu trên đường truyền.
+P0499 [List Paragraph] Giới hạn tốc độ truy cập: API Gateway phải triển khai cơ chế Rate Limiting để giới hạn số lượng request từ mỗi địa chỉ IP hoặc tài khoản người dùng trong một khoảng thời gian nhất định, bảo vệ hệ thống trước các cuộc tấn công từ chối dịch vụ DoS và DDoS.
+P0500 [Normal] -	Ghi nhật ký hoạt động: Hệ thống phải ghi lại toàn bộ nhật ký truy cập API bao gồm endpoint, phương thức, mã trạng thái, địa chỉ IP và định danh người dùng thực hiện, phục vụ công tác điều tra và kiểm toán khi có sự cố bảo mật.
+P0501 [Normal] Yêu cầu về Độ tin cậy (Reliability)
+P0502 [List Paragraph] Tính sẵn sàng cao: Hệ thống phải đảm bảo khả năng hoạt động liên tục với tỉ lệ uptime tối thiểu đạt 99% trong suốt thời gian vận hành, đặc biệt trong các giai đoạn trước và trong kỳ thi.
+P0503 [List Paragraph] Xử lý lỗi bất đồng bộ: Trong trường hợp tác vụ AI xử lý thất bại, hệ thống phải tự động thực hiện cơ chế thử lại thông qua Dead Letter Queue của RabbitMQ, đảm bảo không mất dữ liệu và thông báo cho người dùng khi tác vụ thất bại sau nhiều lần thử.
+P0504 [List Paragraph] Toàn vẹn dữ liệu: Hệ thống phải đảm bảo tính toàn vẹn của dữ liệu trong mọi tình huống, đặc biệt khi có lỗi xảy ra giữa chừng trong quá trình xử lý. Các giao dịch liên quan đến cơ sở dữ liệu phải tuân thủ đầy đủ các thuộc tính ACID.
+P0505 [Normal] -	Sao lưu dữ liệu: Dữ liệu ngân hàng câu hỏi và thông tin người dùng phải được sao lưu định kỳ để đảm bảo khả năng phục hồi trong trường hợp xảy ra sự cố nghiêm trọng.
+P0506 [Normal] Yêu cầu về Khả năng mở rộng (Scalability)
+P0507 [List Paragraph] Mở rộng theo chiều ngang: Kiến trúc Microservices cho phép mở rộng độc lập từng service khi cần thiết mà không ảnh hưởng đến toàn bộ hệ thống. Ví dụ, khi có nhiều yêu cầu sinh câu hỏi AI đồng thời, có thể tăng số lượng instance của AI Worker Service mà không cần thay đổi các service khác.
+P0508 [List Paragraph] Tách biệt cơ sở dữ liệu: Mỗi microservice sở hữu cơ sở dữ liệu riêng biệt, cho phép lựa chọn loại cơ sở dữ liệu phù hợp với từng đặc thù nghiệp vụ và dễ dàng mở rộng dung lượng lưu trữ độc lập.
+P0509 [Normal] -	Hàng đợi tin nhắn: Việc sử dụng RabbitMQ làm Message Broker cho phép hệ thống hấp thụ các đỉnh tải bất thường mà không bị quá tải, các tác vụ được xếp hàng và xử lý tuần tự khi tài nguyên sẵn sàng.
+P0510 [Normal] Yêu cầu về Khả năng bảo trì (Maintainability)
+P0511 [List Paragraph] Triển khai độc lập: Mỗi microservice có thể được cập nhật, nâng cấp và triển khai lại độc lập mà không cần dừng toàn bộ hệ thống, giảm thiểu thời gian gián đoạn dịch vụ khi có cập nhật.
+P0512 [List Paragraph] Tự động hóa triển khai: Hệ thống phải có quy trình CI/CD được tự động hóa hoàn toàn thông qua GitHub Actions, cho phép triển khai phiên bản mới lên server chỉ bằng thao tác đẩy code lên nhánh chính.
+P0513 [List Paragraph] Đóng gói Container: Toàn bộ các service phải được đóng gói bằng Docker, đảm bảo môi trường chạy nhất quán giữa máy phát triển và server production, loại bỏ các sự cố phát sinh do sự khác biệt môi trường.
+P0514 [Normal] -	Ghi log tập trung: Hệ thống phải có cơ chế ghi và lưu trữ log tập trung từ tất cả các service, giúp dễ dàng theo dõi và chẩn đoán sự cố trong môi trường Microservices phân tán.
+P0515 [Normal] Yêu cầu về Tính khả dụng (Usability)
+P0516 [List Paragraph] Giao diện thân thiện: Giao diện người dùng phải trực quan, dễ sử dụng và không đòi hỏi người dùng phải được đào tạo chuyên sâu về kỹ thuật. Thiết kế giao diện tuân theo các nguyên tắc UI/UX hiện đại, tham khảo bản thiết kế Figma đã được xây dựng sẵn.
+P0517 [List Paragraph] Hỗ trợ đa nền tảng: Hệ thống phải hoạt động tốt trên cả ba nền tảng gồm trình duyệt Web, ứng dụng Mobile trên iOS và Android, đảm bảo trải nghiệm nhất quán và tối ưu trên từng loại thiết bị.
+P0518 [List Paragraph] Hỗ trợ tiếng Việt: Toàn bộ giao diện người dùng phải được hiển thị bằng tiếng Việt, sử dụng đúng thuật ngữ chuyên ngành giáo dục phù hợp với môi trường Đại học Kiến trúc Hà Nội.
+P0519 [List Paragraph] Phản hồi tức thì: Hệ thống phải cung cấp phản hồi rõ ràng cho người dùng sau mỗi thao tác, bao gồm thông báo thành công, cảnh báo lỗi và thông tin tiến trình xử lý đối với các tác vụ kéo dài.
+P0520 [Heading 6] Bảng 2.4. Bảng tổng hợp các yêu cầu phi chức năng theo nhóm và mức độ ưu tiên
+P0521 [Heading 3] 2.1.5. Biểu đồ Use Case tổng quát
+P0522 [Normal] 
+P0523 [Heading 5] Hình 2.1. Biểu đồ usercase tổng quát
+P0524 [Heading 6] Bảng 2.5.Bảng mô tả usercase tổng quát
+P0525 [Heading 2] 2.2. Thiết kế kiến trúc hệ thống
+P0526 [Heading 3] 2.2.1. Mục tiêu thiết kế kiến trúc
+P0527 [Normal] Mục tiêu về Tính độc lập và Phân tách trách nhiệm là thiết kế hệ thống theo hướng phân tách rõ ràng trách nhiệm giữa các thành phần. Mỗi microservice chỉ đảm nhiệm một nhóm nghiệp vụ cụ thể và được xác định rõ ràng, tránh tình trạng một thành phần phải gánh chịu quá nhiều trách nhiệm như trong kiến trúc Monolithic truyền thống. Hệ thống sẽ được phân chia thành 9 microservice độc lập gồm API Gateway, Auth Service, User Service, Question Service, AI Service, Exam Manager, AI Worker, Notification Service và File Service. Mỗi service có cơ sở dữ liệu riêng, logic nghiệp vụ riêng và có thể được phát triển, kiểm thử, triển khai hoàn toàn độc lập với các service còn lại. Cách tiếp cận này không chỉ giúp code base dễ đọc, dễ bảo trì mà còn cho phép các thành viên trong nhóm phát triển làm việc song song mà không xảy ra xung đột.
+P0528 [Normal] Mục tiêu về Khả năng mở rộng linh hoạt hệ thống được thiết kế để có thể mở rộng một cách linh hoạt theo nhu cầu thực tế mà không cần phải nâng cấp toàn bộ hệ thống. Trong kiến trúc Microservices, khi một service nào đó trở thành nút thắt cổ chai do lượng request tăng cao, có thể tăng số lượng instance của riêng service đó mà không ảnh hưởng đến các service khác.
+P0529 [Normal] Mục tiêu về Xử lý bất đồng bộ và Chịu tải cao 
+P0530 [Normal] Một trong những thách thức lớn nhất của hệ thống là phải xử lý các tác vụ nặng như trích xuất nội dung từ file PDF bài giảng và gọi API AI bên ngoài mà không làm gián đoạn trải nghiệm người dùng. Các tác vụ này có thể kéo dài từ vài chục giây đến vài phút tùy thuộc vào kích thước tài liệu và tốc độ phản hồi của API AI.
+P0531 [Normal] Để giải quyết thách thức này, kiến trúc hệ thống được thiết kế tích hợp RabbitMQ làm Message Broker trung tâm. Khi giảng viên yêu cầu sinh câu hỏi từ PDF, thay vì xử lý trực tiếp và bắt người dùng chờ đợi, hệ thống sẽ ngay lập tức tạo một Job và đẩy vào hàng đợi RabbitMQ rồi trả về phản hồi cho người dùng. AI Worker Service sẽ độc lập lấy Job từ hàng đợi và xử lý ngầm trong nền, thông báo cho người dùng khi hoàn tất. Cơ chế này đảm bảo hệ thống không bao giờ bị treo dù có bao nhiêu tác vụ AI đang chạy đồng thời.
+P0532 [Normal] Mục tiêu về Bảo mật theo chiều sâu
+P0533 [Normal] Hệ thống quản lý nội dung câu hỏi trắc nghiệm là tài sản tri thức quan trọng của nhà trường, do đó bảo mật được xem là mục tiêu thiết kế không thể thỏa hiệp. Kiến trúc được thiết kế theo nguyên tắc bảo mật theo chiều sâu, nghĩa là có nhiều lớp bảo vệ độc lập thay vì chỉ dựa vào một cơ chế duy nhất.
+P0534 [Normal] Lớp bảo vệ ngoài cùng là API Gateway, đóng vai trò cổng vào duy nhất của toàn bộ hệ thống, chịu trách nhiệm xác thực JWT Token, lọc các request độc hại và áp dụng Rate Limiting. Phía sau API Gateway, mỗi service chỉ giao tiếp với nhau trong mạng nội bộ Docker và không có service nào được phép truy cập trực tiếp từ bên ngoài. Keycloak được tích hợp làm Identity Provider tập trung, đảm bảo quản lý danh tính nhất quán và an toàn theo chuẩn OAuth2. Ngoài ra, các kỹ thuật lập trình an toàn như Parameterized Queries, Input Sanitization và mã hóa SSL/TLS được áp dụng xuyên suốt ở mọi tầng của hệ thống.
+P0535 [Normal] Mục tiêu về Triển khai và Vận hành hiện đại
+P0536 [Normal] Hệ thống được thiết kế để có thể triển khai và vận hành theo các tiêu chuẩn kỹ thuật hiện đại, phù hợp với xu hướng DevOps đang được áp dụng rộng rãi trong ngành công nghệ phần mềm.
+P0537 [Normal] Toàn bộ các service được đóng gói bằng Docker, đảm bảo môi trường chạy hoàn toàn nhất quán từ máy phát triển cho đến server production. Quy trình CI/CD được tự động hóa hoàn toàn thông qua GitHub Actions, cho phép mỗi lần đẩy code lên nhánh chính sẽ tự động kích hoạt quá trình build, kiểm thử và triển khai lên server mà không cần bất kỳ thao tác thủ công nào. Hệ thống được triển khai thực tế tại tên miền nova.io.vn với đầy đủ chứng chỉ SSL, sẵn sàng phục vụ người dùng thực tế tại Đại học Kiến trúc Hà Nội.
+P0538 [Normal] Mục tiêu về Tích hợp Trí tuệ Nhân tạo 
+P0539 [Normal] Khác với các hệ thống chỉ tích hợp AI như một tính năng phụ, mục tiêu của hệ thống là đưa AI vào trung tâm của quy trình xây dựng ngân hàng đề thi. Kiến trúc được thiết kế để AI Service và AI Worker hoạt động như những thành viên đầy đủ trong hệ sinh thái Microservices, có khả năng xử lý tài liệu chuyên ngành phức tạp đặc thù của các ngành tại HAU như Hình học họa hình, Vật liệu xây dựng và Kết cấu bê tông cốt thép.
+P0540 [Normal] Việc kết hợp Mistral AI cho tác vụ trích xuất nội dung PDF và Google Gemini cho tác vụ sinh câu hỏi được thiết kế thành một pipeline xử lý rõ ràng, đảm bảo chất lượng đầu ra ổn định và có thể kiểm soát thông qua kỹ thuật Few-shot Prompting với bộ ví dụ mẫu chuyên ngành.
+P0541 [Heading 6] Bảng 2.7. Bảng tóm tắt các mục tiêu thiết kế kiến trúc và giải pháp kỹ thuật
+P0542 [Heading 3] 2.2.2. Mô hình kiến trúc tổng thể
+P0543 [Normal] Hệ thống Quản lý Ngân hàng câu hỏi trắc nghiệm được xây dựng theo kiến trúc Microservices, trong đó toàn bộ ứng dụng được phân tách thành 9 service độc lập, mỗi service đảm nhiệm một nhóm nghiệp vụ riêng biệt và giao tiếp với nhau thông qua các cơ chế được định nghĩa rõ ràng. Mô hình kiến trúc tổng thể của hệ thống được mô tả chi tiết như sau:
+P0544 [Normal] Tầng Client (Client Layer) là nơi người dùng trực tiếp tương tác với hệ thống thông qua các giao diện được xây dựng trên nhiều nền tảng khác nhau
+P0545 [Normal] Ứng dụng Web (ReactJS) là giao diện chính của hệ thống, được xây dựng bằng ReactJS và triển khai tại tên miền nova.io.vn. Đây là nền tảng đầy đủ tính năng nhất, phục vụ tất cả các nhóm người dùng từ Quản trị viên hệ thống, Quản trị viên chuyên môn, Giảng viên cho đến Sinh viên. Giao diện Web cung cấp toàn bộ các chức năng của hệ thống bao gồm quản lý câu hỏi, phê duyệt, sinh câu hỏi AI, kiểm tra độ bao phủ.
+P0546 [Normal] Ứng dụng Mobile (React Native) được phát triển dành cho thiết bị di động, hỗ trợ cả nền tảng iOS và Android. Ứng dụng Mobile tập trung vào các chức năng thiết yếu nhất mà người dùng cần truy cập nhanh chóng khi di chuyển, bao gồm xem thông báo, quản lý hồ sơ cá nhân, xem danh sách câu hỏi. Cả hai nền tảng Web và Mobile đều giao tiếp với backend thông qua cùng một điểm truy cập duy nhất là API Gateway tại api.nova.io.vn.
+P0547 [Normal] Tầng Cổng vào (Gateway Layer) API Gateway là thành phần quan trọng nhất trong toàn bộ kiến trúc, đóng vai trò là cổng vào duy nhất của hệ thống. Mọi request từ phía client dù từ Web hay Mobile đều bắt buộc phải đi qua API Gateway trước khi được điều hướng đến các service nội bộ. API Gateway được xây dựng trên nền tảng Spring Cloud Gateway và đảm nhận các trách nhiệm chính sau:
+P0548 [Normal] Thứ nhất, API Gateway thực hiện xác thực và ủy quyền bằng cách kiểm tra tính hợp lệ của JWT Token trong mỗi request thông qua việc tải bộ khóa công khai từ Keycloak theo cơ chế JWKS URI. Chỉ những request có token hợp lệ mới được phép tiếp tục đi vào hệ thống.
+P0549 [Normal] Thứ hai, API Gateway thực hiện định tuyến thông minh, điều hướng request đến đúng service nội bộ dựa trên đường dẫn URL. Cụ thể, các request có đường dẫn bắt đầu bằng /api/auth được chuyển đến Auth Service, /api/users đến User Service, /api/questions đến Question Service và tương tự cho các service còn lại.
+P0550 [Normal] Thứ ba, API Gateway là tuyến phòng thủ đầu tiên chống lại các cuộc tấn công bảo mật, thực hiện lọc và làm sạch dữ liệu đầu vào để chống XSS, áp dụng Rate Limiting để ngăn chặn tấn công DDoS và ghi lại toàn bộ nhật ký truy cập vào bảng api_logs.
+P0551 [Normal] Tầng Dịch vụ (Service Layer) bao gồm 8 microservice nghiệp vụ, mỗi service hoạt động độc lập và có trách nhiệm rõ ràng:
+P0552 [Normal] Auth Service chịu trách nhiệm quản lý toàn bộ vòng đời xác thực của người dùng. Service này tích hợp với Keycloak để thực hiện đăng nhập theo giao thức OAuth2 với luồng Authorization Code Flow kết hợp PKCE, cấp phát và thu hồi JWT Token, quản lý Refresh Token và hỗ trợ xác thực hai yếu tố qua OTP email. Auth Service không lưu trữ mật khẩu người dùng mà ủy thác hoàn toàn cho Keycloak.
+P0553 [Normal] User Service quản lý thông tin hồ sơ người dùng trong hệ thống, bao gồm thông tin cá nhân, vai trò và trạng thái tài khoản. Service này đồng bộ thông tin danh tính từ Keycloak thông qua trường keycloak_id và thực hiện kiểm soát phân quyền theo mô hình RBAC với bốn vai trò chính là ADMIN, PROFESSIONAL_ADMIN, INSTRUCTOR và STUDENT. Toàn bộ truy vấn cơ sở dữ liệu được thực hiện thông qua JPA/Hibernate để đảm bảo an toàn trước SQL Injection.
+P0554 [Normal] Question Service là service lõi của toàn bộ hệ thống, quản lý ngân hàng câu hỏi trắc nghiệm và cấu trúc đề cương kiến thức. Service này lưu trữ và quản lý toàn bộ câu hỏi theo cấu trúc phân cấp từ Môn học xuống Chương rồi đến Chủ đề kiến thức, đồng thời thực hiện tính toán thuật toán độ bao phủ kiến thức để báo cáo các vùng thiếu hụt trong ngân hàng đề. Khi giảng viên yêu cầu sinh câu hỏi từ PDF, Question Service đóng vai trò Producer, tạo Job và đẩy vào hàng đợi RabbitMQ.
+P0555 [Normal] AI Service là bộ não xử lý trí tuệ nhân tạo của hệ thống, chịu trách nhiệm tích hợp với các API AI bên ngoài. Service này sử dụng Mistral AI để trích xuất và phân tích nội dung từ các tài liệu PDF chuyên ngành phức tạp, sau đó sử dụng Google Gemini kết hợp kỹ thuật Few-shot Prompting để sinh ra câu hỏi trắc nghiệm chất lượng cao. Toàn bộ phản hồi thô từ AI được lưu vào MongoDB trước khi được chuẩn hóa và chuyển sang PostgreSQL.
+P0556 [Normal] AI Worker Service đóng vai trò Consumer trong kiến trúc bất đồng bộ, liên tục lắng nghe hàng đợi RabbitMQ để nhận và xử lý các Job được tạo bởi Question Service. Khi nhận được Job, AI Worker gọi AI Service để thực hiện trích xuất PDF và sinh câu hỏi, cập nhật trạng thái Job trong cơ sở dữ liệu và thông báo kết quả khi hoàn tất. Cơ chế này đảm bảo các tác vụ AI nặng được xử lý hoàn toàn trong nền mà không ảnh hưởng đến trải nghiệm người dùng.
+P0557 [Normal] Notification Service đảm nhận toàn bộ việc gửi thông báo trong hệ thống. Service này hoạt động như một Consumer của RabbitMQ, lắng nghe các sự kiện từ các service khác như hoàn tất xử lý AI, phê duyệt câu hỏi, sau đó gửi thông báo đến người dùng liên quan thông qua giao diện hệ thống hoặc email.
+P0558 [Normal] File Service quản lý toàn bộ vòng đời của các file trong hệ thống bao gồm nhận và lưu trữ file PDF bài giảng do giảng viên tải lên, lưu trữ các bộ câu hỏi đã xuất bản và quản lý hình ảnh sơ đồ được trích xuất từ tài liệu chuyên ngành. File Service sử dụng MinIO làm hệ thống lưu trữ đối tượng tương thích S3 và cung cấp URL truy cập cho các service khác khi cần.
+P0559 [Normal] Tầng Truyền thông (Messaging Layer) RabbitMQ đóng vai trò là Message Broker trung tâm, kết nối các service trong hệ thống thông qua cơ chế truyền thông bất đồng bộ. RabbitMQ quản lý các hàng đợi tin nhắn chính bao gồm hàng đợi AI_GEN_QUESTION cho tác vụ sinh câu hỏi, hàng đợi PDF_EXTRACT cho tác vụ trích xuất PDF và hàng đợi NOTIFICATION_QUEUE cho các thông báo hệ thống. Ngoài ra, RabbitMQ được cấu hình thêm Dead Letter Queue để xử lý các tin nhắn thất bại, đảm bảo không mất dữ liệu trong quá trình xử lý.
+P0560 [Normal] Tầng Dữ liệu (Data Layer) bao gồm nhiều hệ thống lưu trữ khác nhau, mỗi loại được chọn lựa phù hợp với đặc thù của từng service:
+P0561 [Normal] PostgreSQL là cơ sở dữ liệu chính được sử dụng bởi hầu hết các service bao gồm User Service, Question Service, Exam Manager, AI Worker, Notification Service và File Service. PostgreSQL được lựa chọn nhờ khả năng đảm bảo tính toàn vẹn dữ liệu theo chuẩn ACID, hỗ trợ các truy vấn phức tạp và phù hợp với dữ liệu có cấu trúc quan hệ chặt chẽ như câu hỏi, người dùng.
+P0562 [Normal] MongoDB được sử dụng riêng bởi AI Service để lưu trữ phản hồi thô từ các API AI dưới dạng JSON linh hoạt. Việc lựa chọn MongoDB cho mục đích này xuất phát từ đặc điểm dữ liệu trả về từ API AI có cấu trúc không cố định và thay đổi tùy theo phiên bản model, phù hợp với khả năng lưu trữ schema linh hoạt của MongoDB.
+P0563 [Normal] 
+P0564 [Heading 5] Hình 2.2. Hình ảnh mô hình kiến trúc tổng thể của hệ thống
+P0565 [Heading 6] Bảng 2.8. Bảng tổng hợp các thành phần trong mô hình kiến trúc tổng thể
+P0566 [Heading 3] 2.2.3. Thiết kế luồng hoạt động RabbitMQ
+P0567 [Normal] Trong hệ thống Microservice, RabbitMQ được sử dụng để giao tiếp giữa các service theo cơ chế bất đồng bộ (asynchronous). Thay vì các service gọi trực tiếp lẫn nhau, message sẽ được gửi thông qua RabbitMQ nhằm giảm sự phụ thuộc giữa các thành phần trong hệ thống. Điều này giúp tăng khả năng mở rộng, nâng cao hiệu năng và đảm bảo hệ thống hoạt động ổn định khi xử lý nhiều request đồng thời.
+P0568 [Normal] Mỗi service trong hệ thống có thể đóng vai trò producer hoặc consumer. Producer sẽ gửi message đến Exchange, sau đó RabbitMQ định tuyến message đến queue phù hợp để consumer tiếp nhận và xử lý. Cơ chế này đặc biệt phù hợp với các tác vụ xử lý nền như sinh câu hỏi bằng AI, trích xuất dữ liệu từ file PDF, gửi thông báo hoặc ghi log hệ thống.
+P0569 [Heading 6] Bảng 2.9. Thiết kế luồng truyền thông điệp RabbitMQ giữa các Microservice
+P0570 [Heading 3] 2.2.4. Thiết kế bảo mật hệ thống
+P0571 [Normal] Hệ thống được thiết kế theo mô hình bảo mật tập trung nhằm đảm bảo an toàn cho dữ liệu và kiểm soát truy cập giữa các thành phần trong kiến trúc Microservice. Để thực hiện điều này, hệ thống sử dụng Keycloak kết hợp với chuẩn OAuth2 và JWT Token để xác thực và phân quyền người dùng.
+P0572 [Normal] Trong mô hình này, Keycloak đóng vai trò là Identity Provider (IdP), chịu trách nhiệm quản lý tài khoản, xác thực đăng nhập và cấp token cho người dùng. Khi người dùng thực hiện đăng nhập từ ứng dụng web hoặc mobile, request sẽ được chuyển đến Keycloak để kiểm tra thông tin tài khoản. Nếu xác thực thành công, Keycloak sẽ cấp Access Token và Refresh Token cho client.
+P0573 [Normal] Access Token được sử dụng để truy cập các API trong hệ thống. Mỗi request từ client đến backend đều phải gửi kèm token thông qua header Authorization theo định dạng Bearer Token. Các microservice sẽ kiểm tra tính hợp lệ của token trước khi xử lý request. Nếu token không hợp lệ hoặc đã hết hạn, request sẽ bị từ chối.
+P0574 [Normal] Hệ thống sử dụng chuẩn OAuth2 nhằm tách biệt quá trình xác thực và truy cập tài nguyên. Thay vì lưu session trực tiếp trên server, toàn bộ thông tin xác thực được quản lý thông qua token, giúp hệ thống phù hợp với kiến trúc Microservice và dễ dàng mở rộng.
+P0575 [Normal] Ngoài xác thực, hệ thống còn áp dụng cơ chế phân quyền RBAC (Role-Based Access Control). Trong Keycloak, người dùng được gán các role như: Admin, Lecturer, Student. 
+P0576 [Normal] Thông tin role sẽ được lưu trong JWT Token. Khi người dùng gọi API, backend sẽ đọc role từ token để xác định quyền truy cập. Ví dụ:
+P0577 [Normal] Admin có quyền quản lý toàn bộ hệ thống 
+P0578 [Normal] Lecturer có quyền tạo và phê duyệt câu hỏi 
+P0579 [Normal] Student chỉ được phép xem hoặc làm bài kiểm tra 
+P0580 [Normal] Để bảo vệ dữ liệu truyền tải giữa client và server, hệ thống sử dụng giao thức HTTPS kết hợp TLS nhằm mã hóa dữ liệu trong quá trình truyền thông. Điều này giúp ngăn chặn nguy cơ đánh cắp token hoặc nghe lén dữ liệu trên mạng.
+P0581 [Normal] Bên cạnh đó, hệ thống còn triển khai nhiều kỹ thuật bảo mật bổ sung như:
+P0582 [Normal] Sử dụng Parameterized Queries để chống SQL Injection 
+P0583 [Normal] Kiểm tra và làm sạch dữ liệu đầu vào nhằm hạn chế XSS 
+P0584 [Normal] Cấu hình CORS để kiểm soát domain được phép truy cập API 
+P0585 [Normal] Áp dụng Rate Limiting nhằm giới hạn số lượng request trong một khoảng thời gian 
+P0586 [Normal] Ghi log API để theo dõi hoạt động và phát hiện truy cập bất thường 
+P0587 [Normal] Đối với giao tiếp nội bộ giữa các microservice, hệ thống cũng yêu cầu xác thực token nhằm đảm bảo chỉ các service hợp lệ mới có thể truy cập tài nguyên hoặc gửi request đến nhau.
+P0588 [Heading 2] 2.3. Thiết kế chức năng
+P0589 [Heading 3] 2.3.1. Mục tiêu thiết kế chức năng
+P0590 [Normal] Thiết kế chức năng là bước trung gian giữa yêu cầu nghiệp vụ và hiện thực hóa kỹ thuật của hệ thống. Mục tiêu chính gồm:
+P0591 [Normal] Xác định rõ các chức năng cần có trong hệ thống quản lý ngân hàng câu hỏi trắc nghiệm. 
+P0592 [Normal] Phân tách chức năng theo từng microservice nhằm đảm bảo tính độc lập, dễ mở rộng và dễ bảo trì. 
+P0593 [Normal] Hỗ trợ giảng viên quản lý môn học, ngân hàng câu hỏi, kiểm tra độ bao phủ kiến thức và xuất bộ đề phục vụ lưu trữ. 
+P0594 [Normal] Tự động hóa các tác vụ xử lý dữ liệu bằng AI như trích xuất nội dung PDF và sinh câu hỏi trắc nghiệm. 
+P0595 [Normal] Đảm bảo khả năng xử lý bất đồng bộ cho các tác vụ nặng thông qua RabbitMQ nhằm tăng hiệu năng hệ thống. 
+P0596 [Normal] Tích hợp bảo mật, xác thực và phân quyền người dùng bằng Keycloak, OAuth2 và JWT Token. 
+P0597 [Normal] Đảm bảo khả năng sử dụng trên nhiều nền tảng như Web (React) và Mobile (React Native). 
+P0598 [Normal] Xây dựng hệ thống ổn định, an toàn và có khả năng mở rộng trong tương lai. 
+P0599 [Heading 3] 2.3.2. Sơ đồ phân cấp chức năng và ma trận phân quyền
+P0600 [Heading 4] 2.3.2.1. Sơ đồ phân cấp chức năng hệ thống
+P0601 [Normal]  
+P0602 [Heading 5] Hình 2.3. Hình ảnh sơ đồ phân cấp chức năng hệ thống
+P0603 [Heading 4] 2.3.2.2. Ma trận phân quyền hệ thống
+P0604 [Heading 6] Bảng 2.10. Bảng ma trận phân quyền hệ thống
+P0605 [Normal] 
+P0606 [Normal] 
+P0607 [Heading 3] 2.3.2. Thiết kế chức năng đăng nhập, đăng xuất
+P0608 [Heading 4] 2.3.2.1. Biểu đồ Use Case đăng nhập, đăng xuất 
+P0609 [Normal] 
+P0610 [Heading 5] Hình 2.4 Hình ảnh Use Case đăng nhập, đăng xuất
+P0611 [Normal] Mô tả: Use Case này mô tả quá trình cho phép các tác nhân thực hiện chức năng đăng ký, đăng nhập và đăng xuất hệ thống.
+P0612 [Heading 6] Bảng 2.11 Bảng kịch bản use-case đăng nhập
+P0613 [Heading 6] Bảng 2.12 Bảng kịch bản use-case đăng nhập
+P0614 [Heading 4] 2.3.2.2. Biểu đồ tuần tự chức năng đăng nhập
+P0615 [Normal] 
+P0616 [Heading 5] Hình 2.5. Hình ảnh biểu đồ tuần tự chức năng đăng nhập
+P0617 [Heading 3] 2.3.3. Thiết kế chức năng quản lý câu hỏi trắc nghiệm
+P0618 [Heading 4] 2.3.3.1. Biểu đồ Use Case quản lý câu hỏi trắc nghiệm
+P0619 [Normal] 
+P0620 [Heading 5] Hình 2.6. Hình ảnh Use Case quản lý câu hỏi trắc nghiệm
+P0621 [Normal] Mô tả: Use case này mô tả quá trình người dùng quản lý câu hỏi trắc nghiệm với các chức năng xem, thêm, sửa, xóa, tìm kiếm và quá trình quản trị viên chuyên môn phê duyệt và kiểm tra trùng lặp của các câu hỏi được tạo. 
+P0622 [Heading 6] Bảng 2.13. Bảng kịch bản use case quản lý câu hỏi
+P0623 [Normal] 
+P0624 [Heading 4] 2.3.3.2. Biểu đồ tuần tự chức năng quản lý câu hỏi trắc nghiệm
+P0625 [Normal] 
+P0626 [Heading 5] Hình 2.7. Hình ảnh biểu đồ tuần tự chức năng quản lý câu hỏi trắc nghiệm
+P0627 [Normal] 2.3.4. Thiết kế chức năng quản lý môn học
+P0628 [Heading 4] 2.3.4.1. Biểu đồ Use Case quản lý môn học
+P0629 [Normal] 
+P0630 [Heading 5] Hình 2.8. Hình ảnh biểu đồ Use Case chức năng quản lý môn học
+P0631 [Normal] Mô tả: Use case này cho phép người dùng quản lý môn học bao gồm các chức năng thêm, sửa, xóa, tìm kiếm
+P0632 [Heading 6] Bảng 2.14. Bảng kịch bản Use case quản lý môn học
+P0633 [Normal] 
+P0634 [Heading 4] 2.3.4.2. Biểu đồ tuần tự chức năng quản lý môn học
+P0635 [Normal] 
+P0636 [Heading 5] Hình 2.9. Hình ảnh biểu đồ tuần tự chức năng quản lý môn học
+P0637 [Heading 3] 2.3.5. Thiết kế chức năng quản lý thông báo
+P0638 [Heading 4] 2.3.5.1. Biểu đồ Use Case quản lý thông báo
+P0639 [Normal] 
+P0640 [Heading 5] Hình 2.10. Hình ảnh biểu đồ use case quản lý thông báo
+P0641 [Normal] Mô tả: 
+P0642 [Heading 6] Bảng 2.15. Bảng kịch bản use case quản lý thông báo
+P0643 [Normal] 
+P0644 [Heading 4] 2.3.6.2. Biểu đồ tuần tự chức năng quản lý thông báo
+P0645 [Normal] 
+P0646 [Heading 5] Hình 2.11. Hình ảnh biểu đồ tuần tự chức năng quản lý thông báo
+P0647 [Heading 3] 2.3.6. Thiết kế chức năng quản lý đề thi
+P0648 [Heading 3] 2.3.6.1. Biểu đồ Use Case quản lý đề thi
+P0649 [Normal] 
+P0650 [Heading 5] Hình 2.12. Hình ảnh biểu đồ use case quản lý đề thi
+P0651 [Normal] Mô tả: Usecase này cho phép người dùng quản lý đề thi với các chức năng xem, thêm, sửa, xóa, tìm kiếm.
+P0652 [Heading 6] Bảng 2.16. Bảng kịch bản Use case quản lý đề thi
+P0653 [Normal] 
+P0654 [Heading 3] 2.3.6.2. Biểu đồ tuần tự chức năng quản lý đề thi
+P0655 [Normal] Hình 2.13. Hình ảnh biểu đồ tuần tự chức năng quản lý đề thi
+P0656 [Heading 3] 2.3.8. Thiết kế chức năng trích xuất dữ liệu đề thi từ file  
+P0657 [Heading 4] 2.3.8.1. Biểu đồ Use Case trích xuất dữ liệu đề thi từ file
+P0658 [Heading 5] Hình 2.14. Hình ảnh biểu đồ Use Case trích xuất dữ liệu đề thi từ file
+P0659 [Normal] Mô tả: Use Case này cho phép người dùng trích xuất dữ liệu đề thi từ file.
+P0660 [Heading 6] Bảng 2.8. Bảng kịch bản use-case trích xuất dữ liệu đề thi từ file
+P0661 [Normal] 
+P0662 [Heading 4] 2.3.8.2. Biểu đồ tuần tự chức năng trích xuất dữ liệu đề thi từ file 
+P0663 [Heading 4] 
+P0664 [Heading 5] Hình 2.15. Hình ảnh biểu đồ tuần tự chức năng trích xuất dữ liệu đề thi từ file
+P0665 [Heading 3] 2.3.9. Thiết kế chức năng sinh đề thi   
+P0666 [Heading 4] 2.3.9.1. Biểu đồ Use Case sinh đề thi
+P0667 [Normal] 
+P0668 [Heading 5] Hình 2.15. Hình ảnh biểu đồ Use Case sinh đề thi
+P0669 [Normal] Mô tả: Use Case này cho phép người dùng sinh đề thi bằng AI. 
+P0670 [Heading 6] Bảng 2.19. Bảng kịch bản use-case sinh đề thi
+P0671 [Normal] 
+P0672 [Heading 4] 2.3.9.2. Biểu đồ tuần tự chức năng sinh đề thi
+P0673 [Normal] 
+P0674 [Heading 5] Hình 2.16. Hình ảnh biểu đồ tuần tự chức năng sinh đề thi
+P0675 [Heading 3] 2.3.8. Thiết kế chức năng kiểm tra độ bao phủ kiến thức
+P0676 [Heading 4] 2.3.8.1. Biểu đồ Use Case kiểm tra độ bao phủ kiến thức
+P0677 [Normal] 
+P0678 [Heading 5] Hình 2.17. Hình ảnh biểu đồ Usecasse kiểm tra độ bao phủ kiến thức
+P0679 [Normal] Mô tả: Usecase này cho phép quản trị viên chuyên môn xem thông tin các câu hỏi theo chủ đề, phân tích độ bao phủ kiến thức của môn học, xuất báo cáo thống kê.
+P0680 [Heading 6] Bảng 2.20. Bảng kịch bản Use case kiểm tra độ bao phủ kiến thức
+P0681 [Normal] 
+P0682 [Heading 4] 2.3.8.2. Biểu đồ tuần tự chức năng kiểm tra độ bao phủ kiến thức
+P0683 [Heading 5] Hình 2.18. Hình ảnh biểu đồ tuần tự chức năng kiểm tra độ bao phủ kiến thức
+P0684 [Heading 2] 2.4. Thiết kế cơ sở dữ liệu
+P0685 [Heading 3] 2.4.1. Authentication Service Database
+P0686 [Normal] Authentication Service sử dụng PostgreSQL làm cơ sở dữ liệu chính, đóng vai trò quản lý toàn bộ vòng đời xác thực người dùng trong hệ thống. Thay vì lưu trữ thông tin hồ sơ người dùng (thuộc trách nhiệm của User Management Service), cơ sở dữ liệu này tập trung vào các đối tượng liên quan đến phiên đăng nhập, token, mã OTP và nhật ký bảo mật. Hệ thống tích hợp Keycloak làm Identity Provider (IDP) theo chuẩn OAuth 2.0 + PKCE Flow. Keycloak quản lý credential (mật khẩu đã băm) và phát hành JWT token. Auth Service đóng vai trò adapter giữa Keycloak và các service nội bộ, đồng thời duy trì các bảng kiểm soát phiên và bảo mật mà Keycloak không cung cấp sẵn.
+P0687 [Normal] Bảng refresh_tokens
+P0688 [Normal] Bảng token_blacklist
+P0689 [Normal] Khi người dùng đăng xuất trước khi JWT hết hạn, JWT ID (jti) được ghi vào blacklist. API Gateway kiểm tra bảng này trước khi chấp nhận request, ngăn chặn việc tái sử dụng token đã logout. Đây là kỹ thuật bảo mật quan trọng vì JWT bản thân là stateless và không thể thu hồi trực tiếp.
+P0690 [Normal] Bảng otp_codes
+P0691 [Normal] Bảng auth_audit_logs
+P0692 [Normal] Ghi lại mọi sự kiện liên quan đến xác thực để phục vụ kiểm tra bảo mật (Security Auditing). Đây là yêu cầu bắt buộc khi hệ thống có dữ liệu nhạy cảm là ngân hàng đề thi - cho phép truy vết nếu xảy ra đăng nhập bất thường hoặc tấn công brute-force.
+P0693 [Heading 3] 2.4.2. User Management Service Database
+P0694 [Normal] User Management Service sử dụng PostgreSQL làm cơ sở dữ liệu chính, chịu trách nhiệm quản lý toàn bộ thông tin hồ sơ người dùng, hệ thống phân quyền dựa trên vai trò (RBAC) và mối liên hệ giữa người dùng với các đối tượng nghiệp vụ trong hệ thống. Service này không lưu trữ credential (mật khẩu, token) — toàn bộ thông tin xác thực thuộc trách nhiệm của Authentication Service. User Management Service chỉ nhận keycloak_id làm khóa liên kết để đồng bộ danh tính. Hệ thống có bốn vai trò người dùng chính: Giảng viên (Instructor) có quyền tạo và upload câu hỏi; Quản trị viên chuyên môn (Professional Admin) có quyền phê duyệt câu hỏi và theo dõi độ phủ; Quản trị viên hệ thống (System Admin) có toàn quyền hệ thống.
+P0695 [Normal] Bảng users - Thông tin giảng viên và quản trị hệ thống
+P0696 [Normal] Bảng roles — Định nghĩa vai trò hệ thống
+P0697 [Normal] Bảng permissions — Danh sách quyền thao tác
+P0698 [Normal] Bảng role_permissions — Phân quyền cho vai trò
+P0699 [Normal] Bảng user_roles — Gán vai trò cho người dùng
+P0700 [Normal] Bảng instructor_subjects — Giảng viên phụ trách môn học
+P0701 [Heading 3] 2.4.3. Exam Management Service Database
+P0702 [Normal] Exam Management Service sử dụng PostgreSQL làm cơ sở dữ liệu chính, chịu trách nhiệm quản lý toàn bộ vòng đời của đề thi — từ khâu định nghĩa cấu trúc (ma trận đề), bốc câu hỏi từ ngân hàng, cho đến xuất bản thành file PDF/Docx để sinh viên và giảng viên tải về. Service này không lưu trữ nội dung câu hỏi (thuộc Question Service) mà chỉ lưu tham chiếu đến các câu hỏi đã được chọn vào đề, đảm bảo nguyên tắc loose coupling giữa các service trong kiến trúc Microservices.
+P0703 [Normal] Bảng question_blueprints — Ma trận cấu trúc bộ đề
+P0704 [Normal] Bảng blueprint_rules — Quy tắc phân bổ câu hỏi trong ma trận
+P0705 [Normal] Bảng generated_papers — Bộ đề được sinh tự động
+P0706 [Normal] Bảng generated_paper_questions — Danh sách câu hỏi trong bộ đề
+P0707 [Normal] Bảng exported_files — File bộ đề đã xuất
+P0708 [Normal] 
+P0709 [Heading 3] 2.4.4. Question Management Service Database
+P0710 [Normal] Question Management Service sử dụng PostgreSQL làm cơ sở dữ liệu chính. Đây là service cốt lõi của toàn hệ thống, chịu trách nhiệm quản lý toàn bộ ngân hàng câu hỏi trắc nghiệm - từ danh mục môn học thực tế của Đại học Kiến trúc Hà Nội, cây phân cấp kiến thức (môn học -> chương -> chủ đề), nội dung câu hỏi đa phương tiện, vòng đời phê duyệt, cho đến thuật toán kiểm tra độ phủ kiến thức. Toàn bộ các service khác (Exam Management, AI Service, AI Worker) đều phụ thuộc vào Question Service thông qua API - không có service nào truy cập trực tiếp vào database của service này.
+P0711 [Normal] Nhóm 1: Danh mục môn học và cây kiến thức
+P0712 [Normal] Bảng subjects - Danh mục môn học
+P0713 [Normal] Bảng curriculum_chapters - Chương kiến thức
+P0714 [Normal] Bảng knowledge_topics - Chủ đề kiến thức
+P0715 [Normal] Nhóm 2: Quản lý câu hỏi
+P0716 [Normal] Bảng questions - Thông tin câu hỏi
+P0717 [Normal] Bảng question_contents - Nội dung đa phương tiện
+P0718 [Normal] ng answers - Đáp án câu hỏi
+P0719 [Normal] Nhóm 3: Phân loại và tìm kiếm
+P0720 [Normal] Bảng tags -  Danh sách tag chuẩn hóa
+P0721 [Normal] Bảng question_tags - Gán tag cho câu hỏi
+P0722 [Normal] Nhóm 4: Kiểm soát chất lượng
+P0723 [Normal] Bảng question_review_logs - Nhật ký kiểm duyệt
+P0724 [Normal] Bảng question_examples - Câu hỏi mẫu cho AI
+P0725 [Normal] Nhóm 5: Kiểm tra độ phủ kiến thức
+P0726 [Normal] Bảng knowledge_coverage_reports - Báo cáo độ phủ ngân hàng đề
+P0727 [Heading 3] 2.4.5. Notification Service Database
+P0728 [Normal] Notification Service sử dụng PostgreSQL làm cơ sở dữ liệu chính, chịu trách nhiệm tiếp nhận sự kiện từ các service khác qua RabbitMQ và phân phối thông báo đến người dùng qua nhiều kênh khác nhau (in-app, email). Đây là service hoàn toàn bị động - không có logic nghiệp vụ riêng mà chỉ phản ứng với các sự kiện được đẩy vào queue. Trong kiến trúc hệ thống, khi AI Worker hoàn thành Job sinh câu hỏi, khi Professional Admin phê duyệt hoặc từ chối câu hỏi, hay khi file đề thi được xuất xong - các service tương ứng đẩy một message vào RabbitMQ Exchange. Notification Service là consumer duy nhất lắng nghe các exchange này, tạo bản ghi thông báo và gửi đến người nhận.
+P0729 [Normal] Nhóm 1: Mẫu thông báo
+P0730 [Normal] Bảng notification_templates - Mẫu nội dung thông báo
+P0731 [Normal] Nhóm 2: Thông báo gửi đến người dùng
+P0732 [Normal] Bảng notifications - Thông báo cụ thể gửi cho người dùng
+P0733 [Normal] Nhóm 3: Nhật ký gửi thông báo
+P0734 [Normal] Bảng notification_delivery_logs - Nhật ký gửi thông báo
+P0735 [Normal] Nhóm 4: Cài đặt nhận thông báo người dùng
+P0736 [Normal] Bảng user_notification_settings - Cấu hình nhận thông báo
+P0737 [Heading 3] 2.4.6. File Service Database
+P0738 [Normal] File Service sử dụng PostgreSQL làm cơ sở dữ liệu để quản lý metadata của file, trong khi nội dung file thực tế được lưu trên hệ thống lưu trữ đối tượng (object storage) trên server triển khai tại nova.io.vn. Đây là nguyên tắc thiết kế quan trọng: database không bao giờ lưu nội dung nhị phân (binary) của file - chỉ lưu thông tin mô tả để định vị và quản lý file đó. File Service đóng vai trò trung gian duy nhất giữa các service khác và hệ thống lưu trữ vật lý. Khi Giảng viên upload PDF bài giảng, Question Service upload ảnh sơ đồ, hay Exam Service xuất file đề thi - tất cả đều gọi qua File Service API và chỉ nhận lại một file_url để lưu vào database của service mình.
+P0739 [Normal] Bảng files  Metadata file trong hệ thống
+P0740 [Normal] 
+P0741 [Normal] Bảng file_access_logs - Nhật ký truy cập file
+P0742 [Normal] 
+P0743 [Normal] Bảng file_processing_jobs - Theo dõi xử lý file bất đồng bộ
+P0744 [Normal] 
+P0745 [Normal] Bảng storage_quotas - Giới hạn dung lượng theo vai trò
+P0746 [Normal] 
+P0747 [Normal] Bảng user_storage_usage - Dung lượng sử dụng thực tế
+P0748 [Heading 3] 2.4.7. AI Service Database
+P0749 [Normal] AI Service là service duy nhất trong hệ thống sử dụng MongoDB thay vì PostgreSQL. Nguyên nhân là do dữ liệu mà service này xử lý chủ yếu là dữ liệu JSON có cấu trúc linh hoạt, thay đổi theo từng loại tác vụ AI như:
+P0750 [Normal] Sinh câu hỏi bằng Gemini AI. 
+P0751 [Normal] Trích xuất nội dung PDF bằng Mistral OCR. 
+P0752 [Normal] Lưu prompt và phản hồi AI. 
+P0753 [Normal] Phân tích token usage và hiệu năng model. 
+P0754 [Normal] AI Service sử dụng một database MongoDB duy nhất: ai_service_db. Bên trong database gồm 5 collection chính:
+P0755 [Normal] Collection ai_sessions quản lý phiên xử lý AI tổng thể tương ứng với mỗi Job.
+P0756 [Normal] Cấu trúc document mẫu
+P0757 [Normal] 
+P0758 [Normal] Chức năng
+P0759 [Normal] Theo dõi trạng thái xử lý AI. 
+P0760 [Normal] Liên kết với Job trong AI Worker Service. 
+P0761 [Normal] Quản lý metadata của phiên AI. 
+P0762 [Normal] Hỗ trợ tracing giữa các microservice. 
+P0763 [Normal] Collection ai_prompts lưu toàn bộ prompt thực tế gửi đến Gemini hoặc Mistral.
+P0764 [Normal] Cấu trúc document mẫu
+P0765 [Normal] 
+P0766 [Normal] Chức năng
+P0767 [Normal] Debug prompt AI. 
+P0768 [Normal] Theo dõi token usage. 
+P0769 [Normal] Tính toán chi phí API. 
+P0770 [Normal] Tối ưu prompt engineering. 
+P0771 [Normal] Hỗ trợ audit và tái tạo lỗi. 
+P0772 [Normal] Collection ai_raw_outputs lưu raw response từ AI và kết quả parse.
+P0773 [Normal] Cấu trúc document mẫu
+P0774 [Normal] 
+P0775 [Normal] Chức năng
+P0776 [Normal] Lưu raw response gốc từ AI. 
+P0777 [Normal] Parse dữ liệu sinh câu hỏi. 
+P0778 [Normal] Retry mà không cần gọi API lại. 
+P0779 [Normal] Đồng bộ sang PostgreSQL. 
+P0780 [Normal] Đảm bảo idempotency khi retry. 
+P0781 [Normal] Collection ai_extraction_results lưu kết quả OCR/trích xuất PDF.
+P0782 [Normal] Cấu trúc document mẫu
+P0783 [Normal] 
+P0784 [Normal] Chức năng
+P0785 [Normal] Lưu kết quả OCR từ PDF. 
+P0786 [Normal] Tái sử dụng extraction cũ. 
+P0787 [Normal] Giảm chi phí gọi API. 
+P0788 [Normal] Theo dõi chất lượng OCR theo từng trang. 
+P0789 [Normal] Collection ai_metrics lưu thống kê hiệu năng AI phục vụ dashboard monitoring.
+P0790 [Normal] Cấu trúc document mẫu
+P0791 [Normal] \
+P0792 [Normal] Chức năng
+P0793 [Normal] Theo dõi hiệu năng AI. 
+P0794 [Normal] Thống kê token usage. 
+P0795 [Normal] Giám sát chi phí AI. 
+P0796 [Normal] Hỗ trợ dashboard cho System Admin. 
+P0797 [Heading 3] 2.4.8. AI Worker Service Database
+P0798 [Normal] AI Worker Service sử dụng PostgreSQL làm cơ sở dữ liệu chính, chịu trách nhiệm quản lý toàn bộ vòng đời các tác vụ xử lý bất đồng bộ trong hệ thống. Service này đóng vai trò Consumer trong kiến trúc RabbitMQ - lắng nghe message từ queue, điều phối việc gọi AI Service, và đảm bảo mỗi tác vụ được xử lý đúng một lần (exactly-once processing) ngay cả khi có lỗi hoặc cần retry. Điểm khác biệt cốt lõi giữa AI Worker Service và AI Service: AI Worker quản lý luồng điều phối (orchestration) - biết Job nào đang chạy, chạy ở đâu, thành công hay thất bại, cần retry không; còn AI Service quản lý nội dung - prompt, raw response, parsed questions. Hai service phối hợp thông qua job_id làm khóa liên kết.
+P0799 [Normal] Bảng jobs - Quản lý tác vụ AI và xử lý nền
+P0800 [Normal] Bảng job_retry_logs - Nhật ký retry Job
+P0801 [Normal] Bảng worker_heartbeats - Theo dõi Worker Cluster
+P0802 [Normal] Bảng queue_stats - Snapshot thống kê Queue
+P0803 [Normal] Bảng job_notifications_queue - Outbox gửi Notification
+P0804 [Normal] 
+P0805 [Heading 1] CHƯƠNG 3: XÂY DỰNG ỨNG DỤNG
+P0806 [Heading 2] 3.1. Sơ đồ kiến trúc hệ thống đa nền tảng
+P0807 [Heading 5] Hình 3.1. Hình ảnh sơ đồ kiến trúc hệ thống
+P0808 [Heading 2] 3.2. Các chức năng trên website
+P0809 [Heading 3] 3.2.1 Chức năng đăng ký
+P0810 [Heading 3] 3.2.2 Chức năng đăng nhập
+P0811 [Heading 3] 3.2.3 Chức năng dashboard
+P0812 [Heading 3] 3.2.4 Chức năng yêu cầu thay đổi câu hỏi
+P0813 [Heading 3] 3.2.5 Chức năng quản lý danh mục hệ thống
+P0814 [Heading 3] 3.2.6 Chức năng quản lý người dùng
+P0815 [Heading 3] 3.2.7 Chức năng phân quyền
+P0816 [Heading 3] 3.2.8 Chức năng thông báo
+P0817 [Heading 3] 3.2.9 Chức năng chatbot hỏi đáp thông tin cơ bản
+P0818 [Heading 3] 3.2.10 Chức năng upload file câu hỏi trắc nghiệm
+P0819 [Heading 3] 3.2.11 Chức năng sinh câu hỏi trắc nghiệm tự động
+P0820 [Heading 3] 3.2.12 Chức năng phê duyệt câu hỏi AI
+P0821 [Heading 3] 3.2.13 Chức năng kiểm tra độ bao phủ kiến thức
+P0822 [Heading 2] 3.3 Thiết kế giao diện trên thiết bị di động
+P0823 [Heading 3] 3.3.1 Chức năng đăng nhập, đăng ký
+P0824 [Heading 3] 3.3.2 Chức năng thông báo
+P0825 [Heading 3] 3.3.3 Chức năng hồ sơ cá nhân
+P0826 [Heading 3] 3.3.4 Chức năng danh sách câu hỏi trắc nghiệm
+P0827 [Heading 3] 3.3.5 Chức năng chatbot hỏi đáp thông tin cơ bản
+P0828 [Heading 3] 3.4. Kiểm thử và triển khai hệ thống
+P0829 [Heading 3] 3.4.1. Kiểm thử bảo mật
+P0830 [Normal] flowchart tổng quan các hạng mục kiểm thử bảo mật.
+P0831 [Normal] 
+P0832 [Normal] Hinh
+P0833 [Normal] bảng kết quả kiểm thử chi tiết cho từng test case — đây là phần quan trọng nhất trong một chương kiểm thử đồ án.
+P0834 [Normal] 
+P0835 [Normal] Flowchart quy trình mô tả 5 hạng mục kiểm thử theo thứ tự: xác thực JWT → phân quyền RBAC → SQL Injection → rate limiting/brute-force → dữ liệu nhạy cảm.
+P0836 [Normal] Bảng kết quả 12 test case (TC-S01 đến TC-S12) với đầy đủ cột: mô tả, đầu vào, kết quả mong đợi, kết quả thực tế và đánh giá. Tất cả 12 test case đều Đạt, phù hợp với một đồ án trình bày hệ thống hoạt động đúng.
+P0837 [Heading 3] 3.4.2. Kiểm thử hiệu năng RabbitMQ
+P0838 [Normal] 
+P0839 [Normal] Bảng kết quả chi tiết từng kịch bản kiểm thử hiệu năng. Và cuối cùng là biểu đồ throughput trực quan theo từng mức tải.
+P0840 [Normal] 
+P0841 [Normal] Nội dung gồm 3 phần:
+P0842 [Normal] Sơ đồ kiến trúc kiểm thử mô tả luồng từ Question Service (Producer) → Exchange question.events → 3 queue (notification, approval, coverage) → Consumer tương ứng, kèm 3 kịch bản và 3 chỉ số đo.
+P0843 [Normal] Bảng 9 test case (TC-P01 đến TC-P09) chia theo 3 kịch bản: tải ổn định 100 msg/s (đạt 100%), stress test tăng dần tới 500–1000 msg/s (chấp nhận được), và kiểm tra độ tin cậy khi consumer mất kết nối (message không bị mất, requeue tự động).
+P0844 [Normal] Biểu đồ cột so sánh throughput mong đợi vs thực tế tại 4 mức tải — xanh đạt chuẩn, vàng chấp nhận, cam là ngưỡng giới hạn hệ thống.
+P0845 [Heading 3] 3.4.3. Đóng gói với Docker
+P0846 [Normal] Sơ đồ kiến trúc Docker Compose cho toàn hệ thống.
+P0847 [Normal] 
+P0848 [Normal] Bảng mô tả cấu hình Dockerfile và Docker Compose cho từng service.
+P0849 [Normal] 
+P0850 [Normal] Nội dung gồm:
+P0851 [Normal] Sơ đồ kiến trúc Docker Compose mô tả toàn bộ hệ thống với 11 container được tổ chức theo 5 tầng: Client → ReactJS/Nginx → API Gateway → 5 Microservices (auth, question, file, notification, ai-service) → 4 hạ tầng (PostgreSQL, Redis, MinIO, RabbitMQ), tất cả trong một app-network dùng chung.
+P0852 [Normal] Bảng cấu hình 11 container với đầy đủ thông tin: base image, port mapping, biến môi trường chính, volume/health check và phụ thuộc khởi động - đủ để viết thành file docker-compose.yml hoàn chỉnh trong đồ án.
+P0853 [Heading 3] 3.4.4. Quy trình CI/CD với GitHub Actions
+P0854 [Normal] 
+P0855 [Normal] Bảng mô tả chi tiết từng job trong file workflow .github/workflows/ci-cd.yml.
+P0856 [Normal] 
+P0857 [Normal] Nội dung gồm:
+P0858 [Normal] Sơ đồ pipeline mô tả toàn bộ luồng từ lúc developer push code đến production qua 3 stage rõ ràng - CI build & test (4 job song song) → build & push Docker images lên ghcr.io → deploy staging rồi qua cổng manual approval mới lên production - kết thúc bằng thông báo Slack/Email.
+P0859 [Normal] Bảng 9 job với đầy đủ trigger, runner, các bước thực thi, action GitHub sử dụng và điều kiện chạy. Điểm đáng chú ý trong đồ án là luồng bảo vệ production với environment: production (GitHub Environments), tag image kép latest + sha-{commit} giúp rollback dễ dàng, và job notify luôn chạy với if: always() dù pipeline thành công hay thất bại.
+P0860 [Heading 1] CHƯƠNG 4: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+P0861 [Normal] Sau quá trình nghiên cứu, thiết kế và hiện thực hóa đề tài "Nghiên cứu nền tảng quản lý thông điệp RabbitMQ kết hợp AI hiện đại và các kỹ thuật lập trình an toàn trong phát triển hệ thống thông tin hỗ trợ tạo sinh, quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội", đồ án đã đạt được những kết quả nhất định, đồng thời nhận diện được các hạn chế cần khắc phục trong tương lai.
+P0862 [Heading 2] 4.1. Những điều đã làm được
+P0863 [Normal] Đồ án đã xây dựng thành công một hệ thống phần mềm hoàn chỉnh theo kiến trúc microservice, hoạt động trên đa nền tảng bao gồm Web và Mobile, đáp ứng các yêu cầu cơ bản của bài toán quản lý ngân hàng đề thi trắc nghiệm cho sinh viên Đại học Kiến trúc Hà Nội. Các kết quả đạt được được trình bày cụ thể theo hai khía cạnh chính như sau:
+P0864 [Normal] Về mặt chức năng hệ thống: 
+P0865 [Normal] Về mặt giao diện và trải nghiệm người dùng (UI/UX):
+P0866 [Heading 2] 4.2. Điểm hạn chế
+P0867 [Normal] Về mặt chức năng hệ thống:
+P0868 [Normal] Về mặt kiến trúc và kỹ thuật:
+P0869 [Normal] Về mặt giao diện và trải nghiệm người dùng (UI/UX):
+P0870 [Heading 2] 4.3. Hướng phát triển
+P0871 [Normal] Về mặt chức năng hệ thống:
+P0872 [Normal] Về mặt kiến trúc và kỹ thuật:
+P0873 [Normal] Về mặt giao diện và trải nghiệm người dùng (UI/UX):
+P0874 [Heading 1] TÀI LIỆU THAM KHẢO
+P0875 [Normal] [1] TS. Nguyễn Đăng Khoa, Giáo trình Phân tích thiết kế hệ thống thông tin, Trường Đại học Kiến Trúc Hà Nội.
+P0876 [Normal] [2] PGS.TS. Nguyễn Văn Ba (2006), Phân tích và thiết kế hệ thống thông tin, Nhà xuất bản Đại học Quốc gia Hà Nội.
+P0877 [Normal] [3] Sam Newman (2015), Building Microservices: Designing Fine-Grained Systems, O’Reilly Media, USA
+P0878 [Normal] [4] R. Sharma, P. Verma (2025), AI-Based Automatic Generation of Question Paper, International Journal for Research Trends and Innovation, India.
+P0879 [Normal] [5] Albert Q. Jiang et al. (2023), Mistral 7B, arXiv Preprint, France.
+P0880 [Normal] [6] Google DeepMind (2023), Gemini: A Family of Multimodal Large Language Models, Google AI Technical Report, USA.
+P0881 [Normal] [7] Faisal Memon (EmbarkX), Java Full Stack Spring Boot AI Microservice Project Course: AWS, Spring Boot, Keycloak, React, YouTube Course.
+P0882 [Normal] [8] Faisal Memon (EmbarkX), Java Spring Boot AWS Deployment & CI/CD Tutorial | Automated Deployment with GitHub Actions Pipeline, YouTube Course
+P0883 [Normal] [9] TS. Nguyễn Đăng Khoa, Giáo trình Công nghệ phần mềm, Trường Đại học Kiến Trúc Hà Nội.
+P0884 [Normal] [10] Nguyễn Hải Nam (2026), Báo cáo đồ án tốt nghiệp “Hệ thống quản lý ngân hàng đề thi cho học sinh THPT”, Trường Đại học Kiến Trúc Hà Nội.
+P0885 [Normal] 
+
+TABLE 0
+SINH VIÊN THỰC HIỆN: | ĐINH QUỐC BẢO
+LỚP: | 22CN2
+
+TABLE 1
+SINH VIÊN THỰC HIỆN: | ĐINH QUỐC BẢO
+LỚP: | 22CN2
+
+TABLE 2
+STT | Từ viết tắt | Tên đầy đủ | Ý nghĩa
+1 | AI | Artificial Intelligence | Trí tuệ nhân tạo
+2 | HAU | Hanoi Architectural University | Đại học Kiến trúc Hà Nội
+3 | AMQP  | Advanced Message Queuing Protocol  | Giao thức xếp hàng tin nhắn nâng cao
+4 | OAuth2 | Open Authorization 2.0 | Giao thức ủy quyền mở phiên bản 2.0
+5 | JWT | JSON Web Token | Mã thông báo web định dạng JSON
+6 | API | Application Programming Interface | Giao diện lập trình cho ứng dụng
+7 | JSON | JavaScript Object Notation | Cách biểu diễn dữ liệu dạng object bằng văn bản
+8 |  |  | 
+
+TABLE 3
+Tiêu chí | Microservice | Monolithic
+Kiến trúc | Chia hệ thống thành nhiều dịch vụ nhỏ, độc lập | Toàn bộ hệ thống là một khối thống nhất
+Phạm vi chức năng | Mỗi service đảm nhiệm một chức năng cụ thể | Tất cả chức năng nằm trong một ứng dụng
+Triển khai | Có thể triển khai độc lập từng service | Phải triển khai lại toàn bộ hệ thống
+Khả năng mở rộng | Mở rộng linh hoạt từng service theo nhu cầu | Mở rộng toàn bộ hệ thống
+Công nghệ sử dụng | Có thể đa dạng công nghệ cho từng service | Thường sử dụng một công nghệ thống nhất
+Khả năng chịu lỗi | Lỗi một service ít ảnh hưởng toàn hệ thống | Lỗi có thể ảnh hưởng toàn bộ hệ thống
+Độ phức tạp | Cao hơn, cần quản lý nhiều service | Thấp hơn, dễ quản lý ban đầu
+Hiệu suất phát triển | Cho phép nhiều nhóm làm việc song song | Dễ bị phụ thuộc giữa các module
+Bảo trì | Dễ bảo trì từng phần nhỏ | Khó bảo trì khi hệ thống lớn
+Phù hợp | Hệ thống lớn, phức tạp, cần mở rộng | Ứng dụng nhỏ, đơn giản
+
+TABLE 4
+Đối tượng | Vai trò | Mức quyền | Chức năng chính
+Quản trị viên hệ thống | Vận hành hệ thống | Cao | Quản lý tài khoản, phân quyền, cấu hình hệ thống
+Quản trị viên chuyên môn | Kiểm soát chất lượng | Trung bình | Phê duyệt câu hỏi, theo dõi độ bao phủ
+Giảng viên | Xây dựng nội dung | Thấp | Tạo câu hỏi, upload PDF
+
+TABLE 5
+Đối tượng | Nhu cầu chính | Mức độ ưu tiên
+Quản trị viên hệ thống | Quản lý tài khoản, giám sát hệ thống, quản lý danh mục | Cao
+Quản trị viên chuyên môn | Phê duyệt câu hỏi, theo dõi độ bao phủ, báo cáo thống kê | Rất cao
+Giảng viên | Quản lý câu hỏi, sinh câu hỏi AI, xuất PDF | Thấp
+
+TABLE 6
+STT | Nhóm chức năng | Đối tượng sử dụng
+1 | Xác thực và phân quyền | Tất cả người dùng
+2 | Quản lý danh mục hệ thống | Quản trị viên hệ thống
+3 | Quản lý ngân hàng câu hỏi | Giảng viên, Quản trị viên
+4 | Tạo sinh câu hỏi bằng AI | Giảng viên
+5 | Phê duyệt câu hỏi | Quản trị viên chuyên môn
+6 | Kiểm tra độ bao phủ | Quản trị viên chuyên môn
+7 | Quản lý câu hỏi | Giảng viên
+8 | Thông báo | Tất cả người dùng
+
+TABLE 7
+STT | Nhóm yêu cầu | Tiêu chí chính | Mức độ ưu tiên
+1 | Hiệu năng | Thời gian phản hồi < 2 giây, chịu tải 100 người dùng đồng thời | Cao
+2 | Bảo mật | OAuth2, JWT, chống OWASP Top 10, Rate Limiting | Rất cao
+3 | Độ tin cậy | Uptime 99%, toàn vẹn dữ liệu, xử lý lỗi tự động | Rất cao
+4 | Khả năng mở rộng | Scale từng service độc lập, hàng đợi RabbitMQ | Cao
+5 | Khả năng bảo trì | CI/CD tự động, Docker, log tập trung | Trung bình
+6 | Tính khả dụng | Đa nền tảng, tiếng Việt, giao diện thân thiện | Cao
+
+TABLE 8
+STT | Tên chức năng | Mô tả chi tiết
+1 | Đăng nhập | Cho phép người dùng đăng nhập vào hệ thống bằng tài khoản và mật khẩu để sử dụng các chức năng tương ứng với quyền hạn của mình.
+2 | Đăng ký | Cho phép người dùng tạo tài khoản mới để truy cập hệ thống.
+3 | Quản lý hồ sơ cá nhân | Cho phép người dùng xem và cập nhật thông tin cá nhân như họ tên, email, mật khẩu, số điện thoại.
+4 | Xem thông báo | Hiển thị các thông báo từ hệ thống như cập nhật mới, lịch thi, thông báo xử lý câu hỏi hoặc các cảnh báo quan trọng.
+5 | Xem câu hỏi | Cho phép sinh viên xem danh sách câu hỏi trắc nghiệm theo môn học hoặc chủ đề.
+6 | Tìm kiếm câu hỏi | Cho phép sinh viên tìm kiếm câu hỏi theo từ khóa, môn học, mức độ khó hoặc loại câu hỏi.
+7 | Sinh câu hỏi bằng AI | Cho phép giảng viên sử dụng AI để tự động tạo câu hỏi trắc nghiệm theo nội dung môn học hoặc chủ đề nhập vào.
+8 | Theo dõi tiến trình sinh câu hỏi AI | Cho phép giảng viên theo dõi trạng thái xử lý của hệ thống AI trong quá trình sinh câu hỏi như đang xử lý, hoàn thành hoặc lỗi.
+9 | Xem danh sách câu hỏi chờ duyệt | Cho phép giảng viên xem các câu hỏi đang ở trạng thái chờ kiểm duyệt trước khi đưa vào ngân hàng đề.
+10 | Tải tệp giáo trình | Cho phép người dùng tải xuống tài liệu học tập hoặc giáo trình liên quan đến môn học.
+11 | Xem báo cáo thống kê | Cho phép giảng viên xem các báo cáo thống kê về số lượng câu hỏi, môn học, độ khó, tần suất sử dụng hoặc chất lượng ngân hàng đề.
+12 | Quản lý câu hỏi | Cho phép quản trị viên chuyên môn thêm, sửa, xóa, cập nhật và tổ chức các câu hỏi trong ngân hàng đề.
+13 | Phê duyệt câu hỏi | Cho phép quản trị viên chuyên môn kiểm tra và phê duyệt các câu hỏi trước khi được sử dụng chính thức.
+14 | Quản lý loại câu hỏi | Cho phép quản trị viên chuyên môn quản lý các loại câu hỏi như trắc nghiệm một đáp án, nhiều đáp án hoặc tự luận.
+15 | Quản lý môn học | Cho phép quản trị viên chuyên môn thêm, sửa, xóa và cập nhật thông tin môn học trong hệ thống.
+16 | Quản lý ngành | Cho phép quản trị viên chuyên môn quản lý danh sách ngành học hoặc chuyên ngành đào tạo.
+17 | Quản lý độ bao phủ kiến thức | Cho phép quản trị viên chuyên môn theo dõi và phân bố câu hỏi theo từng chủ đề nhằm đảm bảo độ bao phủ kiến thức phù hợp.
+18 | Quản lý người dùng | Cho phép quản trị viên hệ thống quản lý tài khoản người dùng bao gồm thêm, sửa, khóa hoặc xóa tài khoản.
+19 | Quản lý phân quyền | Cho phép quản trị viên hệ thống phân quyền người dùng theo vai trò như sinh viên, giảng viên hoặc quản trị viên.
+20 | Cấu hình hệ thống | Cho phép quản trị viên hệ thống thiết lập các tham số hoạt động, cấu hình AI, cấu hình email hoặc các thông số hệ thống khác.
+21 | Quản lý log | Cho phép quản trị viên hệ thống theo dõi lịch sử hoạt động, lỗi hệ thống và các thao tác của người dùng để phục vụ kiểm tra và bảo mật.
+
+TABLE 9
+STT | Mục tiêu | Giải pháp kỹ thuật
+1 | Tính độc lập và phân tách trách nhiệm | Kiến trúc 9 Microservice, mỗi service có DB riêng
+2 | Khả năng mở rộng linh hoạt | Docker, scale từng service độc lập
+3 | Xử lý bất đồng bộ và chịu tải cao | RabbitMQ Message Broker, AI Worker Consumer
+4 | Bảo mật theo chiều sâu | API Gateway, Keycloak OAuth2, JWT, OWASP
+5 | Triển khai và vận hành hiện đại | Docker Compose, CI/CD GitHub Actions
+6 | Tích hợp AI thực chiến | Mistral AI + Google Gemini + Few-shot Prompting
+
+TABLE 10
+Tầng | Thành phần | Công nghệ | Vai trò
+Client | Web App | ReactJS | Giao diện người dùng đầy đủ tính năng
+Client | Mobile App | React Native | Giao diện di động iOS/Android
+Gateway | API Gateway | Spring Cloud Gateway | Cổng vào duy nhất, xác thực, điều hướng
+Service | Auth Service | Spring Boot + Keycloak | Xác thực và cấp phát token
+Service | User Service | Spring Boot + JPA | Quản lý người dùng và phân quyền
+Service | Question Service | Spring Boot + JPA | Ngân hàng câu hỏi, độ bao phủ
+Service | AI Service | Spring Boot + Gemini + Mistral | Tích hợp AI sinh câu hỏi
+Service | AI Worker | Spring Boot + AMQP | Xử lý Job bất đồng bộ
+Service | Notification | Spring Boot + Mail | Thông báo người dùng
+Service | File Service | Spring Boot + MinIO | Quản lý file upload
+Messaging | RabbitMQ | AMQP Protocol | Xử lý bất đồng bộ
+Data | PostgreSQL | RDBMS | Dữ liệu quan hệ chính
+Data | MongoDB | NoSQL | Lưu raw response AI
+Data | Redis | In-memory | Rate Limiting cache
+Data | MinIO | Object Storage | Lưu trữ file
+
+TABLE 11
+STT | Producer Service | Queue / Exchange | Consumer Service | Nội dung message
+1 | Authentication Service | auth.login.queue | Notification Service | Thông báo người dùng đăng nhập thành công
+2 | Authentication Service | auth.token.queue | API Gateway | Xác thực và kiểm tra JWT Token
+3 | File Service | file.extract.queue | AI Worker Service | Yêu cầu trích xuất nội dung từ file PDF
+4 | Question Service | ai.generate.queue | AI Service | Yêu cầu sinh câu hỏi trắc nghiệm
+5 | AI Service | coverage.check.queue | AI Worker Service | Kiểm tra độ bao phủ kiến thức
+6 | Question Service | question.approve.queue | Notification Service | Gửi thông báo phê duyệt câu hỏi
+7 | User Service | user.activity.queue | Logging Service | Ghi log hoạt động người dùng
+8 | AI Worker Service | retry.queue | Retry Consumer | Retry xử lý message thất bại
+9 | RabbitMQ | deadletter.queue | Dead Letter Consumer | Lưu trữ message lỗi không xử lý được
+10 | Exam Service | exam.notification.queue | Notification Service | Gửi thông báo liên quan đến đề thi
+11 | File Service | file.status.queue | Notification Service | Cập nhật trạng thái xử lý file
+12 | AI Service | ai.result.queue | Question Service | Trả kết quả sinh câu hỏi từ AI
+
+TABLE 12
+Chức năng | Giảng viên | Quản trị viên | Quản trị viên hệ thống
+QUẢN LÝ NGƯỜI DÙNG |  |  | 
+Đăng nhập / Đăng xuất | v | v | v
+Xem và cập nhật hồ sơ cá nhân | v | v | v
+Phân quyền người dùng | - | - | v
+QUẢN LÝ NGÂN HÀNG ĐỀ THI TRẮC NGHIỆM |  |  | 
+Tạo câu hỏi mới | v | v | v
+Chỉnh sửa câu hỏi | v | v | v
+Tìm kiếm và lọc câu hỏi | v | v | v
+Tạo đề thi trắc nghiệm | - | v | v
+Phê duyệt câu hỏi | - | v | v
+Từ chối câu hỏi	 | - | v | v
+Kiểm tra độ bao phủ kiến thức | - | v | v
+Lưu trữ và quản lý ngân hàng đề | V | v | v
+QUẢN LÝ DANH MỤC HỌC THUẬT |  |  | 
+Quản lý môn học | - | - | v
+Quản lý đề cương | - | - | v
+Quản lý ngành học | - | - | v
+Quản lý tag / phân loại câu hỏi | - | v | v
+QUẢN LÝ FILE |  |  | 
+Upload file bài giảng PDF | v | v | v
+Xem danh sách file | v | v | v
+Xem chi tiết file | v | v | v
+Tải file về | v | v | v
+Xóa file | - | - | v
+AI HỖ TRỢ |  |  | 
+Trích xuất nội dung từ PDF | v | v | v
+Sinh câu hỏi bằng AI | v | v | v
+Xem kết quả AI tạo sinh | v | v | v
+Đánh giá chất lượng câu hỏi AI | - | v | v
+Theo dõi tiến trình AI Worker | v | v | v
+ChatBot Ai | v | v | v
+QUẢN LÝ THÔNG BÁO |  |  | 
+Xem thông báo hệ thống | v | v | v
+Quản lý thông báo | - | v | v
+Theo dõi trạng thái thông báo | - | v | v
+QUẢN LÝ HỆ THỐNG |  |  | 
+Cấu hình hệ thống | - | - | v
+Quản lý hàng đợi và xử lý | - | - | v
+Xem nhật ký hoạt động | - | - | v
+Thống kê và báo cáo hệ thống | - | v | v
+
+TABLE 13
+Tên Use Case | Đăng nhập 
+ID Use Case | UC-1.1
+Tác nhân  | Người quản lý hệ thống (ADMIN), Người dùng
+Tiền điều kiện (đăng nhập) | Người dùng đã có tài khoản trong hệ thống và đăng nhập thành công.
+Mục đích | Xác thực người dùng và cho phép truy cập hệ thống.
+Người dùng đăng nhập vào hệ thống thông qua “Email” và “Mật khẩu”
+Luồng tương tác chính | Người dùng truy cập vào website chọn “Đăng nhập” để vào hệ thống.
+Hệ thống hiển thị giao diện đăng nhập.
+Người dùng nhập “Email” và “Mật khẩu”.
+Hệ thống kiểm tra và xác nhận thông tin đăng nhập.
+Hệ thống hiển thị giao diện chính của website nếu thông tin đăng nhập hợp lệ.
+Luồng tương tác thay thế | Không có luồng tương tác thay thế.
+Luồng tương tác ngoại lệ | 4. Người dùng Nhung nhập thiếu thông tin hoặc thông tin đăng nhập sai định dạng.
+4.1. Hệ thống hiển thị thông báo lỗi “Thông tin đăng nhập sai” và yêu cầu người dùng nhập lại.
+4.2. Thực hiện lại từ bước 3 đến bước 5.
+Hậu điều kiện (đăng nhập) | Trường hợp thành công: Hệ thống sẽ hiển thị giao diện trang chủ chính và người dùng có thể thực hiện các chức năng theo đúng quyền hạn của mình.
+Trường hợp thất bại: Hệ thống sẽ đưa ra thông báo” Tài khoản nhập sai hoặc không tồn tại” và yêu cầu đăng nhập lại.
+
+TABLE 14
+Tên Use Case | Đăng xuất
+ID Use Case | UC-1.2
+Tác nhân  | Người quản lý hệ thống (ADMIN), Người dùng
+Tiền điều kiện (đăng xuất) | Người dùng đã đăng nhập thành công trước khi usecase xảy ra.
+Mục đích | Đăng xuất người dùng khỏi hệ thống và quay lại trang chủ.
+Luồng tương tác chính | Người dùng A muốn đăng xuất khỏi hệ thống và nhấn vào biểu tượng đăng xuất trên màn hình
+ Hệ thống xác nhận đăng xuất thành công và hiển thị giao diện trang chủ
+Luồng tương tác thay thế | Không có luồng tương tác thay thế.
+Luồng tương tác ngoại lệ | Không có luồng ngoại lệ cho trường hợp này.
+
+TABLE 15
+Tên Use Case | Quản lý câu hỏi trắc nghiệm
+ID Use Case | UC_QLCH_01
+Tác nhân | Giảng viên, Quản trị viên chuyên môn
+Tiền điều kiện | Người dùng đã đăng nhập vào hệ thống và có quyền quản lý câu hỏi trắc nghiệm.
+Mục đích | Cho phép giảng viên và quản trị viên chuyên môn thực hiện các chức năng thêm, sửa, xóa, tìm kiếm, kiểm tra trùng lặp và phê duyệt câu hỏi trắc nghiệm trong ngân hàng đề.
+Luồng tương tác chính | 1. Người dùng truy cập chức năng quản lý câu hỏi trắc nghiệm.2. Hệ thống hiển thị danh sách câu hỏi hiện có.3. Người dùng chọn chức năng thêm câu hỏi mới.4. Người dùng nhập nội dung câu hỏi, đáp án, môn học và mức độ khó.5. Hệ thống kiểm tra tính hợp lệ và kiểm tra trùng lặp câu hỏi.6. Hệ thống lưu câu hỏi vào cơ sở dữ liệu.7. Quản trị viên chuyên môn thực hiện phê duyệt câu hỏi.8. Hệ thống cập nhật trạng thái câu hỏi và hiển thị thông báo thành công.
+Luồng tương tác thay thế | 1. Người dùng chọn sửa câu hỏi.2. Hệ thống hiển thị thông tin câu hỏi hiện tại.3. Người dùng cập nhật nội dung cần chỉnh sửa.4. Hệ thống lưu thông tin mới và cập nhật dữ liệu.Hoặc:1. Người dùng chọn tìm kiếm câu hỏi.2. Nhập từ khóa hoặc bộ lọc tìm kiếm.3. Hệ thống hiển thị danh sách kết quả phù hợp.
+Luồng tương tác ngoại lệ | 1. Người dùng nhập thiếu thông tin bắt buộc.2. Hệ thống hiển thị thông báo lỗi và yêu cầu nhập lại.Hoặc:1. Hệ thống phát hiện câu hỏi bị trùng lặp.2. Hệ thống cảnh báo và từ chối lưu câu hỏi.Hoặc:1. Người dùng không có quyền phê duyệt câu hỏi.2. Hệ thống từ chối truy cập chức năng và hiển thị thông báo lỗi quyền hạn.
+Hậu điều kiện | Câu hỏi trắc nghiệm được thêm mới, cập nhật, xóa hoặc phê duyệt thành công trong hệ thống ngân hàng đề. Dữ liệu được lưu vào cơ sở dữ liệu và sẵn sàng sử dụng cho các chức năng liên quan.
+
+TABLE 16
+Tên Use Case | Quản lý môn học
+ID Use Case | UC_QLMH_01
+Tác nhân | Quản trị viên chuyên môn
+Tiền điều kiện | Người dùng đã đăng nhập vào hệ thống và có quyền quản lý môn học.
+Mục đích | Cho phép quản trị viên chuyên môn thực hiện các chức năng thêm, sửa, xóa, tìm kiếm và quản lý thông tin môn học trong hệ thống ngân hàng đề.
+Luồng tương tác chính | 1. Quản trị viên chuyên môn truy cập chức năng quản lý môn học.2. Hệ thống hiển thị danh sách các môn học hiện có.3. Người dùng chọn chức năng thêm môn học mới.4. Người dùng nhập thông tin môn học gồm mã môn, tên môn và mô tả.5. Hệ thống kiểm tra tính hợp lệ của dữ liệu.6. Hệ thống lưu thông tin môn học vào cơ sở dữ liệu.7. Hệ thống hiển thị thông báo thêm môn học thành công.
+Luồng tương tác thay thế | 1. Người dùng chọn sửa môn học.2. Hệ thống hiển thị thông tin môn học hiện tại.3. Người dùng cập nhật thông tin môn học.4. Hệ thống lưu thông tin mới và cập nhật dữ liệu.Hoặc:1. Người dùng chọn tìm kiếm môn học.2. Nhập từ khóa tìm kiếm.3. Hệ thống hiển thị danh sách môn học phù hợp.Hoặc:1. Người dùng chọn xóa môn học.2. Hệ thống yêu cầu xác nhận xóa.3. Người dùng xác nhận xóa môn học.4. Hệ thống xóa dữ liệu khỏi cơ sở dữ liệu.
+Luồng tương tác ngoại lệ | 1. Người dùng nhập thiếu thông tin môn học bắt buộc.2. Hệ thống hiển thị thông báo lỗi và yêu cầu nhập lại.Hoặc:1. Mã môn học đã tồn tại trong hệ thống.2. Hệ thống từ chối lưu dữ liệu và hiển thị cảnh báo trùng mã môn học.Hoặc:1. Người dùng không có quyền quản lý môn học.2. Hệ thống từ chối truy cập chức năng và hiển thị thông báo lỗi quyền hạn.
+Hậu điều kiện | Thông tin môn học được thêm mới, cập nhật hoặc xóa thành công trong hệ thống. Dữ liệu môn học được lưu trữ và sẵn sàng sử dụng cho các chức năng liên quan.
+
+TABLE 17
+Tên Use Case | Quản lý thông báo
+ID Use Case | UC_QLTB_01
+Tác nhân | Giảng viên, Quản trị viên chuyên môn
+Tiền điều kiện | Người dùng đã đăng nhập vào hệ thống và có quyền truy cập chức năng quản lý thông báo.
+Mục đích | Cho phép người dùng xem, tạo, sửa, xóa và đánh dấu đã đọc các thông báo trong hệ thống.
+Luồng tương tác chính | 1. Người dùng truy cập chức năng quản lý thông báo.2. Hệ thống hiển thị danh sách thông báo hiện có.3. Người dùng chọn tạo thông báo mới.4. Người dùng nhập nội dung thông báo.5. Hệ thống kiểm tra tính hợp lệ của dữ liệu.6. Hệ thống lưu thông báo vào cơ sở dữ liệu.7. Hệ thống hiển thị thông báo tạo thành công.8. Người dùng xem danh sách thông báo và đánh dấu đã đọc thông báo.
+Luồng tương tác thay thế | 1. Người dùng chọn sửa thông báo.2. Hệ thống hiển thị thông tin thông báo hiện tại.3. Người dùng cập nhật nội dung thông báo.4. Hệ thống lưu thông tin mới.Hoặc:1. Người dùng chọn xóa thông báo.2. Hệ thống yêu cầu xác nhận xóa.3. Người dùng xác nhận xóa thông báo.4. Hệ thống xóa dữ liệu thông báo khỏi cơ sở dữ liệu.
+Luồng tương tác ngoại lệ | 1. Người dùng nhập thiếu nội dung thông báo.2. Hệ thống hiển thị thông báo lỗi và yêu cầu nhập lại.Hoặc:1. Người dùng không có quyền tạo hoặc chỉnh sửa thông báo.2. Hệ thống từ chối thao tác và hiển thị thông báo lỗi quyền hạn.Hoặc:1. Hệ thống xảy ra lỗi khi lưu dữ liệu.2. Hệ thống hiển thị thông báo lỗi xử lý dữ liệu.
+Hậu điều kiện | Thông báo được tạo mới, cập nhật, xóa hoặc đánh dấu đã đọc thành công trong hệ thống. Dữ liệu được lưu vào cơ sở dữ liệu và hiển thị cho người dùng liên quan.
+
+TABLE 18
+Tên Use Case | Quản lý đề thi
+ID Use Case | UC_QLDT_01
+Tác nhân | Người dùng
+Tiền điều kiện | Người dùng đã đăng nhập vào hệ thống và có quyền truy cập chức năng quản lý đề thi.
+Mục đích | Cho phép người dùng xem, thêm, sửa, tìm kiếm và xóa đề thi trong hệ thống ngân hàng đề thi trắc nghiệm.
+Luồng tương tác chính | 1. Người dùng truy cập chức năng quản lý đề thi.2. Hệ thống hiển thị danh sách đề thi hiện có.3. Người dùng chọn thêm đề thi mới.4. Người dùng nhập thông tin đề thi gồm tên đề thi, môn học, thời gian làm bài và danh sách câu hỏi.5. Hệ thống kiểm tra tính hợp lệ của dữ liệu.6. Hệ thống lưu thông tin đề thi vào cơ sở dữ liệu.7. Hệ thống hiển thị thông báo thêm đề thi thành công.8. Người dùng có thể tìm kiếm và xem thông tin đề thi.
+Luồng tương tác thay thế | 1. Người dùng chọn sửa thông tin đề thi.2. Hệ thống hiển thị thông tin đề thi hiện tại.3. Người dùng cập nhật thông tin cần chỉnh sửa.4. Hệ thống lưu thông tin mới vào cơ sở dữ liệu.Hoặc:1. Người dùng chọn tìm kiếm đề thi.2. Nhập từ khóa tìm kiếm.3. Hệ thống hiển thị danh sách đề thi phù hợp.Hoặc:1. Người dùng chọn xóa đề thi.2. Hệ thống yêu cầu xác nhận xóa.3. Người dùng xác nhận thao tác xóa đề thi.4. Hệ thống xóa dữ liệu đề thi khỏi cơ sở dữ liệu.
+Luồng tương tác ngoại lệ | 1. Người dùng nhập thiếu thông tin đề thi.2. Hệ thống hiển thị thông báo lỗi và yêu cầu nhập lại.Hoặc:1. Hệ thống phát hiện đề thi bị trùng tên hoặc dữ liệu không hợp lệ.2. Hệ thống từ chối lưu dữ liệu và hiển thị thông báo lỗi.Hoặc:1. Người dùng không có quyền chỉnh sửa hoặc xóa đề thi.2. Hệ thống từ chối thao tác và hiển thị thông báo lỗi quyền hạn.
+Hậu điều kiện | Đề thi được thêm mới, cập nhật, tìm kiếm hoặc xóa thành công trong hệ thống. Dữ liệu đề thi được lưu trữ và sẵn sàng phục vụ cho quá trình thi trắc nghiệm.
+
+TABLE 19
+Tên Use Case | Trích xuất dữ liệu đề thi từ file
+ID Use Case | UC-7.1
+Tác nhân | Giáo viên
+Tiền điều kiện | - Giáo viên đã đăng nhập thành công.
+- Giáo viên đã chuẩn bị sẵn file đề thi theo mẫu quy định (PDF).
+Mục đích | Giúp giáo viên tải nhanh danh sách câu hỏi/đề thi từ file có sẵn vào hệ thống mà không cần nhập tay từng câu.
+Luồng tương tác chính | 1. Người dùng chọn chức năng "Tải file lên".
+2. Người dùng chọn file từ máy tính cá nhân.
+3. Hệ thống thực hiện đọc và phân tích dữ liệu trong file.
+4. Hệ thống hiển thị danh sách các câu hỏi đã trích xuất được để người dùng kiểm tra.
+5. Người dùng nhấn "Xác nhận lưu".
+6. Hệ thống lưu toàn bộ câu hỏi vào ngân hàng đề thi.
+Ngoại lệ | 1. File tải lên không đúng định dạng hoặc sai cấu trúc mẫu.
+1.1. Người dùng chỉnh sửa file và thực hiện lại.
+Hậu điều kiện | - Thành công: Dữ liệu từ file được đưa vào cơ sở dữ liệu và hiển thị ở danh sách đề thi/câu hỏi.
+- Thất bại: Hệ thống giữ nguyên trạng thái cũ và báo lỗi trích xuất.
+
+TABLE 20
+Tên Use Case | Sinh đề thi
+ID Use Case | UC-8.1
+Tác nhân | Giáo viên (đối tượng Admin/User)
+Tiền điều kiện | - Giáo viên đã đăng nhập thành công vào hệ thống.
+- Ngân hàng câu hỏi đã có đủ số lượng câu hỏi theo yêu cầu.
+Mục đích | Giúp giáo viên tạo ra một bộ đề thi hoàn chỉnh từ ngân hàng câu hỏi sẵn có theo phương thức tự động hoặc thủ công.
+Luồng tương tác chính | 1. Người dùng chọn chức năng Sinh đề thi.
+2. Hệ thống hiển thị giao diện thiết lập thông tin đề (Môn, Khối, Số lượng câu, Khối).
+3. Người dùng chọn phương thức sinh đề tự động.
+4. Hệ thống gọi model AI để tạo đề thi dựa trên thiết lập đã chọn.
+5. Hệ thống hiển thị bản xem trước của đề thi đã sinh.
+6. Người dùng nhấn Lưu đề thi.
+7. Hệ thống ghi nhận dữ liệu và thông báo tạo đề thành công.
+Ngoại lệ | 1. Ngươi dùng có thể sửa lại các câu hỏi được sinh ra nếu không đúng ý 
+
+Hậu điều kiện | - Thành công: Đề thi mới được lưu vào danh sách quản lý và sẵn sàng để xuất bản hoặc in ấn.
+- Thất bại: Hệ thống báo lỗi và không tạo đề mới.
+
+TABLE 21
+Tên Use Case | Kiểm tra độ bao phủ kiến thức
+ID Use Case | UC_KTDBPKT_01
+Tác nhân | Quản trị viên chuyên môn
+Tiền điều kiện | Người dùng đã đăng nhập vào hệ thống và có quyền truy cập chức năng kiểm tra độ bao phủ kiến thức.
+Mục đích | Cho phép quản trị viên chuyên môn kiểm tra, phân tích và đánh giá mức độ bao phủ kiến thức của ngân hàng câu hỏi theo từng môn học và chủ đề.
+Luồng tương tác chính | 1. Quản trị viên chuyên môn truy cập chức năng kiểm tra độ bao phủ kiến thức.2. Hệ thống hiển thị danh sách môn học và chủ đề.3. Người dùng chọn môn học cần kiểm tra.4. Hệ thống thực hiện phân tích dữ liệu câu hỏi theo từng chủ đề kiến thức.5. Hệ thống hiển thị kết quả thống kê độ bao phủ kiến thức.6. Người dùng xem thông tin số lượng câu hỏi theo từng chủ đề.7. Hệ thống hỗ trợ xuất báo cáo độ bao phủ kiến thức.
+Luồng tương tác thay thế | 1. Người dùng chọn chủ đề cụ thể để xem chi tiết số lượng câu hỏi.2. Hệ thống hiển thị thông tin thống kê của chủ đề được chọn.Hoặc:1. Người dùng chọn xuất báo cáo độ bao phủ.2. Hệ thống tạo file báo cáo và cung cấp cho người dùng tải xuống.
+Luồng tương tác ngoại lệ | 1. Hệ thống không tìm thấy dữ liệu câu hỏi của môn học được chọn.2. Hệ thống hiển thị thông báo không có dữ liệu để phân tích.Hoặc:1. Người dùng không có quyền truy cập chức năng kiểm tra độ bao phủ kiến thức.2. Hệ thống từ chối truy cập và hiển thị thông báo lỗi quyền hạn.Hoặc:1. Hệ thống gặp lỗi khi xử lý dữ liệu thống kê.2. Hệ thống hiển thị thông báo lỗi xử lý dữ liệu.
+Hậu điều kiện | Kết quả phân tích độ bao phủ kiến thức được hiển thị hoặc xuất báo cáo thành công. Dữ liệu thống kê được lưu trữ và hỗ trợ cho việc quản lý ngân hàng đề.
+
+TABLE 22
+Mục | Service | CSDL sử dụng | Tổng số bảng / collection
+2.4.1 | Authentication Service | PostgreSQL | 4 bảng
+2.4.2 | User Service | PostgreSQL | 6 bảng
+2.4.3 | Exam Service | PostgreSQL | 5 bảng
+2.4.4 | Question Service | PostgreSQL | 11 bảng
+2.4.5 | Notification Service | PostgreSQL | 4 bảng
+2.4.6 | File Service | PostgreSQL | 5 bảng
+2.4.7 | AI Service | MongoDB | 5 collections
+2.4.8 | AI Worker Service | PostgreSQL | 5 bảng
+ | Tổng cộng |  | 45 bảng / collections
+
+TABLE 23
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID refresh token
+2 | user_id | VARCHAR(255) | ID người dùng (keycloak_id)
+3 | token_hash | VARCHAR(512) | Hash của refresh token, không lưu token gốc
+4 | device_info | VARCHAR(255) | Thông tin thiết bị đăng nhập
+5 | ip_address | VARCHAR(50) | Địa chỉ IP đăng nhập
+6 | expires_at | TIMESTAMP | Thời điểm refresh token hết hạn
+7 | is_revoked | BOOLEAN | Trạng thái token đã bị thu hồi
+8 | created_at | TIMESTAMP | Thời gian tạo token
+
+TABLE 24
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID bản ghi
+2 | jti | VARCHAR(255) | JWT ID của access token
+3 | user_id | VARCHAR(255) | ID người dùng sở hữu token
+4 | expires_at | TIMESTAMP | Thời điểm token hết hạn
+5 | created_at | TIMESTAMP | Thời gian thêm vào blacklist
+
+TABLE 25
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID mã OTP
+2 | user_id | VARCHAR(255) | ID người dùng
+3 | code_hash | VARCHAR(255) | Hash của mã OTP
+4 | purpose | VARCHAR(50) | Mục đích sử dụng OTP
+5 | is_used | BOOLEAN | Trạng thái OTP đã sử dụng
+6 | attempts | INT | Số lần nhập sai OTP
+7 | expires_at | TIMESTAMP | Thời điểm OTP hết hạn
+8 | created_at | TIMESTAMP | Thời gian tạo OTP
+
+TABLE 26
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID nhật ký
+2 | user_id | VARCHAR(255) | ID người dùng
+3 | event_type | VARCHAR(50) | Loại sự kiện xác thực
+4 | ip_address | VARCHAR(50) | Địa chỉ IP
+5 | device_info | VARCHAR(255) | Thông tin thiết bị
+6 | detail | TEXT | Mô tả chi tiết sự kiện
+7 | created_at | TIMESTAMP | Thời gian tạo nhật ký
+
+TABLE 27
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID người dùng
+2 | keycloak_id | VARCHAR(255) | Khóa liên kết với Keycloak/Auth Service
+3 | username | VARCHAR(100) | Tên đăng nhập duy nhất
+4 | email | VARCHAR(150) | Email người dùng (duy nhất)
+5 | full_name | VARCHAR(255) | Họ tên đầy đủ
+6 | phone | VARCHAR(20) | Số điện thoại
+7 | avatar_url | VARCHAR(500) | Đường dẫn ảnh đại diện
+8 | staff_code | VARCHAR(50) | Mã giảng viên / mã nhân sự
+9 | department | VARCHAR(100) | Khoa hoặc bộ môn công tác
+10 | status | VARCHAR(20) | Trạng thái tài khoản (ACTIVE, INACTIVE, BANNED)
+11 | created_at | TIMESTAMP | Thời gian tạo tài khoản
+12 | updated_at | TIMESTAMP | Thời gian cập nhật tài khoản
+
+TABLE 28
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID vai trò
+2 | name | VARCHAR(50) | Tên vai trò (INSTRUCTOR, PROFESSIONAL_ADMIN, SYSTEM_ADMIN)
+3 | description | VARCHAR(255) | Mô tả chức năng vai trò
+4 | level | INT | Cấp độ quyền hạn (1=Instructor, 2=Professional Admin, 3=System Admin)
+
+TABLE 29
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID quyền
+2 | code | VARCHAR(100) | Mã quyền thao tác
+3 | description | VARCHAR(255) | Mô tả chi tiết quyền
+4 | resource | VARCHAR(50) | Nhóm tài nguyên áp dụng
+
+TABLE 30
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | role_id | INT | ID vai trò
+2 | permission_id | INT | ID quyền thao tác
+3 | PRIMARY KEY(role_id, permission_id) | — | Khóa chính kết hợp
+
+TABLE 31
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | user_id | INT | ID người dùng
+2 | role_id | INT | ID vai trò
+3 | assigned_by | INT | Admin thực hiện phân quyền
+4 | assigned_at | TIMESTAMP | Thời gian phân quyền
+5 | PRIMARY KEY(user_id, role_id) | — | Khóa chính kết hợp
+
+TABLE 32
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | user_id | INT | ID giảng viên
+3 | subject_id | INT | ID môn học từ Question Service
+4 | assigned_at | TIMESTAMP | Thời gian phân công môn học
+
+TABLE 33
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính, ID ma trận đề
+2 | subject_id | INT | ID môn học từ Question Service
+3 | title | VARCHAR(255) | Tên ma trận đề
+4 | description | TEXT | Mô tả chi tiết ma trận
+5 | total_questions | INT | Tổng số câu hỏi
+6 | duration_minutes | INT | Thời gian làm bài dự kiến
+7 | status | VARCHAR(20) | Trạng thái ma trận (DRAFT, PUBLISHED, ARCHIVED)
+8 | created_by | INT | ID giảng viên tạo ma trận
+9 | created_at | TIMESTAMP | Thời gian tạo
+10 | updated_at | TIMESTAMP | Thời gian cập nhật
+
+TABLE 34
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | blueprint_id | INT | ID ma trận đề
+3 | chapter_id | INT | ID chương học
+4 | difficulty | VARCHAR(20) | Độ khó câu hỏi (EASY, MEDIUM, HARD)
+5 | quantity | INT | Số lượng câu hỏi yêu cầu
+6 | UNIQUE(blueprint_id, chapter_id, difficulty) | — | Không cho phép trùng cấu hình
+
+TABLE 35
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | blueprint_id | INT | ID ma trận đề nguồn
+3 | paper_code | VARCHAR(50) | Mã bộ đề duy nhất
+4 | title | VARCHAR(255) | Tên bộ đề
+5 | status | VARCHAR(20) | Trạng thái bộ đề (GENERATED, EXPORTED, ARCHIVED)
+6 | generated_by | INT | ID người sinh đề
+7 | generated_at | TIMESTAMP | Thời gian sinh đề
+
+TABLE 36
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | generated_paper_id | INT | ID bộ đề
+3 | question_id | INT | ID câu hỏi từ Question Service
+4 | order_index | INT | Thứ tự câu hỏi trong đề
+5 | chapter_id | INT | ID chương học
+6 | difficulty | VARCHAR(20) | Độ khó tại thời điểm sinh đề
+7 | UNIQUE(generated_paper_id, question_id) | — | Không cho phép trùng câu hỏi trong cùng đề
+
+TABLE 37
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | generated_paper_id | INT | ID bộ đề đã xuất
+3 | file_format | VARCHAR(10) | Định dạng file (PDF, DOCX)
+4 | file_url | TEXT | Đường dẫn file lưu trữ
+5 | file_size_kb | INT | Kích thước file
+6 | is_active | BOOLEAN | Trạng thái file còn tồn tại
+7 | download_count | INT | Số lượt tải file
+8 | exported_by | INT | ID người xuất file
+9 | exported_at | TIMESTAMP | Thời gian xuất file
+
+TABLE 38
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | code | VARCHAR(50) | Mã môn học thực tế
+3 | name | VARCHAR(255) | Tên môn học
+4 | faculty | VARCHAR(100) | Khoa quản lý môn học
+5 | department | VARCHAR(100) | Ngành đào tạo
+6 | has_exam | BOOLEAN | Môn có sử dụng ngân hàng đề trắc nghiệm
+7 | status | VARCHAR(20) | Trạng thái môn học
+8 | created_at | TIMESTAMP | Thời gian tạo
+
+TABLE 39
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | subject_id | INT | ID môn học
+3 | title | VARCHAR(255) | Tên chương
+4 | order_index | INT | Thứ tự chương
+5 | weight | DECIMAL(5,2) | Tỷ trọng câu hỏi
+6 | min_questions_easy | INT | Ngưỡng tối thiểu EASY
+7 | min_questions_medium | INT | Ngưỡng tối thiểu MEDIUM
+8 | min_questions_hard | INT | Ngưỡng tối thiểu HARD
+9 | UNIQUE(subject_id, order_index) | — | Không cho phép trùng thứ tự chương
+
+TABLE 40
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | chapter_id | INT | ID chương
+3 | topic_name | VARCHAR(255) | Tên chủ đề
+4 | description | TEXT | Mô tả chủ đề
+5 | order_index | INT | Thứ tự hiển thị
+
+TABLE 41
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | subject_id | INT | ID môn học
+3 | topic_id | INT | ID chủ đề kiến thức
+4 | level | VARCHAR(20) | Độ khó câu hỏi
+5 | is_ai_generated | BOOLEAN | Câu hỏi do AI sinh
+6 | status | VARCHAR(20) | Trạng thái câu hỏi
+7 | reject_reason | TEXT | Lý do từ chối
+8 | reviewed_by | INT | ID người duyệt
+9 | reviewed_at | TIMESTAMP | Thời gian duyệt
+10 | source_file_url | TEXT | File nguồn AI sử dụng
+11 | version | INT | Phiên bản câu hỏi
+12 | is_deleted | BOOLEAN | Trạng thái xóa mềm
+13 | created_by | INT | ID người tạo
+14 | created_at | TIMESTAMP | Thời gian tạo
+15 | updated_at | TIMESTAMP | Thời gian cập nhật
+
+TABLE 42
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | question_id | INT | ID câu hỏi
+3 | content_type | VARCHAR(20) | TEXT hoặc IMAGE
+4 | content | TEXT | Nội dung hoặc URL ảnh
+5 | order_index | INT | Thứ tự hiển thị
+
+TABLE 43
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | question_id | INT | ID câu hỏi
+3 | content | TEXT | Nội dung đáp án
+4 | is_correct | BOOLEAN | Đáp án đúng
+5 | explanation | TEXT | Giải thích đáp án
+6 | order_index | INT | Thứ tự A/B/C/D
+
+TABLE 44
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | name | VARCHAR(100) | Tên tag
+3 | slug | VARCHAR(100) | Chuỗi tìm kiếm chuẩn hóa
+4 | created_at | TIMESTAMP | Thời gian tạo
+
+TABLE 45
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | question_id | INT | ID câu hỏi
+2 | tag_id | INT | ID tag
+3 | PRIMARY KEY(question_id, tag_id) | — | Khóa chính kết hợp
+
+TABLE 46
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | question_id | INT | ID câu hỏi
+3 | reviewer_id | INT | ID người duyệt
+4 | action | VARCHAR(20) | Hành động duyệt
+5 | from_status | VARCHAR(20) | Trạng thái trước
+6 | to_status | VARCHAR(20) | Trạng thái sau
+7 | comment | TEXT | Nhận xét
+8 | created_at | TIMESTAMP | Thời gian thao tác
+
+TABLE 47
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | subject_id | INT | ID môn học
+3 | topic_id | INT | ID chủ đề
+4 | level | VARCHAR(20) | Độ khó
+5 | source_text | TEXT | Văn bản đầu vào
+6 | question | TEXT | Câu hỏi mẫu
+7 | options | JSONB | Danh sách đáp án
+8 | correct | VARCHAR(5) | Đáp án đúng
+9 | created_by | INT | ID người tạo
+10 | created_at | TIMESTAMP | Thời gian tạo
+
+TABLE 48
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | subject_id | INT | ID môn học
+3 | chapter_id | INT | ID chương
+4 | easy_count | INT | Số câu EASY
+5 | medium_count | INT | Số câu MEDIUM
+6 | hard_count | INT | Số câu HARD
+7 | coverage_score | DECIMAL(5,2) | Điểm độ phủ
+8 | status | VARCHAR(20) | SUFFICIENT, WARNING, CRITICAL
+9 | generated_at | TIMESTAMP | Thời gian thống kê
+
+TABLE 49
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | event_type | VARCHAR(100) | Loại sự kiện phát sinh
+3 | channel | VARCHAR(20) | Kênh gửi thông báo
+4 | subject_tmpl | VARCHAR(255) | Tiêu đề mẫu cho EMAIL
+5 | body_tmpl | TEXT | Nội dung mẫu có placeholder
+6 | is_active | BOOLEAN | Trạng thái hoạt động của template
+7 | created_at | TIMESTAMP | Thời gian tạo
+8 | UNIQUE(event_type, channel) | ----- | Mỗi sự kiện + kênh chỉ có một template
+
+TABLE 50
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | recipient_id | INT | ID người nhận
+3 | event_type | VARCHAR(100) | Loại sự kiện
+4 | channel | VARCHAR(20) | Kênh gửi
+5 | title | VARCHAR(255) | Tiêu đề đã render
+6 | body | TEXT | Nội dung thông báo
+7 | metadata | JSONB | Dữ liệu điều hướng/ngữ cảnh
+8 | is_read | BOOLEAN | Trạng thái đã đọc
+9 | read_at | TIMESTAMP | Thời gian đọc
+10 | status | VARCHAR(20) | Trạng thái gửi thông báo
+11 | created_at | TIMESTAMP | Thời gian tạo
+12 | sent_at | TIMESTAMP | Thời gian gửi thành công
+
+TABLE 51
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | notification_id | INT | ID thông báo
+3 | attempt_number | INT | Số lần thử gửi
+4 | status | VARCHAR(20) | Kết quả gửi
+5 | error_message | TEXT | Nội dung lỗi
+6 | provider | VARCHAR(50) | Nhà cung cấp dịch vụ gửi
+7 | executed_at | TIMESTAMP | Thời gian thực hiện gửi
+
+TABLE 52
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | user_id | INT | ID người dùng
+3 | email_enabled | BOOLEAN | Cho phép nhận email
+4 | inapp_enabled | BOOLEAN | Cho phép nhận thông báo in-app
+5 | notify_on_approve | BOOLEAN | Nhận thông báo khi câu hỏi được duyệt
+6 | notify_on_reject | BOOLEAN | Nhận thông báo khi câu hỏi bị từ chối
+7 | notify_on_ai_done | BOOLEAN | Nhận thông báo AI hoàn thành
+8 | notify_on_coverage | BOOLEAN | Nhận cảnh báo coverage thấp
+9 | updated_at | TIMESTAMP | Thời gian cập nhật cài đặt
+
+TABLE 53
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | file_key | VARCHAR(500) UNIQUE NOT NULL | Đường dẫn nội bộ trên object storage
+3 | file_url | TEXT NOT NULL | URL truy cập file
+4 | original_name | VARCHAR(255) NOT NULL | Tên file gốc
+5 | mime_type | VARCHAR(100) NOT NULL | MIME type file
+6 | size_bytes | BIGINT NOT NULL | Kích thước file
+7 | checksum | VARCHAR(64) NOT NULL | SHA-256 hash của file
+8 | file_type | VARCHAR(50) NOT NULL | Loại file nghiệp vụ (LECTURE_PDF, QUESTION_IMAGE, EXAM_EXPORT, AVATAR)
+9 | visibility | VARCHAR(20) DEFAULT 'PRIVATE' CHECK (visibility IN ('PRIVATE', 'INTERNAL', 'PUBLIC')) | Quyền truy cập file
+10 | storage_provider | VARCHAR(50) DEFAULT 'MINIO' CHECK (storage_provider IN ('MINIO', 'AWS_S3', 'LOCAL_STORAGE')) | Nhà cung cấp lưu trữ
+11 | scan_status | VARCHAR(20) DEFAULT 'PENDING' CHECK (scan_status IN ('PENDING', 'CLEAN', 'INFECTED')) | Trạng thái quét virus
+12 | uploaded_by | INT NOT NULL | ID người upload
+13 | status | VARCHAR(20) DEFAULT 'ACTIVE' CHECK (status IN ('ACTIVE', 'DELETED', 'PURGED')) | Trạng thái file
+14 | download_count | INT DEFAULT 0 | Số lượt tải file
+15 | expires_at | TIMESTAMP | Thời gian tự động purge
+16 | created_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian upload
+17 | deleted_at | TIMESTAMP | Thời gian xóa mềm
+
+TABLE 54
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | file_id | INT REFERENCES files(id) ON DELETE CASCADE | ID file
+3 | user_id | INT | ID người truy cập
+4 | action | VARCHAR(20) NOT NULL CHECK (action IN ('UPLOAD', 'DOWNLOAD', 'VIEW', 'DELETE')) | Hành động thao tác
+5 | ip_address | VARCHAR(50) | Địa chỉ IP
+6 | user_agent | TEXT | Thông tin trình duyệt/client
+7 | accessed_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian truy cập
+
+TABLE 55
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | file_id | INT REFERENCES files(id) ON DELETE CASCADE | ID file
+3 | job_type | VARCHAR(50) NOT NULL CHECK (job_type IN ('PDF_VALIDATE', 'IMAGE_RESIZE', 'VIRUS_SCAN', 'PDF_TO_TEXT')) | Loại xử lý file
+4 | status | VARCHAR(20) DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'PROCESSING', 'COMPLETED', 'FAILED')) | Trạng thái xử lý
+5 | result | JSONB | Kết quả xử lý
+6 | error_message | TEXT | Nội dung lỗi
+7 | started_at | TIMESTAMP | Thời gian bắt đầu
+8 | completed_at | TIMESTAMP | Thời gian hoàn thành
+9 | created_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian tạo job
+
+TABLE 56
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | role | VARCHAR(50) UNIQUE NOT NULL CHECK (role IN ('INSTRUCTOR', 'PROFESSIONAL_ADMIN', 'SYSTEM_ADMIN')) | Vai trò người dùng
+3 | max_file_size_mb | INT NOT NULL | Kích thước tối đa mỗi file
+4 | max_total_mb | INT NOT NULL | Tổng quota dung lượng
+5 | allowed_types | TEXT NOT NULL | MIME types được phép upload
+6 | created_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian tạo
+
+TABLE 57
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | user_id | INT UNIQUE NOT NULL | ID người dùng
+3 | used_bytes | BIGINT DEFAULT 0 | Tổng dung lượng đang sử dụng
+4 | file_count | INT DEFAULT 0 | Tổng số file ACTIVE
+5 | last_updated | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian cập nhật gần nhất
+
+TABLE 58
+Collection | Chức năng
+ai_sessions | Quản lý phiên xử lý AI
+ai_prompts | Lưu prompt gửi đến AI
+ai_raw_outputs | Lưu raw response từ AI
+ai_extraction_results | Kết quả OCR/PDF extraction
+ai_metrics | Thống kê và monitoring AI
+
+TABLE 59
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | job_type | VARCHAR(50) NOT NULL CHECK (job_type IN ('AI_GEN_QUESTION', 'PDF_EXTRACT', 'EXAM_EXPORT')) | Loại Job
+3 | created_by | INT NOT NULL | ID người tạo Job
+4 | source_service | VARCHAR(50) NOT NULL | Service tạo Job
+5 | input_data | JSONB NOT NULL | Dữ liệu đầu vào
+6 | status | VARCHAR(20) DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'QUEUED', 'PROCESSING', 'COMPLETED', 'FAILED', 'CANCELLED')) | Trạng thái Job
+7 | retry_count | INT DEFAULT 0 | Số lần retry
+8 | max_retries | INT DEFAULT 3 | Số lần retry tối đa
+9 | next_retry_at | TIMESTAMP | Thời điểm retry tiếp theo
+10 | last_error | TEXT | Lỗi gần nhất
+11 | priority | INT DEFAULT 5 CHECK (priority BETWEEN 1 AND 10) | Độ ưu tiên
+12 | worker_id | VARCHAR(100) | Worker đang xử lý
+13 | queue_name | VARCHAR(100) | Tên queue RabbitMQ
+14 | message_id | VARCHAR(255) UNIQUE | Message ID để deduplication
+15 | output_data | JSONB | Kết quả xử lý
+16 | queued_at | TIMESTAMP | Thời điểm vào queue
+17 | started_at | TIMESTAMP | Thời điểm bắt đầu xử lý
+18 | completed_at | TIMESTAMP | Thời điểm hoàn thành
+19 | duration_ms | BIGINT | Tổng thời gian xử lý
+20 | created_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian tạo
+21 | updated_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian cập nhật
+
+TABLE 60
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | job_id | INT REFERENCES jobs(id) ON DELETE CASCADE | ID Job
+3 | attempt_number | INT NOT NULL | Lần retry thứ mấy
+4 | worker_id | VARCHAR(100) | Worker xử lý
+5 | status | VARCHAR(20) NOT NULL CHECK (status IN ('SUCCESS', 'FAILED')) | Kết quả retry
+6 | error_type | VARCHAR(100) | Loại lỗi
+7 | error_message | TEXT | Chi tiết lỗi
+8 | started_at | TIMESTAMP NOT NULL | Thời gian bắt đầu
+9 | ended_at | TIMESTAMP | Thời gian kết thúc
+10 | duration_ms | BIGINT | Thời gian xử lý
+
+TABLE 61
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | worker_id | VARCHAR(100) UNIQUE NOT NULL | ID Worker
+3 | host | VARCHAR(255) | Host/container
+4 | status | VARCHAR(20) DEFAULT 'ACTIVE' CHECK (status IN ('ACTIVE', 'IDLE', 'OVERLOAD', 'DEAD')) | Trạng thái Worker
+5 | current_job_id | INT REFERENCES jobs(id) | Job hiện tại
+6 | jobs_completed | INT DEFAULT 0 | Tổng Job thành công
+7 | jobs_failed | INT DEFAULT 0 | Tổng Job thất bại
+8 | last_heartbeat | TIMESTAMP NOT NULL | Heartbeat gần nhất
+9 | started_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian khởi động
+
+TABLE 62
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | queue_name | VARCHAR(100) NOT NULL | Tên Queue
+3 | snapshot_at | TIMESTAMP NOT NULL | Thời gian snapshot
+4 | pending_count | INT DEFAULT 0 | Số Job chờ
+5 | processing_count | INT DEFAULT 0 | Số Job đang xử lý
+6 | avg_wait_ms | BIGINT DEFAULT 0 | Thời gian chờ trung bình
+7 | avg_process_ms | BIGINT DEFAULT 0 | Thời gian xử lý trung bình
+
+TABLE 63
+STT | Tên cột | Kiểu dữ liệu | Mô tả
+1 | id | SERIAL | Khóa chính
+2 | job_id | INT REFERENCES jobs(id) ON DELETE CASCADE | ID Job
+3 | event_type | VARCHAR(100) NOT NULL | Loại sự kiện
+4 | recipient_id | INT NOT NULL | Người nhận
+5 | payload | JSONB NOT NULL | Payload gửi Notification Service
+6 | status | VARCHAR(20) DEFAULT 'PENDING' CHECK (status IN ('PENDING', 'SENT', 'FAILED')) | Trạng thái gửi
+7 | created_at | TIMESTAMP DEFAULT CURRENT_TIMESTAMP | Thời gian tạo
+8 | sent_at | TIMESTAMP | Thời gian gửi thành công

@@ -1,0 +1,91 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\usepackage{booktabs,tabularx,array,xcolor,enumitem}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{233B50}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=5mm}
+\renewcommand{\arraystretch}{1.2}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\begin{document}
+{\color{ink}\LARGE\bfseries Hướng dẫn kiểm chứng câu hỏi trắc nghiệm\par}
+\vspace{2mm}
+{\large Nghiên cứu tạo câu hỏi từ học liệu tiếng Việt trên HAU EXAM\par}
+\rule{\linewidth}{0.5pt}
+
+\section*{1. Mục tiêu và phạm vi}
+Nhờ thầy cô giải từng câu, xác định các phương án đúng và ghi những điểm cần sửa. Kết quả này dùng để kiểm tra lại nhận định về tính đúng, tính duy nhất và khả năng sử dụng của câu hỏi trong bài báo.
+
+\begin{tabularx}{\linewidth}{@{}p{0.28\linewidth}Y@{}}
+\toprule
+Nhóm trong phiếu giải & Nội dung cần kiểm chứng \\
+\midrule
+\textbf{Câu thí nghiệm, 279 câu} & Chấm tất cả câu thực sự trả về từ thí nghiệm. Chín câu yêu cầu sinh không có đầu ra được ghi riêng khi tổng hợp. \\
+\textbf{Câu ngân hàng, 430 câu} & Chấm toàn bộ câu đã lưu trong phạm vi nghiên cứu. Mã câu loại \textbf{Chọn nhiều} cho phép có hơn một lựa chọn đúng. \\
+\textbf{Kiểm tra căn cứ} & 48 câu đã có trong nhóm thí nghiệm. Với những câu này, điền thêm phần trích dẫn theo cùng mã câu. Tab \textbf{Dữ kiện truy hồi} có 23 dữ kiện để đối chiếu thêm với nguồn. \\
+\bottomrule
+\end{tabularx}
+
+\section*{2. Giải trước khi đối chiếu đáp án gốc}
+Mở \textbf{Toan\_bo\_709\_cau\_hoi.xlsx}. Đọc ở tab \textbf{Câu thí nghiệm} hoặc \textbf{Câu ngân hàng}. Điền các ô màu vàng ở \textbf{Chấm thí nghiệm} hoặc \textbf{Chấm ngân hàng} theo đúng mã câu. Có thể phân công người chấm theo chuyên môn và giữ nguyên mã để ghép kết quả.
+
+\begin{enumerate}
+\item Trong cột \textbf{Phương án đúng}, ghi \textbf{B} nếu chỉ có B đúng, hoặc \textbf{A,C} nếu cả A và C đều đúng. Ghi \textbf{KHÔNG} nếu đã giải được và mọi lựa chọn đều sai, hoặc \textbf{NA} nếu thiếu dữ kiện để kết luận. Ghi theo nhãn trên phiếu, kể cả \textbf{X1} nếu câu có phương án khác.
+\item Ghi ngắn lý do cho từng lựa chọn có trên phiếu. Với toán, kiểm tra giả thiết, miền xác định, đơn vị, quy tắc làm tròn và các biểu thức tương đương. Với câu lịch sử, xác định đúng sự kiện, chủ thể và nội dung được gán cho sự kiện. Nếu câu thiếu phương án hoặc công thức hiển thị không đọc được, ghi chi tiết ở cột lập luận.
+\item Chọn \textbf{Đủ}, \textbf{Thiếu} hoặc \textbf{NA} cho dữ kiện trong câu dẫn. Chọn độ khó \textbf{Dễ}, \textbf{Vừa}, \textbf{Khó} hoặc \textbf{NA} theo mức suy luận cần để giải. Điền các điểm phù hợp với bảng dưới đây.
+\end{enumerate}
+
+\begin{tabularx}{\linewidth}{@{}p{0.18\linewidth}YYY@{}}
+\toprule
+Tiêu chí & 0 & 1 & 2 \\
+\midrule
+Thuộc học liệu & Nội dung nằm ngoài nguồn. & Nguồn có chủ đề nhưng thiếu một phần. & Nội dung được xác nhận trong nguồn. \\
+Rõ ràng & Câu thiếu điều kiện hoặc có nhiều cách hiểu. & Hiểu được, cần chỉnh từ ngữ. & Câu dẫn đủ điều kiện và hiểu được khi đứng riêng. \\
+Phương án nhiễu & Nhiễu hiển nhiên sai hoặc có phương án đúng thêm. & Một số phương án nhiễu yếu. & Nhiễu hợp lý và có thể chỉ ra vì sao sai. \\
+\bottomrule
+\end{tabularx}
+
+Ghi \textbf{NA} nếu thiếu căn cứ chấm một tiêu chí. Với nhận định dựa trên nguồn, ghi tên tài liệu và trang PDF hoặc mục đã kiểm tra.
+
+\newpage
+\section*{3. Ghi quyết định và đề xuất sửa}
+\begin{tabularx}{\linewidth}{@{}p{0.22\linewidth}Y@{}}
+\toprule
+Quyết định & Khi sử dụng \\
+\midrule
+Dùng ngay & Câu dẫn đủ điều kiện, có tập phương án đúng rõ ràng và phương án nhiễu phù hợp. Câu chọn một cần duy nhất một đáp án đúng. \\
+Sửa nhẹ & Cần sửa cách diễn đạt hoặc nêu rõ cách làm tròn, vẫn giữ được nội dung và phương án đúng. \\
+Sửa nhiều & Cần sửa giả thiết, dữ kiện, nội dung phương án hoặc cách đặt câu hỏi. \\
+Loại & Nội dung không phù hợp để dùng hoặc cần viết lại toàn bộ. \\
+Cần xác minh & Chưa đủ căn cứ để chọn phương án hoặc quyết định cách sử dụng. \\
+\bottomrule
+\end{tabularx}
+
+Với câu cần sửa, nêu thay đổi cụ thể. Điền \textbf{Phút sửa thực tế} nếu thầy cô đã thực hiện và đo thời gian sửa. Để trống ô này khi chưa đo.
+
+\section*{4. Kiểm tra căn cứ sau khi giải câu}
+Sau khi đã ghi lời giải cho một câu, nếu mã câu có trong tab \textbf{Phiếu căn cứ}, tra mã ngữ cảnh ở tab \textbf{Đoạn học liệu}. Đây là các đoạn thực sự được gửi khi sinh câu. Làm phần này trong cùng tệp Excel.
+
+\begin{itemize}
+\item \textbf{Khớp chữ.} Ghi trích dẫn có xuất hiện trong đoạn đã gửi hay không. Bỏ qua khác biệt về xuống dòng và khoảng trắng. Chọn \textbf{Thiếu trích dẫn} nếu đầu ra không có câu trích.
+\item \textbf{Mức chứng minh.} Ghi các chữ cái của phương án được câu trích chứng minh và các phương án bị bác bỏ vào hai cột tương ứng. Ghi \textbf{KHÔNG} nếu không có phương án nào thỏa cột đó và \textbf{NA} nếu thiếu căn cứ kiểm tra. Nếu đoạn chỉ liên quan đến chủ đề, ghi mắt xích còn thiếu ở cột lý do.
+\item \textbf{Dữ kiện truy hồi.} Tab cùng tên có 23 dữ kiện để kiểm tra thêm. Tra học liệu gốc, ghi trang hoặc mục và phần xác nhận được. Nếu đã đối chiếu với văn bản trích xuất và thấy mất ký hiệu hoặc giả thiết, mô tả ở cột ghi chú.
+\end{itemize}
+
+\section*{5. Kết quả cần nhận và cách tổng hợp}
+Gửi lại tệp Excel đã điền một lần, kèm mã người chấm và chuyên môn phụ trách trong tên tệp hoặc lời nhắn. Nếu chấm một phần, ghi nhóm và các mã đã hoàn thành. Khi nhiều người chấm cùng mẫu, mỗi người điền một bản riêng trước khi trao đổi.
+
+Nhóm nghiên cứu ghép phiếu theo mã câu sau khi nhận, rồi đối chiếu với đáp án đã lưu để tính số câu đúng, số câu chọn một có đáp án đúng và duy nhất, số câu dùng ngay và các kiểu lỗi cần sửa. Từ phiếu căn cứ, nhóm tính riêng số trích dẫn khớp chữ, số căn cứ chứng minh đáp án và số câu đúng bị loại khi sàng lọc. Các câu còn \textbf{NA}, câu thiếu đầu ra và trường hợp người chấm bất đồng được báo cáo riêng.
+
+\section*{Nguồn tra cứu của mẫu so sánh}
+\begin{itemize}
+\item \href{https://docs.google.com/document/d/1HCNvzdHVpwAbIV0CBTaBh2jXPLzxP97A/edit}{Lịch sử Đảng}, các mục về Tân Trào, Hội nghị Trung ương 15 và Đồng Khởi.
+\item \href{https://psdh.uel.edu.vn/Resources/Docs/SubDomain/psdh/ThongBao/TuyenSinh/2017/ON%20THI%20toan%20TS%20CAO%20HOC%202015.pdf}{Lê Anh Vũ, Tài liệu ôn thi sau đại học môn Toán}, trang PDF 8--11.
+\item \href{https://hcmuaf.edu.vn/giangvien/data/trandacphihung/GiaoTrinhCSDL.pdf}{Giáo trình Cơ sở dữ liệu (2CD3)}, trang PDF 103--111.
+\item Ghi chú cache-aside và truyền thông điệp có trong tab \textbf{Ghi chú kỹ thuật}. Câu ngân hàng ghi tên tệp và phạm vi trang nếu truy được nguồn.
+\end{itemize}
+\end{document}

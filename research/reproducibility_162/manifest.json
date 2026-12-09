@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "classification": "internal_research",
+  "readiness": 162,
+  "requested": 288,
+  "head_at_verification": "0e06b594514b68288634563e471fc517d4fb0e3c",
+  "generation_commit": null,
+  "files": [
+    {
+      "path": "ai-service/src/main/java/com/aiservice/application/service/CoverageRetriever.java",
+      "origin": "ai-service/src/main/java/com/aiservice/application/service/CoverageRetriever.java",
+      "bytes": 4017,
+      "sha256": "fd3274b0005d3272c958dccda33f7e342e95f62ce42c4406fdddd4727c7d27df"
+    },
+    {
+      "path": "ai-service/src/main/java/com/aiservice/application/service/EvidenceContract.java",
+      "origin": "ai-service/src/main/java/com/aiservice/application/service/EvidenceContract.java",
+      "bytes": 3747,
+      "sha256": "19df75c9fac27f2a9338a9c03a9cdfd629d0df389f78ee0b7970268675ce1f76"
+    },
+    {
+      "path": "ai-service/src/main/java/com/aiservice/application/service/GenerationContextService.java",
+      "origin": "ai-service/src/main/java/com/aiservice/application/service/GenerationContextService.java",
+      "bytes": 9685,
+      "sha256": "50e83ea645c89a31226db515c005c7b6c62ec8fcf013955a40896ae8d31723af"
+    },
+    {
+      "path": "archived_contexts/contexts.json",
+      "origin": "%TEMP%/hau-rag-15/contexts.json",
+      "bytes": 116432,
+      "sha256": "c92961a72c0eb2e427d89b6667dcd1e48c3d02df0045f406050fdd060f7254ca"
+    },
+    {
+      "path": "archived_contexts/pdf-contexts.json",
+      "origin": "%TEMP%/hau-rag-15/pdf-contexts.json",
+      "bytes": 158667,
+      "sha256": "4283692671599691ab0f1548760084cc8a53716fa736d7ecbccf2b7463fd9f60"
+    },
+    {
+      "path": "archived_contexts/pdf-tasks.json",
+      "origin": "%TEMP%/hau-rag-15/pdf-tasks.json",
+      "bytes": 526,
+      "sha256": "ccc999fdaa9b68e805e4a1d23cecab0203e3e44ee868b59ab921cd2d8c64b986"
+    },
+    {
+      "path": "docx/Bao/PrepareRagContexts.java",
+      "origin": "docx/Bao/PrepareRagContexts.java",
+      "bytes": 2841,
+      "sha256": "53e39ce5df339d0f97899d391d855d50ad2b29fae4aedb23df184817e7ade544"
+    },
+    {
+      "path": "docx/Bao/do-doi-chung-rag.mjs",
+      "origin": "docx/Bao/do-doi-chung-rag.mjs",
+      "bytes": 6983,
+      "sha256": "75bfb0ef5b4211d2ec6a713b8acd1c936226e48f9e8327d474131a9c346d0788"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "origin": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "bytes": 226435,
+      "sha256": "951ee380503f565c52d789631beac36c5ae90ce7d2c976c7b2f90c04fbc1e877"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "origin": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "bytes": 256498,
+      "sha256": "1fd0ee33e3c1cbe7871eaf34ace800ce3ea1406fbf62ffa4a95f992923ca08f4"
+    },
+    {
+      "path": "generation_config.json",
+      "origin": "Derived configuration from archived contexts and client source",
+      "bytes": 2945,
+      "sha256": "abd31b0443e07111898196a7a355f4052af30b28bcf82f737ff94041179b958d"
+    },
+    {
+      "path": "requirements.txt",
+      "origin": "Audit runtime pin",
+      "bytes": 34,
+      "sha256": "7e465dce18eabac3748eb3e6adbaf08619030a9a7248eecba4419e19c11e4aaf"
+    },
+    {
+      "path": "research/Kết quả/Giang_vien_4_Cham_tong_hop.xlsx",
+      "origin": "research/Kết quả/Giang_vien_4_Cham_tong_hop.xlsx",
+      "bytes": 61499,
+      "sha256": "6e310f9ea03486d4ea1e11b6800a17c1eec6e0f552f2c26284e99eee338fa5af"
+    },
+    {
+      "path": "research/Kết quả/Phieu_Giang_vien_1.xlsx",
+      "origin": "research/Kết quả/Phieu_Giang_vien_1.xlsx",
+      "bytes": 244588,
+      "sha256": "99fdca66699cf4eb3a4d5af7ded681f7dc9c2540d46b0ea0c848dfa31c93b24f"
+    },
+    {
+      "path": "research/Kết quả/Phieu_Giang_vien_2.xlsx",
+      "origin": "research/Kết quả/Phieu_Giang_vien_2.xlsx",
+      "bytes": 201467,
+      "sha256": "f15d2fada26e5c52103c961d08bad97109733c35f5c17d1604a80984827e83e4"
+    },
+    {
+      "path": "research/Kết quả/Phieu_Giang_vien_3.xlsx",
+      "origin": "research/Kết quả/Phieu_Giang_vien_3.xlsx",
+      "bytes": 232680,
+      "sha256": "f7609526be94c6fdb3aa1ba6e6f622c52112196eeb8966330c451ebdef92ca90"
+    },
+    {
+      "path": "research/Phiếu/Huong_dan_cham_709_cau.pdf",
+      "origin": "research/Phiếu/Huong_dan_cham_709_cau.pdf",
+      "bytes": 25332,
+      "sha256": "a8ca02e0581e22ce7487ea990b7fecbaad908e0c1bae14c165ae058cafeb15d5"
+    },
+    {
+      "path": "research/Phiếu/Toan_bo_709_cau_hoi.xlsx",
+      "origin": "research/Phiếu/Toan_bo_709_cau_hoi.xlsx",
+      "bytes": 138140,
+      "sha256": "e5e9fbe881f9b0a5ce7faa721267d5b7a33cdb481a3f054fad54d313ff8bca7c"
+    },
+    {
+      "path": "research/data/document_inventory.csv",
+      "origin": "research/data/document_inventory.csv",
+      "bytes": 4140,
+      "sha256": "0e5ac44463748792366cbb6bc44584c3f40be7810d5d17d994046966e228fffe"
+    },
+    {
+      "path": "research/evaluation/faculty_review_crosswalk_private.json",
+      "origin": "research/evaluation/faculty_review_crosswalk_private.json",
+      "bytes": 196792,
+      "sha256": "6f0e2aff37a4cdb0b205b3b819bcc6ce7a51b47582371811d30c5579e51a6134"
+    },
+    {
+      "path": "research/experiments/phase07/evidence_units.json",
+      "origin": "research/experiments/phase07/evidence_units.json",
+      "bytes": 6384,
+      "sha256": "178702add810a088f586aa744b3308938f0e0a63b32036df0a455261eabb06a2"
+    },
+    {
+      "path": "research/scripts/analyze_evidence_units.py",
+      "origin": "research/scripts/analyze_evidence_units.py",
+      "bytes": 2174,
+      "sha256": "7e0924103fc6f245e806edb30daa4ef10f48f693144a1cef61741093fb4b2638"
+    },
+    {
+      "path": "research/scripts/analyze_returned_review.py",
+      "origin": "research/scripts/analyze_returned_review.py",
+      "bytes": 12257,
+      "sha256": "9c0b62008f827cd20b913aad5040ec736f847e028566820b38c8e1f5e56ba2c7"
+    },
+    {
+      "path": "research/scripts/build_controlled_paper.py",
+      "origin": "research/scripts/build_controlled_paper.py",
+      "bytes": 18100,
+      "sha256": "19127cfad345bafe450d9d10204b3e6c234558733f992b20b490710e2a740a42"
+    },
+    {
+      "path": "research/scripts/build_faculty_review_workbooks.mjs",
+      "origin": "research/scripts/build_faculty_review_workbooks.mjs",
+      "bytes": 7293,
+      "sha256": "709c49a1770295e8e7636ee2207b18ddba3b127051d374d902f6f894e26aa064"
+    },
+    {
+      "path": "research/scripts/build_revised_paper.py",
+      "origin": "research/scripts/build_revised_paper.py",
+      "bytes": 19351,
+      "sha256": "62a86749e3328a489db93d6211fbcc26129be1ba5b8142264f98d45b4e7565c3"
+    },
+    {
+      "path": "research/scripts/check_confirmed_162.py",
+      "origin": "research/scripts/check_confirmed_162.py",
+      "bytes": 10680,
+      "sha256": "1cbef9b3955ed16c1fb176e1657938e87fd1912e8af1dcd87f58275fce5f6f7a"
+    },
+    {
+      "path": "research/scripts/check_final_scientific_audit.py",
+      "origin": "research/scripts/check_final_scientific_audit.py",
+      "bytes": 15894,
+      "sha256": "86224461ea92d54edf7b439c632cc3579f9fd6e2898bb5d07c4c47a358bd1d0f"
+    },
+    {
+      "path": "research/scripts/faculty_review_guide.tex",
+      "origin": "research/scripts/faculty_review_guide.tex",
+      "bytes": 8406,
+      "sha256": "f3ba8e0d2611858c169327abfc241a15219753424806c4a3b186be1c4bc0be9f"
+    },
+    {
+      "path": "research/scripts/offline_ablation.py",
+      "origin": "research/scripts/offline_ablation.py",
+      "bytes": 5207,
+      "sha256": "bfc210affa46fb7ed8823c3b64f52ad1f8f0192b362ae1dad5d3690f392f5507"
+    },
+    {
+      "path": "research/scripts/prepare_faculty_review_packet.py",
+      "origin": "research/scripts/prepare_faculty_review_packet.py",
+      "bytes": 8121,
+      "sha256": "e83c5d093aaeba730fb62ce5e6324a3e4fda954984339e75136d750e404ef9c3"
+    },
+    {
+      "path": "research/scripts/replay_evidence_filters.py",
+      "origin": "research/scripts/replay_evidence_filters.py",
+      "bytes": 2814,
+      "sha256": "abd3ca98a0d2aca18d5958ad4369c7f448dcb15be812ce90d1971c3a5e342a59"
+    },
+    {
+      "path": "research/scripts/replay_fixed_token_budget.py",
+      "origin": "research/scripts/replay_fixed_token_budget.py",
+      "bytes": 3884,
+      "sha256": "5619f65be8cbfda710ce0e083310fca27089bfc50e6b8642dcdb72f883feb2bf"
+    },
+    {
+      "path": "research/scripts/run_dense_hybrid.py",
+      "origin": "research/scripts/run_dense_hybrid.py",
+      "bytes": 5301,
+      "sha256": "515b2453f5faef94cef087e2dfa9f627c6701680e226c5bd32b19dcd4f6654c1"
+    },
+    {
+      "path": "research/statistics/phase07_dense_hybrid.json",
+      "origin": "research/statistics/phase07_dense_hybrid.json",
+      "bytes": 765,
+      "sha256": "bfd458772eb81f7921a1b14cbbb9878190600aae4b214572f743f58465d33979"
+    },
+    {
+      "path": "research/statistics/phase07_fixed_budget_replay.json",
+      "origin": "research/statistics/phase07_fixed_budget_replay.json",
+      "bytes": 2140,
+      "sha256": "041788e6898e9272270df37bfa8b7eb6df35de2da39e1ebb70b55af706f19c1d"
+    },
+    {
+      "path": "research/statistics/ten_sources_local_retrieval.json",
+      "origin": "research/statistics/ten_sources_local_retrieval.json",
+      "bytes": 846,
+      "sha256": "bfe39339c5a340f4284bf1f0c3334fe20fa1389c7318a9525682288e1a0ecdd5"
+    },
+    {
+      "path": "research/tables/comparison_cost_and_latency.csv",
+      "origin": "research/tables/comparison_cost_and_latency.csv",
+      "bytes": 1976,
+      "sha256": "0cfddce7953a26b9eaace8c47375faa81041f0c310cbcbcb13b74c7cd579ffdf"
+    },
+    {
+      "path": "research/tables/local_verifier_v0_v5.csv",
+      "origin": "research/tables/local_verifier_v0_v5.csv",
+      "bytes": 10761,
+      "sha256": "5ee6bd1cc7f2fa4649f866324476d339e60364b57da09f9f2eaddbcc92f468d7"
+    },
+    {
+      "path": "research/tables/offline_ablation.csv",
+      "origin": "research/tables/offline_ablation.csv",
+      "bytes": 19183,
+      "sha256": "06a4563d75bbe777712517be7c505f68a43206845fbe23778e63e15b50d1a059"
+    },
+    {
+      "path": "research/tables/offline_ablation_summary.csv",
+      "origin": "research/tables/offline_ablation_summary.csv",
+      "bytes": 1009,
+      "sha256": "db84fdc241917a5d196e876f97047e88794c3d0484941f6666dcdd2e3fa99737"
+    },
+    {
+      "path": "research/tables/phase07_dense_hybrid.csv",
+      "origin": "research/tables/phase07_dense_hybrid.csv",
+      "bytes": 839,
+      "sha256": "9c8d733e40ef035eac044820d961a571d959762859b0dacc3d57d0309463e3b2"
+    },
+    {
+      "path": "research/tables/phase07_evidence_coverage.csv",
+      "origin": "research/tables/phase07_evidence_coverage.csv",
+      "bytes": 2037,
+      "sha256": "23b152df43649f3ae0bd7e5cc4a363e80cfc10f30a9ae2378f392d5bc626a5ed"
+    },
+    {
+      "path": "research/tables/phase07_fixed_budget_replay.csv",
+      "origin": "research/tables/phase07_fixed_budget_replay.csv",
+      "bytes": 5203,
+      "sha256": "25c7bd251bd3b7d5e5f5cc2008684d57a8eb4207d19770bc00f74058a98516f9"
+    },
+    {
+      "path": "results_confirmed_162.json",
+      "origin": "generated from repo: check_confirmed_162.py",
+      "bytes": 25764,
+      "sha256": "276d4018bd8b5eca73d2efe2358003527098846e7330a368486c583503e2694c"
+    }
+  ]
+}

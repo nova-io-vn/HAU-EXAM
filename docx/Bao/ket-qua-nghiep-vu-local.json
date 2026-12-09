@@ -1,0 +1,117 @@
+{
+  "startedAt": "2026-11-30T16:51:26.835Z",
+  "environment": "Docker local, PostgreSQL compose volume",
+  "checks": [
+    {
+      "step": "Login role 1",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Login role 2",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Login role 3",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Three role sessions",
+      "status": "PASS"
+    },
+    {
+      "step": "Create assignment",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer reads assigned work",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Create draft question",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer submits question",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer cannot approve",
+      "http": 403,
+      "code": "SUBJECT_ACCESS_DENIED"
+    },
+    {
+      "step": "Subject administrator approves",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Read approval progress",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Create exam matrix",
+      "http": 201,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Generate exam",
+      "http": 500,
+      "code": "INTERNAL_ERROR"
+    },
+    {
+      "step": "Read SMTP settings flags",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Send SMTP test mail",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Public contact creation",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer cannot read admin contact",
+      "http": 403,
+      "code": "FORBIDDEN"
+    },
+    {
+      "step": "System administrator reads persisted contact",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Reply to persisted contact",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Verify persisted contact status after reply",
+      "http": 200,
+      "code": "SUCCESS"
+    }
+  ],
+  "approvedProgress": 1,
+  "examIssue": "HTTP 500 INTERNAL_ERROR",
+  "smtpFlags": {
+    "enabled": true,
+    "passwordConfigured": true,
+    "security": "STARTTLS"
+  },
+  "smtpAccepted": true,
+  "contactSmtpAccepted": true,
+  "contactStatus": "REPLIED",
+  "inboxVerified": false,
+  "finishedAt": "2026-11-30T16:51:39.686Z"
+}

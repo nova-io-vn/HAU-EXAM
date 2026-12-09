@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2420" viewBox="0 0 2400 2420"><rect width="100%" height="100%" fill="white"/>
+<rect x="200" y="70" width="860" height="150" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="124.0" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Website React</text>
+<text x="630.0" y="170.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">exam.nova.io.vn</text>
+<rect x="1340" y="70" width="860" height="150" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1770.0" y="124.0" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Mobile React Native / Expo</text>
+<text x="1770.0" y="170.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ba vai trò dùng chung API</text>
+<polyline points="630,220 630,300 1200,300 1200,450" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1200,450 1190.430758249553,430.1901637482411 1209.569241750447,430.1901637482411" fill="#134d8b"/>
+<polyline points="1770,220 1770,300 1200,300" fill="none" stroke="#134d8b" stroke-width="3"/>
+<text x="800" y="340.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Yêu cầu API từ client</text>
+<rect x="75" y="390" width="2250" height="1550" rx="10" fill="white" stroke="#134d8b" stroke-width="4"/>
+<text x="1200" y="420.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">TÁM DỊCH VỤ SPRING</text>
+<rect x="580" y="470" width="1080" height="180" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1120.0" y="524.0" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Gateway</text>
+<text x="1120.0" y="585.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Định tuyến · JWT · CORS · Rate limit</text>
+<rect x="1800" y="470" width="450" height="180" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2025.0" y="524.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Eureka</text>
+<text x="2025.0" y="564.5" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đăng ký /</text>
+<text x="2025.0" y="605.5" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">khám phá dịch vụ</text>
+<polyline points="1120,650 1120,760" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1120,760 1110.430758249553,740.1901637482412 1129.569241750447,740.1901637482412" fill="#134d8b"/>
+<text x="1640" y="700.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">REST tới dịch vụ nghiệp vụ</text>
+<rect x="130" y="760" width="2140" height="1120" rx="10" fill="white" stroke="#a4b1c0" stroke-width="3"/>
+<text x="1200" y="800.0" font-family="Times New Roman,serif" font-size="36" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Sáu dịch vụ nghiệp vụ — kiểm tra quyền tại backend</text>
+<polyline points="2025,650 2025,710 2220,710 2220,760" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="2220,760 2210.430758249553,740.1901637482412 2229.569241750447,740.1901637482412" fill="#667085"/>
+<rect x="175" y="855" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="490" y="910.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Auth</text>
+<text x="490" y="1009.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Credential · BCrypt · JWT</text>
+<text x="490" y="1053.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Refresh token · OTP</text>
+<rect x="220" y="1150" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="490" y="1197.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: auth_db</text>
+<rect x="885" y="855" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1200" y="910.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">User</text>
+<text x="1200" y="1009.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hồ sơ · Vai trò · Khoa</text>
+<text x="1200" y="1053.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trạng thái người dùng</text>
+<rect x="930" y="1150" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="1200" y="1197.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: user_db</text>
+<rect x="1595" y="855" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1910" y="910.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Question</text>
+<text x="1910" y="1009.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Cấu trúc kiến thức · Câu hỏi</text>
+<text x="1910" y="1053.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xét duyệt · Phân công · Độ phủ</text>
+<rect x="1640" y="1150" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="1910" y="1197.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: question_db</text>
+<rect x="175" y="1345" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="490" y="1400.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Exam</text>
+<text x="490" y="1499.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ma trận · Bộ đề · Phiên bản</text>
+<text x="490" y="1543.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lựa chọn câu đã duyệt · PDF</text>
+<rect x="220" y="1640" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="490" y="1687.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: exam_db</text>
+<rect x="885" y="1345" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1200" y="1400.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">AI</text>
+<text x="1200" y="1477.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Học liệu · RAG · Kute · Job</text>
+<text x="1200" y="1521.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Consumer nằm trong dịch vụ</text>
+<text x="1200" y="1565.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Adapter OpenAI GPT / Gemini</text>
+<rect x="930" y="1640" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="1200" y="1687.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: ai_db</text>
+<rect x="1595" y="1345" width="630" height="430" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1910" y="1400.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Notification</text>
+<text x="1910" y="1499.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Thông báo · WebSocket · Email</text>
+<text x="1910" y="1543.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chat · Telegram · Liên hệ</text>
+<rect x="1640" y="1640" width="540" height="95" rx="10" fill="white" stroke="#94a3b8" stroke-width="2"/>
+<text x="1910" y="1687.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">PostgreSQL: notification_db</text>
+<text x="1200" y="1830.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Database per service · Không truy cập cơ sở dữ liệu chéo dịch vụ</text>
+<polyline points="1200,1880 1200,2050" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1200,2050 1190.430758249553,2030.190163748241 1209.569241750447,2030.190163748241" fill="#134d8b"/>
+<polyline points="1240,2050 1240,1880" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1240,1880 1249.569241750447,1899.809836251759 1230.430758249553,1899.809836251759" fill="#134d8b"/>
+<text x="1000" y="1985.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sự kiện / tác vụ nền</text>
+<rect x="845" y="2050" width="710" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1200.0" y="2104.0" font-family="Times New Roman,serif" font-size="36" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">RabbitMQ</text>
+<text x="1200.0" y="2167.5" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Exchange · Queue · Retry / DLQ</text>
+<rect x="100" y="2050" width="650" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="425.0" y="2104.0" font-family="Times New Roman,serif" font-size="36" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Redis</text>
+<text x="425.0" y="2167.5" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Dữ liệu tạm · Cache · TTL</text>
+<rect x="1650" y="2050" width="650" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1975.0" y="2104.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Lưu trữ tệp / ảnh</text>
+<text x="1975.0" y="2147.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Adapter theo dịch vụ</text>
+<text x="1975.0" y="2187.5" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">DB giữ metadata / đường dẫn</text>
+<polyline points="425,2050 425,1880" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="425,1880 434.5692417504471,1899.809836251759 415.4307582495529,1899.809836251759" fill="#667085"/>
+<polyline points="1975,2050 1975,1880" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1975,1880 1984.569241750447,1899.809836251759 1965.430758249553,1899.809836251759" fill="#667085"/>
+<text x="1200" y="2320.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nét liền: luồng API / thông điệp · Nét đứt: khám phá dịch vụ và hạ tầng hỗ trợ</text>
+</svg>

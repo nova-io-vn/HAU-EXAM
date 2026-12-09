@@ -1,0 +1,3045 @@
+{
+  "host": "https://exam.nova.io.vn",
+  "accounts": [
+    "A130124",
+    "C130124"
+  ],
+  "runs": {
+    "QAGT2": {
+      "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+      "questions": {
+        "0": {
+          "id": "7b2f93d9-b4a1-4a35-9785-3cc9ce0a5437",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+            "topicId": "172caaf9-c415-488d-be0a-5678850e364e",
+            "knowledgeItemId": "7f5ba12e-e995-490f-b896-081d2b6ccf92",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Tiếp tuyến của đồ thị y = f(x) tại x = a có hệ số góc nào nếu f khả vi tại a?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "f'(a)",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "f(a)",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "a",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "f(a) − a",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "1": {
+          "id": "546a0b58-13d8-412d-aee5-29f7986f6a87",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+            "topicId": "172caaf9-c415-488d-be0a-5678850e364e",
+            "knowledgeItemId": "7f5ba12e-e995-490f-b896-081d2b6ccf92",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Tiếp tuyến của đường cong y = x² tại điểm (2, 4) có hệ số góc bằng bao nhiêu?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "8",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "4",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "2",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "0",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "2": {
+          "id": "2ffe2310-8598-4f46-919e-4193522111a3",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+            "topicId": "172caaf9-c415-488d-be0a-5678850e364e",
+            "knowledgeItemId": "7f5ba12e-e995-490f-b896-081d2b6ccf92",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Đường thẳng nào là tiếp tuyến của đồ thị y = x² tại gốc tọa độ?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "y = x",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "y = 2x",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "y = 0",
+                "label": "C",
+                "correct": true,
+                "sortOrder": 2
+              },
+              {
+                "content": "x = 0",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "3": {
+          "id": "ea52d68f-d454-4df8-8352-52ecfbb7842e",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "660382ca-d602-46e6-87d7-6da9029f2c8b",
+            "topicId": "e3779154-050d-4a15-8c48-25f59e170fad",
+            "knowledgeItemId": "8e1ced60-19ee-48eb-8e88-a488352b090f",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Cho F(x,y,z) = (x²y, y²z, z²x). Giá trị phân kỳ của F tại (1,2,3) là bao nhiêu?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "18",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "12",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "36",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "22",
+                "label": "D",
+                "correct": true,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "4": {
+          "id": "12a3aeb0-efe0-43ae-9ff2-e5a21173121d",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "660382ca-d602-46e6-87d7-6da9029f2c8b",
+            "topicId": "e3779154-050d-4a15-8c48-25f59e170fad",
+            "knowledgeItemId": "8e1ced60-19ee-48eb-8e88-a488352b090f",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Cho F(x,y,z) = (2xy, x² + 2yz, y²). Hàm thế u có u(0,0,0)=0 là biểu thức nào?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "x²y + y²z",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "2xy + x²z",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "x²y + yz²",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "xy² + y²z",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "5": {
+          "id": "f1c9a6d7-0ada-4bd5-91f2-f7c7b52832b7",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "660382ca-d602-46e6-87d7-6da9029f2c8b",
+            "topicId": "e3779154-050d-4a15-8c48-25f59e170fad",
+            "knowledgeItemId": "8e1ced60-19ee-48eb-8e88-a488352b090f",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Thông lượng hướng ra ngoài của F(x,y,z) = (2x, y, 3z) qua biên hộp [0,1] × [0,2] × [0,3] bằng bao nhiêu?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "12",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "36",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "6",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "18",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "6": {
+          "id": "a99d8cf4-3f3f-4410-bffa-e3e2b6a99c06",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "616e1c00-0de5-48aa-9867-671a1180733c",
+            "topicId": "f5c7d2f7-78bf-434a-bf9c-dfc6079fc4d1",
+            "knowledgeItemId": "1c04154c-982c-435d-bda0-3bb34e34096b",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Đặt I(t) = ∫ từ 0 đến t của (x+t) dx với t > 0. I'(t) bằng bao nhiêu?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "MEDIUM",
+            "options": [
+              {
+                "content": "t",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "3t²/2",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "3t",
+                "label": "C",
+                "correct": true,
+                "sortOrder": 2
+              },
+              {
+                "content": "2t",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "7": {
+          "id": "fe1b1d01-df09-477a-825b-58cf7c798c86",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "616e1c00-0de5-48aa-9867-671a1180733c",
+            "topicId": "7d5df4e9-6402-470f-8eb5-e857e360d0fc",
+            "knowledgeItemId": "b3587ab9-6d55-4aa3-a1f3-8efba12070e2",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Với t ∈ [1,2], họ tích phân ∫ từ 0 đến ∞ của e^(−tx) dx có hội tụ đều không?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "MEDIUM",
+            "options": [
+              {
+                "content": "Không, vì cận trên là vô hạn",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Không, vì t thay đổi trên một đoạn",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Chỉ hội tụ đều nếu t cố định",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Có, phần đuôi từ R trở đi không vượt quá e^(−R)",
+                "label": "D",
+                "correct": true,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "8": {
+          "id": "29d15eaa-8ef5-4504-97e2-034ef905ebe6",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "78f8bf43-874c-457f-9f7f-601654c3ad9b",
+            "topicId": "28c26a99-b6bc-4c5f-90d0-c50b5f8020d0",
+            "knowledgeItemId": "bdde6513-ffcd-4ac5-b3c3-062c11311802",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Cho F=(−y,x). Tích phân đường ∮(−y dx + x dy) trên đường tròn đơn vị đi ngược chiều kim đồng hồ bằng bao nhiêu?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "MEDIUM",
+            "options": [
+              {
+                "content": "2π",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "π",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "−2π",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "0",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "9": {
+          "id": "7caa9cd8-b73f-4f30-b4ca-1c87e53738b5",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+            "chapterId": "96f4c379-82f2-400b-bfe5-e68977699a92",
+            "topicId": "ad1067c9-c494-4715-bc5e-09dc4a0b9340",
+            "knowledgeItemId": "a9029b6f-a99f-4ce0-bba4-0f3efcb1cf70",
+            "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+            "content": "Tính thông lượng hướng ra ngoài của F=(x,y,z) qua mặt cầu đơn vị tâm O bằng định lý Ostrogradsky.",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "MEDIUM",
+            "options": [
+              {
+                "content": "0",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "4π",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "4π/3",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "3π",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        }
+      },
+      "assignmentId": "c966231c-6f3a-4bc7-bd94-5b309ac512b8",
+      "before": {
+        "status": "ASSIGNED",
+        "progress": {
+          "total": 0,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "created": {
+        "status": "IN_PROGRESS",
+        "progress": {
+          "total": 10,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "submitted": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 10,
+          "submitted": 10,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "partial": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 10,
+          "submitted": 10,
+          "approved": 1,
+          "easyApproved": 1,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "approved": {
+        "status": "COMPLETED",
+        "progress": {
+          "total": 10,
+          "submitted": 10,
+          "approved": 10,
+          "easyApproved": 3,
+          "mediumApproved": 4,
+          "hardApproved": 3
+        }
+      },
+      "matrixId": "64bdf52a-9b1f-4e0d-9315-46fbaba6dd0b",
+      "capacity": {
+        "canGenerate": true,
+        "completeUniquenessPossible": true,
+        "candidates": 18,
+        "maxVersionCount": 20
+      },
+      "templateId": "e1a1a213-d1cf-464e-aea2-289e68f91f2a",
+      "examId": "63f6fedd-9f60-4cbe-bf1b-4e6581ee65a3",
+      "examCode": "QA-QAGT2-261201",
+      "exam": {
+        "versions": [
+          {
+            "code": 201,
+            "questionCount": 8
+          },
+          {
+            "code": 202,
+            "questionCount": 8
+          }
+        ],
+        "reuse": {
+          "uniqueQuestionCount": 8,
+          "totalQuestionSelections": 16,
+          "reuseCount": 8,
+          "reuseRate": 50,
+          "warning": false,
+          "warningMessage": null
+        },
+        "overlaps": [
+          {
+            "firstVersionCode": 201,
+            "secondVersionCode": 202,
+            "sharedQuestions": 8,
+            "overlapRate": 100
+          }
+        ]
+      },
+      "lecturerExamDetailHttp": 403,
+      "exports": {
+        "STUDENT_EXAM": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "68dad592-ea94-4878-98c4-721d59b703c0, 68dad592-ea94-4878-98c4-721d59b703c0"
+        },
+        "ANSWER_KEY": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "fb91b881-a688-4b2f-aef5-ba8f7f7dfa3f, fb91b881-a688-4b2f-aef5-ba8f7f7dfa3f"
+        },
+        "zip": {
+          "http": 500,
+          "validZip": false,
+          "correlation": "5f1fefed-4093-4caa-8e04-b8e48ac8e001, 5f1fefed-4093-4caa-8e04-b8e48ac8e001"
+        }
+      },
+      "coverage": {
+        "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+        "subjectCode": "PROD-QAGT2",
+        "subjectName": "[QA Production] Giải tích II",
+        "overall": {
+          "coveragePercentage": 100,
+          "approvedQuestionCount": 34,
+          "coveredKnowledgeItems": 14,
+          "totalKnowledgeItems": 14,
+          "difficultyTarget": {
+            "percentage": 100,
+            "approvedQuestionCount": 34,
+            "targetQuestionCount": 28,
+            "configuredKnowledgeItems": 14,
+            "satisfiedKnowledgeItems": 14
+          }
+        },
+        "chapters": [
+          {
+            "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+            "chapterCode": "C01",
+            "chapterName": "Ứng dụng phép tính vi phân trong hình học",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 7,
+              "coveredKnowledgeItems": 2,
+              "totalKnowledgeItems": 2,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 7,
+                "targetQuestionCount": 4,
+                "configuredKnowledgeItems": 2,
+                "satisfiedKnowledgeItems": 2
+              }
+            },
+            "topics": [
+              {
+                "topicId": "172caaf9-c415-488d-be0a-5678850e364e",
+                "topicCode": "K01",
+                "topicName": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "7f5ba12e-e995-490f-b896-081d2b6ccf92",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 3,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "1bae01e4-66ef-46d3-bab3-8c0c1c32f633",
+                "topicCode": "K02",
+                "topicName": "Hàm véctơ, đường cong và mặt cong trong không gian",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "1357984e-087c-45f2-b3ca-5bb32534c3f0",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Hàm véctơ, đường cong và mặt cong trong không gian",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "059245f3-bee6-490d-a1ea-272220eebdd9",
+            "chapterCode": "C02",
+            "chapterName": "Tích phân bội",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 6,
+              "coveredKnowledgeItems": 3,
+              "totalKnowledgeItems": 3,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 6,
+                "targetQuestionCount": 6,
+                "configuredKnowledgeItems": 3,
+                "satisfiedKnowledgeItems": 3
+              }
+            },
+            "topics": [
+              {
+                "topicId": "a98fcf6a-141e-43c8-9e7c-6235ec869293",
+                "topicCode": "K01",
+                "topicName": "Tích phân kép và đổi biến",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "fa01fd33-51e1-4df5-b659-1529213c4167",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Tích phân kép và đổi biến",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "c132b550-ec3f-42e8-8853-62af780ec49c",
+                "topicCode": "K02",
+                "topicName": "Tích phân bội ba và hệ tọa độ",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "382d21d5-d5fe-4abe-b695-578b83124849",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Tích phân bội ba và hệ tọa độ",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "0b8455c2-ea4e-4b0a-b5b6-c6b783a60e74",
+                "topicCode": "K03",
+                "topicName": "Ứng dụng tính diện tích, thể tích và khối lượng",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "d9edd91a-842c-47a2-8a53-0bf1016f70f9",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Ứng dụng tính diện tích, thể tích và khối lượng",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "616e1c00-0de5-48aa-9867-671a1180733c",
+            "chapterCode": "C03",
+            "chapterName": "Tích phân phụ thuộc tham số",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 6,
+              "coveredKnowledgeItems": 3,
+              "totalKnowledgeItems": 3,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 6,
+                "targetQuestionCount": 6,
+                "configuredKnowledgeItems": 3,
+                "satisfiedKnowledgeItems": 3
+              }
+            },
+            "topics": [
+              {
+                "topicId": "f5c7d2f7-78bf-434a-bf9c-dfc6079fc4d1",
+                "topicCode": "K01",
+                "topicName": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "1c04154c-982c-435d-bda0-3bb34e34096b",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "7d5df4e9-6402-470f-8eb5-e857e360d0fc",
+                "topicCode": "K02",
+                "topicName": "Tích phân suy rộng phụ thuộc tham số",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "b3587ab9-6d55-4aa3-a1f3-8efba12070e2",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Tích phân suy rộng phụ thuộc tham số",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "4d973c52-fda1-4dd7-b900-023c1cb2c1fb",
+                "topicCode": "K03",
+                "topicName": "Tích phân Euler, hàm Gamma và hàm Beta",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "fcc0f327-a0f7-4e6d-9cae-d9b7a6dfeec4",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Tích phân Euler, hàm Gamma và hàm Beta",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "78f8bf43-874c-457f-9f7f-601654c3ad9b",
+            "chapterCode": "C04",
+            "chapterName": "Tích phân đường",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 4,
+              "coveredKnowledgeItems": 2,
+              "totalKnowledgeItems": 2,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 4,
+                "targetQuestionCount": 4,
+                "configuredKnowledgeItems": 2,
+                "satisfiedKnowledgeItems": 2
+              }
+            },
+            "topics": [
+              {
+                "topicId": "871aadc3-6a8f-4885-a634-a4ee5f934077",
+                "topicCode": "K01",
+                "topicName": "Tích phân đường loại I",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "efabd484-db33-481a-a78e-592f9f223213",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Tích phân đường loại I",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "28c26a99-b6bc-4c5f-90d0-c50b5f8020d0",
+                "topicCode": "K02",
+                "topicName": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "bdde6513-ffcd-4ac5-b3c3-062c11311802",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "96f4c379-82f2-400b-bfe5-e68977699a92",
+            "chapterCode": "C05",
+            "chapterName": "Tích phân mặt",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 4,
+              "coveredKnowledgeItems": 2,
+              "totalKnowledgeItems": 2,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 4,
+                "targetQuestionCount": 4,
+                "configuredKnowledgeItems": 2,
+                "satisfiedKnowledgeItems": 2
+              }
+            },
+            "topics": [
+              {
+                "topicId": "bc14a3d8-80ee-4f86-98ae-db5a81ee35c2",
+                "topicCode": "K01",
+                "topicName": "Tích phân mặt loại I và diện tích mặt",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "fce14b3b-30e6-4f68-8f9b-8326b3d2411a",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Tích phân mặt loại I và diện tích mặt",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "ad1067c9-c494-4715-bc5e-09dc4a0b9340",
+                "topicCode": "K02",
+                "topicName": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "a9029b6f-a99f-4ce0-bba4-0f3efcb1cf70",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "660382ca-d602-46e6-87d7-6da9029f2c8b",
+            "chapterCode": "C06",
+            "chapterName": "Lý thuyết trường",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 7,
+              "coveredKnowledgeItems": 2,
+              "totalKnowledgeItems": 2,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 7,
+                "targetQuestionCount": 4,
+                "configuredKnowledgeItems": 2,
+                "satisfiedKnowledgeItems": 2
+              }
+            },
+            "topics": [
+              {
+                "topicId": "1597d322-22d6-4e84-b608-94939b057734",
+                "topicCode": "K01",
+                "topicName": "Trường vô hướng, đạo hàm theo hướng và gradient",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "a35a51f3-e9cf-4ee4-ba80-c5601a92158b",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Trường vô hướng, đạo hàm theo hướng và gradient",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "e3779154-050d-4a15-8c48-25f59e170fad",
+                "topicCode": "K02",
+                "topicName": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "8e1ced60-19ee-48eb-8e88-a488352b090f",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 3,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingKnowledge": [],
+        "legacyQuestionsWithoutKnowledgeItem": 0,
+        "formula": "Knowledge coverage = Knowledge Items with at least one APPROVED question / total Knowledge Items. Difficulty targets are reported separately and do not change knowledge coverage."
+      }
+    },
+    "QAHTTT": {
+      "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+      "questions": {
+        "0": {
+          "id": "8c8ca550-2264-4db5-8f45-898270ba8e49",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+            "topicId": "03b2f8a6-3967-4a95-ac93-58e84e825b2e",
+            "knowledgeItemId": "b2cdbde7-9f50-4df0-9f01-85b4f56bde9d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Giá trị thu thập trực tiếp từ các giao dịch trước khi tổng hợp được gọi là gì?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Dữ liệu đầu vào",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "Thông tin chiến lược",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Báo cáo phân tích",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Quyết định nghiệp vụ",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "1": {
+          "id": "a31cfeca-23e8-4556-907c-ebdfa66d27ac",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+            "topicId": "03b2f8a6-3967-4a95-ac93-58e84e825b2e",
+            "knowledgeItemId": "b2cdbde7-9f50-4df0-9f01-85b4f56bde9d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Cấp quản lý nào thường theo dõi chi tiết các giao dịch hằng ngày?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Ban xây dựng tầm nhìn dài hạn",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Cấp tác nghiệp",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "Hội đồng quản trị",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Cấp hoạch định chiến lược",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "2": {
+          "id": "d2a41b51-7de4-4e64-a694-f25b0faa11c9",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+            "topicId": "03b2f8a6-3967-4a95-ac93-58e84e825b2e",
+            "knowledgeItemId": "b2cdbde7-9f50-4df0-9f01-85b4f56bde9d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Ví dụ nào thể hiện dữ liệu đã được xử lý thành thông tin có ích cho quản lý?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Dấu thời gian của một lần quét",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Số thứ tự của một bản ghi",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Báo cáo tổng doanh thu theo từng tháng",
+                "label": "C",
+                "correct": true,
+                "sortOrder": 2
+              },
+              {
+                "content": "Mã khách hàng riêng lẻ",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "3": {
+          "id": "441f9ea4-d1af-44db-81ea-fb3ec1cacf9c",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "89c5b2ff-458f-40fe-b11c-3b6eeba54970",
+            "topicId": "66a61cf3-baae-4791-952f-1a6128ef1b75",
+            "knowledgeItemId": "c3e24eb6-c57b-4164-84fb-857a3d8e5b7d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Doanh nghiệp muốn giảm thiệt hại nếu mất máy chủ chính và giới hạn mất dữ liệu tối đa 24 giờ. Biện pháp nào kiểm chứng được khả năng phục hồi?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Lưu bản sao cùng ổ đĩa với hệ thống chính",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Chỉ bật ghi nhật ký sự kiện",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Sao lưu mỗi tuần và kiểm tra dung lượng",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Sao lưu ngoài máy chủ theo chu kỳ tối đa 24 giờ và diễn tập khôi phục định kỳ",
+                "label": "D",
+                "correct": true,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "4": {
+          "id": "b39052bf-fa68-4cba-b90e-ed8406816600",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "89c5b2ff-458f-40fe-b11c-3b6eeba54970",
+            "topicId": "66a61cf3-baae-4791-952f-1a6128ef1b75",
+            "knowledgeItemId": "c3e24eb6-c57b-4164-84fb-857a3d8e5b7d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Trưởng nhóm muốn nhân viên nhập hóa đơn nhưng tránh việc cùng một người tự phê duyệt hóa đơn mình nhập. Kiểm soát nào phù hợp nhất?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Tách vai trò nhập và phê duyệt, kiểm tra người duyệt khác người nhập",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "Yêu cầu mỗi hóa đơn có tệp đính kèm",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Tăng độ dài mã hóa đơn",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Đặt chung mật khẩu cho nhân viên kế toán",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "5": {
+          "id": "2cbeab95-0d0c-4c5b-8cf5-5140a2c5de87",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+            "chapterId": "89c5b2ff-458f-40fe-b11c-3b6eeba54970",
+            "topicId": "66a61cf3-baae-4791-952f-1a6128ef1b75",
+            "knowledgeItemId": "c3e24eb6-c57b-4164-84fb-857a3d8e5b7d",
+            "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+            "content": "Báo cáo tuần cần giữ được số liệu đúng khi có chỉnh sửa và xác định được ai đã thay đổi. Cặp biện pháp nào phù hợp?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Cấp mọi quyền cho nhân viên để dễ đối chiếu",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Ràng buộc kiểm tra dữ liệu và nhật ký thay đổi có định danh",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "Ẩn nút sửa và tăng kích thước chữ",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Sao lưu thủ công và bỏ nhật ký",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        }
+      },
+      "assignmentId": "f55f1550-4f75-4fea-aca5-9f77d55ad7f4",
+      "before": {
+        "status": "ASSIGNED",
+        "progress": {
+          "total": 0,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "created": {
+        "status": "IN_PROGRESS",
+        "progress": {
+          "total": 6,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "submitted": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "partial": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 1,
+          "easyApproved": 1,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "approved": {
+        "status": "COMPLETED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 6,
+          "easyApproved": 3,
+          "mediumApproved": 0,
+          "hardApproved": 3
+        }
+      },
+      "matrixId": "c6806045-bfd8-4837-acfd-9fc070f8da11",
+      "capacity": {
+        "canGenerate": true,
+        "completeUniquenessPossible": true,
+        "candidates": 14,
+        "maxVersionCount": 20
+      },
+      "templateId": "3d6799eb-df78-4735-b103-683e062e3aa4",
+      "examId": "9b895851-fc9f-41dc-9255-9a859f57ff7e",
+      "examCode": "QA-QAHTTT-261201",
+      "exam": {
+        "versions": [
+          {
+            "code": 201,
+            "questionCount": 6
+          },
+          {
+            "code": 202,
+            "questionCount": 6
+          }
+        ],
+        "reuse": {
+          "uniqueQuestionCount": 6,
+          "totalQuestionSelections": 12,
+          "reuseCount": 6,
+          "reuseRate": 50,
+          "warning": false,
+          "warningMessage": null
+        },
+        "overlaps": [
+          {
+            "firstVersionCode": 201,
+            "secondVersionCode": 202,
+            "sharedQuestions": 6,
+            "overlapRate": 100
+          }
+        ]
+      },
+      "lecturerExamDetailHttp": 403,
+      "exports": {
+        "STUDENT_EXAM": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "f3b9b2be-bc14-4580-aaf6-98e053064485, f3b9b2be-bc14-4580-aaf6-98e053064485"
+        },
+        "ANSWER_KEY": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "8cd4330d-79da-44fa-838d-844bf4fc4f98, 8cd4330d-79da-44fa-838d-844bf4fc4f98"
+        },
+        "zip": {
+          "http": 500,
+          "validZip": false,
+          "correlation": "76510b05-54b9-4fc1-a22c-97e159364e59, 76510b05-54b9-4fc1-a22c-97e159364e59"
+        }
+      },
+      "coverage": {
+        "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+        "subjectCode": "PROD-QAHTTT",
+        "subjectName": "[QA Production] Hệ thống thông tin quản lý",
+        "overall": {
+          "coveragePercentage": 100,
+          "approvedQuestionCount": 34,
+          "coveredKnowledgeItems": 14,
+          "totalKnowledgeItems": 14,
+          "difficultyTarget": {
+            "percentage": 100,
+            "approvedQuestionCount": 34,
+            "targetQuestionCount": 28,
+            "configuredKnowledgeItems": 14,
+            "satisfiedKnowledgeItems": 14
+          }
+        },
+        "chapters": [
+          {
+            "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+            "chapterCode": "C01",
+            "chapterName": "Tổng quan về hệ thống thông tin quản lý",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 9,
+              "coveredKnowledgeItems": 3,
+              "totalKnowledgeItems": 3,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 9,
+                "targetQuestionCount": 6,
+                "configuredKnowledgeItems": 3,
+                "satisfiedKnowledgeItems": 3
+              }
+            },
+            "topics": [
+              {
+                "topicId": "03b2f8a6-3967-4a95-ac93-58e84e825b2e",
+                "topicCode": "K01",
+                "topicName": "Dữ liệu, thông tin và các cấp quản lý",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "b2cdbde7-9f50-4df0-9f01-85b4f56bde9d",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Dữ liệu, thông tin và các cấp quản lý",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 3,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "4838ed38-51b6-40b9-bd3a-1617b4cf7144",
+                "topicCode": "K02",
+                "topicName": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "f1f847ab-12b4-4f70-894c-b1f854188fce",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "17779c9d-7ee0-43f4-ba76-5d155121b969",
+                "topicCode": "K03",
+                "topicName": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "c3adfc83-39c6-44e2-84e8-37392c131eaf",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "270e8a05-eef2-4b82-a635-2e9cb170bff0",
+            "chapterCode": "C02",
+            "chapterName": "Cơ sở công nghệ thông tin",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 8,
+              "coveredKnowledgeItems": 4,
+              "totalKnowledgeItems": 4,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 8,
+                "targetQuestionCount": 8,
+                "configuredKnowledgeItems": 4,
+                "satisfiedKnowledgeItems": 4
+              }
+            },
+            "topics": [
+              {
+                "topicId": "80e09bf6-938e-457b-86ed-035bb6555132",
+                "topicCode": "K01",
+                "topicName": "Phần cứng và lựa chọn cấu hình",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "b6e82276-d03c-4faf-a688-0a36ae5cc154",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Phần cứng và lựa chọn cấu hình",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "262e956b-4ec1-4240-bc81-7eadfafc5623",
+                "topicCode": "K02",
+                "topicName": "Phần mềm và tiêu chí lựa chọn",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "08069315-0084-4e0e-af3b-d64977568fb6",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Phần mềm và tiêu chí lựa chọn",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "f2c857de-7c0f-4439-b0ed-bda65688732d",
+                "topicCode": "K03",
+                "topicName": "Cơ sở dữ liệu và quản trị dữ liệu",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "6642596c-73e3-413b-8dfb-8b94ff6d06e6",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Cơ sở dữ liệu và quản trị dữ liệu",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "ce7e3500-9b81-44e5-b382-51fcf2bb7ad0",
+                "topicCode": "K04",
+                "topicName": "Viễn thông, mạng truyền thông và Internet",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "69120f21-f06a-4fad-ba86-32442ff6c56e",
+                    "knowledgeItemCode": "K04",
+                    "knowledgeItemName": "Viễn thông, mạng truyền thông và Internet",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "28f4792f-e507-4347-b1d1-ac4857d8a26b",
+            "chapterCode": "C03",
+            "chapterName": "Các hệ thống thông tin ứng dụng trong kinh doanh",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 8,
+              "coveredKnowledgeItems": 4,
+              "totalKnowledgeItems": 4,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 8,
+                "targetQuestionCount": 8,
+                "configuredKnowledgeItems": 4,
+                "satisfiedKnowledgeItems": 4
+              }
+            },
+            "topics": [
+              {
+                "topicId": "7c723bb9-7048-46a2-ab38-5438536a1417",
+                "topicCode": "K01",
+                "topicName": "Hệ thống thông tin tài chính và marketing",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "0b414a16-c60b-4939-aaaf-35e351df05ae",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Hệ thống thông tin tài chính và marketing",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "b045778d-e0ec-4b5f-bf92-49c2ebf8fd50",
+                "topicCode": "K02",
+                "topicName": "Hệ thống thông tin sản xuất và nhân lực",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "24afb25b-8b61-4692-982d-d09d65c9b761",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Hệ thống thông tin sản xuất và nhân lực",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "5a3b4ab1-a23a-4888-b8af-7fb9313905d5",
+                "topicCode": "K03",
+                "topicName": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "897c60ea-c1f5-455a-878c-544b4f78e84f",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "a67c3580-65f8-4d6a-8a93-50efc89c07e6",
+                "topicCode": "K04",
+                "topicName": "Thương mại điện tử và tự động hóa văn phòng",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "b8e8d83b-ba64-43d2-b0e5-6516d655fcec",
+                    "knowledgeItemCode": "K04",
+                    "knowledgeItemName": "Thương mại điện tử và tự động hóa văn phòng",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "89c5b2ff-458f-40fe-b11c-3b6eeba54970",
+            "chapterCode": "C04",
+            "chapterName": "Quản trị nguồn lực và an toàn hệ thống",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 9,
+              "coveredKnowledgeItems": 3,
+              "totalKnowledgeItems": 3,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 9,
+                "targetQuestionCount": 6,
+                "configuredKnowledgeItems": 3,
+                "satisfiedKnowledgeItems": 3
+              }
+            },
+            "topics": [
+              {
+                "topicId": "bae62bc0-dd32-4541-ba68-98f0e25939cc",
+                "topicCode": "K01",
+                "topicName": "Quản trị nguồn lực thông tin và nhân lực",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "8d8eca91-1286-4172-ac73-bc341e5d5dd6",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Quản trị nguồn lực thông tin và nhân lực",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "69dd4503-bb16-49d2-a2c4-8c48783c11f9",
+                "topicCode": "K02",
+                "topicName": "Đầu tư công nghệ thông tin",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "075bb6c0-da41-4710-b7d4-891e679f3e53",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Đầu tư công nghệ thông tin",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "66a61cf3-baae-4791-952f-1a6128ef1b75",
+                "topicCode": "K03",
+                "topicName": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "c3e24eb6-c57b-4164-84fb-857a3d8e5b7d",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 3,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingKnowledge": [],
+        "legacyQuestionsWithoutKnowledgeItem": 0,
+        "formula": "Knowledge coverage = Knowledge Items with at least one APPROVED question / total Knowledge Items. Difficulty targets are reported separately and do not change knowledge coverage."
+      }
+    },
+    "QAICTPT": {
+      "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+      "questions": {
+        "0": {
+          "id": "9dae83cd-8d42-413a-8207-a0dfed54b5e5",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "8384e0a5-aee3-449e-add1-43f7e95bf9b3",
+            "topicId": "5b143bab-d556-48a4-a6e6-6377cd2d9a0d",
+            "knowledgeItemId": "989d85bf-2a36-4202-bc3d-f28849f24a7f",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Trong học phần, CNTT&TT được xem là gì đối với các mục tiêu phát triển?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Công cụ hỗ trợ đạt mục tiêu phát triển",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "Mục tiêu duy nhất của mọi quốc gia",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Phương pháp thay thế toàn bộ chính sách",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Chỉ là thiết bị dùng trong văn phòng",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "1": {
+          "id": "f9eb7952-72b6-474c-9fbd-094a42218f7c",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "8384e0a5-aee3-449e-add1-43f7e95bf9b3",
+            "topicId": "5b143bab-d556-48a4-a6e6-6377cd2d9a0d",
+            "knowledgeItemId": "989d85bf-2a36-4202-bc3d-f28849f24a7f",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Vì sao các quốc gia có thể chọn những cách triển khai CNTT&TT khác nhau?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Mọi lĩnh vực có cùng nhu cầu kết nối",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Bối cảnh, nguồn lực và mục tiêu phát triển khác nhau",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "Mọi quốc gia có chung nguồn lực",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Chỉ cần dùng cùng một phần mềm",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "2": {
+          "id": "437675a8-4ba8-458e-9bfb-df62731082a9",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "8384e0a5-aee3-449e-add1-43f7e95bf9b3",
+            "topicId": "5b143bab-d556-48a4-a6e6-6377cd2d9a0d",
+            "knowledgeItemId": "989d85bf-2a36-4202-bc3d-f28849f24a7f",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Một ứng dụng CNTT&TT phục vụ phát triển nên bắt đầu từ yếu tố nào?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "EASY",
+            "options": [
+              {
+                "content": "Nhãn hiệu phần mềm",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Số trang trong tài liệu triển khai",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Nhu cầu của nhóm người thụ hưởng",
+                "label": "C",
+                "correct": true,
+                "sortOrder": 2
+              },
+              {
+                "content": "Thiết bị có giá cao nhất",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "3": {
+          "id": "abc06012-56ae-4798-a4ba-28114764ad10",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "1553b139-1966-46d3-b19c-677d84144e27",
+            "topicId": "9fd66f0d-5255-42aa-9f86-e1978dab8be3",
+            "knowledgeItemId": "6029e972-2702-4865-9169-b8ce9c0c76ac",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Dự án cung cấp thông tin giá nông sản có mục tiêu giảm chênh lệch giá bán giữa vùng xa và trung tâm. Chỉ số kết quả phù hợp nhất là gì?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Số tờ rơi giới thiệu dự án",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Số máy tính mua mới",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Số cuộc họp triển khai",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Mức thay đổi chênh lệch giá bán của cùng nhóm nông sản giữa hai vùng",
+                "label": "D",
+                "correct": true,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "4": {
+          "id": "7f92a253-f7a9-4f5c-992d-e1838006f642",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "1553b139-1966-46d3-b19c-677d84144e27",
+            "topicId": "9fd66f0d-5255-42aa-9f86-e1978dab8be3",
+            "knowledgeItemId": "6029e972-2702-4865-9169-b8ce9c0c76ac",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Tỷ lệ sử dụng dịch vụ tăng từ 30% lên 48% sau khi triển khai. Cần thêm thiết kế đo nào để hạn chế quy kết nhầm mức tăng cho dự án?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Đo trước và sau ở một nhóm đối chiếu có bối cảnh tương đồng",
+                "label": "A",
+                "correct": true,
+                "sortOrder": 0
+              },
+              {
+                "content": "Chỉ khảo sát người sử dụng thường xuyên",
+                "label": "B",
+                "correct": false,
+                "sortOrder": 1
+              },
+              {
+                "content": "Chỉ lấy số liệu 48% làm kết quả",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Chỉ hỏi ý kiến nhóm vận hành",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        },
+        "5": {
+          "id": "789afa36-cf3b-414e-8a3d-e6e4023739b2",
+          "body": {
+            "facultyId": "CNTT",
+            "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+            "chapterId": "1553b139-1966-46d3-b19c-677d84144e27",
+            "topicId": "9fd66f0d-5255-42aa-9f86-e1978dab8be3",
+            "knowledgeItemId": "6029e972-2702-4865-9169-b8ce9c0c76ac",
+            "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+            "content": "Thí điểm dịch vụ số có lượng truy cập cao nhưng người dùng vùng xa hiếm khi hoàn tất hồ sơ vì mạng yếu. Điều chỉnh nào bám sát kết quả giám sát?",
+            "type": "SINGLE_CHOICE",
+            "difficulty": "HARD",
+            "options": [
+              {
+                "content": "Chuyển toàn bộ hướng dẫn sang video có dung lượng lớn",
+                "label": "A",
+                "correct": false,
+                "sortOrder": 0
+              },
+              {
+                "content": "Tối ưu biểu mẫu cho mạng yếu và đo tỷ lệ hoàn tất riêng theo khu vực",
+                "label": "B",
+                "correct": true,
+                "sortOrder": 1
+              },
+              {
+                "content": "Tăng ngân sách quảng cáo và chỉ đo số lượt xem",
+                "label": "C",
+                "correct": false,
+                "sortOrder": 2
+              },
+              {
+                "content": "Bỏ thống kê theo khu vực",
+                "label": "D",
+                "correct": false,
+                "sortOrder": 3
+              }
+            ]
+          }
+        }
+      },
+      "assignmentId": "27c442b4-8997-4bbc-ad48-0df18b3aacdc",
+      "before": {
+        "status": "ASSIGNED",
+        "progress": {
+          "total": 0,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "created": {
+        "status": "IN_PROGRESS",
+        "progress": {
+          "total": 6,
+          "submitted": 0,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "submitted": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 0,
+          "easyApproved": 0,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "partial": {
+        "status": "SUBMITTED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 1,
+          "easyApproved": 1,
+          "mediumApproved": 0,
+          "hardApproved": 0
+        }
+      },
+      "approved": {
+        "status": "COMPLETED",
+        "progress": {
+          "total": 6,
+          "submitted": 6,
+          "approved": 6,
+          "easyApproved": 3,
+          "mediumApproved": 0,
+          "hardApproved": 3
+        }
+      },
+      "matrixId": "b8a19d5d-5cc5-4be9-aa8d-cf4b6e78229a",
+      "capacity": {
+        "canGenerate": true,
+        "completeUniquenessPossible": true,
+        "candidates": 14,
+        "maxVersionCount": 20
+      },
+      "templateId": "31739c64-e17f-47b7-99eb-39e8f60a421a",
+      "examId": "5360057c-3ab6-4b8c-9aa3-bae866765276",
+      "examCode": "QA-QAICTPT-261201",
+      "exam": {
+        "versions": [
+          {
+            "code": 201,
+            "questionCount": 6
+          },
+          {
+            "code": 202,
+            "questionCount": 6
+          }
+        ],
+        "reuse": {
+          "uniqueQuestionCount": 6,
+          "totalQuestionSelections": 12,
+          "reuseCount": 6,
+          "reuseRate": 50,
+          "warning": false,
+          "warningMessage": null
+        },
+        "overlaps": [
+          {
+            "firstVersionCode": 201,
+            "secondVersionCode": 202,
+            "sharedQuestions": 6,
+            "overlapRate": 100
+          }
+        ]
+      },
+      "lecturerExamDetailHttp": 403,
+      "exports": {
+        "STUDENT_EXAM": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "9f17dc99-8784-4d16-aaa3-0ef187eaac69, 9f17dc99-8784-4d16-aaa3-0ef187eaac69"
+        },
+        "ANSWER_KEY": {
+          "http": 500,
+          "validPdf": false,
+          "code": "INTERNAL_ERROR",
+          "correlation": "a251b7df-175e-4080-8400-e4cf9e96ee05, a251b7df-175e-4080-8400-e4cf9e96ee05"
+        },
+        "zip": {
+          "http": 500,
+          "validZip": false,
+          "correlation": "7d24c665-cf1b-4a27-b902-6693df366bf9, 7d24c665-cf1b-4a27-b902-6693df366bf9"
+        }
+      },
+      "coverage": {
+        "subjectId": "bfbd42a0-aac8-4402-b2d9-4f6256099eb8",
+        "subjectCode": "PROD-QAICTPT",
+        "subjectName": "[QA Production] Công nghệ thông tin và truyền thông cho phát triển – Học phần 1",
+        "overall": {
+          "coveragePercentage": 100,
+          "approvedQuestionCount": 26,
+          "coveredKnowledgeItems": 10,
+          "totalKnowledgeItems": 10,
+          "difficultyTarget": {
+            "percentage": 100,
+            "approvedQuestionCount": 26,
+            "targetQuestionCount": 20,
+            "configuredKnowledgeItems": 10,
+            "satisfiedKnowledgeItems": 10
+          }
+        },
+        "chapters": [
+          {
+            "chapterId": "8384e0a5-aee3-449e-add1-43f7e95bf9b3",
+            "chapterCode": "C01",
+            "chapterName": "Giới thiệu",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 5,
+              "coveredKnowledgeItems": 1,
+              "totalKnowledgeItems": 1,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 5,
+                "targetQuestionCount": 2,
+                "configuredKnowledgeItems": 1,
+                "satisfiedKnowledgeItems": 1
+              }
+            },
+            "topics": [
+              {
+                "topicId": "5b143bab-d556-48a4-a6e6-6377cd2d9a0d",
+                "topicCode": "K01",
+                "topicName": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "989d85bf-2a36-4202-bc3d-f28849f24a7f",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 3,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "ebf166d5-17f7-461d-b047-4ffcc88ecdc6",
+            "chapterCode": "C02",
+            "chapterName": "Mục tiêu Phát triển Thiên niên kỷ và CNTT&TT",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 6,
+              "coveredKnowledgeItems": 3,
+              "totalKnowledgeItems": 3,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 6,
+                "targetQuestionCount": 6,
+                "configuredKnowledgeItems": 3,
+                "satisfiedKnowledgeItems": 3
+              }
+            },
+            "topics": [
+              {
+                "topicId": "7f8da4a9-2681-420f-b351-f3fd68a1bdc9",
+                "topicCode": "K01",
+                "topicName": "Mục tiêu Phát triển Thiên niên kỷ",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "930297fa-ea78-4fc9-9f93-c28623cbce34",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Mục tiêu Phát triển Thiên niên kỷ",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "04370f84-2bcf-4ba8-8922-70c129ba60c4",
+                "topicCode": "K02",
+                "topicName": "Khả năng ứng dụng CNTT&TT",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "4ebba172-0853-41d9-9a47-d88b7eb92e2d",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Khả năng ứng dụng CNTT&TT",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "e05b7ce4-23d9-4a28-9ae7-db7319b4b775",
+                "topicCode": "K03",
+                "topicName": "Khoảng cách số và tiếp cận công nghệ",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "314c87f3-af0a-4fc4-9cc4-8ca8f5a45306",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Khoảng cách số và tiếp cận công nghệ",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "285dd39b-4e33-4860-adcb-314d3bd31920",
+            "chapterCode": "C03",
+            "chapterName": "Ứng dụng CNTT&TT đối với phát triển",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 8,
+              "coveredKnowledgeItems": 4,
+              "totalKnowledgeItems": 4,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 8,
+                "targetQuestionCount": 8,
+                "configuredKnowledgeItems": 4,
+                "satisfiedKnowledgeItems": 4
+              }
+            },
+            "topics": [
+              {
+                "topicId": "0bd88460-09f8-4b52-9b7f-afafe4b9c13c",
+                "topicCode": "K01",
+                "topicName": "Giảm nghèo, nông nghiệp và sinh kế",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "260e52d1-8a25-4241-ac0b-abb7da1e7f5c",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Giảm nghèo, nông nghiệp và sinh kế",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "98226316-1818-44d3-9e95-1a55d59a077f",
+                "topicCode": "K02",
+                "topicName": "Giáo dục và bình đẳng giới",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "2b202f5a-a020-4356-8c1d-eb07cb5b5d09",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Giáo dục và bình đẳng giới",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "1e76d6c3-e4f2-48c4-9828-b0967dc56a8f",
+                "topicCode": "K03",
+                "topicName": "Y tế và quản lý tài nguyên thiên nhiên",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "ea334823-a1bd-45fb-80c8-759418586901",
+                    "knowledgeItemCode": "K03",
+                    "knowledgeItemName": "Y tế và quản lý tài nguyên thiên nhiên",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "83e07c4a-815c-427c-9993-e8195e9fbd07",
+                "topicCode": "K04",
+                "topicName": "Quản lý chính phủ và hòa bình",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "f86ae02b-8f00-45a5-863a-997fafbde9f7",
+                    "knowledgeItemCode": "K04",
+                    "knowledgeItemName": "Quản lý chính phủ và hòa bình",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "chapterId": "1553b139-1966-46d3-b19c-677d84144e27",
+            "chapterCode": "C04",
+            "chapterName": "Yếu tố triển khai CNTT&TT cho phát triển",
+            "coverage": {
+              "coveragePercentage": 100,
+              "approvedQuestionCount": 7,
+              "coveredKnowledgeItems": 2,
+              "totalKnowledgeItems": 2,
+              "difficultyTarget": {
+                "percentage": 100,
+                "approvedQuestionCount": 7,
+                "targetQuestionCount": 4,
+                "configuredKnowledgeItems": 2,
+                "satisfiedKnowledgeItems": 2
+              }
+            },
+            "topics": [
+              {
+                "topicId": "47f0703b-680e-436a-b090-7c303a4cf3bf",
+                "topicCode": "K01",
+                "topicName": "Chính sách CNTT&TT cho phát triển",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 2,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 2,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "fa3e35f1-a911-45ce-8846-a439f985b935",
+                    "knowledgeItemCode": "K01",
+                    "knowledgeItemName": "Chính sách CNTT&TT cho phát triển",
+                    "approvedQuestionCount": 2,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 0,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              },
+              {
+                "topicId": "9fd66f0d-5255-42aa-9f86-e1978dab8be3",
+                "topicCode": "K02",
+                "topicName": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+                "coverage": {
+                  "coveragePercentage": 100,
+                  "approvedQuestionCount": 5,
+                  "coveredKnowledgeItems": 1,
+                  "totalKnowledgeItems": 1,
+                  "difficultyTarget": {
+                    "percentage": 100,
+                    "approvedQuestionCount": 5,
+                    "targetQuestionCount": 2,
+                    "configuredKnowledgeItems": 1,
+                    "satisfiedKnowledgeItems": 1
+                  }
+                },
+                "knowledgeItems": [
+                  {
+                    "knowledgeItemId": "6029e972-2702-4865-9169-b8ce9c0c76ac",
+                    "knowledgeItemCode": "K02",
+                    "knowledgeItemName": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+                    "approvedQuestionCount": 5,
+                    "coverageStatus": "COVERED",
+                    "easyCount": 0,
+                    "mediumCount": 2,
+                    "hardCount": 3,
+                    "targetEasy": 0,
+                    "targetMedium": 2,
+                    "targetHard": 0,
+                    "difficultyTargetPercentage": 100,
+                    "difficultyTargetStatus": "SATISFIED",
+                    "missingDifficultyTargets": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "missingKnowledge": [],
+        "legacyQuestionsWithoutKnowledgeItem": 0,
+        "formula": "Knowledge coverage = Knowledge Items with at least one APPROVED question / total Knowledge Items. Difficulty targets are reported separately and do not change knowledge coverage."
+      }
+    }
+  },
+  "reviewFlow": {
+    "submit": "PENDING_REVIEW",
+    "lecturerApprovalHttp": 403,
+    "revision": "NEED_REVISION",
+    "edit": "DRAFT",
+    "resubmit": "PENDING_REVIEW",
+    "archive": "ARCHIVED",
+    "visibleInArchive": true,
+    "excludedFromApprovedBank": true,
+    "restore": "APPROVED",
+    "approvalHistory": [
+      "SUBMITTED",
+      "REVISION_REQUESTED",
+      "RESUBMITTED",
+      "APPROVED",
+      "ARCHIVED",
+      "RESTORED"
+    ],
+    "backInApprovedBank": true,
+    "assignmentAfterRestore": "COMPLETED"
+  },
+  "browser": {
+    "A130124-de-giai-tich-ii": {
+      "ok": true,
+      "errors": []
+    },
+    "A130124-do-bao-phu": {
+      "ok": true,
+      "errors": []
+    },
+    "C130124-cong-viec-duoc-giao": {
+      "ok": true,
+      "errors": []
+    },
+    "C130124-cau-hoi-da-duyet": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "diverseExam": {
+    "id": "02f78e8f-1fd2-41ab-8de9-435620f5a3f4",
+    "examCode": "QA-QAGT2-261201-KHAC",
+    "versions": [
+      [
+        301,
+        8
+      ],
+      [
+        302,
+        8
+      ]
+    ],
+    "overlaps": [
+      {
+        "firstVersionCode": 301,
+        "secondVersionCode": 302,
+        "sharedQuestions": 0,
+        "overlapRate": 0
+      }
+    ]
+  },
+  "notifications": {
+    "related": 7,
+    "questionApprovals": 3,
+    "assignments": 3,
+    "byType": {
+      "QUESTION_APPROVED": 3,
+      "QUESTION_REVISION_REQUESTED": 1,
+      "QUESTION_ASSIGNMENT_CREATED": 3
+    },
+    "bulkApprovalsWithoutQuestionReference": 3,
+    "bulkContentHasCount": [
+      false,
+      false,
+      false
+    ]
+  },
+  "exportChecks": {
+    "exporterProfileViaGateway": 200,
+    "causeRequiresExamServiceLogs": true,
+    "sourceConfigurationName": "EXAM_USER_SERVICE_URL"
+  }
+}

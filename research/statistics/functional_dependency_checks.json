@@ -1,0 +1,18 @@
+[
+  {
+    "blind_id": "S14",
+    "result": "BC->AD not preserved; using projections gives BC+ = BC"
+  },
+  {
+    "blind_id": "S26",
+    "result": "A+ = ABC and B+ = BC; B->C violates 3NF"
+  },
+  {
+    "blind_id": "S69",
+    "result": "A+ = ABCD and D+ = BD; D->B violates BCNF"
+  },
+  {
+    "blind_id": "V20",
+    "result": "candidate keys A1A2 and A1A4; A4+ = A2A4; A4 is prime but not a superkey"
+  }
+]

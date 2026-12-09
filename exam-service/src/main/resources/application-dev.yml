@@ -18,7 +18,8 @@ spring:
           jwk-set-uri: ${JWT_JWK_SET_URI}
 
 exam:
-  question-service-url: ${QUESTION_SERVICE_URL:http://localhost:8083}
+  question-service-url: ${EXAM_QUESTION_SERVICE_URL:http://question-service}
+  user-service-url: ${EXAM_USER_SERVICE_URL:http://user-service}
 
 eureka:
   client:

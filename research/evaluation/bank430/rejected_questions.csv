@@ -1,0 +1,2 @@
+﻿bank_id,source,bank_status,status,editorial_decision,review_type,blind_id,expected,original_key,answer_correct,answer_unique,correct_and_unique,error_codes,source_window,source_groundedness,option_analysis,proposed_revision,clarity_score,distractor_score,bloom,difficulty_estimate,novelty,explanation_quality,repair_time_minutes
+f48c530a-c763-4669-82d2-d5b2f478aa36,MANUAL,ARCHIVED,REJECT,,MANUAL_BLIND_CONTENT_WITHOUT_SOURCE_PROVENANCE,,[],"[""A""]",False,,False,,,,,,,,,,,,

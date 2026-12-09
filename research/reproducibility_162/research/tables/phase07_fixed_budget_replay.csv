@@ -1,0 +1,145 @@
+﻿method,task,token_cap,tokens,selected,found,available
+RAG,cache,128,121,0,2,3
+RAG,cache,192,121,0,2,3
+RAG,cache,256,238,0 3,2,3
+BM25_RAG,cache,128,121,0,2,3
+BM25_RAG,cache,192,121,0,2,3
+BM25_RAG,cache,256,243,0 1,3,3
+COVERAGE_RAG,cache,128,121,0,2,3
+COVERAGE_RAG,cache,192,121,0,2,3
+COVERAGE_RAG,cache,256,121,0,2,3
+BGE-M3,cache,128,121,0,2,3
+BGE-M3,cache,192,121,0,2,3
+BGE-M3,cache,256,243,0 1,3,3
+BM25+BGE-M3-RRF,cache,128,121,0,2,3
+BM25+BGE-M3-RRF,cache,192,121,0,2,3
+BM25+BGE-M3-RRF,cache,256,243,0 1,3,3
+MMR,cache,128,121,0,2,3
+MMR,cache,192,121,0,2,3
+MMR,cache,256,243,0 1,3,3
+RAG,db-3nf,128,0,,0,3
+RAG,db-3nf,192,143,10,0,3
+RAG,db-3nf,256,143,10,0,3
+BM25_RAG,db-3nf,128,111,19,0,3
+BM25_RAG,db-3nf,192,111,19,0,3
+BM25_RAG,db-3nf,256,111,19,0,3
+COVERAGE_RAG,db-3nf,128,0,,0,3
+COVERAGE_RAG,db-3nf,192,130,24,0,3
+COVERAGE_RAG,db-3nf,256,194,8,0,3
+BGE-M3,db-3nf,128,0,,0,3
+BGE-M3,db-3nf,192,167,6,0,3
+BGE-M3,db-3nf,256,167,6,0,3
+BM25+BGE-M3-RRF,db-3nf,128,111,19,0,3
+BM25+BGE-M3-RRF,db-3nf,192,167,6,0,3
+BM25+BGE-M3-RRF,db-3nf,256,167,6,0,3
+MMR,db-3nf,128,111,19,0,3
+MMR,db-3nf,192,111,19,0,3
+MMR,db-3nf,256,204,9,1,3
+RAG,db-bcnf,128,0,,0,2
+RAG,db-bcnf,192,138,37,0,2
+RAG,db-bcnf,256,138,37,0,2
+BM25_RAG,db-bcnf,128,127,38,0,2
+BM25_RAG,db-bcnf,192,127,38,0,2
+BM25_RAG,db-bcnf,256,238,38 17,0,2
+COVERAGE_RAG,db-bcnf,128,127,38,0,2
+COVERAGE_RAG,db-bcnf,192,130,24,1,2
+COVERAGE_RAG,db-bcnf,256,130,24,1,2
+BGE-M3,db-bcnf,128,127,36,0,2
+BGE-M3,db-bcnf,192,127,36,0,2
+BGE-M3,db-bcnf,256,127,36,0,2
+BM25+BGE-M3-RRF,db-bcnf,128,0,,0,2
+BM25+BGE-M3-RRF,db-bcnf,192,138,37,0,2
+BM25+BGE-M3-RRF,db-bcnf,256,138,37,0,2
+MMR,db-bcnf,128,127,38,0,2
+MMR,db-bcnf,192,127,38,0,2
+MMR,db-bcnf,256,127,38,0,2
+RAG,history-dong-khoi,128,126,8,0,2
+RAG,history-dong-khoi,192,126,8,0,2
+RAG,history-dong-khoi,256,240,8 35,2,2
+BM25_RAG,history-dong-khoi,128,114,35,2,2
+BM25_RAG,history-dong-khoi,192,114,35,2,2
+BM25_RAG,history-dong-khoi,256,240,35 8,2,2
+COVERAGE_RAG,history-dong-khoi,128,114,35,2,2
+COVERAGE_RAG,history-dong-khoi,192,114,35,2,2
+COVERAGE_RAG,history-dong-khoi,256,227,35 5,2,2
+BGE-M3,history-dong-khoi,128,114,35,2,2
+BGE-M3,history-dong-khoi,192,114,35,2,2
+BGE-M3,history-dong-khoi,256,242,35 14,2,2
+BM25+BGE-M3-RRF,history-dong-khoi,128,114,35,2,2
+BM25+BGE-M3-RRF,history-dong-khoi,192,114,35,2,2
+BM25+BGE-M3-RRF,history-dong-khoi,256,242,35 14,2,2
+MMR,history-dong-khoi,128,114,35,2,2
+MMR,history-dong-khoi,192,114,35,2,2
+MMR,history-dong-khoi,256,114,35,2,2
+RAG,history-tan-trao,128,122,34,0,2
+RAG,history-tan-trao,192,122,34,0,2
+RAG,history-tan-trao,256,237,34 12,0,2
+BM25_RAG,history-tan-trao,128,128,14,1,2
+BM25_RAG,history-tan-trao,192,128,14,1,2
+BM25_RAG,history-tan-trao,256,255,14 15,2,2
+COVERAGE_RAG,history-tan-trao,128,127,15,1,2
+COVERAGE_RAG,history-tan-trao,192,127,15,1,2
+COVERAGE_RAG,history-tan-trao,256,255,15 14,2,2
+BGE-M3,history-tan-trao,128,127,15,1,2
+BGE-M3,history-tan-trao,192,127,15,1,2
+BGE-M3,history-tan-trao,256,255,15 14,2,2
+BM25+BGE-M3-RRF,history-tan-trao,128,128,14,1,2
+BM25+BGE-M3-RRF,history-tan-trao,192,128,14,1,2
+BM25+BGE-M3-RRF,history-tan-trao,256,255,14 15,2,2
+MMR,history-tan-trao,128,127,15,1,2
+MMR,history-tan-trao,192,127,15,1,2
+MMR,history-tan-trao,256,255,15 14,2,2
+RAG,math-bayes,128,18,25,0,2
+RAG,math-bayes,192,162,4 25,1,2
+RAG,math-bayes,256,162,4 25,1,2
+BM25_RAG,math-bayes,128,0,,0,2
+BM25_RAG,math-bayes,192,144,4,1,2
+BM25_RAG,math-bayes,256,144,4,1,2
+COVERAGE_RAG,math-bayes,128,18,25,0,2
+COVERAGE_RAG,math-bayes,192,162,4 25,1,2
+COVERAGE_RAG,math-bayes,256,162,4 25,1,2
+BGE-M3,math-bayes,128,18,25,0,2
+BGE-M3,math-bayes,192,144,25 10,0,2
+BGE-M3,math-bayes,256,144,25 10,0,2
+BM25+BGE-M3-RRF,math-bayes,128,18,25,0,2
+BM25+BGE-M3-RRF,math-bayes,192,162,4 25,1,2
+BM25+BGE-M3-RRF,math-bayes,256,162,4 25,1,2
+MMR,math-bayes,128,18,25,0,2
+MMR,math-bayes,192,162,4 25,1,2
+MMR,math-bayes,256,162,4 25,1,2
+RAG,math-binomial,128,119,22,1,2
+RAG,math-binomial,192,119,22,1,2
+RAG,math-binomial,256,119,22,1,2
+BM25_RAG,math-binomial,128,119,22,1,2
+BM25_RAG,math-binomial,192,148,17,1,2
+BM25_RAG,math-binomial,256,148,17,1,2
+COVERAGE_RAG,math-binomial,128,18,25,0,2
+COVERAGE_RAG,math-binomial,192,166,17 25,1,2
+COVERAGE_RAG,math-binomial,256,166,17 25,1,2
+BGE-M3,math-binomial,128,0,,0,2
+BGE-M3,math-binomial,192,148,17,1,2
+BGE-M3,math-binomial,256,148,17,1,2
+BM25+BGE-M3-RRF,math-binomial,128,119,22,1,2
+BM25+BGE-M3-RRF,math-binomial,192,148,17,1,2
+BM25+BGE-M3-RRF,math-binomial,256,148,17,1,2
+MMR,math-binomial,128,119,22,1,2
+MMR,math-binomial,192,148,17,1,2
+MMR,math-binomial,256,148,17,1,2
+RAG,queue,128,122,1,1,3
+RAG,queue,192,122,1,1,3
+RAG,queue,256,241,1 2,3,3
+BM25_RAG,queue,128,122,1,1,3
+BM25_RAG,queue,192,122,1,1,3
+BM25_RAG,queue,256,241,1 2,3,3
+COVERAGE_RAG,queue,128,122,1,1,3
+COVERAGE_RAG,queue,192,122,1,1,3
+COVERAGE_RAG,queue,256,122,1,1,3
+BGE-M3,queue,128,122,1,1,3
+BGE-M3,queue,192,146,1 5,1,3
+BGE-M3,queue,256,146,1 5,1,3
+BM25+BGE-M3-RRF,queue,128,122,1,1,3
+BM25+BGE-M3-RRF,queue,192,122,1,1,3
+BM25+BGE-M3-RRF,queue,256,241,1 2,3,3
+MMR,queue,128,122,1,1,3
+MMR,queue,192,122,1,1,3
+MMR,queue,256,241,1 2,3,3

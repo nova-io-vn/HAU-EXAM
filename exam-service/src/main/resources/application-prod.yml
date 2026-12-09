@@ -19,6 +19,7 @@ spring:
 
 exam:
   question-service-url: ${QUESTION_SERVICE_URL}
+  user-service-url: ${EXAM_USER_SERVICE_URL:http://user-service:8082}
 
 eureka:
   client:

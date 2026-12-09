@@ -1,0 +1,337 @@
+{
+  "runId": "633f499f",
+  "startedAt": "2026-11-30T16:20:25.605Z",
+  "suite": [
+    {
+      "flow": "AI settings permissions SYSTEM_ADMIN",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "flow": "AI settings permissions SUBJECT_ADMIN",
+      "status": "PASS",
+      "http": 403
+    },
+    {
+      "flow": "AI settings permissions USER",
+      "status": "PASS",
+      "http": 403
+    },
+    {
+      "flow": "Assignment, draft question, review and exam PDF",
+      "status": "FAIL",
+      "issue": "POST /api/v1/exams/generate HTTP 500 INTERNAL_ERROR"
+    },
+    {
+      "flow": "Direct chat and persisted notification read",
+      "status": "PASS"
+    },
+    {
+      "flow": "SMTP settings and test delivery",
+      "status": "PASS"
+    },
+    {
+      "flow": "Vercel Analytics settings and connection",
+      "status": "PASS"
+    },
+    {
+      "flow": "Cloudinary settings",
+      "status": "PASS"
+    },
+    {
+      "flow": "Telegram settings and bot verification",
+      "status": "PASS"
+    }
+  ],
+  "attempts": [
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "NO_CONTEXT",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "2d02b253-8edd-4309-a936-23cd8d08b646",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "2d02b253-8edd-4309-a936-23cd8d08b646",
+        "contextMode": "NO_CONTEXT",
+        "retrievalMethod": "NONE",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 0,
+        "retrievedChunkCount": 0,
+        "sourceCharacters": 0,
+        "contextCharacters": 0,
+        "retrievedChunks": [],
+        "createdAt": "2026-11-30T16:20:39.345070Z"
+      },
+      "observedWaitMs": 7427
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "FULL_DOCUMENT",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "329670ee-464b-42e4-a209-0cd8d1912a9d",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "329670ee-464b-42e4-a209-0cd8d1912a9d",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 18209,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 18209
+          }
+        ],
+        "createdAt": "2026-11-30T16:20:47.297072Z"
+      },
+      "observedWaitMs": 8661
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "RAG",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "d916b054-69a1-46e3-a7d5-de1d95f65d14",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "d916b054-69a1-46e3-a7d5-de1d95f65d14",
+        "contextMode": "RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:21:04.743673Z"
+      },
+      "observedWaitMs": 19117
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "BM25_RAG",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "75a63718-9ffd-413c-bc19-aa7cff609083",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "75a63718-9ffd-413c-bc19-aa7cff609083",
+        "contextMode": "BM25_RAG",
+        "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7117,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 11.58367,
+            "characters": 2453
+          },
+          {
+            "index": 3,
+            "score": 7.148372,
+            "characters": 2375
+          },
+          {
+            "index": 8,
+            "score": 5.262098,
+            "characters": 2194
+          }
+        ],
+        "createdAt": "2026-11-30T16:21:13.787342Z"
+      },
+      "observedWaitMs": 8530
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "COVERAGE_RAG",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "742b16a0-834d-4173-acd8-3f3b9190fb60",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "742b16a0-834d-4173-acd8-3f3b9190fb60",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 2483,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.146067,
+            "characters": 2453
+          }
+        ],
+        "createdAt": "2026-11-30T16:21:32.342649Z"
+      },
+      "observedWaitMs": 15008
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "EVIDENCE_RAG",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "3a00d82c-1990-4131-84b3-4e235fba6ad4",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "3a00d82c-1990-4131-84b3-4e235fba6ad4",
+        "contextMode": "EVIDENCE_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_EVIDENCE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:21:37.315115Z"
+      },
+      "observedWaitMs": 8542
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "AUDITED_RAG",
+      "requestedItems": 1,
+      "status": "FAILED",
+      "jobId": "6af0112f-adef-4321-bee5-62327ef53cbb",
+      "errorCode": "INVALID_AI_OUTPUT",
+      "trace": {
+        "jobId": "6af0112f-adef-4321-bee5-62327ef53cbb",
+        "contextMode": "AUDITED_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_AUDIT_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:21:55.942169Z"
+      },
+      "observedWaitMs": 19288
+    }
+  ],
+  "providerChecks": [
+    {
+      "provider": "GEMINI",
+      "model": "gemini-2.5-flash",
+      "status": "ERROR",
+      "errorCode": "AI_CONNECTION_FAILED"
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "status": "WORKING",
+      "errorCode": null
+    }
+  ],
+  "source": {
+    "filename": "Lịch sử đảng.docx",
+    "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9"
+  },
+  "task": {
+    "subjectId": "9b9c6e25-0efb-4fd0-b435-8081ccbd20e3",
+    "chapterId": "5197f502-42f7-413d-b71c-1fcc15c2d499",
+    "count": 1,
+    "language": "VI",
+    "difficulty": "MEDIUM",
+    "description": "Hội nghị toàn quốc ở Tân Trào và Cách mạng Tháng Tám năm 1945.",
+    "retrievalQuery": "Hội nghị toàn quốc ở Tân Trào; Tổng khởi nghĩa tháng Tám năm 1945",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 3
+  },
+  "finishedAt": "2026-11-30T16:22:17.289Z"
+}

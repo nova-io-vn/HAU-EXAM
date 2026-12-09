@@ -1,0 +1,32 @@
+{
+  "NO_CONTEXT": {
+    "found": 0,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  },
+  "FULL_DOCUMENT": {
+    "found": 19,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  },
+  "RAG": {
+    "found": 9,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  },
+  "BM25_RAG": {
+    "found": 13,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  },
+  "COVERAGE_RAG": {
+    "found": 10,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  },
+  "EVIDENCE_RAG": {
+    "found": 9,
+    "confirmed_source_units": 19,
+    "all_expected_units": 23
+  }
+}

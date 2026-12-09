@@ -1,0 +1,972 @@
+{
+  "schema_version": 1,
+  "study": "Evaluating Retrieval-Augmented Generation for Multiple-Choice Question Writing from Vietnamese Learning Materials",
+  "evidence_snapshot": "2026-12-03",
+  "repository_head_at_audit": "0e06b594514b68288634563e471fc517d4fb0e3c",
+  "head_is_generation_commit": null,
+  "audit_runtime": {
+    "python": "3.12.14",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.21.4"
+  },
+  "controlled": {
+    "tasks": 8,
+    "source_families": 4,
+    "conditions": 6,
+    "requests": 96,
+    "questions_requested": 288,
+    "temperature": 0.2,
+    "max_output_tokens": 2400,
+    "question_count_per_request": 3,
+    "segmentation": {
+      "unit": "whitespace-delimited",
+      "size": 100,
+      "overlap": 15,
+      "top_k": 2
+    },
+    "models": {
+      "openai": {
+        "request_id": "gpt-4.1-mini",
+        "reported_version": "gpt-4.1-mini-2025-04-14"
+      },
+      "gemini": {
+        "request_id": "gemini-3.1-flash-lite",
+        "reported_version": "gemini-3.1-flash-lite",
+        "thinking_budget": 0
+      }
+    },
+    "seed": "not set in archived client",
+    "retry_policy": "Only HTTP 429, once, after 9 seconds; no actual retry in retained log"
+  },
+  "retrieval_only": {
+    "methods": [
+      "hashed cosine",
+      "BM25",
+      "aspect-aware",
+      "MMR",
+      "BGE-M3 dense",
+      "BM25+BGE-M3 RRF"
+    ],
+    "bge_m3_snapshot": "5617a9f61b028005a4858fdac845db406aefb181",
+    "mmr_lambda": 0.8,
+    "rrf_k": 60,
+    "common_budget_caps": [
+      128,
+      192,
+      256
+    ],
+    "tokenizer": "BGE-M3 tokenizer, same snapshot, add_special_tokens=False"
+  },
+  "limits": [
+    "Archive contains parsed candidates, usage and traces; full provider response envelopes and invoice/account billing evidence were not located.",
+    "Exact generation commit and complete dependency lock at runtime were not proven.",
+    "Three submitted 709 forms are comparable in item IDs; three independent human assessments are not evidenced.",
+    "No verified public redistribution licence for the ten operational source files.",
+    "Older build scripts refer to research/outputs/kiem_chung_709; matching worksheet currently resides in research/Kết quả/Giảng viên 1.",
+    "Retrieval context archives in TEMP require durable restricted storage; referenced by hash in the existing dense-retrieval metadata."
+  ],
+  "recompute": {
+    "script": "research/scripts/check_final_scientific_audit.py",
+    "command": "python research/scripts/check_final_scientific_audit.py",
+    "context_dir_override": "HAU_AUDIT_CONTEXT_DIR",
+    "writes": "stdout only; no LLM requests"
+  },
+  "files": [
+    {
+      "group": "paper",
+      "path": "docs/Bao/Evaluating_Retrieval_Augmented_Generation_for_Multiple_Choice_Question_Writing_from_Vietnamese_Learning_Materials__1_ (1).pdf",
+      "status": "present",
+      "bytes": 126883,
+      "sha256": "b89f3782732c3a60d1fccdb843f22948e521743429d2a0b86aa3f3c45ac0ddd4",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/LaTeX2e+Proceedings+Template+ZIP (1)/llncs.cls",
+      "status": "present",
+      "bytes": 43700,
+      "sha256": "04ec99046ad9867f6cd54ffd1ef8c47c767b327d1baec77536db0528cd492fa2",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/LaTeX2e+Proceedings+Template+ZIP (1)/samplepaper.pdf",
+      "status": "present",
+      "bytes": 177220,
+      "sha256": "eca3d6e563297b74ca4f75357b24444443abf33ef0c6d0bf952b1f3e04e122c1",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/LaTeX2e+Proceedings+Template+ZIP (1)/samplepaper.tex",
+      "status": "present",
+      "bytes": 6649,
+      "sha256": "5bb4d98cc0f27cac1060b890f05b8ebdf44b64fad98b80ea6f3e709b5b019221",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/DescriptionTexts.txt",
+      "status": "present",
+      "bytes": 445,
+      "sha256": "fdc7f9fcd229ce7fa6ae9099469e7b5a34c8c01ad72888b9179748c422345555",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/figures/en/answer_positions.pdf",
+      "status": "present",
+      "bytes": 13138,
+      "sha256": "25708750300f51ad0f52a3196acf6ead08f057511881eb358a97e9795c675d12",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/figures/en/token_usage_by_model.pdf",
+      "status": "present",
+      "bytes": 14804,
+      "sha256": "d6eea682cd626b579ebe54e562fafa1ab75d15efb6921d6659ec37904c93b155",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/llncs.cls",
+      "status": "present",
+      "bytes": 43700,
+      "sha256": "04ec99046ad9867f6cd54ffd1ef8c47c767b327d1baec77536db0528cd492fa2",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/main.log",
+      "status": "present",
+      "bytes": 42845,
+      "sha256": "feb1ba1fa637dca8b68a6ac7ddad5314f0ca0efcaec7325083fe594f116bee4e",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/main.pdf",
+      "status": "present",
+      "bytes": 122624,
+      "sha256": "4e037dbffce693d9dbd7641188e91c6534f53b46f65f57f07294d4152460cb84",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/main.tex",
+      "status": "present",
+      "bytes": 44745,
+      "sha256": "2ac4913a79b1022ed28d71575152f61b4fb9f9619e757b6b8401b8e520756de1",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "paper",
+      "path": "research/paper/springer_lncs_submission/splncs04.bst",
+      "status": "present",
+      "bytes": 32146,
+      "sha256": "f36c3a17e5304a692706359aafa9de709395a085e579eb47c027095aeaa35174",
+      "distribution": "author copy; venue publication policy"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/do-doi-chung-rag.mjs",
+      "status": "present",
+      "bytes": 6983,
+      "sha256": "75bfb0ef5b4211d2ec6a713b8acd1c936226e48f9e8327d474131a9c346d0788",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/ket-qua-doi-chung-pdf-20261201.json",
+      "status": "present",
+      "bytes": 69408,
+      "sha256": "f38fdc93115708f879d60160858e7eb6c7abd98e252975f167c0c701b5cc9c68",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "status": "present",
+      "bytes": 226435,
+      "sha256": "951ee380503f565c52d789631beac36c5ae90ce7d2c976c7b2f90c04fbc1e877",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "status": "present",
+      "bytes": 256498,
+      "sha256": "1fd0ee33e3c1cbe7871eaf34ace800ce3ea1406fbf62ffa4a95f992923ca08f4",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/ket-qua-rag-web.json",
+      "status": "present",
+      "bytes": 1894,
+      "sha256": "c512a17c37872d8d269c7b95fd2465b86a9bb6ac43786e2adf8e7e32807c2181",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "controlled_generation",
+      "path": "docx/Bao/PrepareRagContexts.java",
+      "status": "present",
+      "bytes": 2841,
+      "sha256": "53e39ce5df339d0f97899d391d855d50ad2b29fae4aedb23df184817e7ade544",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "app_retrieval_source",
+      "path": "ai-service/src/main/java/com/aiservice/application/service/CoverageRetriever.java",
+      "status": "present",
+      "bytes": 4017,
+      "sha256": "fd3274b0005d3272c958dccda33f7e342e95f62ce42c4406fdddd4727c7d27df",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "app_retrieval_source",
+      "path": "ai-service/src/main/java/com/aiservice/application/service/EvidenceContract.java",
+      "status": "present",
+      "bytes": 3747,
+      "sha256": "19df75c9fac27f2a9338a9c03a9cdfd629d0df389f78ee0b7970268675ce1f76",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "app_retrieval_source",
+      "path": "ai-service/src/main/java/com/aiservice/application/service/GenerationContextService.java",
+      "status": "present",
+      "bytes": 9685,
+      "sha256": "50e83ea645c89a31226db515c005c7b6c62ec8fcf013955a40896ae8d31723af",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "annotation",
+      "path": "research/evaluation/bank430/paired_quality_a_96.csv",
+      "status": "present",
+      "bytes": 20860,
+      "sha256": "299422598d37e12deb2a293d35d15bc4210cf82035697bdf6fe1ea9783d78ab3",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/evaluation/bank430/paired_quality_a_blind.psv",
+      "status": "present",
+      "bytes": 11478,
+      "sha256": "ee7b9c46e1173d636b1a23e7e085edbeff9930333f665151a1c53d278ee97e6e",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/evaluation/bank430/paired_quality_a_blind.sha256",
+      "status": "present",
+      "bytes": 66,
+      "sha256": "c6a88c81536a2090f883846eb54f21fce37e8e330de63d7d2a045d2c580c1db7",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/evaluation/faculty_review_crosswalk_private.json",
+      "status": "present",
+      "bytes": 196792,
+      "sha256": "6f0e2aff37a4cdb0b205b3b819bcc6ce7a51b47582371811d30c5579e51a6134",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giang viên 2/Bao_cao_doi_chung_709.md",
+      "status": "present",
+      "bytes": 25818,
+      "sha256": "f5cf51a6dd36acd549ad0cb676fb5c9194b47035f5d2f5cebf4ee48ed6240592",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giang viên 2/Doi_chieu_Giangvien2_va_Phieu_da_cham.csv",
+      "status": "present",
+      "bytes": 1531106,
+      "sha256": "155352c8cdd308823bcbb9e27a4c67328d1ac9125c930d1a1d846691920851d7",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giang viên 2/KHOA_ket_qua_Giangvien2.txt",
+      "status": "present",
+      "bytes": 1721,
+      "sha256": "7f7b4b36517d545205d9ac646f495ca1c28bc99813111538403264c961dcc2d8",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giang viên 2/Toan_bo_709_cau_hoi_Giangvien2_cham.xlsx",
+      "status": "present",
+      "bytes": 201556,
+      "sha256": "d670eba9d63eeac91c07d1ef07c8cf886769ec335acff8941733b7046ab97d57",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giảng viên 1/Toan_bo_709_cau_hoi_Da_cham.xlsx",
+      "status": "present",
+      "bytes": 244597,
+      "sha256": "f8e394d842530ec99fc0ba7f8abfb794391fc3e6857bc4a5e65fc4261d3711a9",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giảng viên 3/Bao_cao_doi_chung_709.md",
+      "status": "present",
+      "bytes": 25862,
+      "sha256": "d47acbc227904f6b1eec30847955b5fab4fdc6024169435082bd4d74291fb639",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Kết quả/Giảng viên 3/Toan_bo_709_cau_hoi_Codex_cham.xlsx",
+      "status": "present",
+      "bytes": 232689,
+      "sha256": "c1e79c017349667c621b533747d08577dd32a24673f03bdf47baa46054517f37",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Phiếu/Huong_dan_cham_709_cau.pdf",
+      "status": "present",
+      "bytes": 25332,
+      "sha256": "a8ca02e0581e22ce7487ea990b7fecbaad908e0c1bae14c165ae058cafeb15d5",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "annotation",
+      "path": "research/Phiếu/Toan_bo_709_cau_hoi.xlsx",
+      "status": "present",
+      "bytes": 138140,
+      "sha256": "e5e9fbe881f9b0a5ce7faa721267d5b7a33cdb481a3f054fad54d313ff8bca7c",
+      "distribution": "restricted; may contain answer keys, passages and reviewer records"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/experiments/phase07/evidence_units.json",
+      "status": "present",
+      "bytes": 6384,
+      "sha256": "178702add810a088f586aa744b3308938f0e0a63b32036df0a455261eabb06a2",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/experiments/phase07/pdf_formula_reference.psv",
+      "status": "present",
+      "bytes": 1784,
+      "sha256": "17a0590a438dc945ab28624b09686dd16b498ab58ecefd23aa5129bf867d10d0",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/statistics/pdf_formula_probe.json",
+      "status": "present",
+      "bytes": 231,
+      "sha256": "9739c6c8da88b67ff705949583ab45abfb6c3a64d500ac76a4cbb12e8bbf0392",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/statistics/phase07_dense_hybrid.json",
+      "status": "present",
+      "bytes": 765,
+      "sha256": "bfd458772eb81f7921a1b14cbbb9878190600aae4b214572f743f58465d33979",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/statistics/phase07_evidence_coverage.json",
+      "status": "present",
+      "bytes": 648,
+      "sha256": "2bc67670a708f5646bf6a785a5ec3a6fe1130890e1e3dd41e97f9ef00e529d07",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/statistics/phase07_fixed_budget_replay.json",
+      "status": "present",
+      "bytes": 2140,
+      "sha256": "041788e6898e9272270df37bfa8b7eb6df35de2da39e1ebb70b55af706f19c1d",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/statistics/ten_sources_local_retrieval.json",
+      "status": "present",
+      "bytes": 846,
+      "sha256": "bfe39339c5a340f4284bf1f0c3334fe20fa1389c7318a9525682288e1a0ecdd5",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/offline_ablation.csv",
+      "status": "present",
+      "bytes": 19183,
+      "sha256": "06a4563d75bbe777712517be7c505f68a43206845fbe23778e63e15b50d1a059",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/offline_ablation_summary.csv",
+      "status": "present",
+      "bytes": 1009,
+      "sha256": "db84fdc241917a5d196e876f97047e88794c3d0484941f6666dcdd2e3fa99737",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/phase07_dense_hybrid.csv",
+      "status": "present",
+      "bytes": 839,
+      "sha256": "9c8d733e40ef035eac044820d961a571d959762859b0dacc3d57d0309463e3b2",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/phase07_evidence_coverage.csv",
+      "status": "present",
+      "bytes": 2037,
+      "sha256": "23b152df43649f3ae0bd7e5cc4a363e80cfc10f30a9ae2378f392d5bc626a5ed",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/phase07_fixed_budget_replay.csv",
+      "status": "present",
+      "bytes": 5203,
+      "sha256": "25c7bd251bd3b7d5e5f5cc2008684d57a8eb4207d19770bc00f74058a98516f9",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "reference_and_retrieval",
+      "path": "research/tables/ten_sources_local_retrieval.csv",
+      "status": "present",
+      "bytes": 13918,
+      "sha256": "c883c698edcba17f75901569793d11874a06633f427561e025f04ef6e3076782",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/statistics/evidence_gpt_cost_denominators.json",
+      "status": "present",
+      "bytes": 332,
+      "sha256": "dae15be0d1348ed8f541cef7b72f4ac9e8f2982b6bc57983ea44c1b8dc37986e",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/statistics/paired_usage_effects.json",
+      "status": "present",
+      "bytes": 673,
+      "sha256": "5029596e415d960afe255c3af1afef8e46dc96efccd8cf347e16262c161d72e5",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/statistics/phase08_paired_filter_replay.json",
+      "status": "present",
+      "bytes": 809,
+      "sha256": "4966b85bef813b36ab83ab68413edc448642c600cf606877a418749cdaaece21",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/statistics/returned_review_709.json",
+      "status": "present",
+      "bytes": 8211,
+      "sha256": "f4962927522327b39d3485db488aab575ed91fe926e97c5f0b6642613b8af235",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/tables/comparison_cost_and_latency.csv",
+      "status": "present",
+      "bytes": 1976,
+      "sha256": "0cfddce7953a26b9eaace8c47375faa81041f0c310cbcbcb13b74c7cd579ffdf",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/tables/local_verifier_v0_v5.csv",
+      "status": "present",
+      "bytes": 10761,
+      "sha256": "5ee6bd1cc7f2fa4649f866324476d339e60364b57da09f9f2eaddbcc92f468d7",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/tables/paired_question_quality_a.csv",
+      "status": "present",
+      "bytes": 290,
+      "sha256": "fd03b94b612c507c1b137b8c8ab2231f633634a5758d3cdf442782aa27b13ed1",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/tables/paired_question_quality_a_effects.csv",
+      "status": "present",
+      "bytes": 559,
+      "sha256": "1ffbd48afb06ca65a31fe1fc2572b9b7943bcd0830f4104e117a495fff9c3657",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "cost_and_screening",
+      "path": "research/tables/phase08_paired_filter_replay.csv",
+      "status": "present",
+      "bytes": 1330,
+      "sha256": "30b1de5273b8269ba56b90ea001735d9f126263663a45071cb55b83ab734cb9c",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docs/Bao/15 trang/HAU_RAG_Bo_225_cau_moi.json",
+      "status": "present",
+      "bytes": 297663,
+      "sha256": "9a9befdb3a0ae535a667cc843b2984b9eb3e9cf77e8c545cef4c9aa5e58853e1",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docs/Bao/15 trang/HAU_RAG_Ket_qua_10_Hoc_Lieu.json",
+      "status": "present",
+      "bytes": 564782,
+      "sha256": "53ca326ef446ecacc60d02d564d91d0b2bb5f731c4988b9a78d336c842c838e2",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docs/Bao/15 trang/HAU_RAG_Mau_Du_Lieu_Doi_Chieu.json",
+      "status": "present",
+      "bytes": 507177,
+      "sha256": "8a6cdaafc886f9b11adc4a4dcc4783ceec271cf0aad0a010405eed91de6ae3c1",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_Production_Hoc_lieu_demo.json",
+      "status": "present",
+      "bytes": 296961,
+      "sha256": "23cc9b43f44f469b4860d6dda22872d87b0fcce1922c5e0958ea5e6185d618b5",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_va_cham_69_cau.json",
+      "status": "present",
+      "bytes": 601375,
+      "sha256": "f29082b0930f8e77caa39c0af4fa00ec7a20eea57cf493fa821c1b5d75dd7344",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docx/Bao/ket-qua-toan-mon-local-20261201.json",
+      "status": "present",
+      "bytes": 227691,
+      "sha256": "e2e14eddd17d3da7c2e9e39e6eedd300b2e1075f5f8e156a68ce7260037ca46a",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "docx/Bao/ket-qua-toan-mon-production-20261201.json",
+      "status": "present",
+      "bytes": 239514,
+      "sha256": "d550d7ca385b4fae2dd91d10c71eddee01d82e90e90f9039fe6ece270a446431",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/dataset_manifest.json",
+      "status": "present",
+      "bytes": 6554,
+      "sha256": "64f0b12f5a9f3a5436d7ecee0467803d2fff9303da55c309bf630c69c2370bd2",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/dataset_version_history.json",
+      "status": "present",
+      "bytes": 375,
+      "sha256": "d7542fb25c41f87ff89320625b011408e7de65df0c6dc6e7c499240aa8e7b3e2",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/document_inventory.csv",
+      "status": "present",
+      "bytes": 4140,
+      "sha256": "0e5ac44463748792366cbb6bc44584c3f40be7810d5d17d994046966e228fffe",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_bank_census_430.json",
+      "status": "present",
+      "bytes": 1014,
+      "sha256": "c928a80debb5d3a3e1b2b273c34689eb88acc58fd5a7cfb0a9880ea0adf27dd9",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_bank_inventory_430.csv",
+      "status": "present",
+      "bytes": 133021,
+      "sha256": "a388b69954c24a821d791e9b0fc48eb1d6aa48f87cad01efe777ff8a2ea7143e",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_bank_manifest_430.json",
+      "status": "present",
+      "bytes": 1021,
+      "sha256": "360173a51043206119ae220d4f9cd111aef94ecc5b7c4a1cc431ae4214e7bd59",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_bank_read_reconciliation.json",
+      "status": "present",
+      "bytes": 23255,
+      "sha256": "2453fa439898d23b138078b24f1059b79b8a17450f0335301ed58c1f9614f26a",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_job_reconciliation.json",
+      "status": "present",
+      "bytes": 2264,
+      "sha256": "939fb738f8668714af992cb91635aac3b14cc621b79388100f8da982fb083892",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_new_question_lookup.json",
+      "status": "present",
+      "bytes": 1597,
+      "sha256": "0e2e426ea79490f9d31fb297352406e933e3e1325814464a14a70cd897cc5440",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "operations",
+      "path": "research/data/production_non_c_job_metadata.csv",
+      "status": "present",
+      "bytes": 4841,
+      "sha256": "fe7a659a5b71c496c49a2b2ed6f022364996cffdda40ae96f4a4eb12df9cd4a6",
+      "distribution": "internal; inspect rights and privacy before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/analyze_a_paired_quality.py",
+      "status": "present",
+      "bytes": 4700,
+      "sha256": "a62ad1ab9e2caaadf0cd14b3da7c125528a7cf9a6287d1716eb69e4f5d3f5480",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/analyze_evidence_units.py",
+      "status": "present",
+      "bytes": 2174,
+      "sha256": "7e0924103fc6f245e806edb30daa4ef10f48f693144a1cef61741093fb4b2638",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/analyze_retained_usage.py",
+      "status": "present",
+      "bytes": 3590,
+      "sha256": "0db1cba0d85567ed4f04be1ccd203259016b9c09b247ea08484deaac7e9d04df",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/analyze_returned_review.py",
+      "status": "present",
+      "bytes": 12257,
+      "sha256": "9c0b62008f827cd20b913aad5040ec736f847e028566820b38c8e1f5e56ba2c7",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_controlled_paper.py",
+      "status": "present",
+      "bytes": 18100,
+      "sha256": "19127cfad345bafe450d9d10204b3e6c234558733f992b20b490710e2a740a42",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_faculty_review_workbooks.mjs",
+      "status": "present",
+      "bytes": 7293,
+      "sha256": "709c49a1770295e8e7636ee2207b18ddba3b127051d374d902f6f894e26aa064",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_final_review.py",
+      "status": "present",
+      "bytes": 7285,
+      "sha256": "05030a118e09c7a0f9e0f4e3bebbef144a1f61df0f1589612c4b165c7216070f",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_final_review_en.py",
+      "status": "present",
+      "bytes": 9375,
+      "sha256": "8d42fb8f3804b668178d0f1e91206f53403e9e46506f558cd33db90834c786fa",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_revised_paper.py",
+      "status": "present",
+      "bytes": 19351,
+      "sha256": "62a86749e3328a489db93d6211fbcc26129be1ba5b8142264f98d45b4e7565c3",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/build_springer_submission.py",
+      "status": "present",
+      "bytes": 8798,
+      "sha256": "ea6412ee220d7495d9dae5ff7bd59a8c4ff59979913a06bf79359471fe9c5ce7",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/check_final_scientific_audit.py",
+      "status": "present",
+      "bytes": 15894,
+      "sha256": "86224461ea92d54edf7b439c632cc3579f9fd6e2898bb5d07c4c47a358bd1d0f",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/faculty_review_guide.tex",
+      "status": "present",
+      "bytes": 8406,
+      "sha256": "f3ba8e0d2611858c169327abfc241a15219753424806c4a3b186be1c4bc0be9f",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/offline_ablation.py",
+      "status": "present",
+      "bytes": 5207,
+      "sha256": "bfc210affa46fb7ed8823c3b64f52ad1f8f0192b362ae1dad5d3690f392f5507",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/PdfPageTextProbe.java",
+      "status": "present",
+      "bytes": 1107,
+      "sha256": "6cf2363a860221504b6fbbfb3fb263b1c7f1d88af796f30c0b66434d2e4db9be",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/plot_manuscript_figures.py",
+      "status": "present",
+      "bytes": 8017,
+      "sha256": "c4114d989ed4eac6dcf8f3ad00ecb621fc9d19820bed7d85e8804d67ef72c44d",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/prepare_a_paired_quality.py",
+      "status": "present",
+      "bytes": 2343,
+      "sha256": "98c772913be09eb24ac94ad5d24a78b8108cf19d3394e30e638742bce08bec18",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/prepare_faculty_review_packet.py",
+      "status": "present",
+      "bytes": 8121,
+      "sha256": "e83c5d093aaeba730fb62ce5e6324a3e4fda954984339e75136d750e404ef9c3",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/replay_evidence_filters.py",
+      "status": "present",
+      "bytes": 2814,
+      "sha256": "abd3ca98a0d2aca18d5958ad4369c7f448dcb15be812ce90d1971c3a5e342a59",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/replay_fixed_token_budget.py",
+      "status": "present",
+      "bytes": 3884,
+      "sha256": "5619f65be8cbfda710ce0e083310fca27089bfc50e6b8642dcdb72f883feb2bf",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/run_dense_hybrid.py",
+      "status": "present",
+      "bytes": 5301,
+      "sha256": "515b2453f5faef94cef087e2dfa9f627c6701680e226c5bd32b19dcd4f6654c1",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/run_ten_sources_local.py",
+      "status": "present",
+      "bytes": 3977,
+      "sha256": "a03186659466e8b1bb3baf5724a7f5ad1ee9993c240b9e0bc6207829a34109d2",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "analysis_code",
+      "path": "research/scripts/summarize_pdf_formula_probe.py",
+      "status": "present",
+      "bytes": 2118,
+      "sha256": "3870d0ffca14dda088e68d509044fb9dd4d2c39146f1a46facc09bcf210eb9f7",
+      "distribution": "project code; verify licence before release"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/1733486579-gtkythuatthicong1.pdf",
+      "status": "present",
+      "bytes": 12633409,
+      "sha256": "dcd784a5f533c25767978794a9c9ae8822e7681be59716fc541eda0577fb31c7",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/2eae0e86-e7c6-431d-aa08-b8f89ba71921_giaotrinhkinhtechinhtri.pdf",
+      "status": "present",
+      "bytes": 3248416,
+      "sha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/3he-thong-thong-tin-quan-ly.pdf",
+      "status": "present",
+      "bytes": 5547310,
+      "sha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/Bai giang thay Dieu.pdf",
+      "status": "present",
+      "bytes": 2004535,
+      "sha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/Giai-tich-22.pdf",
+      "status": "present",
+      "bytes": 1215581,
+      "sha256": "77ace35dd625a7bb563a916f0e6b250e0db6afc5ebcdff72cf34adc9ef34db42",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/Giáo trình toán cao cấp.pdf",
+      "status": "present",
+      "bytes": 3555488,
+      "sha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/gt-lich-su-dang-csvn-ban-tuyen-giao-tw.pdf",
+      "status": "present",
+      "bytes": 1066535,
+      "sha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/kinh-te-vi-mo.pdf",
+      "status": "present",
+      "bytes": 8636640,
+      "sha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/Lịch sử đảng.docx",
+      "status": "present",
+      "bytes": 36832,
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "operational_source_documents",
+      "path": "research/Phiếu/Module 1 Vietnamese.pdf",
+      "status": "present",
+      "bytes": 1339602,
+      "sha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+      "distribution": "restricted; redistribution unverified"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/contexts.json",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 116432,
+      "sha256": "c92961a72c0eb2e427d89b6667dcd1e48c3d02df0045f406050fdd060f7254ca"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/pdf-contexts.json",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 158667,
+      "sha256": "4283692671599691ab0f1548760084cc8a53716fa736d7ecbccf2b7463fd9f60"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/history.docx",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 36832,
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/notes.txt",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 2723,
+      "sha256": "f40f4cd7a295c7c3bd4f8d287687aeef4254a8902c1dfe744fc43fffe996b0e8"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/math-source.pdf",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 1958189,
+      "sha256": "533e3b2525b1463426a2d9274418635bd78d9289ab85517053b5d027e3ece67b"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/cs-source.pdf",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 1255356,
+      "sha256": "f9a4c9eea2c2c87ec85767524c507a8ae62f95b3b46bca11477fd7fd5193db01"
+    },
+    {
+      "group": "generation_input_local_cache",
+      "path": "%TEMP%/hau-rag-15/pdf-tasks.json",
+      "status": "present",
+      "distribution": "restricted; recover to project-controlled storage",
+      "bytes": 526,
+      "sha256": "ccc999fdaa9b68e805e4a1d23cecab0203e3e44ee868b59ab921cd2d8c64b986"
+    }
+  ]
+}

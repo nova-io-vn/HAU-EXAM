@@ -22,6 +22,10 @@ public class GlobalExceptionHandler {
     @ResponseStatus(HttpStatus.FORBIDDEN)
     ApiResponse<Void> forbidden(ForbiddenException e) { return err(e.code(), e.getMessage()); }
 
+    @ExceptionHandler(UsageLimitExceededException.class)
+    @ResponseStatus(HttpStatus.TOO_MANY_REQUESTS)
+    ApiResponse<Void> usageLimit(UsageLimitExceededException e) { return err("AI_USAGE_LIMIT_EXCEEDED", e.getMessage()); }
+
     @ExceptionHandler(AccessDeniedException.class)
     @ResponseStatus(HttpStatus.FORBIDDEN)
     ApiResponse<Void> accessDenied() { return err("FORBIDDEN", "This operation is not allowed"); }
@@ -47,6 +51,32 @@ public ResponseEntity<ApiResponse<Void>> responseStatus(ResponseStatusException 
     ApiResponse<Void> provider(ProviderException e) {
         log.warn("AI provider request failed; retryable={} errorType={}", e.retryable(), e.getClass().getSimpleName());
         return err("AI_PROVIDER_UNAVAILABLE", "AI provider is temporarily unavailable");
+    }
+
+    /** Malformed or unsupported requests are the client's fault: answer 4xx instead of a 500. */
+    @ExceptionHandler({org.springframework.http.converter.HttpMessageNotReadableException.class,
+            org.springframework.web.method.annotation.MethodArgumentTypeMismatchException.class,
+            org.springframework.web.bind.MissingServletRequestParameterException.class,
+            org.springframework.web.bind.MissingRequestHeaderException.class,
+            org.springframework.web.multipart.support.MissingServletRequestPartException.class,
+            org.springframework.web.multipart.MultipartException.class,
+            org.springframework.web.HttpRequestMethodNotSupportedException.class,
+            org.springframework.web.HttpMediaTypeNotSupportedException.class,
+            org.springframework.web.servlet.resource.NoResourceFoundException.class})
+    ResponseEntity<ApiResponse<Void>> clientError(Exception e, jakarta.servlet.http.HttpServletRequest req) {
+        HttpStatus status; String code; String message;
+        if (e instanceof org.springframework.web.multipart.MaxUploadSizeExceededException) {
+            status = HttpStatus.valueOf(413); code = "FILE_TOO_LARGE"; message = "Uploaded file is too large";
+        } else if (e instanceof org.springframework.web.HttpRequestMethodNotSupportedException) {
+            status = HttpStatus.METHOD_NOT_ALLOWED; code = "METHOD_NOT_ALLOWED"; message = "HTTP method is not supported for this endpoint";
+        } else if (e instanceof org.springframework.web.HttpMediaTypeNotSupportedException) {
+            status = HttpStatus.UNSUPPORTED_MEDIA_TYPE; code = "UNSUPPORTED_MEDIA_TYPE"; message = "Content type is not supported";
+        } else if (e instanceof org.springframework.web.servlet.resource.NoResourceFoundException) {
+            status = HttpStatus.NOT_FOUND; code = "RESOURCE_NOT_FOUND"; message = "Resource not found";
+        } else {
+            status = HttpStatus.BAD_REQUEST; code = "INVALID_REQUEST"; message = "Request is malformed or missing a required value";
+        }
+        return ResponseEntity.status(status).body(err(code, message));
     }
 
     @ExceptionHandler(Exception.class)

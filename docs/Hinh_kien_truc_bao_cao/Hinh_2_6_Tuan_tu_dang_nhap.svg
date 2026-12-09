@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="2115" viewBox="0 0 2600 2115"><rect width="100%" height="100%" fill="white"/>
+<text x="1300.0" y="65.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">TUẦN TỰ ĐĂNG NHẬP THÀNH CÔNG</text>
+<rect x="40.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="220.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Người dùng</text>
+<polyline points="220.0,305 220.0,1935" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="580.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="760.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Web / Mobile</text>
+<polyline points="760.0,305 760.0,1935" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1120.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Gateway</text>
+<polyline points="1300.0,305 1300.0,1935" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1660.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1840.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Auth Service</text>
+<polyline points="1840.0,305 1840.0,1935" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="2200.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2380.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Auth DB</text>
+<polyline points="2380.0,305 2380.0,1935" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<polyline points="220.0,425 760.0,425" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="760.0,425 740.1901637482412,434.5692417504471 740.1901637482412,415.4307582495529" fill="#134d8b"/>
+<rect x="243.5" y="307" width="493.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="336.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nhập mã giảng viên và mật</text>
+<text x="490.0" y="388.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">khẩu</text>
+<polyline points="760.0,570 1300.0,570" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300.0,570 1280.190163748241,579.5692417504471 1280.190163748241,560.4307582495529" fill="#134d8b"/>
+<rect x="869.5078125" y="503" width="320.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="532.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">POST /auth/login</text>
+<polyline points="1300.0,715 1840.0,715" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1840.0,715 1820.190163748241,724.5692417504471 1820.190163748241,705.4307582495529" fill="#134d8b"/>
+<rect x="1328.5" y="648" width="483.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="677.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chuyển yêu cầu đăng nhập</text>
+<polyline points="1840.0,860 2380.0,860" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,860 2360.190163748241,869.5692417504471 2360.190163748241,850.4307582495529" fill="#134d8b"/>
+<rect x="1868.5078125" y="742" width="482.984375" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="2110.0" y="771.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tra cứu credential theo mã</text>
+<text x="2110.0" y="823.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">giảng viên</text>
+<polyline points="2380.0,1005 1840.0,1005" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1840.0,1005 1859.809836251759,995.4307582495529 1859.809836251759,1014.5692417504471" fill="#667085"/>
+<rect x="1859.0" y="887" width="502.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="2110.0" y="916.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Hash mật khẩu và trạng thái</text>
+<text x="2110.0" y="968.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">tài khoản</text>
+<rect x="1655.0" y="1090" width="370" height="100" rx="10" fill="#f2f6fa" stroke="#a9b7c5" stroke-width="2"/>
+<text x="1840.0" y="1118.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra trạng thái</text>
+<text x="1840.0" y="1162.0" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">và BCrypt</text>
+<polyline points="1840.0,1295 2380.0,1295" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,1295 2360.190163748241,1304.569241750447 2360.190163748241,1285.430758249553" fill="#134d8b"/>
+<rect x="1865.0" y="1228" width="490.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="2110.0" y="1257.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu thông tin refresh token</text>
+<polyline points="2380.0,1440 1840.0,1440" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1840.0,1440 1859.809836251759,1430.430758249553 1859.809836251759,1449.569241750447" fill="#667085"/>
+<rect x="1984.0" y="1373" width="252.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="2110.0" y="1402.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xác nhận lưu</text>
+<polyline points="1840.0,1585 1300.0,1585" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1300.0,1585 1319.809836251759,1575.430758249553 1319.809836251759,1594.569241750447" fill="#667085"/>
+<rect x="1304.0" y="1518" width="532.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1570.0" y="1547.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Access token và refresh token</text>
+<polyline points="1300.0,1730 760.0,1730" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="760.0,1730 779.8098362517588,1720.430758249553 779.8098362517588,1739.569241750447" fill="#667085"/>
+<rect x="793.515625" y="1663" width="472.96875" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1030.0" y="1692.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">HTTP 200 + dữ liệu phiên</text>
+<polyline points="760.0,1875 220.0,1875" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,1875 239.8098362517589,1865.430758249553 239.8098362517589,1884.569241750447" fill="#667085"/>
+<rect x="275.0" y="1808" width="430.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="490.0" y="1837.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Điều hướng theo vai trò</text>
+<text x="1300.0" y="2040.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sai thông tin hoặc tài khoản chưa hoạt động: trả lỗi; không cấp phiên đăng nhập.</text>
+</svg>

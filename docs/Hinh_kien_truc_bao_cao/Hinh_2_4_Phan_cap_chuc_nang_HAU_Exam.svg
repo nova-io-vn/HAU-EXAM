@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1810" viewBox="0 0 2600 1810"><rect width="100%" height="100%" fill="white"/>
+<rect x="800" y="60" width="1000" height="150" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="114.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">HỆ THỐNG HAU EXAM</text>
+<text x="1300.0" y="160.0" font-family="Times New Roman,serif" font-size="41" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Phân cấp chức năng theo nhóm người dùng</text>
+<polyline points="1300,210 1300,325" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polyline points="450,325 2150,325" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polyline points="450,325 450,420" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="450,420 440.4307582495529,400.1901637482411 459.5692417504471,400.1901637482411" fill="#134d8b"/>
+<rect x="100" y="420" width="700" height="940" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<text x="450" y="475.0" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">QUẢN TRỊ VIÊN HỆ THỐNG</text>
+<text x="450" y="530.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">SYSTEM_ADMIN</text>
+<rect x="130" y="600" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="450.0" y="654.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Tài khoản và khoa</text>
+<text x="450.0" y="705.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Duyệt, khóa/mở tài khoản</text>
+<text x="450.0" y="745.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Gán vai trò, khoa, quản trị chuyên môn</text>
+<rect x="130" y="840" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="450.0" y="894.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Cấu hình và giám sát</text>
+<text x="450.0" y="945.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Theo dõi hiện diện và job AI</text>
+<text x="450.0" y="985.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Cấu hình model, email, Telegram</text>
+<rect x="130" y="1080" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="450.0" y="1134.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Hỗ trợ và tài liệu Kute</text>
+<text x="450.0" y="1185.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý kho tài liệu hướng dẫn</text>
+<text x="450.0" y="1225.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tiếp nhận, trả lời yêu cầu liên hệ</text>
+<polyline points="1300,325 1300,420" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1300,420 1290.430758249553,400.1901637482411 1309.569241750447,400.1901637482411" fill="#134d8b"/>
+<rect x="950" y="420" width="700" height="940" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<text x="1300" y="475.0" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">QUẢN TRỊ VIÊN CHUYÊN MÔN</text>
+<text x="1300" y="530.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">SUBJECT_ADMIN</text>
+<rect x="980" y="600" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="654.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Danh mục chuyên môn</text>
+<text x="1300.0" y="705.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Môn, chương, chủ đề, đơn vị kiến thức</text>
+<text x="1300.0" y="745.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trích xuất và xác nhận cấu trúc đề cương</text>
+<rect x="980" y="840" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="894.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Ngân hàng và phân công</text>
+<text x="1300.0" y="945.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xét duyệt, lưu trữ/khôi phục theo quyền</text>
+<text x="1300.0" y="985.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Giao việc, theo dõi tiến độ và độ phủ</text>
+<rect x="980" y="1080" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="1134.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Ma trận và bộ đề</text>
+<text x="1300.0" y="1185.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Thiết lập phân bố câu hỏi</text>
+<text x="1300.0" y="1225.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sinh phiên bản bộ đề, xuất PDF</text>
+<polyline points="2150,325 2150,420" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2150,420 2140.430758249553,400.1901637482411 2159.569241750447,400.1901637482411" fill="#134d8b"/>
+<rect x="1800" y="420" width="700" height="940" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<text x="2150" y="475.0" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">GIẢNG VIÊN</text>
+<text x="2150" y="530.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">USER</text>
+<rect x="1830" y="600" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2150.0" y="654.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Biên soạn câu hỏi</text>
+<text x="2150.0" y="705.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tạo, sửa và gửi duyệt</text>
+<text x="2150.0" y="745.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Theo dõi kết quả xét duyệt</text>
+<rect x="1830" y="840" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2150.0" y="894.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Học liệu và AI</text>
+<text x="2150.0" y="945.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tải học liệu, yêu cầu tạo sinh</text>
+<text x="2150.0" y="985.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem job, kết quả và hội thoại AI</text>
+<rect x="1830" y="1080" width="640" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2150.0" y="1134.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Công việc được giao</text>
+<text x="2150.0" y="1185.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem yêu cầu và thời hạn</text>
+<text x="2150.0" y="1225.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Theo dõi số đã tạo, đã duyệt</text>
+<polyline points="1800,135 2530,135 2530,1560 2300,1560" fill="none" stroke="#667085" stroke-width="3"/>
+<polygon points="2300,1560 2319.809836251759,1550.430758249553 2319.809836251759,1569.569241750447" fill="#667085"/>
+<rect x="300" y="1460" width="2000" height="200" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1300.0" y="1514.0" font-family="Times New Roman,serif" font-size="38" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">CHỨC NĂNG DÙNG CHUNG</text>
+<text x="1300.0" y="1562.5" font-family="Times New Roman,serif" font-size="36" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đăng nhập / đăng xuất · Hồ sơ · Thông báo · Chat · Kute hướng dẫn sử dụng</text>
+<text x="1300.0" y="1607.5" font-family="Times New Roman,serif" font-size="36" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quyền thao tác và phạm vi dữ liệu được kiểm tra tại backend</text>
+<text x="1300" y="1740.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đây là sơ đồ chức năng; các nhóm không thể hiện quan hệ kế thừa quyền giữa các vai trò.</text>
+</svg>

@@ -24,7 +24,7 @@ USER chỉ sửa câu hỏi của mình theo rule service. SUBJECT_ADMIN review 
 
 ## AI và Exam
 
-AI trả 202/jobId, xử lý bất đồng bộ và tạo question `source=AI`, `status=DRAFT`; không tự approve. Exam Service validate matrix, chọn question đã APPROVED và tạo generated exam/version. Không có workflow thi online.
+AI trả 202/jobId, xử lý bất đồng bộ và tạo question `source=AI`, `status=DRAFT`; không tự approve. Exam Service validate matrix, chọn question đã APPROVED và tạo generated exam/version. Đề được xuất PDF theo mẫu của trường (đề cho sinh viên hoặc kèm đáp án, từng mã đề hoặc tất cả), có in ảnh do người dùng tải lên và khối ký Trưởng khoa. Không có workflow thi online.
 
 ## Notification
 

@@ -1,0 +1,201 @@
+{
+  "version": "historical-v1-453c3cb256cb",
+  "source_commit": "0e06b594514b68288634563e471fc517d4fb0e3c",
+  "inputs": [
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag.json",
+      "sha256": "1fd0ee33e3c1cbe7871eaf34ace800ce3ea1406fbf62ffa4a95f992923ca08f4"
+    },
+    {
+      "path": "docx/Bao/ket-qua-doi-chung-rag-pdf.json",
+      "sha256": "951ee380503f565c52d789631beac36c5ae90ce7d2c976c7b2f90c04fbc1e877"
+    },
+    {
+      "path": "docx/Bao/ket-qua-toan-mon-production-20261201.json",
+      "sha256": "d550d7ca385b4fae2dd91d10c71eddee01d82e90e90f9039fe6ece270a446431"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Ket_qua_10_Hoc_Lieu.json",
+      "sha256": "53ca326ef446ecacc60d02d564d91d0b2bb5f731c4988b9a78d336c842c838e2"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Nhat_ky_va_cham_69_cau.json",
+      "sha256": "f29082b0930f8e77caa39c0af4fa00ec7a20eea57cf493fa821c1b5d75dd7344"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_Mau_Du_Lieu_Doi_Chieu.json",
+      "sha256": "8a6cdaafc886f9b11adc4a4dcc4783ceec271cf0aad0a010405eed91de6ae3c1"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_LNCS_VI_Phan_Tich_AI_Bo_Sung_Minh_Chung.pdf",
+      "sha256": "ef970cc4a46d8e6c9fd6b5020b7d2fba1de4fbec82b233eaf825a11202a8865c"
+    },
+    {
+      "path": "docs/Bao/15 trang/HAU_RAG_LNCS_VI_Phan_Tich_AI_Bo_Sung_Minh_Chung.zip",
+      "sha256": "ed02e596ead7a44852554014fc31aca0bb84deb9811b0aa78b4ce66637c3fdc1"
+    }
+  ],
+  "scope": "Historical snapshots. Database identities remain unverified.",
+  "stats": {
+    "A": {
+      "calls": 96,
+      "requested": 288,
+      "returned": 279,
+      "structure_passed": 275,
+      "exact_stem_matches_to_historical_ratings": 26
+    },
+    "B": {
+      "jobs": 32,
+      "requested": 164,
+      "returned": 152
+    },
+    "C": {
+      "jobs": 83,
+      "requested": 368,
+      "returned": 340,
+      "structure_passed": 339,
+      "reviewed": 40,
+      "duplicate_stem_rows_within_source": 30,
+      "duplicate_stem_groups_within_source": 14
+    },
+    "D": {
+      "status": "UNVERIFIED",
+      "confirmed_rows": null
+    },
+    "cross_a_to_c_exact_stem_rows": 0,
+    "current_database_count": null,
+    "documents": 10
+  },
+  "sources": [
+    {
+      "document_id": "S01",
+      "file": "demo/Bai giang thay Dieu.pdf",
+      "title": "Giải tích II, bản 2017",
+      "sha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+      "bytes": 2004535,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 40,
+      "returned": 28,
+      "structure_passed": 28,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S02",
+      "file": "demo/Giai-tich-22.pdf",
+      "title": "Giải tích II, bản 2009",
+      "sha256": "77ace35dd625a7bb563a916f0e6b250e0db6afc5ebcdff72cf34adc9ef34db42",
+      "bytes": 1215581,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 28,
+      "returned": 28,
+      "structure_passed": 28,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S03",
+      "file": "demo/3he-thong-thong-tin-quan-ly.pdf",
+      "title": "Hệ thống thông tin quản lý",
+      "sha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+      "bytes": 5547310,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 56,
+      "returned": 56,
+      "structure_passed": 56,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S04",
+      "file": "demo/Module 1 Vietnamese.pdf",
+      "title": "CNTT và truyền thông cho phát triển",
+      "sha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+      "bytes": 1339602,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 40,
+      "returned": 40,
+      "structure_passed": 40,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S05",
+      "file": "demo/Giáo trình toán cao cấp.pdf",
+      "title": "Toán cao cấp",
+      "sha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+      "bytes": 3555488,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 36,
+      "returned": 36,
+      "structure_passed": 36,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S06",
+      "file": "demo/gt-lich-su-dang-csvn-ban-tuyen-giao-tw.pdf",
+      "title": "Giáo trình Lịch sử Đảng, bản 2019",
+      "sha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+      "bytes": 1066535,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 36,
+      "returned": 36,
+      "structure_passed": 36,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S07",
+      "file": "demo/2eae0e86-e7c6-431d-aa08-b8f89ba71921_giaotrinhkinhtechinhtri.pdf",
+      "title": "Kinh tế chính trị Mác–Lênin",
+      "sha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+      "bytes": 3248416,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 36,
+      "returned": 36,
+      "structure_passed": 35,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S08",
+      "file": "demo/kinh-te-vi-mo.pdf",
+      "title": "Bài giảng Kinh tế vĩ mô",
+      "sha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+      "bytes": 8636640,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 36,
+      "returned": 36,
+      "structure_passed": 36,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S09",
+      "file": "demo/1733486579-gtkythuatthicong1.pdf",
+      "title": "Kỹ thuật thi công, bản scan",
+      "sha256": "dcd784a5f533c25767978794a9c9ae8822e7681be59716fc541eda0577fb31c7",
+      "bytes": 12633409,
+      "language": "vi",
+      "format": "pdf",
+      "requested": 24,
+      "returned": 24,
+      "structure_passed": 24,
+      "sharing_status": "UNVERIFIED"
+    },
+    {
+      "document_id": "S10",
+      "file": "demo/Lịch sử đảng.docx",
+      "title": "Lịch sử Đảng, chuyên đề DOCX",
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+      "bytes": 36832,
+      "language": "vi",
+      "format": "docx",
+      "requested": 36,
+      "returned": 20,
+      "structure_passed": 20,
+      "sharing_status": "UNVERIFIED"
+    }
+  ]
+}

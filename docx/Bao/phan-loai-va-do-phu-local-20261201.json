@@ -1,0 +1,2805 @@
+{
+  "classified": [
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "5932b483-e7ca-4b47-9307-a91276d6dd33",
+      "index": 0,
+      "marker": "K01",
+      "id": "d17bdede-8df3-4ed2-b832-58340f022c7c",
+      "topic": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+      "knowledgeItemId": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "5932b483-e7ca-4b47-9307-a91276d6dd33",
+      "index": 1,
+      "marker": "K01",
+      "id": "d8ce2825-f0cb-4dd7-8736-d2868debf80f",
+      "topic": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+      "knowledgeItemId": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "5932b483-e7ca-4b47-9307-a91276d6dd33",
+      "index": 2,
+      "marker": "K02",
+      "id": "0d70fbca-57a4-47bf-9fb9-2aa79b43dc88",
+      "topic": "Hàm véctơ, đường cong và mặt cong trong không gian",
+      "knowledgeItemId": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "5932b483-e7ca-4b47-9307-a91276d6dd33",
+      "index": 3,
+      "marker": "K02",
+      "id": "eda4d152-3fa5-4719-9cdc-cea49792c457",
+      "topic": "Hàm véctơ, đường cong và mặt cong trong không gian",
+      "knowledgeItemId": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "c7a1f895-f3ad-4da6-b0e9-fa895f659ef6",
+      "index": 0,
+      "marker": "K01",
+      "id": "c7e3a682-fbb0-4437-a1b5-9e94b44bd1b7",
+      "topic": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+      "knowledgeItemId": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "c7a1f895-f3ad-4da6-b0e9-fa895f659ef6",
+      "index": 1,
+      "marker": "K01",
+      "id": "3d658dcd-ff1f-4631-baf4-9a720053ff05",
+      "topic": "Tiếp tuyến, pháp tuyến, độ cong và hình bao trong mặt phẳng",
+      "knowledgeItemId": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "c7a1f895-f3ad-4da6-b0e9-fa895f659ef6",
+      "index": 2,
+      "marker": "K02",
+      "id": "62a2a18e-f525-410f-b6f5-7d5c2cc0bec9",
+      "topic": "Hàm véctơ, đường cong và mặt cong trong không gian",
+      "knowledgeItemId": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "c7a1f895-f3ad-4da6-b0e9-fa895f659ef6",
+      "index": 3,
+      "marker": "K02",
+      "id": "50266d00-8d03-49c4-9937-c436d38f2a79",
+      "topic": "Hàm véctơ, đường cong và mặt cong trong không gian",
+      "knowledgeItemId": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 0,
+      "marker": "K01",
+      "id": "3abc3346-8a7e-40cb-9687-23b608bce9c0",
+      "topic": "Tích phân kép và đổi biến",
+      "knowledgeItemId": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 1,
+      "marker": "K01",
+      "id": "27f848b6-33f3-43f6-8edd-7624db256822",
+      "topic": "Tích phân kép và đổi biến",
+      "knowledgeItemId": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 2,
+      "marker": "K02",
+      "id": "796526c1-ea48-4376-bb09-d0a92ab8f778",
+      "topic": "Tích phân bội ba và hệ tọa độ",
+      "knowledgeItemId": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 3,
+      "marker": "K02",
+      "id": "3f399de2-bbd4-42df-9741-bbeb09f74cd8",
+      "topic": "Tích phân bội ba và hệ tọa độ",
+      "knowledgeItemId": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 4,
+      "marker": "K03",
+      "id": "addb3a5b-0e1d-4a04-bc6a-cd992e484177",
+      "topic": "Ứng dụng tính diện tích, thể tích và khối lượng",
+      "knowledgeItemId": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "fbc734bd-b8b8-4ecf-86a7-e544d6e3ca92",
+      "index": 5,
+      "marker": "K03",
+      "id": "e5e44f75-4182-40fb-97a7-fa9ef6a07158",
+      "topic": "Ứng dụng tính diện tích, thể tích và khối lượng",
+      "knowledgeItemId": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 0,
+      "marker": "K01",
+      "id": "262eb907-d9ad-4311-bd32-0e013ec2979e",
+      "topic": "Tích phân kép và đổi biến",
+      "knowledgeItemId": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 1,
+      "marker": "K01",
+      "id": "af91ff91-0c98-48f8-8373-88bb7c59c47f",
+      "topic": "Tích phân kép và đổi biến",
+      "knowledgeItemId": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 2,
+      "marker": "K02",
+      "id": "70ebda4d-4962-4b6a-98f9-c4b014075007",
+      "topic": "Tích phân bội ba và hệ tọa độ",
+      "knowledgeItemId": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 3,
+      "marker": "K02",
+      "id": "9326884d-0ce8-46ad-befd-4393e2fbdf1c",
+      "topic": "Tích phân bội ba và hệ tọa độ",
+      "knowledgeItemId": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 4,
+      "marker": "K03",
+      "id": "d653bbfa-bd07-4752-b746-87d5af43cc18",
+      "topic": "Ứng dụng tính diện tích, thể tích và khối lượng",
+      "knowledgeItemId": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "514fe2ff-ab14-4b8e-a366-eb7dc2d20be6",
+      "index": 5,
+      "marker": "K03",
+      "id": "64b6f0bc-3072-4bc3-ad16-7565a717f68f",
+      "topic": "Ứng dụng tính diện tích, thể tích và khối lượng",
+      "knowledgeItemId": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 0,
+      "marker": "K01",
+      "id": "1f2bb297-2313-4339-b2db-4915040832fe",
+      "topic": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+      "knowledgeItemId": "e66504c0-6a6c-42e0-8292-d3a3f07d21c1",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 1,
+      "marker": "K01",
+      "id": "0fffbef0-a89b-4703-a440-66ba4108187f",
+      "topic": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+      "knowledgeItemId": "e66504c0-6a6c-42e0-8292-d3a3f07d21c1",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 2,
+      "marker": "K02",
+      "id": "40ff44c4-03a9-4e82-b483-b44333a17f0c",
+      "topic": "Tích phân suy rộng phụ thuộc tham số",
+      "knowledgeItemId": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 3,
+      "marker": "K02",
+      "id": "7fa853e1-21a6-4961-93ca-488c33800262",
+      "topic": "Tích phân suy rộng phụ thuộc tham số",
+      "knowledgeItemId": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 4,
+      "marker": "K03",
+      "id": "70d1534d-5ef2-42bd-9e0e-7160f74e8a3c",
+      "topic": "Tích phân Euler, hàm Gamma và hàm Beta",
+      "knowledgeItemId": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "31b9d86c-9e92-42da-ae54-e83c2d46deda",
+      "index": 5,
+      "marker": "K03",
+      "id": "d690ed42-52b1-4a46-9f63-5eb6deb54e13",
+      "topic": "Tích phân Euler, hàm Gamma và hàm Beta",
+      "knowledgeItemId": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 0,
+      "marker": "K01",
+      "id": "e461995d-a334-4aca-9b25-da79ef2a7915",
+      "topic": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+      "knowledgeItemId": "e66504c0-6a6c-42e0-8292-d3a3f07d21c1",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 1,
+      "marker": "K01",
+      "id": "a739d401-118d-4e11-830d-6f3f99019c2c",
+      "topic": "Tích phân xác định, cận biến đổi và đạo hàm theo tham số",
+      "knowledgeItemId": "e66504c0-6a6c-42e0-8292-d3a3f07d21c1",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 2,
+      "marker": "K02",
+      "id": "b6a45052-728c-42d9-b5f2-3e5eee0d80c1",
+      "topic": "Tích phân suy rộng phụ thuộc tham số",
+      "knowledgeItemId": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 3,
+      "marker": "K02",
+      "id": "c81d786f-0274-42e7-b774-889360b5c1a9",
+      "topic": "Tích phân suy rộng phụ thuộc tham số",
+      "knowledgeItemId": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 4,
+      "marker": "K03",
+      "id": "9db90a6b-81d6-471a-8e3c-ff8be60c6629",
+      "topic": "Tích phân Euler, hàm Gamma và hàm Beta",
+      "knowledgeItemId": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "97aef126-e4ce-4369-8199-f37f26d5c9f9",
+      "index": 5,
+      "marker": "K03",
+      "id": "e24cd706-ed0c-41a2-8e05-be277ceacf29",
+      "topic": "Tích phân Euler, hàm Gamma và hàm Beta",
+      "knowledgeItemId": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "21590585-2a5d-4ea6-8e8d-b6a5564a31d6",
+      "index": 0,
+      "marker": "K01",
+      "id": "7c5fdbee-908c-4e8f-8f1d-6f97b23cd80e",
+      "topic": "Tích phân đường loại I",
+      "knowledgeItemId": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "21590585-2a5d-4ea6-8e8d-b6a5564a31d6",
+      "index": 1,
+      "marker": "K01",
+      "id": "73f4b88e-31e2-456e-8f3f-0ee792204dd9",
+      "topic": "Tích phân đường loại I",
+      "knowledgeItemId": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "21590585-2a5d-4ea6-8e8d-b6a5564a31d6",
+      "index": 2,
+      "marker": "K02",
+      "id": "e8cf09c5-9236-437e-bbfe-2f533144a75d",
+      "topic": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+      "knowledgeItemId": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "21590585-2a5d-4ea6-8e8d-b6a5564a31d6",
+      "index": 3,
+      "marker": "K02",
+      "id": "5d1d326e-1d29-4799-aa22-7b11f21f0ab4",
+      "topic": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+      "knowledgeItemId": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "76d937f5-1099-4516-9dab-b115f8f7a76d",
+      "index": 0,
+      "marker": "K01",
+      "id": "e870cb14-c2ed-4e96-bd96-e1c4053de248",
+      "topic": "Tích phân đường loại I",
+      "knowledgeItemId": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "76d937f5-1099-4516-9dab-b115f8f7a76d",
+      "index": 1,
+      "marker": "K01",
+      "id": "b9b52495-6445-41a2-a610-0f8fdf528b54",
+      "topic": "Tích phân đường loại I",
+      "knowledgeItemId": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "76d937f5-1099-4516-9dab-b115f8f7a76d",
+      "index": 2,
+      "marker": "K02",
+      "id": "24bf3dca-c863-4a97-ade2-dce56c346a7e",
+      "topic": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+      "knowledgeItemId": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "76d937f5-1099-4516-9dab-b115f8f7a76d",
+      "index": 3,
+      "marker": "K02",
+      "id": "612a75eb-8549-45fd-a987-d609571c1d57",
+      "topic": "Tích phân đường loại II, công thức Green và tính độc lập đường đi",
+      "knowledgeItemId": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "OPENAI",
+      "jobId": "e581fd64-ee42-485a-b48a-c599e2f2bc73",
+      "index": 0,
+      "marker": "K01",
+      "id": "035da660-990d-4135-a91f-884188ac073b",
+      "topic": "Tích phân mặt loại I và diện tích mặt",
+      "knowledgeItemId": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "OPENAI",
+      "jobId": "e581fd64-ee42-485a-b48a-c599e2f2bc73",
+      "index": 1,
+      "marker": "K01",
+      "id": "3fb2d373-f973-4a57-9ed7-d0370420b7ad",
+      "topic": "Tích phân mặt loại I và diện tích mặt",
+      "knowledgeItemId": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "OPENAI",
+      "jobId": "e581fd64-ee42-485a-b48a-c599e2f2bc73",
+      "index": 2,
+      "marker": "K02",
+      "id": "211932df-f235-48a6-b1a5-f9b74c410bef",
+      "topic": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+      "knowledgeItemId": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "OPENAI",
+      "jobId": "e581fd64-ee42-485a-b48a-c599e2f2bc73",
+      "index": 3,
+      "marker": "K02",
+      "id": "1b111fe2-a79c-44c8-9f74-1ace39a9de77",
+      "topic": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+      "knowledgeItemId": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "GEMINI",
+      "jobId": "8537b104-a42d-4704-a7dc-7bdd1cbf5d02",
+      "index": 0,
+      "marker": "K01",
+      "id": "398ea515-829b-4534-a0f5-efd7fb3c7c91",
+      "topic": "Tích phân mặt loại I và diện tích mặt",
+      "knowledgeItemId": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "GEMINI",
+      "jobId": "8537b104-a42d-4704-a7dc-7bdd1cbf5d02",
+      "index": 1,
+      "marker": "K01",
+      "id": "bc744f43-c7c5-4003-a96f-cf18cbb6a201",
+      "topic": "Tích phân mặt loại I và diện tích mặt",
+      "knowledgeItemId": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "GEMINI",
+      "jobId": "8537b104-a42d-4704-a7dc-7bdd1cbf5d02",
+      "index": 2,
+      "marker": "K02",
+      "id": "3776a061-80af-4c43-b9a6-dafee7c4420d",
+      "topic": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+      "knowledgeItemId": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C05",
+      "provider": "GEMINI",
+      "jobId": "8537b104-a42d-4704-a7dc-7bdd1cbf5d02",
+      "index": 3,
+      "marker": "K02",
+      "id": "5fcc309f-38c4-4cd8-bdc4-84bffc2f133a",
+      "topic": "Tích phân mặt loại II, công thức Ostrogradsky và Stokes",
+      "knowledgeItemId": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "OPENAI",
+      "jobId": "f85d5fb4-3f5d-460c-82c2-5f20c5f77d5b",
+      "index": 0,
+      "marker": "K01",
+      "id": "85f7480d-6e17-449e-882a-cd483c784524",
+      "topic": "Trường vô hướng, đạo hàm theo hướng và gradient",
+      "knowledgeItemId": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "OPENAI",
+      "jobId": "f85d5fb4-3f5d-460c-82c2-5f20c5f77d5b",
+      "index": 1,
+      "marker": "K01",
+      "id": "452c132b-d3f8-4327-a844-174c14f86a11",
+      "topic": "Trường vô hướng, đạo hàm theo hướng và gradient",
+      "knowledgeItemId": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "OPENAI",
+      "jobId": "f85d5fb4-3f5d-460c-82c2-5f20c5f77d5b",
+      "index": 2,
+      "marker": "K02",
+      "id": "c95a3372-713e-4929-882d-1ae1b99a68c1",
+      "topic": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+      "knowledgeItemId": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "OPENAI",
+      "jobId": "f85d5fb4-3f5d-460c-82c2-5f20c5f77d5b",
+      "index": 3,
+      "marker": "K02",
+      "id": "2437cb4c-c292-46be-bc5d-501039c2a159",
+      "topic": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+      "knowledgeItemId": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "GEMINI",
+      "jobId": "a59472d5-363f-40dc-8d11-cfbec1d00f05",
+      "index": 0,
+      "marker": "K01",
+      "id": "0c621edc-53b5-461b-8580-794847493a37",
+      "topic": "Trường vô hướng, đạo hàm theo hướng và gradient",
+      "knowledgeItemId": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "GEMINI",
+      "jobId": "a59472d5-363f-40dc-8d11-cfbec1d00f05",
+      "index": 1,
+      "marker": "K01",
+      "id": "480f5f0c-414c-42de-b351-e0032433f56d",
+      "topic": "Trường vô hướng, đạo hàm theo hướng và gradient",
+      "knowledgeItemId": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "GEMINI",
+      "jobId": "a59472d5-363f-40dc-8d11-cfbec1d00f05",
+      "index": 2,
+      "marker": "K02",
+      "id": "e5454f78-d62f-4487-8111-c8ed30653c0d",
+      "topic": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+      "knowledgeItemId": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAGT2",
+      "chapter": "C06",
+      "provider": "GEMINI",
+      "jobId": "a59472d5-363f-40dc-8d11-cfbec1d00f05",
+      "index": 3,
+      "marker": "K02",
+      "id": "5428b153-1cb7-4511-a0c3-233c0a6d524d",
+      "topic": "Trường véctơ, thông lượng, phân kỳ, xoáy và thế vị",
+      "knowledgeItemId": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 0,
+      "marker": "K01",
+      "id": "5c1b7c26-fe41-432c-be4a-68e12d7639bd",
+      "topic": "Dữ liệu, thông tin và các cấp quản lý",
+      "knowledgeItemId": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 1,
+      "marker": "K01",
+      "id": "1e3b8b78-8393-4bfc-ba99-9f44553ea702",
+      "topic": "Dữ liệu, thông tin và các cấp quản lý",
+      "knowledgeItemId": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 2,
+      "marker": "K02",
+      "id": "db67f6d6-b37e-4543-a7df-3be4189fd74f",
+      "topic": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+      "knowledgeItemId": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 3,
+      "marker": "K02",
+      "id": "d17b77d8-5069-4dfc-9a31-e3e8a116c295",
+      "topic": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+      "knowledgeItemId": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 4,
+      "marker": "K03",
+      "id": "ac2236e2-1e09-4872-a188-de91fda9a660",
+      "topic": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+      "knowledgeItemId": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "aa581f43-c396-4e2c-928a-8a3bf93f8cda",
+      "index": 5,
+      "marker": "K03",
+      "id": "e1dde1a1-5412-491f-9d71-75ebe834f8e2",
+      "topic": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+      "knowledgeItemId": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 0,
+      "marker": "K01",
+      "id": "85f831bb-f1a8-4066-9095-c61debd351a9",
+      "topic": "Dữ liệu, thông tin và các cấp quản lý",
+      "knowledgeItemId": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 1,
+      "marker": "K01",
+      "id": "785bf7ad-0242-44d3-9959-abbcfcaa54c6",
+      "topic": "Dữ liệu, thông tin và các cấp quản lý",
+      "knowledgeItemId": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 2,
+      "marker": "K02",
+      "id": "5ebbbe63-0d81-4d63-b5dc-3037f36deb12",
+      "topic": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+      "knowledgeItemId": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 3,
+      "marker": "K02",
+      "id": "3530eda4-b5bc-4d37-9a77-b3cc3d2e1534",
+      "topic": "Thành phần, phân loại và vai trò của hệ thống thông tin",
+      "knowledgeItemId": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 4,
+      "marker": "K03",
+      "id": "0174f026-cd83-464c-957d-8f1da8d81130",
+      "topic": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+      "knowledgeItemId": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "6de42ca8-8a56-4604-bf12-2db9e112c0d7",
+      "index": 5,
+      "marker": "K03",
+      "id": "4947f6d8-96db-4c31-8230-64c01e83d3f5",
+      "topic": "Đầu vào, xử lý, đầu ra và chức năng của hệ thống thông tin quản lý",
+      "knowledgeItemId": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 0,
+      "marker": "K01",
+      "id": "9d5a498f-e4d5-492f-9f30-f0d66c4bf2bf",
+      "topic": "Phần cứng và lựa chọn cấu hình",
+      "knowledgeItemId": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 1,
+      "marker": "K01",
+      "id": "a7449956-b8d1-45a9-b280-2fa0947caf0e",
+      "topic": "Phần cứng và lựa chọn cấu hình",
+      "knowledgeItemId": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 2,
+      "marker": "K02",
+      "id": "37bdf0eb-f0f4-4cfb-b8e0-efd6939aef17",
+      "topic": "Phần mềm và tiêu chí lựa chọn",
+      "knowledgeItemId": "02ab102d-8df6-4362-b9dc-50dbe0a2baec",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 3,
+      "marker": "K02",
+      "id": "9a64e0f9-bb6b-476a-95c5-36cc868f3881",
+      "topic": "Phần mềm và tiêu chí lựa chọn",
+      "knowledgeItemId": "02ab102d-8df6-4362-b9dc-50dbe0a2baec",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 4,
+      "marker": "K03",
+      "id": "f964c969-6062-4ff4-8aac-ed8f42a99730",
+      "topic": "Cơ sở dữ liệu và quản trị dữ liệu",
+      "knowledgeItemId": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 5,
+      "marker": "K03",
+      "id": "d9a98df8-e53f-4743-b514-91e511679b87",
+      "topic": "Cơ sở dữ liệu và quản trị dữ liệu",
+      "knowledgeItemId": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 6,
+      "marker": "K04",
+      "id": "d14388a0-9482-40d5-be61-9066f767dbb6",
+      "topic": "Viễn thông, mạng truyền thông và Internet",
+      "knowledgeItemId": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "ce303d33-165c-48f9-92bc-a523d831cc6d",
+      "index": 7,
+      "marker": "K04",
+      "id": "899a90ac-df9a-4b2d-909a-1018181cf8b9",
+      "topic": "Viễn thông, mạng truyền thông và Internet",
+      "knowledgeItemId": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 0,
+      "marker": "K01",
+      "id": "e5a8d3f0-3dd0-4e41-929e-0f5e30b60cbc",
+      "topic": "Phần cứng và lựa chọn cấu hình",
+      "knowledgeItemId": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 1,
+      "marker": "K01",
+      "id": "d4a19369-c213-46bc-b84b-8a2400b3016e",
+      "topic": "Phần cứng và lựa chọn cấu hình",
+      "knowledgeItemId": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 2,
+      "marker": "K02",
+      "id": "d1797984-2d24-487e-acf0-2663a9a00ba4",
+      "topic": "Phần mềm và tiêu chí lựa chọn",
+      "knowledgeItemId": "02ab102d-8df6-4362-b9dc-50dbe0a2baec",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 3,
+      "marker": "K02",
+      "id": "e4831acb-dee3-4301-9b88-c03fbc13c6a0",
+      "topic": "Phần mềm và tiêu chí lựa chọn",
+      "knowledgeItemId": "02ab102d-8df6-4362-b9dc-50dbe0a2baec",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 4,
+      "marker": "K03",
+      "id": "999fd3f1-532c-43b3-bb9a-62ba6606225e",
+      "topic": "Cơ sở dữ liệu và quản trị dữ liệu",
+      "knowledgeItemId": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 5,
+      "marker": "K03",
+      "id": "604f171a-86ff-43fb-a473-ac2e7a6525e5",
+      "topic": "Cơ sở dữ liệu và quản trị dữ liệu",
+      "knowledgeItemId": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 6,
+      "marker": "K04",
+      "id": "6b0186c9-2ca1-4925-8dac-a67014262457",
+      "topic": "Viễn thông, mạng truyền thông và Internet",
+      "knowledgeItemId": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "2b36ba55-16a7-4b1a-9848-da198038cfb5",
+      "index": 7,
+      "marker": "K04",
+      "id": "62de1d3d-343c-4dea-a1f0-864d9fe0bc7d",
+      "topic": "Viễn thông, mạng truyền thông và Internet",
+      "knowledgeItemId": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 0,
+      "marker": "K01",
+      "id": "b0536f2b-66a6-463e-9c2f-0a690e084238",
+      "topic": "Hệ thống thông tin tài chính và marketing",
+      "knowledgeItemId": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 1,
+      "marker": "K01",
+      "id": "ceb0bf80-ed7c-42f6-be46-42680aa55d07",
+      "topic": "Hệ thống thông tin tài chính và marketing",
+      "knowledgeItemId": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 2,
+      "marker": "K02",
+      "id": "d06a9f96-f86b-4661-8eb1-7ae8bec40a9c",
+      "topic": "Hệ thống thông tin sản xuất và nhân lực",
+      "knowledgeItemId": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 3,
+      "marker": "K02",
+      "id": "1cee0808-8b64-4d4b-843a-01df7e0eb7f4",
+      "topic": "Hệ thống thông tin sản xuất và nhân lực",
+      "knowledgeItemId": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 4,
+      "marker": "K03",
+      "id": "6fa9bee5-cb8b-47d7-a75f-f8f88c2be2d7",
+      "topic": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+      "knowledgeItemId": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 5,
+      "marker": "K03",
+      "id": "9204cb98-44d0-491b-a2fc-3df2250c266a",
+      "topic": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+      "knowledgeItemId": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 6,
+      "marker": "K04",
+      "id": "9d627bb2-a514-4e18-9b01-5759372ecc91",
+      "topic": "Thương mại điện tử và tự động hóa văn phòng",
+      "knowledgeItemId": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "cb8b9966-f915-4138-8cd3-f50db5de207a",
+      "index": 7,
+      "marker": "K04",
+      "id": "5a7f2226-b6a7-4edb-be1d-06c924127332",
+      "topic": "Thương mại điện tử và tự động hóa văn phòng",
+      "knowledgeItemId": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 0,
+      "marker": "K01",
+      "id": "c52acca0-6da2-4866-9b01-41e1ce373e89",
+      "topic": "Hệ thống thông tin tài chính và marketing",
+      "knowledgeItemId": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 1,
+      "marker": "K01",
+      "id": "b4537085-8d5c-4f80-93b2-d4a4e9b03e22",
+      "topic": "Hệ thống thông tin tài chính và marketing",
+      "knowledgeItemId": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 2,
+      "marker": "K02",
+      "id": "b2307caa-4ef5-4734-880a-114e9e79bec4",
+      "topic": "Hệ thống thông tin sản xuất và nhân lực",
+      "knowledgeItemId": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 3,
+      "marker": "K02",
+      "id": "534fc0a1-9b17-49df-a689-7e34476def84",
+      "topic": "Hệ thống thông tin sản xuất và nhân lực",
+      "knowledgeItemId": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 4,
+      "marker": "K03",
+      "id": "0e841c36-529b-4de7-84be-8f24be08882a",
+      "topic": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+      "knowledgeItemId": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 5,
+      "marker": "K03",
+      "id": "3238309d-27a2-4b24-85f5-c06a7cf17622",
+      "topic": "Hệ thống tích hợp doanh nghiệp ERP, CRM và SCM",
+      "knowledgeItemId": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 6,
+      "marker": "K04",
+      "id": "c99075e1-f9a6-4ace-a4ba-2560f27bb2d4",
+      "topic": "Thương mại điện tử và tự động hóa văn phòng",
+      "knowledgeItemId": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "19ab257c-d412-43ec-9498-d171a51355fa",
+      "index": 7,
+      "marker": "K04",
+      "id": "b0332292-53df-4591-812d-f32943fdd9ec",
+      "topic": "Thương mại điện tử và tự động hóa văn phòng",
+      "knowledgeItemId": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 0,
+      "marker": "K01",
+      "id": "3a6e749d-8370-4ee7-810c-77ba14147bc3",
+      "topic": "Quản trị nguồn lực thông tin và nhân lực",
+      "knowledgeItemId": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 1,
+      "marker": "K01",
+      "id": "5656ad23-2a02-456b-b3bf-7d0bccac8b8f",
+      "topic": "Quản trị nguồn lực thông tin và nhân lực",
+      "knowledgeItemId": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 2,
+      "marker": "K02",
+      "id": "591392e1-642e-4476-bdda-8751539a5c3d",
+      "topic": "Đầu tư công nghệ thông tin",
+      "knowledgeItemId": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 3,
+      "marker": "K02",
+      "id": "f6181913-bf90-44aa-bf9a-fd39f44185e8",
+      "topic": "Đầu tư công nghệ thông tin",
+      "knowledgeItemId": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 4,
+      "marker": "K03",
+      "id": "d9b534b7-f1c7-4232-a895-b3f49d8f8541",
+      "topic": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+      "knowledgeItemId": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "fdfe9a70-2c22-4195-b399-c47494b5f866",
+      "index": 5,
+      "marker": "K03",
+      "id": "3f9b442e-8a4e-4999-9c66-d66f6817ee39",
+      "topic": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+      "knowledgeItemId": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 0,
+      "marker": "K01",
+      "id": "4e5d5e5a-6cbf-4598-9e3b-1234290e35e1",
+      "topic": "Quản trị nguồn lực thông tin và nhân lực",
+      "knowledgeItemId": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 1,
+      "marker": "K01",
+      "id": "7d1f5fac-24c9-4185-87a1-b27d98734c0e",
+      "topic": "Quản trị nguồn lực thông tin và nhân lực",
+      "knowledgeItemId": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 2,
+      "marker": "K02",
+      "id": "6002987a-fa72-4519-b51e-c98df5a78dc5",
+      "topic": "Đầu tư công nghệ thông tin",
+      "knowledgeItemId": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 3,
+      "marker": "K02",
+      "id": "06801908-0416-4194-bf5c-4378578bfadb",
+      "topic": "Đầu tư công nghệ thông tin",
+      "knowledgeItemId": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 4,
+      "marker": "K03",
+      "id": "e85efb50-596c-4b9c-874b-6ffc7a2fe73f",
+      "topic": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+      "knowledgeItemId": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "16b6935a-4532-4cd9-9053-9c60f6ffb16c",
+      "index": 5,
+      "marker": "K03",
+      "id": "b1bb928a-d035-4104-a94b-9bb482bb3891",
+      "topic": "Rủi ro và bảo vệ hệ thống thông tin quản lý",
+      "knowledgeItemId": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "8ab61b99-1ffc-4e09-a21c-80ee799b2de7",
+      "index": 0,
+      "marker": "K01",
+      "id": "7b45606b-03a3-4882-8309-ccb42eeab262",
+      "topic": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+      "knowledgeItemId": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "provider": "OPENAI",
+      "jobId": "8ab61b99-1ffc-4e09-a21c-80ee799b2de7",
+      "index": 1,
+      "marker": "K01",
+      "id": "a57378df-eb7a-42d3-9b20-3a43bb07486b",
+      "topic": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+      "knowledgeItemId": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "31c007f7-e4f0-435c-816f-cd23aff0c577",
+      "index": 0,
+      "marker": "K01",
+      "id": "11383509-fd49-4cc8-97c5-782d2019960c",
+      "topic": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+      "knowledgeItemId": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "provider": "GEMINI",
+      "jobId": "31c007f7-e4f0-435c-816f-cd23aff0c577",
+      "index": 1,
+      "marker": "K01",
+      "id": "6e1a35d0-39aa-4eaf-b1f5-7caa2fa0aecb",
+      "topic": "Bối cảnh phát triển và vai trò công nghệ thông tin truyền thông",
+      "knowledgeItemId": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 0,
+      "marker": "K01",
+      "id": "6dde2d9e-f717-4d21-afd2-037d3d146ca3",
+      "topic": "Mục tiêu Phát triển Thiên niên kỷ",
+      "knowledgeItemId": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 1,
+      "marker": "K01",
+      "id": "a50ca7c8-43f7-40d6-9062-9947880fee59",
+      "topic": "Mục tiêu Phát triển Thiên niên kỷ",
+      "knowledgeItemId": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 2,
+      "marker": "K02",
+      "id": "d537dbcc-10c1-439c-a905-cc58e48906c5",
+      "topic": "Khả năng ứng dụng CNTT&TT",
+      "knowledgeItemId": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 3,
+      "marker": "K02",
+      "id": "9ebc3513-1258-434b-b6e7-73e23a52ff3d",
+      "topic": "Khả năng ứng dụng CNTT&TT",
+      "knowledgeItemId": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 4,
+      "marker": "K03",
+      "id": "15a9c0ee-6f16-47a5-a16d-8b00576f4e94",
+      "topic": "Khoảng cách số và tiếp cận công nghệ",
+      "knowledgeItemId": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "GEMINI",
+      "jobId": "ded93a1a-52cf-4460-90dc-5fcfb9980f86",
+      "index": 5,
+      "marker": "K03",
+      "id": "e1c33c6b-b04a-4bf8-b8c1-0e70c89544fd",
+      "topic": "Khoảng cách số và tiếp cận công nghệ",
+      "knowledgeItemId": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 0,
+      "marker": "K01",
+      "id": "c71ba4eb-c5c8-489e-aaa0-f46eff5a1c4d",
+      "topic": "Mục tiêu Phát triển Thiên niên kỷ",
+      "knowledgeItemId": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 1,
+      "marker": "K01",
+      "id": "9430486a-7444-44d3-95c2-a29ac93c145f",
+      "topic": "Mục tiêu Phát triển Thiên niên kỷ",
+      "knowledgeItemId": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 2,
+      "marker": "K02",
+      "id": "367d4539-aed8-4a38-8621-457728f0b4b1",
+      "topic": "Khả năng ứng dụng CNTT&TT",
+      "knowledgeItemId": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 3,
+      "marker": "K02",
+      "id": "5ce085df-ee8f-4c77-b669-92bd2e320dd1",
+      "topic": "Khả năng ứng dụng CNTT&TT",
+      "knowledgeItemId": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 4,
+      "marker": "K03",
+      "id": "fc76bbe6-4684-440a-a369-347f8f73bdc1",
+      "topic": "Khoảng cách số và tiếp cận công nghệ",
+      "knowledgeItemId": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "provider": "OPENAI",
+      "jobId": "6dbc8718-825e-4585-a931-6b176b713296",
+      "index": 5,
+      "marker": "K03",
+      "id": "278ac137-fe5c-48f1-8c10-0469fc646201",
+      "topic": "Khoảng cách số và tiếp cận công nghệ",
+      "knowledgeItemId": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 0,
+      "marker": "K01",
+      "id": "0bf38b69-d6b8-4ca7-965a-b03340259991",
+      "topic": "Giảm nghèo, nông nghiệp và sinh kế",
+      "knowledgeItemId": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 1,
+      "marker": "K01",
+      "id": "65c686ff-e963-4633-9180-8189d1ea59be",
+      "topic": "Giảm nghèo, nông nghiệp và sinh kế",
+      "knowledgeItemId": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 2,
+      "marker": "K02",
+      "id": "bba331cf-785e-46e3-a0ee-afef802be8fc",
+      "topic": "Giáo dục và bình đẳng giới",
+      "knowledgeItemId": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 3,
+      "marker": "K02",
+      "id": "9bafe0ef-a494-4837-a5b8-63715e0c09de",
+      "topic": "Giáo dục và bình đẳng giới",
+      "knowledgeItemId": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 4,
+      "marker": "K03",
+      "id": "1d5fde0d-e828-42b5-8905-4c929af6b4d3",
+      "topic": "Y tế và quản lý tài nguyên thiên nhiên",
+      "knowledgeItemId": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 5,
+      "marker": "K03",
+      "id": "b7514922-9528-42ee-9ce6-aeb3e7bd3656",
+      "topic": "Y tế và quản lý tài nguyên thiên nhiên",
+      "knowledgeItemId": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 6,
+      "marker": "K04",
+      "id": "a6663320-0d05-4860-b87c-7bc10fccb3ef",
+      "topic": "Quản lý chính phủ và hòa bình",
+      "knowledgeItemId": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "OPENAI",
+      "jobId": "b4b28d39-e9bf-4c45-96aa-37fea59f6626",
+      "index": 7,
+      "marker": "K04",
+      "id": "8560e00c-65d5-4159-8f48-ffaf273bfb87",
+      "topic": "Quản lý chính phủ và hòa bình",
+      "knowledgeItemId": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 0,
+      "marker": "K01",
+      "id": "e230d68d-1eba-4ed8-949a-c61e296a95cd",
+      "topic": "Giảm nghèo, nông nghiệp và sinh kế",
+      "knowledgeItemId": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 1,
+      "marker": "K01",
+      "id": "5be9f340-83ab-4232-931c-910feef44b56",
+      "topic": "Giảm nghèo, nông nghiệp và sinh kế",
+      "knowledgeItemId": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 2,
+      "marker": "K02",
+      "id": "ea932451-c66d-48ee-9232-4ff5fc038d52",
+      "topic": "Giáo dục và bình đẳng giới",
+      "knowledgeItemId": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 3,
+      "marker": "K02",
+      "id": "4e72e2f1-e9df-47d8-8b4f-c717c4066e91",
+      "topic": "Giáo dục và bình đẳng giới",
+      "knowledgeItemId": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 4,
+      "marker": "K03",
+      "id": "d4e74ff9-8b8a-4f40-b4d2-4de94d746678",
+      "topic": "Y tế và quản lý tài nguyên thiên nhiên",
+      "knowledgeItemId": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 5,
+      "marker": "K03",
+      "id": "517f8ca6-b164-4d12-b025-38aea17a52cb",
+      "topic": "Y tế và quản lý tài nguyên thiên nhiên",
+      "knowledgeItemId": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 6,
+      "marker": "K04",
+      "id": "71ef630d-4fe0-423a-98cf-88b57402b46f",
+      "topic": "Quản lý chính phủ và hòa bình",
+      "knowledgeItemId": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "provider": "GEMINI",
+      "jobId": "640054a1-f938-472e-a237-9806e9227b10",
+      "index": 7,
+      "marker": "K04",
+      "id": "b71e3c64-a156-4958-9a41-03e9ca26341f",
+      "topic": "Quản lý chính phủ và hòa bình",
+      "knowledgeItemId": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "cea436c5-b88c-4c37-b122-b63e082f2dfb",
+      "index": 0,
+      "marker": "K01",
+      "id": "f2fe5aef-a284-452c-b7f5-9f6bfd148b58",
+      "topic": "Chính sách CNTT&TT cho phát triển",
+      "knowledgeItemId": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "cea436c5-b88c-4c37-b122-b63e082f2dfb",
+      "index": 1,
+      "marker": "K01",
+      "id": "a3d9d597-f359-4162-bfd9-5c60259a6fe5",
+      "topic": "Chính sách CNTT&TT cho phát triển",
+      "knowledgeItemId": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "cea436c5-b88c-4c37-b122-b63e082f2dfb",
+      "index": 2,
+      "marker": "K02",
+      "id": "6f01cfc9-61fa-48d5-b337-ac3d440200b0",
+      "topic": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+      "knowledgeItemId": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "OPENAI",
+      "jobId": "cea436c5-b88c-4c37-b122-b63e082f2dfb",
+      "index": 3,
+      "marker": "K02",
+      "id": "f8bf0d8d-bbc1-44f2-b2b7-9c7064d793b4",
+      "topic": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+      "knowledgeItemId": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "45c1395a-bffb-4573-ac9e-51f345b21f2e",
+      "index": 0,
+      "marker": "K01",
+      "id": "be479e5a-3e4c-41eb-8efc-2035d0607a85",
+      "topic": "Chính sách CNTT&TT cho phát triển",
+      "knowledgeItemId": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "45c1395a-bffb-4573-ac9e-51f345b21f2e",
+      "index": 1,
+      "marker": "K01",
+      "id": "f5f09031-1fbb-45dc-8397-e9b69834bcf7",
+      "topic": "Chính sách CNTT&TT cho phát triển",
+      "knowledgeItemId": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "45c1395a-bffb-4573-ac9e-51f345b21f2e",
+      "index": 2,
+      "marker": "K02",
+      "id": "cacdfcb7-0eb5-4020-bf26-1ea78c32d5bd",
+      "topic": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+      "knowledgeItemId": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "DRAFT"
+    },
+    {
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "provider": "GEMINI",
+      "jobId": "45c1395a-bffb-4573-ac9e-51f345b21f2e",
+      "index": 3,
+      "marker": "K02",
+      "id": "28cbc02f-e908-4944-becf-43a8334c511f",
+      "topic": "Lập kế hoạch can thiệp, thực hiện và đánh giá",
+      "knowledgeItemId": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "DRAFT"
+    }
+  ],
+  "unmatched": [],
+  "coverage": [
+    {
+      "course": "QAGT2",
+      "before": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "afterClassification": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "afterApproval": {
+        "coveragePercentage": 100,
+        "approvedQuestionCount": 27,
+        "coveredKnowledgeItems": 14,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 96.4,
+          "approvedQuestionCount": 27,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 13
+        }
+      },
+      "missingKnowledge": [],
+      "chapterCoverage": [
+        {
+          "name": "Ứng dụng phép tính vi phân trong hình học",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 4,
+            "coveredKnowledgeItems": 2,
+            "totalKnowledgeItems": 2,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 4,
+              "targetQuestionCount": 4,
+              "configuredKnowledgeItems": 2,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        },
+        {
+          "name": "Tích phân bội",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 6,
+            "coveredKnowledgeItems": 3,
+            "totalKnowledgeItems": 3,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 6,
+              "targetQuestionCount": 6,
+              "configuredKnowledgeItems": 3,
+              "satisfiedKnowledgeItems": 3
+            }
+          }
+        },
+        {
+          "name": "Tích phân phụ thuộc tham số",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 5,
+            "coveredKnowledgeItems": 3,
+            "totalKnowledgeItems": 3,
+            "difficultyTarget": {
+              "percentage": 83.3,
+              "approvedQuestionCount": 5,
+              "targetQuestionCount": 6,
+              "configuredKnowledgeItems": 3,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        },
+        {
+          "name": "Tích phân đường",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 4,
+            "coveredKnowledgeItems": 2,
+            "totalKnowledgeItems": 2,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 4,
+              "targetQuestionCount": 4,
+              "configuredKnowledgeItems": 2,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        },
+        {
+          "name": "Tích phân mặt",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 4,
+            "coveredKnowledgeItems": 2,
+            "totalKnowledgeItems": 2,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 4,
+              "targetQuestionCount": 4,
+              "configuredKnowledgeItems": 2,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        },
+        {
+          "name": "Lý thuyết trường",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 4,
+            "coveredKnowledgeItems": 2,
+            "totalKnowledgeItems": 2,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 4,
+              "targetQuestionCount": 4,
+              "configuredKnowledgeItems": 2,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        }
+      ],
+      "bank": {
+        "count": 56,
+        "draft": 29,
+        "approved": 27,
+        "withKnowledge": 56
+      },
+      "unclassified": 0
+    },
+    {
+      "course": "QAHTTT",
+      "before": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "afterClassification": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "bank": {
+        "count": 56,
+        "draft": 29,
+        "approved": 27,
+        "withKnowledge": 56
+      },
+      "afterApproval": {
+        "coveragePercentage": 100,
+        "approvedQuestionCount": 27,
+        "coveredKnowledgeItems": 14,
+        "totalKnowledgeItems": 14,
+        "difficultyTarget": {
+          "percentage": 96.4,
+          "approvedQuestionCount": 27,
+          "targetQuestionCount": 28,
+          "configuredKnowledgeItems": 14,
+          "satisfiedKnowledgeItems": 13
+        }
+      },
+      "unclassified": 0,
+      "missingKnowledge": [],
+      "chapterCoverage": [
+        {
+          "name": "Tổng quan về hệ thống thông tin quản lý",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 6,
+            "coveredKnowledgeItems": 3,
+            "totalKnowledgeItems": 3,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 6,
+              "targetQuestionCount": 6,
+              "configuredKnowledgeItems": 3,
+              "satisfiedKnowledgeItems": 3
+            }
+          }
+        },
+        {
+          "name": "Cơ sở công nghệ thông tin",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 7,
+            "coveredKnowledgeItems": 4,
+            "totalKnowledgeItems": 4,
+            "difficultyTarget": {
+              "percentage": 87.5,
+              "approvedQuestionCount": 7,
+              "targetQuestionCount": 8,
+              "configuredKnowledgeItems": 4,
+              "satisfiedKnowledgeItems": 3
+            }
+          }
+        },
+        {
+          "name": "Các hệ thống thông tin ứng dụng trong kinh doanh",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 8,
+            "coveredKnowledgeItems": 4,
+            "totalKnowledgeItems": 4,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 8,
+              "targetQuestionCount": 8,
+              "configuredKnowledgeItems": 4,
+              "satisfiedKnowledgeItems": 4
+            }
+          }
+        },
+        {
+          "name": "Quản trị nguồn lực và an toàn hệ thống",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 6,
+            "coveredKnowledgeItems": 3,
+            "totalKnowledgeItems": 3,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 6,
+              "targetQuestionCount": 6,
+              "configuredKnowledgeItems": 3,
+              "satisfiedKnowledgeItems": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "course": "QAICTPT",
+      "before": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 10,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 20,
+          "configuredKnowledgeItems": 10,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "afterClassification": {
+        "coveragePercentage": 0,
+        "approvedQuestionCount": 0,
+        "coveredKnowledgeItems": 0,
+        "totalKnowledgeItems": 10,
+        "difficultyTarget": {
+          "percentage": 0,
+          "approvedQuestionCount": 0,
+          "targetQuestionCount": 20,
+          "configuredKnowledgeItems": 10,
+          "satisfiedKnowledgeItems": 0
+        }
+      },
+      "bank": {
+        "count": 40,
+        "draft": 20,
+        "approved": 20,
+        "withKnowledge": 40
+      },
+      "afterApproval": {
+        "coveragePercentage": 100,
+        "approvedQuestionCount": 20,
+        "coveredKnowledgeItems": 10,
+        "totalKnowledgeItems": 10,
+        "difficultyTarget": {
+          "percentage": 100,
+          "approvedQuestionCount": 20,
+          "targetQuestionCount": 20,
+          "configuredKnowledgeItems": 10,
+          "satisfiedKnowledgeItems": 10
+        }
+      },
+      "unclassified": 0,
+      "missingKnowledge": [],
+      "chapterCoverage": [
+        {
+          "name": "Giới thiệu",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 2,
+            "coveredKnowledgeItems": 1,
+            "totalKnowledgeItems": 1,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 2,
+              "targetQuestionCount": 2,
+              "configuredKnowledgeItems": 1,
+              "satisfiedKnowledgeItems": 1
+            }
+          }
+        },
+        {
+          "name": "Mục tiêu Phát triển Thiên niên kỷ và CNTT&TT",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 6,
+            "coveredKnowledgeItems": 3,
+            "totalKnowledgeItems": 3,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 6,
+              "targetQuestionCount": 6,
+              "configuredKnowledgeItems": 3,
+              "satisfiedKnowledgeItems": 3
+            }
+          }
+        },
+        {
+          "name": "Ứng dụng CNTT&TT đối với phát triển",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 8,
+            "coveredKnowledgeItems": 4,
+            "totalKnowledgeItems": 4,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 8,
+              "targetQuestionCount": 8,
+              "configuredKnowledgeItems": 4,
+              "satisfiedKnowledgeItems": 4
+            }
+          }
+        },
+        {
+          "name": "Yếu tố triển khai CNTT&TT cho phát triển",
+          "summary": {
+            "coveragePercentage": 100,
+            "approvedQuestionCount": 4,
+            "coveredKnowledgeItems": 2,
+            "totalKnowledgeItems": 2,
+            "difficultyTarget": {
+              "percentage": 100,
+              "approvedQuestionCount": 4,
+              "targetQuestionCount": 4,
+              "configuredKnowledgeItems": 2,
+              "satisfiedKnowledgeItems": 2
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "d17bdede-8df3-4ed2-b832-58340f022c7c",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C01",
+      "knowledgeItem": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d8ce2825-f0cb-4dd7-8736-d2868debf80f",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C01",
+      "knowledgeItem": "165c7279-d280-4051-9d8c-3a10c37083fd",
+      "status": "APPROVED"
+    },
+    {
+      "id": "0d70fbca-57a4-47bf-9fb9-2aa79b43dc88",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C01",
+      "knowledgeItem": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "APPROVED"
+    },
+    {
+      "id": "50266d00-8d03-49c4-9937-c436d38f2a79",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C01",
+      "knowledgeItem": "1e255d3b-4f1f-49a2-846f-30fea97bfeca",
+      "status": "APPROVED"
+    },
+    {
+      "id": "796526c1-ea48-4376-bb09-d0a92ab8f778",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "APPROVED"
+    },
+    {
+      "id": "262eb907-d9ad-4311-bd32-0e013ec2979e",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "APPROVED"
+    },
+    {
+      "id": "af91ff91-0c98-48f8-8373-88bb7c59c47f",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "ef6a1506-9bbf-4f42-ac46-dff768d2ea1b",
+      "status": "APPROVED"
+    },
+    {
+      "id": "70ebda4d-4962-4b6a-98f9-c4b014075007",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "a5575813-8541-429b-b256-241f13c1da19",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d653bbfa-bd07-4752-b746-87d5af43cc18",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "APPROVED"
+    },
+    {
+      "id": "64b6f0bc-3072-4bc3-ad16-7565a717f68f",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C02",
+      "knowledgeItem": "b3f65933-39e1-47ae-b327-343895a605fd",
+      "status": "APPROVED"
+    },
+    {
+      "id": "40ff44c4-03a9-4e82-b483-b44333a17f0c",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C03",
+      "knowledgeItem": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "APPROVED"
+    },
+    {
+      "id": "70d1534d-5ef2-42bd-9e0e-7160f74e8a3c",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C03",
+      "knowledgeItem": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d690ed42-52b1-4a46-9f63-5eb6deb54e13",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C03",
+      "knowledgeItem": "bb46541e-f7b4-4422-8beb-fdb55540d388",
+      "status": "APPROVED"
+    },
+    {
+      "id": "a739d401-118d-4e11-830d-6f3f99019c2c",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C03",
+      "knowledgeItem": "e66504c0-6a6c-42e0-8292-d3a3f07d21c1",
+      "status": "APPROVED"
+    },
+    {
+      "id": "c81d786f-0274-42e7-b774-889360b5c1a9",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C03",
+      "knowledgeItem": "42e0f47b-b8c8-4b17-99c5-e7b62c358ffa",
+      "status": "APPROVED"
+    },
+    {
+      "id": "7c5fdbee-908c-4e8f-8f1d-6f97b23cd80e",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C04",
+      "knowledgeItem": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "73f4b88e-31e2-456e-8f3f-0ee792204dd9",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C04",
+      "knowledgeItem": "d62105c9-12b1-449d-80ba-8f447f3f2dc9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "e8cf09c5-9236-437e-bbfe-2f533144a75d",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C04",
+      "knowledgeItem": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "APPROVED"
+    },
+    {
+      "id": "24bf3dca-c863-4a97-ade2-dce56c346a7e",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C04",
+      "knowledgeItem": "2d07aa83-dfe7-4309-a94e-448a4c754e9b",
+      "status": "APPROVED"
+    },
+    {
+      "id": "035da660-990d-4135-a91f-884188ac073b",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C05",
+      "knowledgeItem": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "APPROVED"
+    },
+    {
+      "id": "3fb2d373-f973-4a57-9ed7-d0370420b7ad",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C05",
+      "knowledgeItem": "30640b6f-69c9-4239-8e27-287666dda041",
+      "status": "APPROVED"
+    },
+    {
+      "id": "211932df-f235-48a6-b1a5-f9b74c410bef",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C05",
+      "knowledgeItem": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "APPROVED"
+    },
+    {
+      "id": "3776a061-80af-4c43-b9a6-dafee7c4420d",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C05",
+      "knowledgeItem": "b690c26c-db1a-43eb-b977-b5495a44c9b5",
+      "status": "APPROVED"
+    },
+    {
+      "id": "85f7480d-6e17-449e-882a-cd483c784524",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C06",
+      "knowledgeItem": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "APPROVED"
+    },
+    {
+      "id": "452c132b-d3f8-4327-a844-174c14f86a11",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C06",
+      "knowledgeItem": "063a5fec-46c0-4375-b719-a40e3b1aefd0",
+      "status": "APPROVED"
+    },
+    {
+      "id": "c95a3372-713e-4929-882d-1ae1b99a68c1",
+      "source": "OPENAI",
+      "course": "QAGT2",
+      "chapter": "C06",
+      "knowledgeItem": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "APPROVED"
+    },
+    {
+      "id": "5428b153-1cb7-4511-a0c3-233c0a6d524d",
+      "source": "GEMINI",
+      "course": "QAGT2",
+      "chapter": "C06",
+      "knowledgeItem": "80f0a9b4-2f7c-424f-a350-98b24fbd8a2c",
+      "status": "APPROVED"
+    },
+    {
+      "id": "5c1b7c26-fe41-432c-be4a-68e12d7639bd",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "1e3b8b78-8393-4bfc-ba99-9f44553ea702",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "9011fa0e-7cc2-4a76-acd6-a9ea3540cee9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d17b77d8-5069-4dfc-9a31-e3e8a116c295",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "APPROVED"
+    },
+    {
+      "id": "ac2236e2-1e09-4872-a188-de91fda9a660",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "APPROVED"
+    },
+    {
+      "id": "5ebbbe63-0d81-4d63-b5dc-3037f36deb12",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "c0e21624-4ded-45e4-8338-1a5c624561ab",
+      "status": "APPROVED"
+    },
+    {
+      "id": "4947f6d8-96db-4c31-8230-64c01e83d3f5",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C01",
+      "knowledgeItem": "c501334a-720c-4597-892b-3c53f22e9fb7",
+      "status": "APPROVED"
+    },
+    {
+      "id": "9a64e0f9-bb6b-476a-95c5-36cc868f3881",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "02ab102d-8df6-4362-b9dc-50dbe0a2baec",
+      "status": "APPROVED"
+    },
+    {
+      "id": "f964c969-6062-4ff4-8aac-ed8f42a99730",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "APPROVED"
+    },
+    {
+      "id": "e5a8d3f0-3dd0-4e41-929e-0f5e30b60cbc",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d4a19369-c213-46bc-b84b-8a2400b3016e",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "a9cbc387-951b-40bb-a0dd-f74f48f26b94",
+      "status": "APPROVED"
+    },
+    {
+      "id": "604f171a-86ff-43fb-a473-ac2e7a6525e5",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "4997509b-2d80-4c58-a68a-a84fea8a85e4",
+      "status": "APPROVED"
+    },
+    {
+      "id": "6b0186c9-2ca1-4925-8dac-a67014262457",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "APPROVED"
+    },
+    {
+      "id": "62de1d3d-343c-4dea-a1f0-864d9fe0bc7d",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C02",
+      "knowledgeItem": "04a14590-a6f0-4441-ba8e-18cf69e37700",
+      "status": "APPROVED"
+    },
+    {
+      "id": "ceb0bf80-ed7c-42f6-be46-42680aa55d07",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d06a9f96-f86b-4661-8eb1-7ae8bec40a9c",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "APPROVED"
+    },
+    {
+      "id": "1cee0808-8b64-4d4b-843a-01df7e0eb7f4",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "43834351-9561-4b06-b99a-c70172b3ed22",
+      "status": "APPROVED"
+    },
+    {
+      "id": "6fa9bee5-cb8b-47d7-a75f-f8f88c2be2d7",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "APPROVED"
+    },
+    {
+      "id": "9d627bb2-a514-4e18-9b01-5759372ecc91",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "APPROVED"
+    },
+    {
+      "id": "5a7f2226-b6a7-4edb-be1d-06c924127332",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "bad7a315-f9f8-471c-b13d-ae776d2b7c85",
+      "status": "APPROVED"
+    },
+    {
+      "id": "c52acca0-6da2-4866-9b01-41e1ce373e89",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "0589fd4f-f5c8-499b-af89-3f66f2c68db6",
+      "status": "APPROVED"
+    },
+    {
+      "id": "3238309d-27a2-4b24-85f5-c06a7cf17622",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C03",
+      "knowledgeItem": "86a08ff5-c873-440c-928b-728a0daf7080",
+      "status": "APPROVED"
+    },
+    {
+      "id": "5656ad23-2a02-456b-b3bf-7d0bccac8b8f",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "APPROVED"
+    },
+    {
+      "id": "f6181913-bf90-44aa-bf9a-fd39f44185e8",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d9b534b7-f1c7-4232-a895-b3f49d8f8541",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "APPROVED"
+    },
+    {
+      "id": "3f9b442e-8a4e-4999-9c66-d66f6817ee39",
+      "source": "OPENAI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "f34effca-cc54-4ce5-a8a9-a83cb50c464e",
+      "status": "APPROVED"
+    },
+    {
+      "id": "4e5d5e5a-6cbf-4598-9e3b-1234290e35e1",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "7cf4241b-cda1-447f-96b5-4607ec86b9f5",
+      "status": "APPROVED"
+    },
+    {
+      "id": "6002987a-fa72-4519-b51e-c98df5a78dc5",
+      "source": "GEMINI",
+      "course": "QAHTTT",
+      "chapter": "C04",
+      "knowledgeItem": "065cb49e-ea8c-4289-b38f-8de5c8c29704",
+      "status": "APPROVED"
+    },
+    {
+      "id": "a57378df-eb7a-42d3-9b20-3a43bb07486b",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "knowledgeItem": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "APPROVED"
+    },
+    {
+      "id": "11383509-fd49-4cc8-97c5-782d2019960c",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C01",
+      "knowledgeItem": "552e1aae-d2e7-45a4-921d-a65e6b7f4d59",
+      "status": "APPROVED"
+    },
+    {
+      "id": "6dde2d9e-f717-4d21-afd2-037d3d146ca3",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "APPROVED"
+    },
+    {
+      "id": "d537dbcc-10c1-439c-a905-cc58e48906c5",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "APPROVED"
+    },
+    {
+      "id": "15a9c0ee-6f16-47a5-a16d-8b00576f4e94",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "APPROVED"
+    },
+    {
+      "id": "c71ba4eb-c5c8-489e-aaa0-f46eff5a1c4d",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "9a5cab76-76c8-4627-9836-3ac713f004af",
+      "status": "APPROVED"
+    },
+    {
+      "id": "367d4539-aed8-4a38-8621-457728f0b4b1",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "d70b9b72-febd-469c-bd0e-13197d1b2ca3",
+      "status": "APPROVED"
+    },
+    {
+      "id": "fc76bbe6-4684-440a-a369-347f8f73bdc1",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C02",
+      "knowledgeItem": "96560b59-aa84-4835-8ffc-748dd2a48db7",
+      "status": "APPROVED"
+    },
+    {
+      "id": "0bf38b69-d6b8-4ca7-965a-b03340259991",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "APPROVED"
+    },
+    {
+      "id": "65c686ff-e963-4633-9180-8189d1ea59be",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "18f69c1a-6d11-4f1d-a4f2-2195acce2a8c",
+      "status": "APPROVED"
+    },
+    {
+      "id": "bba331cf-785e-46e3-a0ee-afef802be8fc",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "1d5fde0d-e828-42b5-8905-4c929af6b4d3",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "APPROVED"
+    },
+    {
+      "id": "b7514922-9528-42ee-9ce6-aeb3e7bd3656",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "462bcd29-7baa-4341-b946-b4fe50749232",
+      "status": "APPROVED"
+    },
+    {
+      "id": "a6663320-0d05-4860-b87c-7bc10fccb3ef",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "APPROVED"
+    },
+    {
+      "id": "8560e00c-65d5-4159-8f48-ffaf273bfb87",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "70ffff79-13d4-4b5b-a16c-cdebb590438d",
+      "status": "APPROVED"
+    },
+    {
+      "id": "4e72e2f1-e9df-47d8-8b4f-c717c4066e91",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C03",
+      "knowledgeItem": "911a851d-703e-43ab-85e8-31268fdcf1b9",
+      "status": "APPROVED"
+    },
+    {
+      "id": "6f01cfc9-61fa-48d5-b337-ac3d440200b0",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "knowledgeItem": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "APPROVED"
+    },
+    {
+      "id": "f8bf0d8d-bbc1-44f2-b2b7-9c7064d793b4",
+      "source": "OPENAI",
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "knowledgeItem": "2d6986a7-4c1c-4bc4-b7d8-22de23baa3e3",
+      "status": "APPROVED"
+    },
+    {
+      "id": "be479e5a-3e4c-41eb-8efc-2035d0607a85",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "knowledgeItem": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "APPROVED"
+    },
+    {
+      "id": "f5f09031-1fbb-45dc-8397-e9b69834bcf7",
+      "source": "GEMINI",
+      "course": "QAICTPT",
+      "chapter": "C04",
+      "knowledgeItem": "69aeb2db-dade-44cf-8cc1-2061d1e42231",
+      "status": "APPROVED"
+    }
+  ]
+}

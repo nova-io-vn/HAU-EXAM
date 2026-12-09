@@ -1,0 +1,48 @@
+{
+  "time": "2026-11-30T17:17:10.097Z",
+  "candidateDetail": {
+    "http": 200,
+    "code": "SUCCESS",
+    "fields": [
+      {
+        "id": "string",
+        "facultyId": "string",
+        "subjectId": "string",
+        "chapterId": "string",
+        "topicId": "object",
+        "knowledgeItemId": "object",
+        "difficulty": "MEDIUM",
+        "status": "APPROVED"
+      },
+      {
+        "id": "string",
+        "facultyId": "string",
+        "subjectId": "string",
+        "chapterId": "string",
+        "topicId": "object",
+        "knowledgeItemId": "object",
+        "difficulty": "MEDIUM",
+        "status": "APPROVED"
+      },
+      {
+        "id": "string",
+        "facultyId": "string",
+        "subjectId": "string",
+        "chapterId": "string",
+        "topicId": "object",
+        "knowledgeItemId": "object",
+        "difficulty": "MEDIUM",
+        "status": "APPROVED"
+      }
+    ]
+  },
+  "generate": {
+    "http": 201,
+    "code": "SUCCESS",
+    "message": "Operation successful",
+    "correlation": "eb657a6c-bde1-4008-ad3b-ed9af01871b3, eb657a6c-bde1-4008-ad3b-ed9af01871b3"
+  },
+  "persisted": true,
+  "pdfHttp": 200,
+  "pdfVerified": true
+}

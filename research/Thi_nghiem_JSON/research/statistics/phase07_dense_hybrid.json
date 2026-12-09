@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "model": "BAAI/bge-m3",
+    "snapshot": "5617a9f61b028005a4858fdac845db406aefb181",
+    "pooling": "normalized CLS",
+    "torch": "2.13.0+cpu",
+    "transformers": "4.57.6",
+    "cpu_threads": 4,
+    "rrf_k": 60,
+    "unique_texts": 125,
+    "max_text_tokens": 206,
+    "offline_embedding_seconds": 169.57052680000197,
+    "top_k": 2,
+    "source_file_sha256": {
+      "contexts.json": "c92961a72c0eb2e427d89b6667dcd1e48c3d02df0045f406050fdd060f7254ca",
+      "pdf-contexts.json": "4283692671599691ab0f1548760084cc8a53716fa736d7ecbccf2b7463fd9f60"
+    }
+  },
+  "totals": {
+    "BGE-M3": {
+      "found": 9,
+      "available": 19
+    },
+    "BM25+BGE-M3-RRF": {
+      "found": 12,
+      "available": 19
+    }
+  }
+}

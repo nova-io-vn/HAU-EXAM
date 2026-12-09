@@ -1,0 +1,50 @@
+﻿[
+  {
+    "question_id": "A:ket-qua-doi-chung-rag:11:1",
+    "solver_choice": "A",
+    "citation_judgment": "RELATED_ONLY",
+    "reason": "Trích dẫn nêu phương pháp khởi nghĩa vũ trang nhưng không xác định Hội nghị Tân Trào. Đoạn Tân Trào đầy đủ hỗ trợ A."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag:12:1",
+    "solver_choice": "",
+    "citation_judgment": "NO_SUPPORTED_OPTION",
+    "reason": "Chỉ có phương án D, nói về vị trí triển khai. Câu hỏi cần chủ trương trước khi quân Đồng minh vào Đông Dương."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag:23:1",
+    "solver_choice": "A",
+    "citation_judgment": "NOT_IN_SENT_CONTEXT",
+    "reason": "A phù hợp kiến thức lịch sử về Đồng Khởi, nhưng chưa định vị được căn cứ cụ thể về Bến Tre trong ngữ cảnh đã cung cấp."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag:24:1",
+    "solver_choice": "",
+    "citation_judgment": "MISATTRIBUTED",
+    "reason": "Phần nối của nguồn gắn việc hoàn chỉnh đường lối với Đại hội III. A gán sang Hội nghị 15, B–D không được hỗ trợ."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag-pdf:11:1",
+    "solver_choice": "A",
+    "citation_judgment": "RELATED_ONLY",
+    "reason": "Tính 0,4×0,5 + 0,6×0,2 = 0,32. Trích dẫn chỉ nêu khái niệm xác suất có điều kiện."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag-pdf:12:1",
+    "solver_choice": "A",
+    "citation_judgment": "RELATED_ONLY",
+    "reason": "Tính 0,6×0,1 + 0,4×0,2 = 0,14. Trích dẫn nhắc tên phương pháp và thiếu biểu thức hoặc lập luận cụ thể."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag-pdf:23:1",
+    "solver_choice": "A",
+    "citation_judgment": "RELATED_ONLY",
+    "reason": "C(5,3)×0,3³×0,7² = 0,1323. Công thức đầy đủ nằm ở câu dẫn. Trích dẫn chỉ xác nhận điều kiện Bernoulli."
+  },
+  {
+    "question_id": "A:ket-qua-doi-chung-rag-pdf:24:1",
+    "solver_choice": "A",
+    "citation_judgment": "RELATED_ONLY",
+    "reason": "C(5,4)×0,8⁴×0,2 = 0,4096. Trích dẫn định nghĩa p và q, chưa chứng minh cách tính đúng bốn lần."
+  }
+]

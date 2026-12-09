@@ -1,0 +1,236 @@
+{
+  "P006": {
+    "document_id": "S06",
+    "physical_page_or_window": "53",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Tân Trào ra quyết định tổng khởi nghĩa trước khi Đồng minh vào Đông Dương.",
+    "source_text_sha256": "3caede3aa9a4f9ea81ca866dacffc25037390bff6706257191aae042ce7a6eab",
+    "shown_in_original_prompt": null
+  },
+  "P034": {
+    "document_id": "S09",
+    "physical_page_or_window": "27–30",
+    "location_scope": "RETAINED_OCR_WINDOW",
+    "source_support": "SUPPORTS",
+    "explanation": "Đoạn thoát nước nêu kiểm loại nước và tác nhân có thể làm hại vật liệu.",
+    "source_text_sha256": "d8ed3a3270bbb5cc7c4f7a9e3343905557abdbf5782222114bc4424ba5fd6516",
+    "shown_in_original_prompt": null
+  },
+  "P040": {
+    "document_id": "S07",
+    "physical_page_or_window": "46",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Giáo trình liên hệ trao đổi qua tiền với việc tách mua và bán, làm xuất hiện khả năng khủng hoảng.",
+    "source_text_sha256": "4e7d623117cb416bde3f0308af99d1788bf4725a750d375d68679d9536aeda43",
+    "shown_in_original_prompt": null
+  },
+  "P057": {
+    "document_id": "S06",
+    "physical_page_or_window": "93",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Mốc thành lập mặt trận ở Bến Tre không đúng. Đoạn nguồn nêu địa điểm Tân Lập, Tây Ninh.",
+    "source_text_sha256": "8fb2c247e8cd5a9aced9c8af2087ecb3607d769a1de1beaa95dbd0d129ba0fa9",
+    "shown_in_original_prompt": null
+  },
+  "P062": {
+    "document_id": "S09",
+    "physical_page_or_window": "27–30",
+    "location_scope": "RETAINED_OCR_WINDOW",
+    "source_support": "SUPPORTS",
+    "explanation": "Cửa sổ OCR giữ khoảng bề rộng 0,5–0,6 m và độ sâu 0,5–1 m.",
+    "source_text_sha256": "d8ed3a3270bbb5cc7c4f7a9e3343905557abdbf5782222114bc4424ba5fd6516",
+    "shown_in_original_prompt": null
+  },
+  "P069": {
+    "document_id": "S06",
+    "physical_page_or_window": "92",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "RELATED",
+    "explanation": "Trang 92 hỗ trợ vế nghị quyết về miền Nam. Cần đối chiếu thêm Đại hội III ở trang 94 để chứng minh cả câu.",
+    "source_text_sha256": "7ccfa1f569e7c0e1bdeed571a7c10dc93c5f1b92df0b9042719b1b88b77f93e2",
+    "shown_in_original_prompt": null
+  },
+  "P077": {
+    "document_id": "S09",
+    "physical_page_or_window": "27–30",
+    "location_scope": "RETAINED_OCR_WINDOW",
+    "source_support": "SUPPORTS",
+    "explanation": "Đoạn chỉ dẫn xác định mốc đo từ dưới mặt nước ngầm.",
+    "source_text_sha256": "d8ed3a3270bbb5cc7c4f7a9e3343905557abdbf5782222114bc4424ba5fd6516",
+    "shown_in_original_prompt": null
+  },
+  "P123": {
+    "document_id": "S06",
+    "physical_page_or_window": "90",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "CONTRADICTS",
+    "explanation": "Đoạn nguồn ghi Hội nghị 14 tháng 11/1958, trái cách ghi Hội nghị 15 trong câu hỏi.",
+    "source_text_sha256": "c0364e24440992ca62478b15fa5e337f93115d4d0d85ddf5801cf0ae287d9157",
+    "shown_in_original_prompt": null
+  },
+  "P141": {
+    "document_id": "S03",
+    "physical_page_or_window": "156",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Mô hình quản trị nguồn lực thông tin trong giáo trình chia thành đúng năm khối.",
+    "source_text_sha256": "b5bfe26a9710c35c5945730e686bdfd4f397faf3c2c3af26f0cf44b5c9c3c567",
+    "shown_in_original_prompt": null
+  },
+  "P147": {
+    "document_id": "S09",
+    "physical_page_or_window": "27–30",
+    "location_scope": "RETAINED_OCR_WINDOW",
+    "source_support": "SUPPORTS",
+    "explanation": "Lớp lưới ngoài có chức năng bảo vệ lớp lọc khi hạ hoặc rút.",
+    "source_text_sha256": "d8ed3a3270bbb5cc7c4f7a9e3343905557abdbf5782222114bc4424ba5fd6516",
+    "shown_in_original_prompt": null
+  },
+  "P150": {
+    "document_id": "S06",
+    "physical_page_or_window": "93",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "CONTRADICTS",
+    "explanation": "Nguồn ghi Mỏ Cày là nơi bùng nổ khi mô tả Đồng Khởi Bến Tre, còn các huyện được nêu trong phương án là địa bàn lan đến.",
+    "source_text_sha256": "8fb2c247e8cd5a9aced9c8af2087ecb3607d769a1de1beaa95dbd0d129ba0fa9",
+    "shown_in_original_prompt": null
+  },
+  "P158": {
+    "document_id": "S07",
+    "physical_page_or_window": "46",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Đoạn nguồn về phương tiện lưu thông giải thích vì sao có thể tách giao dịch mua và giao dịch bán.",
+    "source_text_sha256": "4e7d623117cb416bde3f0308af99d1788bf4725a750d375d68679d9536aeda43",
+    "shown_in_original_prompt": null
+  },
+  "P159": {
+    "document_id": "S06",
+    "physical_page_or_window": "28",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Trang ghi khoảng thời gian hội nghị và phân biệt với ngày kỷ niệm 3/2.",
+    "source_text_sha256": "956588d177f0b0d98fda6491a94761bad0273dfbd389e462c392f1db97dd904b",
+    "shown_in_original_prompt": null
+  },
+  "P160": {
+    "document_id": "S06",
+    "physical_page_or_window": "90",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "CONTRADICTS",
+    "explanation": "Đoạn mô tả Hội nghị 14 và chủ trương cải tạo hòa bình, không phải Hội nghị 15.",
+    "source_text_sha256": "c0364e24440992ca62478b15fa5e337f93115d4d0d85ddf5801cf0ae287d9157",
+    "shown_in_original_prompt": null
+  },
+  "P180": {
+    "document_id": "S04",
+    "physical_page_or_window": "21",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Đoạn thảo luận riêng châu Á–Thái Bình Dương và đối chiếu với châu Phi cận Sahara.",
+    "source_text_sha256": "dec2a34d3a2b1f8347249ec3f07a9524e76b8d62ce9f171fc68bb01a131b4fd1",
+    "shown_in_original_prompt": null
+  },
+  "P182": {
+    "document_id": "S06",
+    "physical_page_or_window": "92",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Trang gắn Hội nghị 15 với cách mạng miền Nam và phương thức bạo lực cách mạng.",
+    "source_text_sha256": "7ccfa1f569e7c0e1bdeed571a7c10dc93c5f1b92df0b9042719b1b88b77f93e2",
+    "shown_in_original_prompt": null
+  },
+  "P200": {
+    "document_id": "S08",
+    "physical_page_or_window": "188",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Đúng với định nghĩa thiểu phát của nguồn đã dùng. Nguồn phân biệt giảm phát và giảm lạm phát.",
+    "source_text_sha256": "2c91e2f369a7fae76680c70544d8b3a3ec0e19f4ad5deb49394457a2c601ecdf",
+    "shown_in_original_prompt": null
+  },
+  "P219": {
+    "document_id": "S03",
+    "physical_page_or_window": "80",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "RELATED",
+    "explanation": "Đoạn nguồn mô tả mô hình mạng viễn thông truyền thống. Không đủ để khái quát đặc trưng bắt buộc của mọi mạng viễn thông hiện đại.",
+    "source_text_sha256": "8a8fba78189e3ddadb271768a48bb81e21cb49d2f62a4b37cd885ca84a7c3fe5",
+    "shown_in_original_prompt": null
+  },
+  "P228": {
+    "document_id": "S06",
+    "physical_page_or_window": "92",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "CONTRADICTS",
+    "explanation": "Định danh và mốc 1/1959 mâu thuẫn tiền đề tháng 4/1960.",
+    "source_text_sha256": "7ccfa1f569e7c0e1bdeed571a7c10dc93c5f1b92df0b9042719b1b88b77f93e2",
+    "shown_in_original_prompt": null
+  },
+  "P236": {
+    "document_id": "S08",
+    "physical_page_or_window": "188",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Học liệu định nghĩa giảm lạm phát bằng tăng giá với tốc độ thấp hơn.",
+    "source_text_sha256": "2c91e2f369a7fae76680c70544d8b3a3ec0e19f4ad5deb49394457a2c601ecdf",
+    "shown_in_original_prompt": null
+  },
+  "P267": {
+    "document_id": "S07",
+    "physical_page_or_window": "42",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "CONTRADICTS",
+    "explanation": "Mô tả về cường độ cho thấy một phương án không ảnh hưởng đến giá trị đơn vị ngoài phương án giá thị trường.",
+    "source_text_sha256": "f9cbde8fc40f8f051c59e6f06fbd94dd2a43d1647b5f57e1b8f097863e385f85",
+    "shown_in_original_prompt": null
+  },
+  "P275": {
+    "document_id": "S03",
+    "physical_page_or_window": "156",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Nguồn phân công các nhà quản lý cấp trung gian giám sát dự án hệ thống thông tin lớn.",
+    "source_text_sha256": "b5bfe26a9710c35c5945730e686bdfd4f397faf3c2c3af26f0cf44b5c9c3c567",
+    "shown_in_original_prompt": null
+  },
+  "P276": {
+    "document_id": "S03",
+    "physical_page_or_window": "80",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "RELATED",
+    "explanation": "Đoạn giáo trình mô tả đầu cuối LAN tự xử lý. Các thiết bị thông minh có thể tham gia cả LAN và mạng diện rộng hiện đại.",
+    "source_text_sha256": "8a8fba78189e3ddadb271768a48bb81e21cb49d2f62a4b37cd885ca84a7c3fe5",
+    "shown_in_original_prompt": null
+  },
+  "P281": {
+    "document_id": "S07",
+    "physical_page_or_window": "42",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Nguồn phân biệt tăng năng suất làm giảm giá trị đơn vị với tăng cường độ làm hao phí và sản lượng cùng tăng.",
+    "source_text_sha256": "f9cbde8fc40f8f051c59e6f06fbd94dd2a43d1647b5f57e1b8f097863e385f85",
+    "shown_in_original_prompt": null
+  },
+  "P289": {
+    "document_id": "S07",
+    "physical_page_or_window": "46",
+    "location_scope": "PHYSICAL_PDF_PAGE",
+    "source_support": "SUPPORTS",
+    "explanation": "Nguồn nêu khả năng mục đích và thời điểm mua không trùng với mục đích và thời điểm bán.",
+    "source_text_sha256": "4e7d623117cb416bde3f0308af99d1788bf4725a750d375d68679d9536aeda43",
+    "shown_in_original_prompt": null
+  },
+  "P309": {
+    "document_id": "S09",
+    "physical_page_or_window": "27–30",
+    "location_scope": "RETAINED_OCR_WINDOW",
+    "source_support": "RELATED",
+    "explanation": "Đoạn xác định ba cấu kiện của thân kim lọc. Cần giới hạn câu hỏi ở thân kim vì hệ thống hoàn chỉnh còn có bơm.",
+    "source_text_sha256": "d8ed3a3270bbb5cc7c4f7a9e3343905557abdbf5782222114bc4424ba5fd6516",
+    "shown_in_original_prompt": null
+  }
+}

@@ -27,13 +27,17 @@ public class AiController {
     private final UserDirectoryPort users;
     private final AiJobQueryService jobQueries;
 
-    public AiController(AiJobService j, ObjectMapper m, AiWorkspaceService workspace, UserDirectoryPort users, AiJobQueryService jobQueries) {
-        jobs = j; mapper = m; this.workspace = workspace; this.users = users; this.jobQueries = jobQueries;
+    private final com.aiservice.application.service.AiUsagePolicy usage;
+
+    public AiController(AiJobService j, ObjectMapper m, AiWorkspaceService workspace, UserDirectoryPort users, AiJobQueryService jobQueries,
+                        com.aiservice.application.service.AiUsagePolicy usage) {
+        jobs = j; mapper = m; this.workspace = workspace; this.users = users; this.jobQueries = jobQueries; this.usage = usage;
     }
 
     @PostMapping("/ai/generate/questions")
     @org.springframework.security.access.prepost.PreAuthorize("hasRole('USER')")
     public ResponseEntity<ApiResponse<JobView>> generate(@AuthenticationPrincipal Jwt jwt, @RequestHeader(value = "X-Correlation-Id", required = false) UUID c, @Valid @RequestBody GenerateRequest r) {
+        usage.checkJob(UUID.fromString(jwt.getSubject()));
         return accepted(JobView.from(jobs.create(UUID.fromString(jwt.getSubject()), r.documentId(), JobType.QUESTION_GENERATION, mapper.writeValueAsString(r), c, jwt.getClaimAsString("facultyId"), r.subjectId(), r.chapterId(), r.topicId(), jwt.getClaimAsString("role"))));
     }
 
@@ -86,6 +90,7 @@ public class AiController {
             String errorCode, String errorMessage, com.aiservice.application.model.GenerationTrace generationTrace) { }
 
     private JobView create(Jwt jwt, UUID doc, JobType type, Object body, UUID c) {
+        usage.checkJob(UUID.fromString(jwt.getSubject()));
         return JobView.from(jobs.create(UUID.fromString(jwt.getSubject()), doc, type, mapper.writeValueAsString(body), c));
     }
 

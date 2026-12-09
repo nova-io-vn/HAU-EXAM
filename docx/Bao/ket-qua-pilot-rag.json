@@ -1,0 +1,1078 @@
+{
+  "runId": "c4977484",
+  "startedAt": "2026-11-30T16:26:47.331Z",
+  "suite": [
+    {
+      "flow": "AI settings permissions SYSTEM_ADMIN",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "flow": "AI settings permissions SUBJECT_ADMIN",
+      "status": "PASS",
+      "http": 403
+    },
+    {
+      "flow": "AI settings permissions USER",
+      "status": "PASS",
+      "http": 403
+    },
+    {
+      "flow": "Assignment, draft question, review and exam PDF",
+      "status": "FAIL",
+      "issue": "POST /api/v1/exams/generate HTTP 500 INTERNAL_ERROR"
+    },
+    {
+      "flow": "Direct chat and persisted notification read",
+      "status": "PASS"
+    }
+  ],
+  "attempts": [
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "NO_CONTEXT",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "0704627e-ce5d-4373-92cd-e819c627bde0",
+      "errorCode": null,
+      "trace": {
+        "jobId": "0704627e-ce5d-4373-92cd-e819c627bde0",
+        "contextMode": "NO_CONTEXT",
+        "retrievalMethod": "NONE",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 0,
+        "retrievedChunkCount": 0,
+        "sourceCharacters": 0,
+        "contextCharacters": 0,
+        "retrievedChunks": [],
+        "createdAt": "2026-11-30T16:26:54.631347Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp tại Tân Trào (tháng 8/1945) đã đưa ra quyết định quan trọng nào về chủ trương khởi nghĩa?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động Tổng khởi nghĩa giành chính quyền trong cả nước trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Chờ đợi quân Đồng minh vào giải giáp quân Nhật rồi mới tiến hành giành chính quyền."
+            },
+            {
+              "label": "C",
+              "content": "Chỉ tập trung khởi nghĩa ở các vùng nông thôn để bao vây thành thị."
+            },
+            {
+              "label": "D",
+              "content": "Thương lượng với Nhật để giành chính quyền hòa bình."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "topicId": "c96d623c-36ec-439e-ac16-d21b00f270c3",
+          "explanation": "Tại Hội nghị toàn quốc họp ở Tân Trào (từ ngày 13 đến 15/8/1945), Đảng ta đã nhận định thời cơ ngàn năm có một đã đến và quyết định phát động Tổng khởi nghĩa giành chính quyền trong cả nước, giành thắng lợi trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false
+        }
+      ],
+      "observedWaitMs": 28565
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "FULL_DOCUMENT",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "acff921c-689a-476e-86f9-0477222b4773",
+      "errorCode": null,
+      "trace": {
+        "jobId": "acff921c-689a-476e-86f9-0477222b4773",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 18209,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 18209
+          }
+        ],
+        "createdAt": "2026-11-30T16:27:24.209312Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (tháng 8/1945), Đảng ta đã đề ra nguyên tắc chỉ đạo nào cho Tổng khởi nghĩa giành chính quyền?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Tự do, dân chủ, bác ái và bình đẳng."
+            },
+            {
+              "label": "B",
+              "content": "Tập trung, thống nhất, kịp thời."
+            },
+            {
+              "label": "C",
+              "content": "Dựa vào sự hỗ trợ của quân Đồng minh."
+            },
+            {
+              "label": "D",
+              "content": "Đấu tranh ngoại giao kết hợp với thương lượng."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "topicId": 4,
+          "explanation": "Tại Hội nghị toàn quốc của Đảng họp từ ngày 13–15/8/1945 ở Tân Trào, Đảng đã khẳng định thời cơ giành chính quyền đã đến và đề ra nguyên tắc chỉ đạo cho cuộc Tổng khởi nghĩa là: tập trung, thống nhất, kịp thời.",
+          "language": "VI",
+          "requiresImage": false
+        }
+      ],
+      "observedWaitMs": 6677
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "a0f952c1-3ca9-45b9-894d-e5d085b04aab",
+      "errorCode": null,
+      "trace": {
+        "jobId": "a0f952c1-3ca9-45b9-894d-e5d085b04aab",
+        "contextMode": "RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:27:29.257926Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Tại Hội nghị toàn quốc của Đảng họp ở Tân Trào (13–15/8/1945), Đảng đã quyết định phát động Tổng khởi nghĩa giành chính quyền từ tay đối tượng nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Thực dân Pháp"
+            },
+            {
+              "label": "B",
+              "content": "Phát xít Nhật"
+            },
+            {
+              "label": "C",
+              "content": "Chính quyền tay sai Trần Trọng Kim"
+            },
+            {
+              "label": "D",
+              "content": "Quân Đồng minh"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "topicId": "cách_mạng_tháng_tám",
+          "explanation": "Tại Hội nghị toàn quốc họp ở Tân Trào từ ngày 13 đến 15/8/1945, Đảng đã khẳng định thời cơ giành chính quyền đã đến và quyết định phát động Tổng khởi nghĩa giành chính quyền từ tay phát xít Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false
+        }
+      ],
+      "observedWaitMs": 35926
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "BM25_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "ce5abd51-cbc7-4223-8302-63378de74dea",
+      "errorCode": null,
+      "trace": {
+        "jobId": "ce5abd51-cbc7-4223-8302-63378de74dea",
+        "contextMode": "BM25_RAG",
+        "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7117,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 11.58367,
+            "characters": 2453
+          },
+          {
+            "index": 3,
+            "score": 7.148372,
+            "characters": 2375
+          },
+          {
+            "index": 8,
+            "score": 5.262098,
+            "characters": 2194
+          }
+        ],
+        "createdAt": "2026-11-30T16:28:05.202855Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào (tháng 8/1945) đã đưa ra quyết định quan trọng nào để chuẩn bị cho Tổng khởi nghĩa?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Chủ trương tạm gác khẩu hiệu cách mạng ruộng đất và tập trung vào giải phóng dân tộc."
+            },
+            {
+              "label": "B",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "C",
+              "content": "Quyết định thành lập nước Việt Nam Dân chủ Cộng hòa ngay tại Tân Trào."
+            },
+            {
+              "label": "D",
+              "content": "Thông qua Tuyên ngôn Độc lập và chuẩn bị bầu cử Quốc hội khóa đầu tiên."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "topicId": "Câu 3: Cách mạng Tháng Tám 1945",
+          "explanation": "Tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (13–15/8/1945), Đảng đã khẳng định thời cơ giành chính quyền đã đến và quyết định phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false
+        }
+      ],
+      "observedWaitMs": 21376
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "COVERAGE_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "6fe24255-c282-42d4-a1cc-cc3eb4f02a63",
+      "errorCode": null,
+      "trace": {
+        "jobId": "6fe24255-c282-42d4-a1cc-cc3eb4f02a63",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 2483,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.146067,
+            "characters": 2453
+          }
+        ],
+        "createdAt": "2026-11-30T16:28:26.590954Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (tháng 8/1945), Đảng ta đã xác định mục tiêu phát động tổng khởi nghĩa giành chính quyền từ tay lực lượng nào trước khi quân Đồng minh vào Đông Dương?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Thực dân Pháp"
+            },
+            {
+              "label": "B",
+              "content": "Quân đội Nhật"
+            },
+            {
+              "label": "C",
+              "content": "Chính quyền Trần Trọng Kim"
+            },
+            {
+              "label": "D",
+              "content": "Phát xít Đức"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "topicId": "c96d623c-36ec-439e-ac16-d21b00f270c3",
+          "explanation": "Theo tài liệu, tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (13–15/8/1945), Đảng ta đã khẳng định thời cơ giành chính quyền đã đến và quyết định phát động tổng khởi nghĩa giành chính quyền từ tay quân Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false
+        }
+      ],
+      "observedWaitMs": 2300
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "EVIDENCE_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "9a681139-547b-40b9-8070-b46a37871d68",
+      "errorCode": null,
+      "trace": {
+        "jobId": "9a681139-547b-40b9-8070-b46a37871d68",
+        "contextMode": "EVIDENCE_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_EVIDENCE_V1",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:28:28.767520Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (tháng 8/1945), Đảng ta đã xác định nhiệm vụ trọng tâm nào để giành chính quyền?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tập trung xây dựng mặt trận Việt Minh để đoàn kết toàn dân tộc chuẩn bị cho khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "content": "Đàm phán với chính quyền Trần Trọng Kim để giành chính quyền bằng con đường hòa bình."
+            },
+            {
+              "label": "D",
+              "content": "Đợi quân Đồng minh vào Đông Dương rồi mới tiến hành khởi nghĩa giành chính quyền."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "topicId": "Cách mạng Tháng Tám 1945",
+          "explanation": "Hội nghị toàn quốc của Đảng họp tại Tân Trào (13–15/8/1945) đã khẳng định thời cơ giành chính quyền đã đến và quyết định phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false,
+          "evidenceQuote": "13–15/8/1945: Hội nghị toàn quốc của Đảng họp tại Tân Trào. Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đây là chủ trương chính xác được thông qua tại Hội nghị Tân Trào theo tài liệu cung cấp."
+            },
+            {
+              "label": "B",
+              "reason": "Việc thành lập mặt trận Việt Minh là công tác chuẩn bị trước đó, không phải nhiệm vụ trọng tâm của Hội nghị Tân Trào trong thời điểm quyết định tổng khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "reason": "Tài liệu không đề cập đến việc đàm phán với chính quyền Trần Trọng Kim; Hội nghị tập trung vào khởi nghĩa vũ trang."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì mục tiêu là giành chính quyền *trước* khi quân Đồng minh vào Đông Dương để tránh các thế lực khác can thiệp."
+            }
+          ]
+        }
+      ],
+      "observedWaitMs": 43782
+    },
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "contextMode": "AUDITED_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "691c9529-8111-4a02-95ae-276f2d094908",
+      "errorCode": null,
+      "trace": {
+        "jobId": "691c9529-8111-4a02-95ae-276f2d094908",
+        "contextMode": "AUDITED_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_AUDIT_V1",
+        "provider": "GEMINI",
+        "model": "gemini-3.1-flash-lite",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:12.519664Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Tại Hội nghị toàn quốc của Đảng họp tại Tân Trào (tháng 8/1945), Đảng ta đã quyết định phát động Tổng khởi nghĩa giành chính quyền từ tay lực lượng nào?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Thực dân Pháp"
+            },
+            {
+              "label": "B",
+              "content": "Quân Nhật"
+            },
+            {
+              "label": "C",
+              "content": "Phát xít Đức"
+            },
+            {
+              "label": "D",
+              "content": "Chính quyền Trần Trọng Kim"
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "topicId": "Hội nghị Tân Trào và Cách mạng Tháng Tám",
+          "explanation": "Dựa trên nội dung Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945), Đảng khẳng định thời cơ đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "language": "VI",
+          "requiresImage": false,
+          "evidenceQuote": "Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Mặc dù Pháp là đối tượng cách mạng lâu dài, nhưng trong thời điểm tháng 8/1945, mục tiêu trực tiếp là Nhật vì quân Nhật đang kiểm soát Đông Dương."
+            },
+            {
+              "label": "B",
+              "reason": "Đúng với văn bản gốc: Đảng phát động tổng khởi nghĩa giành chính quyền từ tay Nhật."
+            },
+            {
+              "label": "C",
+              "reason": "Đức đã đầu hàng Đồng minh, không còn hiện diện và là mục tiêu trực tiếp tại Đông Dương lúc bấy giờ."
+            },
+            {
+              "label": "D",
+              "reason": "Dù chính quyền Trần Trọng Kim rệu rã, nhưng mục tiêu chiến lược mà Hội nghị xác định là giành chính quyền từ tay quân Nhật."
+            }
+          ],
+          "evidenceAudit": {
+            "protocol": "evidence-presence-and-order-v1",
+            "withEvidence": "B",
+            "withoutEvidence": "B",
+            "rotatedAnswer": "A",
+            "rotatedOriginalLabel": "B",
+            "matchesKeyWithEvidence": true,
+            "matchesKeyWithoutEvidence": true,
+            "stableUnderRotation": true,
+            "solverCalls": 3,
+            "interpretation": "Behavioral diagnostic only; no causal or semantic validity guarantee"
+          }
+        }
+      ],
+      "observedWaitMs": 18812
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "NO_CONTEXT",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "75f4e1b9-be38-4c2d-8633-4b916eb4fb12",
+      "errorCode": null,
+      "trace": {
+        "jobId": "75f4e1b9-be38-4c2d-8633-4b916eb4fb12",
+        "contextMode": "NO_CONTEXT",
+        "retrievalMethod": "NONE",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 0,
+        "retrievedChunkCount": 0,
+        "sourceCharacters": 0,
+        "contextCharacters": 0,
+        "retrievedChunks": [],
+        "createdAt": "2026-11-30T16:29:33.678272Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc ở Tân Trào năm 1945 có vai trò gì trong Cách mạng Tháng Tám?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Quyết định thành lập Đảng Cộng sản Việt Nam."
+            },
+            {
+              "label": "B",
+              "content": "Chỉ đạo tổng khởi nghĩa giành chính quyền."
+            },
+            {
+              "label": "C",
+              "content": "Tổ chức lực lượng quân đội chống Pháp."
+            },
+            {
+              "label": "D",
+              "content": "Ký hiệp định đình chiến với Nhật Bản."
+            }
+          ],
+          "correctAnswer": "B",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc ở Tân Trào tháng 8 năm 1945 đã quyết định phát động tổng khởi nghĩa giành chính quyền, mở đầu cho Cách mạng Tháng Tám thành công."
+        }
+      ],
+      "observedWaitMs": 4263
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "FULL_DOCUMENT",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "3297f87e-eec1-4711-98e7-03dce445c838",
+      "errorCode": null,
+      "trace": {
+        "jobId": "3297f87e-eec1-4711-98e7-03dce445c838",
+        "contextMode": "FULL_DOCUMENT",
+        "retrievalMethod": "FULL_DOCUMENT",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 1,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 18209,
+        "retrievedChunks": [
+          {
+            "index": 0,
+            "score": 1,
+            "characters": 18209
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:38.122329Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất cho cách mạng Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tổ chức khởi nghĩa từng phần tiến lên tổng khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "content": "Xây dựng chính quyền Việt Nam Dân chủ Cộng hòa sau khi giành chính quyền."
+            },
+            {
+              "label": "D",
+              "content": "Tập trung đào tạo cán bộ cách mạng tại Quảng Châu."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945) đã xác định thời cơ giành chính quyền đã đến và quyết định phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương, góp phần đưa cách mạng Việt Nam đến thắng lợi trong Cách mạng Tháng Tám 1945."
+        }
+      ],
+      "observedWaitMs": 4669
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "a2c54f2d-e0fb-4056-8fa3-543f19b608cb",
+      "errorCode": null,
+      "trace": {
+        "jobId": "a2c54f2d-e0fb-4056-8fa3-543f19b608cb",
+        "contextMode": "RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:42.790692Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất cho cách mạng Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tổ chức khởi nghĩa từng phần tiến lên tổng khởi nghĩa."
+            },
+            {
+              "label": "C",
+              "content": "Kêu gọi nhân dân tập trung vào cách mạng ruộng đất."
+            },
+            {
+              "label": "D",
+              "content": "Thành lập nước Việt Nam Dân chủ Cộng hòa ngay sau hội nghị."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945) xác định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương, góp phần quyết định đưa cách mạng đến thắng lợi trong Cách mạng Tháng Tám 1945."
+        }
+      ],
+      "observedWaitMs": 6531
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "BM25_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "a6915663-197a-4f42-bcb4-da5d01c1d923",
+      "errorCode": null,
+      "trace": {
+        "jobId": "a6915663-197a-4f42-bcb4-da5d01c1d923",
+        "contextMode": "BM25_RAG",
+        "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7117,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 11.58367,
+            "characters": 2453
+          },
+          {
+            "index": 3,
+            "score": 7.148372,
+            "characters": 2375
+          },
+          {
+            "index": 8,
+            "score": 5.262098,
+            "characters": 2194
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:49.354922Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa."
+            },
+            {
+              "label": "C",
+              "content": "Kêu gọi nhân dân tham gia kháng chiến chống Pháp."
+            },
+            {
+              "label": "D",
+              "content": "Chấp nhận sự can thiệp của quân Đồng minh vào Việt Nam."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945) đã xác định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương, góp phần quyết định thắng lợi của Cách mạng Tháng Tám năm 1945."
+        }
+      ],
+      "observedWaitMs": 4396
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "COVERAGE_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "3a24e9cd-5b38-4ecc-b8e8-7357584e6ddc",
+      "errorCode": null,
+      "trace": {
+        "jobId": "3a24e9cd-5b38-4ecc-b8e8-7357584e6ddc",
+        "contextMode": "COVERAGE_RAG",
+        "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 1,
+        "sourceCharacters": 18209,
+        "contextCharacters": 2483,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.146067,
+            "characters": 2453
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:53.701539Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tổ chức khởi nghĩa ruộng đất để cải cách xã hội."
+            },
+            {
+              "label": "C",
+              "content": "Thành lập chính phủ liên hiệp với thực dân Pháp."
+            },
+            {
+              "label": "D",
+              "content": "Kêu gọi nhân dân tiếp tục chiến tranh chống phát xít Đức."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào (13–15/8/1945) xác định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương, góp phần quyết định thắng lợi của Cách mạng Tháng Tám năm 1945."
+        }
+      ],
+      "observedWaitMs": 4581
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "EVIDENCE_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "ab649c6c-7b40-4a99-924f-85b30dc424b7",
+      "errorCode": null,
+      "trace": {
+        "jobId": "ab649c6c-7b40-4a99-924f-85b30dc424b7",
+        "contextMode": "EVIDENCE_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_EVIDENCE_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:29:58.643141Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất cho cách mạng Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa ngay tại hội nghị."
+            },
+            {
+              "label": "C",
+              "content": "Kêu gọi toàn dân tiến hành cách mạng ruộng đất ngay lập tức."
+            },
+            {
+              "label": "D",
+              "content": "Quyết định hợp tác với quân Nhật để chống lại quân Đồng minh."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng tại Tân Trào tháng 8/1945 đã xác định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương, thể hiện sự chỉ đạo kịp thời và linh hoạt của Đảng trong cách mạng tháng Tám.",
+          "evidenceQuote": "Hội nghị toàn quốc của Đảng họp tại Tân Trào. Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đúng vì hội nghị đã phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "reason": "Sai vì nước Việt Nam Dân chủ Cộng hòa được thành lập sau khi giành chính quyền, không ngay tại hội nghị."
+            },
+            {
+              "label": "C",
+              "reason": "Sai vì khẩu hiệu cách mạng ruộng đất không được đặt lên hàng đầu trong hội nghị này."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì hội nghị không quyết định hợp tác với quân Nhật mà phát động khởi nghĩa chống Nhật."
+            }
+          ]
+        }
+      ],
+      "observedWaitMs": 6883
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "contextMode": "AUDITED_RAG",
+      "requestedItems": 1,
+      "status": "COMPLETED",
+      "jobId": "367d21e5-2f40-41f7-ad80-bcc86c39ac81",
+      "errorCode": null,
+      "trace": {
+        "jobId": "367d21e5-2f40-41f7-ad80-bcc86c39ac81",
+        "contextMode": "AUDITED_RAG",
+        "retrievalMethod": "LOCAL_HASH_COSINE_AUDIT_V1",
+        "provider": "OPENAI",
+        "model": "gpt-4.1-mini",
+        "chunkSize": 500,
+        "chunkOverlap": 80,
+        "topK": 3,
+        "totalChunks": 9,
+        "retrievedChunkCount": 3,
+        "sourceCharacters": 18209,
+        "contextCharacters": 7227,
+        "retrievedChunks": [
+          {
+            "index": 2,
+            "score": 0.406176,
+            "characters": 2453
+          },
+          {
+            "index": 7,
+            "score": 0.306761,
+            "characters": 2311
+          },
+          {
+            "index": 6,
+            "score": 0.306514,
+            "characters": 2369
+          }
+        ],
+        "createdAt": "2026-11-30T16:30:05.098439Z"
+      },
+      "candidateCount": 1,
+      "candidates": [
+        {
+          "question": "Hội nghị toàn quốc của Đảng họp tại Tân Trào tháng 8 năm 1945 đã quyết định điều gì quan trọng nhất cho cách mạng Việt Nam?",
+          "options": [
+            {
+              "label": "A",
+              "content": "Phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "content": "Tổ chức khởi nghĩa từng phần tiến lên tổng khởi nghĩa chống thực dân Pháp."
+            },
+            {
+              "label": "C",
+              "content": "Kêu gọi toàn dân tập trung vào cách mạng ruộng đất và cải cách xã hội."
+            },
+            {
+              "label": "D",
+              "content": "Thành lập Mặt trận Việt Minh để đoàn kết, tập hợp quần chúng."
+            }
+          ],
+          "correctAnswer": "A",
+          "difficulty": "MEDIUM",
+          "explanation": "Hội nghị toàn quốc của Đảng họp tại Tân Trào từ ngày 13 đến 15 tháng 8 năm 1945 đã khẳng định thời cơ giành chính quyền đã đến và phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương. Đây là quyết định quan trọng nhất, đánh dấu bước ngoặt của cách mạng Việt Nam trong giai đoạn này.",
+          "evidenceQuote": "Hội nghị toàn quốc của Đảng họp tại Tân Trào. Khẳng định thời cơ giành chính quyền đã đến; phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương.",
+          "optionRationales": [
+            {
+              "label": "A",
+              "reason": "Đúng vì hội nghị tại Tân Trào đã phát động tổng khởi nghĩa giành chính quyền từ tay Nhật trước khi quân Đồng minh vào Đông Dương."
+            },
+            {
+              "label": "B",
+              "reason": "Sai vì khởi nghĩa từng phần tiến lên tổng khởi nghĩa là phương pháp cách mạng trước đó, không phải quyết định của hội nghị Tân Trào năm 1945."
+            },
+            {
+              "label": "C",
+              "reason": "Sai vì khẩu hiệu cách mạng ruộng đất không phải là nội dung trọng tâm của hội nghị Tân Trào và Cách mạng Tháng Tám 1945."
+            },
+            {
+              "label": "D",
+              "reason": "Sai vì Mặt trận Việt Minh được thành lập trước đó, không phải quyết định của hội nghị Tân Trào năm 1945."
+            }
+          ],
+          "evidenceAudit": {
+            "protocol": "evidence-presence-and-order-v1",
+            "withEvidence": "A",
+            "withoutEvidence": "A",
+            "rotatedAnswer": "D",
+            "rotatedOriginalLabel": "A",
+            "matchesKeyWithEvidence": true,
+            "matchesKeyWithoutEvidence": true,
+            "stableUnderRotation": true,
+            "solverCalls": 3,
+            "interpretation": "Behavioral diagnostic only; no causal or semantic validity guarantee"
+          }
+        }
+      ],
+      "observedWaitMs": 10457
+    }
+  ],
+  "providerChecks": [
+    {
+      "provider": "GEMINI",
+      "model": "gemini-3.1-flash-lite",
+      "status": "WORKING",
+      "errorCode": null
+    },
+    {
+      "provider": "OPENAI",
+      "model": "gpt-4.1-mini",
+      "status": "WORKING",
+      "errorCode": null
+    }
+  ],
+  "source": {
+    "filename": "Lịch sử đảng.docx",
+    "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9"
+  },
+  "task": {
+    "subjectId": "aad5dea3-113a-4cab-b499-9d9817d1167f",
+    "chapterId": "c96d623c-36ec-439e-ac16-d21b00f270c3",
+    "count": 1,
+    "language": "VI",
+    "difficulty": "MEDIUM",
+    "description": "Hội nghị toàn quốc ở Tân Trào và Cách mạng Tháng Tám năm 1945.",
+    "retrievalQuery": "Hội nghị toàn quốc ở Tân Trào; Tổng khởi nghĩa tháng Tám năm 1945",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 3
+  },
+  "finishedAt": "2026-11-30T16:30:15.428Z"
+}

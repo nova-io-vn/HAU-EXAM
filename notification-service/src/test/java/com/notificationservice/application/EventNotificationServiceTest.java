@@ -71,4 +71,47 @@ class EventNotificationServiceTest {
         assertThat(saved.getValue().getReferenceId()).isEqualTo(assignment.toString());
         verify(ws).send(saved.getValue());
     }
+    @Test void assignmentTelegramShowsNameAndCodeSeparatelyWithDetails() {
+        var repository = mock(NotificationRepository.class); var tokens = mock(DeviceTokenRepository.class); var inbox = mock(ProcessedEventStore.class); var ws = mock(RealtimeNotifier.class); var push = mock(PushProvider.class); var mail = mock(EmailSender.class); var contacts = mock(UserContactResolver.class);
+        var telegram = mock(com.notificationservice.application.service.TelegramNotificationService.class);
+        when(repository.save(any())).thenAnswer(invocation -> invocation.getArgument(0)); when(tokens.findActiveByUser(any())).thenReturn(List.of());
+        UUID recipient = UUID.randomUUID(), admin = UUID.randomUUID();
+        when(telegram.enabled(recipient)).thenReturn(true);
+        when(telegram.preferences(recipient)).thenReturn(new com.notificationservice.application.service.TelegramNotificationService.PreferenceInput(true,true,true,false,true,true,true,true,true,true));
+        when(contacts.resolve(admin)).thenReturn(new com.notificationservice.application.dto.UserContact(admin, "C130124", "Đinh Quốc Bảo", null, "CNTT", "SUBJECT_ADMIN", null));
+        var service = new EventNotificationService(repository, tokens, inbox, ws, push, mail, Clock.systemUTC(), contacts, null, telegram);
+
+        service.handle(new IncomingEvent(UUID.randomUUID(), "QUESTION_ASSIGNMENT_CREATED", UUID.randomUUID(), Map.of(
+                "recipientUserId", recipient.toString(), "assignmentId", UUID.randomUUID().toString(), "assignedBy", admin.toString(),
+                "requiredQuestionCount", 10, "requiredEasy", 4, "requiredMedium", 4, "requiredHard", 2,
+                "subjectCode", "TTNT", "subjectName", "Trí tuệ nhân tạo", "deadline", "2026-12-20")));
+
+        var text = org.mockito.ArgumentCaptor.forClass(String.class);
+        verify(telegram).send(eq(recipient), text.capture());
+        assertThat(text.getValue())
+                .contains("Người giao: Đinh Quốc Bảo (C130124)")
+                .doesNotContain("Đinh Quốc BảoC130124")
+                .contains("Môn học: TTNT · Trí tuệ nhân tạo")
+                .contains("Số câu: 10 (Dễ 4 · Trung bình 4 · Khó 2)")
+                .contains("Hạn hoàn thành: 20/12/2026")
+                .contains("https://exam.nova.io.vn/question-assignments");
+    }
+
+    @Test void telegramChannelSwitchedOffSendsNothingButKeepsTheInAppNotification() {
+        var repository = mock(NotificationRepository.class); var tokens = mock(DeviceTokenRepository.class); var inbox = mock(ProcessedEventStore.class); var ws = mock(RealtimeNotifier.class); var push = mock(PushProvider.class); var mail = mock(EmailSender.class); var contacts = mock(UserContactResolver.class);
+        var telegram = mock(com.notificationservice.application.service.TelegramNotificationService.class);
+        var channels = mock(ChannelPreferenceStore.class);
+        when(repository.save(any())).thenAnswer(invocation -> invocation.getArgument(0)); when(tokens.findActiveByUser(any())).thenReturn(List.of());
+        UUID recipient = UUID.randomUUID();
+        when(channels.get(recipient)).thenReturn(new com.notificationservice.application.dto.ChannelPreferences(true, false));
+        var service = new EventNotificationService(repository, tokens, inbox, ws, push, mail, Clock.systemUTC(), contacts, null, telegram);
+        service.setChannelPreferences(channels);
+
+        service.handle(new IncomingEvent(UUID.randomUUID(), "QUESTION_ASSIGNMENT_CREATED", UUID.randomUUID(), Map.of(
+                "recipientUserId", recipient.toString(), "assignmentId", UUID.randomUUID().toString(),
+                "requiredQuestionCount", 5, "subjectName", "Mạng máy tính")));
+
+        verify(repository).save(any());
+        verify(telegram, never()).send(any(), any());
+    }
 }

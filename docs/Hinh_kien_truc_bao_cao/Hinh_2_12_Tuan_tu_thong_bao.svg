@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="2405" viewBox="0 0 2600 2405"><rect width="100%" height="100%" fill="white"/>
+<text x="1300.0" y="65.0" font-family="Times New Roman,serif" font-size="43" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">TUẦN TỰ THÔNG BÁO KẾT QUẢ XÉT DUYỆT</text>
+<rect x="40.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="220.0" y="240.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">RabbitMQ</text>
+<polyline points="220.0,305 220.0,2225" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="760.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="940.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Notification</text>
+<text x="940.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Service</text>
+<polyline points="940.0,305 940.0,2225" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="1480.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1660.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Notification</text>
+<text x="1660.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">DB</text>
+<polyline points="1660.0,305 1660.0,2225" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<rect x="2200.0" y="175" width="360" height="130" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="2380.0" y="219.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Client /</text>
+<text x="2380.0" y="261.0" font-family="Times New Roman,serif" font-size="34" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Gateway</text>
+<polyline points="2380.0,305 2380.0,2225" fill="none" stroke="#9aa7b6" stroke-width="3" stroke-dasharray="12 12"/>
+<polyline points="220.0,425 940.0,425" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="940.0,425 920.1901637482412,434.5692417504471 920.1901637482412,415.4307582495529" fill="#134d8b"/>
+<rect x="294.5" y="358" width="571.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="580.0" y="387.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nhận sự kiện question.approved</text>
+<polyline points="940.0,570 1660.0,570" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1660.0,570 1640.190163748241,579.5692417504471 1640.190163748241,560.4307582495529" fill="#134d8b"/>
+<rect x="958.5" y="452" width="683.0" height="110" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="481.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra sự kiện đã xử lý và lưu thông</text>
+<text x="1300.0" y="533.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">báo</text>
+<polyline points="1660.0,715 940.0,715" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="940.0,715 959.8098362517588,705.4307582495529 959.8098362517588,724.5692417504471" fill="#667085"/>
+<rect x="1132.0" y="648" width="336.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="677.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Bản ghi thông báo</text>
+<polyline points="940.0,860 2380.0,860" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="2380.0,860 2360.190163748241,869.5692417504471 2360.190163748241,850.4307582495529" fill="#134d8b"/>
+<rect x="1298.03125" y="793" width="723.9375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1660.0" y="822.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Gửi cập nhật WebSocket cho người nhận</text>
+<polyline points="940.0,1005 220.0,1005" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="220.0,1005 239.8098362517589,995.4307582495529 239.8098362517589,1014.5692417504471" fill="#667085"/>
+<rect x="342.0" y="938" width="476.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="580.0" y="967.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ACK sau xử lý thành công</text>
+<polyline points="2380.0,1150 940.0,1150" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="940.0,1150 959.8098362517588,1140.430758249553 959.8098362517588,1159.569241750447" fill="#134d8b"/>
+<rect x="1287.5078125" y="1083" width="744.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1660.0" y="1112.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">GET /notifications khi mở hoặc kết nối lại</text>
+<polyline points="940.0,1295 1660.0,1295" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1660.0,1295 1640.190163748241,1304.569241750447 1640.190163748241,1285.430758249553" fill="#134d8b"/>
+<rect x="943.0" y="1228" width="714.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="1257.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lấy thông báo theo người dùng xác thực</text>
+<polyline points="1660.0,1440 940.0,1440" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="940.0,1440 959.8098362517588,1430.430758249553 959.8098362517588,1449.569241750447" fill="#667085"/>
+<rect x="1051.5" y="1373" width="497.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="1402.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Danh sách và trạng thái đọc</text>
+<polyline points="940.0,1585 2380.0,1585" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="2380.0,1585 2360.190163748241,1594.569241750447 2360.190163748241,1575.430758249553" fill="#667085"/>
+<rect x="1439.5078125" y="1518" width="440.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1660.0" y="1547.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả danh sách thông báo</text>
+<polyline points="2380.0,1730 940.0,1730" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="940.0,1730 959.8098362517588,1720.430758249553 959.8098362517588,1739.569241750447" fill="#134d8b"/>
+<rect x="1394.5078125" y="1663" width="530.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1660.0" y="1692.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">POST /notifications/{id}/read</text>
+<polyline points="940.0,1875 1660.0,1875" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1660.0,1875 1640.190163748241,1884.569241750447 1640.190163748241,1865.430758249553" fill="#134d8b"/>
+<rect x="970.5" y="1808" width="659.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="1837.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra chủ sở hữu, cập nhật đã đọc</text>
+<polyline points="1660.0,2020 940.0,2020" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="940.0,2020 959.8098362517588,2010.430758249553 959.8098362517588,2029.569241750447" fill="#667085"/>
+<rect x="1130.5" y="1953" width="339.0" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1300.0" y="1982.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xác nhận cập nhật</text>
+<polyline points="940.0,2165 2380.0,2165" fill="none" stroke="#667085" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="2380.0,2165 2360.190163748241,2174.569241750447 2360.190163748241,2155.430758249553" fill="#667085"/>
+<rect x="1457.0078125" y="2098" width="405.984375" height="58" rx="10" fill="white" stroke="white" stroke-width="1"/>
+<text x="1660.0" y="2127.0" font-family="Times New Roman,serif" font-size="42" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Trả trạng thái đọc mới</text>
+<text x="1300.0" y="2330.0" font-family="Times New Roman,serif" font-size="32" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Danh tính lấy từ phiên xác thực; người dùng không được đọc thông báo của người khác.</text>
+</svg>

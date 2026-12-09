@@ -1,0 +1,49 @@
+﻿task,mode,reference_units,confirmed_source_units,confirmed_retrieved,out_of_reach,covered_ids,selected_partial_ids,indices_zero_based
+cache,NO_CONTEXT,3,3,0,0,,,
+cache,FULL_DOCUMENT,3,3,3,0,T1 T2 T3,,0
+cache,RAG,3,3,2,0,T1 T2,,0 3
+cache,BM25_RAG,3,3,3,0,T1 T2 T3,,0 1
+cache,COVERAGE_RAG,3,3,2,0,T1 T2,,0
+cache,EVIDENCE_RAG,3,3,2,0,T1 T2,,0 3
+db-3nf,NO_CONTEXT,3,3,0,0,,,
+db-3nf,FULL_DOCUMENT,3,3,3,0,D1 D2 D3,,0
+db-3nf,RAG,3,3,0,0,,,10 24
+db-3nf,BM25_RAG,3,3,1,0,D1,,9 19
+db-3nf,COVERAGE_RAG,3,3,0,0,,,8 24
+db-3nf,EVIDENCE_RAG,3,3,0,0,,,10 24
+db-bcnf,NO_CONTEXT,3,2,0,1,,,
+db-bcnf,FULL_DOCUMENT,3,2,2,1,D4 D5,,0
+db-bcnf,RAG,3,2,0,1,,,10 37
+db-bcnf,BM25_RAG,3,2,0,1,,,17 38
+db-bcnf,COVERAGE_RAG,3,2,1,1,D4,,24 38
+db-bcnf,EVIDENCE_RAG,3,2,0,1,,,10 37
+history-dong-khoi,NO_CONTEXT,3,2,0,1,,,
+history-dong-khoi,FULL_DOCUMENT,3,2,2,1,H3 H4,,0
+history-dong-khoi,RAG,3,2,2,1,H3 H4,,8 35
+history-dong-khoi,BM25_RAG,3,2,2,1,H3 H4,,8 35
+history-dong-khoi,COVERAGE_RAG,3,2,2,1,H3 H4,,5 35
+history-dong-khoi,EVIDENCE_RAG,3,2,2,1,H3 H4,,8 35
+history-tan-trao,NO_CONTEXT,2,2,0,0,,,
+history-tan-trao,FULL_DOCUMENT,2,2,2,0,H1 H2,,0
+history-tan-trao,RAG,2,2,0,0,,,12 34
+history-tan-trao,BM25_RAG,2,2,2,0,H1 H2,,14 15
+history-tan-trao,COVERAGE_RAG,2,2,2,0,H1 H2,,14 15
+history-tan-trao,EVIDENCE_RAG,2,2,0,0,,,12 34
+math-bayes,NO_CONTEXT,3,2,0,1,,,
+math-bayes,FULL_DOCUMENT,3,2,2,1,M1 M2,M3,0
+math-bayes,RAG,3,2,1,1,M1,,4 25
+math-bayes,BM25_RAG,3,2,1,1,M1,,4 5
+math-bayes,COVERAGE_RAG,3,2,1,1,M1,,4 25
+math-bayes,EVIDENCE_RAG,3,2,1,1,M1,,4 25
+math-binomial,NO_CONTEXT,3,2,0,1,,,
+math-binomial,FULL_DOCUMENT,3,2,2,1,M4 M5,M6,0
+math-binomial,RAG,3,2,1,1,M4,,17 22
+math-binomial,BM25_RAG,3,2,1,1,M4,,17 22
+math-binomial,COVERAGE_RAG,3,2,1,1,M4,,17 25
+math-binomial,EVIDENCE_RAG,3,2,1,1,M4,,17 22
+queue,NO_CONTEXT,3,3,0,0,,,
+queue,FULL_DOCUMENT,3,3,3,0,T4 T5 T6,,0
+queue,RAG,3,3,3,0,T4 T5 T6,,1 2
+queue,BM25_RAG,3,3,3,0,T4 T5 T6,,1 2
+queue,COVERAGE_RAG,3,3,1,0,T4,,1
+queue,EVIDENCE_RAG,3,3,3,0,T4 T5 T6,,1 2

@@ -1,0 +1,569 @@
+{
+  "auth-service": {
+    "auth_accounts": {
+      "id": "UUID PRIMARY KEY",
+      "lecturer_code": "VARCHAR(50) NOT NULL",
+      "password_hash": "VARCHAR(100) NOT NULL",
+      "status": "VARCHAR(32) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0",
+      "role": "VARCHAR(32) NOT NULL DEFAULT 'USER'",
+      "faculty_id": "VARCHAR(50)",
+      "security_email": "VARCHAR(254)"
+    },
+    "refresh_tokens": {
+      "id": "UUID PRIMARY KEY",
+      "account_id": "UUID NOT NULL REFERENCES auth_accounts(id)",
+      "token_hash": "VARCHAR(100) NOT NULL",
+      "expires_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "revoked_at": "TIMESTAMP WITH TIME ZONE"
+    },
+    "auth_processed_events": {
+      "event_id": "UUID PRIMARY KEY",
+      "event_type": "VARCHAR(100) NOT NULL",
+      "processed_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    }
+  },
+  "user-service": {
+    "user_profiles": {
+      "id": "UUID PRIMARY KEY",
+      "lecturer_code": "VARCHAR(50) NOT NULL",
+      "full_name": "VARCHAR(150) NOT NULL",
+      "date_of_birth": "DATE",
+      "phone": "VARCHAR(20)",
+      "email": "VARCHAR(254) NOT NULL",
+      "address": "VARCHAR(500)",
+      "avatar": "VARCHAR(1000)",
+      "faculty_id": "VARCHAR(50)",
+      "role": "VARCHAR(32) NOT NULL",
+      "status": "VARCHAR(32) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0",
+      "avatar_public_id": "VARCHAR(255)",
+      "academic_rank": "VARCHAR(16) NOT NULL DEFAULT 'NONE'",
+      "academic_degree": "VARCHAR(16) NOT NULL DEFAULT 'NONE'"
+    },
+    "processed_events": {
+      "event_id": "UUID PRIMARY KEY",
+      "event_type": "VARCHAR(100) NOT NULL",
+      "processed_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "faculties": {
+      "id": "UUID PRIMARY KEY",
+      "code": "VARCHAR(50) NOT NULL UNIQUE",
+      "name": "VARCHAR(255) NOT NULL",
+      "description": "VARCHAR(1000)",
+      "active": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "user_onboarding_states": {
+      "id": "UUID PRIMARY KEY",
+      "user_id": "UUID NOT NULL",
+      "role": "VARCHAR(32) NOT NULL",
+      "version_completed": "INTEGER NOT NULL DEFAULT 0",
+      "completed_at": "TIMESTAMP NULL"
+    },
+    "cloudinary_settings": {
+      "id": "UUID PRIMARY KEY",
+      "cloud_name": "VARCHAR(255) NOT NULL",
+      "api_key": "VARCHAR(255) NOT NULL",
+      "api_secret_encrypted": "TEXT NOT NULL",
+      "updated_at": "TIMESTAMP NOT NULL",
+      "updated_by": "UUID NOT NULL"
+    },
+    "vercel_analytics_settings": {
+      "id": "UUID PRIMARY KEY",
+      "project_id": "VARCHAR(255) NOT NULL",
+      "team_id": "VARCHAR(255) NOT NULL",
+      "token_encrypted": "TEXT NOT NULL",
+      "updated_at": "TIMESTAMP NOT NULL",
+      "updated_by": "UUID NOT NULL"
+    },
+    "system_branding": {
+      "id": "UUID PRIMARY KEY",
+      "system_name": "VARCHAR(120) NOT NULL",
+      "short_name": "VARCHAR(40) NOT NULL",
+      "logo_url": "VARCHAR(1000)",
+      "favicon_url": "VARCHAR(1000)",
+      "updated_by": "UUID",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    }
+  },
+  "question-service": {
+    "subjects": {
+      "id": "UUID PRIMARY KEY",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "code": "VARCHAR(50) NOT NULL",
+      "name": "VARCHAR(255) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "chapters": {
+      "id": "UUID PRIMARY KEY",
+      "subject_id": "UUID NOT NULL REFERENCES subjects(id)",
+      "code": "VARCHAR(50) NOT NULL",
+      "name": "VARCHAR(255) NOT NULL",
+      "ordinal_number": "INTEGER NOT NULL DEFAULT 0",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "topics": {
+      "id": "UUID PRIMARY KEY",
+      "chapter_id": "UUID NOT NULL REFERENCES chapters(id)",
+      "code": "VARCHAR(50) NOT NULL",
+      "name": "VARCHAR(255) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "questions": {
+      "id": "UUID PRIMARY KEY",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "subject_id": "UUID NOT NULL REFERENCES subjects(id)",
+      "chapter_id": "UUID NOT NULL REFERENCES chapters(id)",
+      "topic_id": "UUID REFERENCES topics(id)",
+      "content": "TEXT NOT NULL",
+      "image_url": "VARCHAR(1000)",
+      "storage_key": "VARCHAR(500)",
+      "type": "VARCHAR(30) NOT NULL",
+      "difficulty": "VARCHAR(20) NOT NULL",
+      "status": "VARCHAR(30) NOT NULL",
+      "source": "VARCHAR(20) NOT NULL",
+      "ai_source_id": "VARCHAR(200) UNIQUE",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0",
+      "knowledge_item_id": "UUID REFERENCES knowledge_items(id)",
+      "assignment_id": "UUID REFERENCES question_assignments(id)",
+      "archived_from_status": "VARCHAR(32)"
+    },
+    "question_options": {
+      "id": "UUID PRIMARY KEY",
+      "question_id": "UUID NOT NULL REFERENCES questions(id) ON DELETE CASCADE",
+      "label": "VARCHAR(20) NOT NULL",
+      "content": "TEXT NOT NULL",
+      "image_url": "VARCHAR(1000)",
+      "storage_key": "VARCHAR(500)",
+      "is_correct": "BOOLEAN NOT NULL",
+      "sort_order": "INTEGER NOT NULL DEFAULT 0"
+    },
+    "question_review_history": {
+      "id": "UUID PRIMARY KEY",
+      "question_id": "UUID NOT NULL REFERENCES questions(id) ON DELETE CASCADE",
+      "reviewer_id": "UUID NOT NULL",
+      "action": "VARCHAR(30) NOT NULL",
+      "comment": "TEXT",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "from_status": "VARCHAR(30)",
+      "to_status": "VARCHAR(30)"
+    },
+    "processed_events": {
+      "event_id": "UUID PRIMARY KEY",
+      "event_type": "VARCHAR(100) NOT NULL",
+      "processed_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "subject_lecturer_assignments": {
+      "id": "UUID PRIMARY KEY",
+      "subject_id": "UUID NOT NULL REFERENCES subjects(id)",
+      "user_id": "UUID NOT NULL",
+      "assigned_by": "UUID NOT NULL",
+      "assigned_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "active": "BOOLEAN NOT NULL DEFAULT TRUE"
+    },
+    "subject_faculty_scopes": {
+      "id": "UUID PRIMARY KEY",
+      "subject_id": "UUID NOT NULL REFERENCES subjects(id) ON DELETE CASCADE",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "active": "BOOLEAN NOT NULL DEFAULT TRUE"
+    },
+    "knowledge_items": {
+      "id": "UUID PRIMARY KEY",
+      "topic_id": "UUID NOT NULL",
+      "code": "VARCHAR(100) NOT NULL",
+      "name": "VARCHAR(255) NOT NULL",
+      "ordinal": "INTEGER NOT NULL DEFAULT 0",
+      "target_easy": "INTEGER NOT NULL DEFAULT 0",
+      "target_medium": "INTEGER NOT NULL DEFAULT 0",
+      "target_hard": "INTEGER NOT NULL DEFAULT 0",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "question_assignments": {
+      "id": "UUID PRIMARY KEY",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "subject_id": "UUID NOT NULL REFERENCES subjects(id)",
+      "chapter_id": "UUID REFERENCES chapters(id)",
+      "topic_id": "UUID REFERENCES topics(id)",
+      "knowledge_item_id": "UUID REFERENCES knowledge_items(id)",
+      "lecturer_id": "UUID NOT NULL",
+      "assigned_by": "UUID NOT NULL",
+      "required_question_count": "INTEGER NOT NULL",
+      "required_easy": "INTEGER NOT NULL DEFAULT 0",
+      "required_medium": "INTEGER NOT NULL DEFAULT 0",
+      "required_hard": "INTEGER NOT NULL DEFAULT 0",
+      "deadline": "DATE NOT NULL",
+      "note": "VARCHAR(1000)",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0"
+    }
+  },
+  "exam-service": {
+    "exam_matrices": {
+      "id": "UUID PRIMARY KEY",
+      "name": "VARCHAR(255) NOT NULL",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "subject_id": "UUID NOT NULL",
+      "total_questions": "INTEGER NOT NULL",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0"
+    },
+    "exam_matrix_rules": {
+      "id": "UUID PRIMARY KEY",
+      "matrix_id": "UUID NOT NULL REFERENCES exam_matrices(id) ON DELETE CASCADE",
+      "chapter_id": "UUID NOT NULL",
+      "topic_id": "UUID",
+      "difficulty": "VARCHAR(20) NOT NULL",
+      "question_count": "INTEGER NOT NULL",
+      "knowledge_item_id": "UUID"
+    },
+    "exam_templates": {
+      "id": "UUID PRIMARY KEY",
+      "name": "VARCHAR(255) NOT NULL",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "matrix_id": "UUID NOT NULL REFERENCES exam_matrices(id)",
+      "header": "TEXT",
+      "instructions": "TEXT",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "exams": {
+      "id": "UUID PRIMARY KEY",
+      "name": "VARCHAR(255) NOT NULL",
+      "faculty_id": "VARCHAR(50) NOT NULL",
+      "subject_id": "UUID NOT NULL",
+      "matrix_id": "UUID NOT NULL REFERENCES exam_matrices(id)",
+      "template_id": "UUID REFERENCES exam_templates(id)",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0",
+      "exam_code": "VARCHAR(50)",
+      "duration_minutes": "INTEGER NOT NULL DEFAULT 60",
+      "status": "VARCHAR(30) NOT NULL DEFAULT 'ACTIVE'",
+      "version_start_code": "INTEGER NOT NULL DEFAULT 1",
+      "version_end_code": "INTEGER NOT NULL DEFAULT 1",
+      "shuffle_questions": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "shuffle_answers": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "allow_question_replacement": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "reuse_warning": "BOOLEAN NOT NULL DEFAULT FALSE"
+    },
+    "exam_versions": {
+      "id": "UUID PRIMARY KEY",
+      "exam_id": "UUID NOT NULL REFERENCES exams(id) ON DELETE CASCADE",
+      "version_number": "INTEGER NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "created_by": "UUID",
+      "generation_seed": "BIGINT NOT NULL DEFAULT 0",
+      "question_count": "INTEGER NOT NULL DEFAULT 0"
+    },
+    "exam_question_references": {
+      "id": "UUID PRIMARY KEY",
+      "exam_version_id": "UUID NOT NULL REFERENCES exam_versions(id) ON DELETE CASCADE",
+      "question_id": "UUID NOT NULL",
+      "position": "INTEGER NOT NULL",
+      "matrix_rule_id": "UUID NOT NULL"
+    },
+    "exam_version_options": {
+      "id": "UUID PRIMARY KEY",
+      "exam_question_reference_id": "UUID NOT NULL REFERENCES exam_question_references(id) ON DELETE CASCADE",
+      "option_id": "UUID NOT NULL",
+      "display_order": "INTEGER NOT NULL"
+    }
+  },
+  "ai-service": {
+    "documents": {
+      "id": "UUID PRIMARY KEY",
+      "owner_id": "UUID NOT NULL",
+      "original_name": "VARCHAR(255) NOT NULL",
+      "content_type": "VARCHAR(100) NOT NULL",
+      "size_bytes": "BIGINT NOT NULL",
+      "storage_key": "VARCHAR(500) NOT NULL UNIQUE",
+      "checksum": "VARCHAR(64) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_jobs": {
+      "id": "UUID PRIMARY KEY",
+      "requested_by": "UUID NOT NULL",
+      "document_id": "UUID REFERENCES documents(id)",
+      "type": "VARCHAR(40) NOT NULL",
+      "status": "VARCHAR(20) NOT NULL",
+      "request_json": "TEXT",
+      "result_reference": "VARCHAR(500)",
+      "error_code": "VARCHAR(100)",
+      "error_message": "VARCHAR(1000)",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "started_at": "TIMESTAMP WITH TIME ZONE",
+      "completed_at": "TIMESTAMP WITH TIME ZONE",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0",
+      "faculty_id": "VARCHAR(100)",
+      "subject_id": "UUID",
+      "chapter_id": "UUID",
+      "topic_id": "UUID"
+    },
+    "ai_results": {
+      "id": "UUID PRIMARY KEY",
+      "job_id": "UUID NOT NULL UNIQUE REFERENCES ai_jobs(id) ON DELETE CASCADE",
+      "result_json": "TEXT NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "processed_events": {
+      "event_id": "UUID PRIMARY KEY",
+      "event_type": "VARCHAR(100) NOT NULL",
+      "processed_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_chat_conversations": {
+      "id": "UUID PRIMARY KEY",
+      "user_id": "UUID NOT NULL",
+      "title": "VARCHAR(200) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_chat_messages": {
+      "id": "UUID PRIMARY KEY",
+      "conversation_id": "UUID NOT NULL REFERENCES ai_chat_conversations(id) ON DELETE CASCADE",
+      "role": "VARCHAR(20) NOT NULL",
+      "content": "TEXT NOT NULL",
+      "status": "VARCHAR(20) NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_chat_attachments": {
+      "id": "UUID PRIMARY KEY",
+      "conversation_id": "UUID NOT NULL REFERENCES ai_chat_conversations(id) ON DELETE CASCADE",
+      "document_id": "UUID NOT NULL REFERENCES documents(id)",
+      "attached_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_settings": {
+      "id": "UUID PRIMARY KEY",
+      "provider": "VARCHAR(20) NOT NULL",
+      "model": "VARCHAR(160) NOT NULL",
+      "api_key_encrypted": "TEXT",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_by": "UUID NOT NULL",
+      "last_checked_at": "TIMESTAMP WITH TIME ZONE",
+      "last_error_code": "VARCHAR(100)",
+      "runtime_status": "VARCHAR(40) NOT NULL DEFAULT 'CONFIGURED_BUT_UNVERIFIED'",
+      "persona": "VARCHAR(40) NOT NULL DEFAULT 'FRIENDLY'",
+      "persona_instructions": "TEXT"
+    },
+    "ai_knowledge_documents": {
+      "id": "UUID PRIMARY KEY",
+      "title": "VARCHAR(200) NOT NULL",
+      "description": "VARCHAR(1000)",
+      "original_file_name": "VARCHAR(255) NOT NULL",
+      "content_type": "VARCHAR(120) NOT NULL",
+      "file_size": "BIGINT NOT NULL",
+      "status": "VARCHAR(20) NOT NULL",
+      "enabled": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "extracted_text": "TEXT NOT NULL",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "processing_error": "VARCHAR(1000)",
+      "embedding_provider": "VARCHAR(80) NOT NULL DEFAULT 'LOCAL_HASH'",
+      "embedding_model": "VARCHAR(160) NOT NULL DEFAULT 'unicode-token-v1'",
+      "embedding_dimension": "INT NOT NULL DEFAULT 128",
+      "embedding_normalization": "VARCHAR(40) NOT NULL DEFAULT 'L2'"
+    },
+    "ai_knowledge_chunks": {
+      "id": "UUID PRIMARY KEY",
+      "document_id": "UUID NOT NULL REFERENCES ai_knowledge_documents(id) ON DELETE CASCADE",
+      "chunk_index": "INT NOT NULL",
+      "text": "TEXT NOT NULL",
+      "embedding": "TEXT NOT NULL",
+      "metadata_json": "TEXT NOT NULL",
+      "heading": "VARCHAR(500)",
+      "page_number": "INT"
+    },
+    "textbook_structure_drafts": {
+      "id": "UUID PRIMARY KEY",
+      "subject_id": "UUID NOT NULL",
+      "owner_id": "UUID NOT NULL",
+      "original_file_name": "VARCHAR(255) NOT NULL",
+      "storage_key": "VARCHAR(500) NOT NULL",
+      "status": "VARCHAR(20) NOT NULL",
+      "extracted_text": "TEXT NOT NULL",
+      "structure_json": "TEXT NOT NULL",
+      "processing_error": "VARCHAR(1000)",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "ai_generation_traces": {
+      "job_id": "UUID PRIMARY KEY REFERENCES ai_jobs(id) ON DELETE CASCADE",
+      "context_mode": "VARCHAR(30) NOT NULL",
+      "retrieval_method": "VARCHAR(80) NOT NULL",
+      "provider": "VARCHAR(40) NOT NULL",
+      "model": "VARCHAR(160) NOT NULL",
+      "chunk_size": "INTEGER NOT NULL",
+      "chunk_overlap": "INTEGER NOT NULL",
+      "top_k": "INTEGER NOT NULL",
+      "total_chunks": "INTEGER NOT NULL",
+      "retrieved_chunk_count": "INTEGER NOT NULL",
+      "source_characters": "INTEGER NOT NULL",
+      "context_characters": "INTEGER NOT NULL",
+      "retrieved_chunks_json": "TEXT NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    }
+  },
+  "notification-service": {
+    "notifications": {
+      "id": "UUID PRIMARY KEY",
+      "user_id": "UUID NOT NULL",
+      "type": "VARCHAR(64) NOT NULL",
+      "title": "VARCHAR(200) NOT NULL",
+      "content": "VARCHAR(2000) NOT NULL",
+      "reference_id": "VARCHAR(100)",
+      "reference_type": "VARCHAR(64)",
+      "is_read": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "read_at": "TIMESTAMP WITH TIME ZONE",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "action_url": "VARCHAR(300)",
+      "action_label": "VARCHAR(120)"
+    },
+    "scheduled_notifications": {
+      "id": "UUID PRIMARY KEY",
+      "target_role": "VARCHAR(32)",
+      "target_faculty": "VARCHAR(50)",
+      "title": "VARCHAR(200) NOT NULL",
+      "content": "VARCHAR(2000) NOT NULL",
+      "scheduled_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "status": "VARCHAR(32) NOT NULL",
+      "created_by": "UUID NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "version": "BIGINT NOT NULL DEFAULT 0"
+    },
+    "processed_events": {
+      "event_id": "UUID PRIMARY KEY",
+      "event_type": "VARCHAR(100) NOT NULL",
+      "processed_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "device_tokens": {
+      "id": "UUID PRIMARY KEY",
+      "user_id": "UUID NOT NULL",
+      "token": "VARCHAR(512) NOT NULL UNIQUE",
+      "platform": "VARCHAR(16) NOT NULL",
+      "device_identifier": "VARCHAR(255)",
+      "active": "BOOLEAN NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "contact_requests": {
+      "id": "UUID PRIMARY KEY",
+      "name": "VARCHAR(160) NOT NULL",
+      "email": "VARCHAR(254) NOT NULL",
+      "subject": "VARCHAR(200) NOT NULL",
+      "message": "VARCHAR(5000) NOT NULL",
+      "faculty_id": "VARCHAR(80)",
+      "status": "VARCHAR(24) NOT NULL",
+      "admin_note": "VARCHAR(5000)",
+      "reply_message": "VARCHAR(5000)",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "replied_at": "TIMESTAMP WITH TIME ZONE"
+    },
+    "email_settings": {
+      "id": "UUID PRIMARY KEY",
+      "smtp_host": "VARCHAR(255) NOT NULL",
+      "smtp_port": "INTEGER NOT NULL",
+      "smtp_username": "VARCHAR(254)",
+      "smtp_password_encrypted": "TEXT",
+      "from_email": "VARCHAR(254) NOT NULL",
+      "from_name": "VARCHAR(160) NOT NULL",
+      "security": "VARCHAR(16) NOT NULL",
+      "enabled": "BOOLEAN NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "support_conversations": {
+      "id": "UUID PRIMARY KEY",
+      "created_by_user_id": "UUID NOT NULL",
+      "created_by_role": "VARCHAR(32) NOT NULL",
+      "faculty_id": "VARCHAR(80)",
+      "subject": "VARCHAR(200) NOT NULL",
+      "status": "VARCHAR(24) NOT NULL",
+      "assigned_admin_id": "UUID",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "last_message_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "deleted_at_creator": "TIMESTAMP WITH TIME ZONE",
+      "deleted_at_admin": "TIMESTAMP WITH TIME ZONE",
+      "direct_participant_key": "TEXT"
+    },
+    "support_messages": {
+      "id": "UUID PRIMARY KEY",
+      "conversation_id": "UUID NOT NULL REFERENCES support_conversations(id) ON DELETE CASCADE",
+      "sender_id": "UUID NOT NULL",
+      "sender_role": "VARCHAR(32) NOT NULL",
+      "content": "TEXT",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "edited_at": "TIMESTAMP WITH TIME ZONE",
+      "read_at": "TIMESTAMP WITH TIME ZONE",
+      "deleted": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "deleted_at": "TIMESTAMP WITH TIME ZONE",
+      "deleted_by": "UUID"
+    },
+    "support_attachments": {
+      "id": "UUID PRIMARY KEY",
+      "message_id": "UUID NOT NULL REFERENCES support_messages(id) ON DELETE CASCADE",
+      "type": "VARCHAR(24) NOT NULL",
+      "file_name": "VARCHAR(255) NOT NULL",
+      "content_type": "VARCHAR(80) NOT NULL",
+      "file_size": "BIGINT NOT NULL",
+      "url": "VARCHAR(1200) NOT NULL",
+      "public_id": "VARCHAR(500)",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    },
+    "telegram_bot_settings": {
+      "id": "UUID PRIMARY KEY",
+      "bot_username": "VARCHAR(120) NOT NULL",
+      "bot_token_encrypted": "TEXT",
+      "enabled": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "last_checked_at": "TIMESTAMP WITH TIME ZONE"
+    },
+    "telegram_connections": {
+      "user_id": "UUID PRIMARY KEY",
+      "chat_id": "VARCHAR(80) NOT NULL UNIQUE",
+      "username": "VARCHAR(120)",
+      "enabled": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "linked_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "created_at": "TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP"
+    },
+    "telegram_link_tokens": {
+      "token_hash": "VARCHAR(128) PRIMARY KEY",
+      "user_id": "UUID NOT NULL",
+      "expires_at": "TIMESTAMP WITH TIME ZONE NOT NULL",
+      "consumed_at": "TIMESTAMP WITH TIME ZONE"
+    },
+    "telegram_preferences": {
+      "user_id": "UUID PRIMARY KEY",
+      "new_users": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "actionable": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "system_events": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "login_events": "BOOLEAN NOT NULL DEFAULT FALSE",
+      "question_pending": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "question_resubmitted": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "subject_events": "BOOLEAN NOT NULL DEFAULT TRUE",
+      "updated_at": "TIMESTAMP WITH TIME ZONE NOT NULL"
+    }
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "blind_id": "P013",
+    "expected_label_set": [
+      "A"
+    ],
+    "derived_value": "4*pi/5",
+    "stored_key": [
+      "A"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P028",
+    "expected_label_set": [
+      "C"
+    ],
+    "derived_value": "6",
+    "stored_key": [
+      "C"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P047",
+    "expected_label_set": [
+      "B"
+    ],
+    "derived_value": "11/10",
+    "stored_key": [
+      "B"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P051",
+    "expected_label_set": [
+      "D"
+    ],
+    "derived_value": "1/6",
+    "stored_key": [
+      "D"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P079",
+    "expected_label_set": [
+      "B"
+    ],
+    "derived_value": "1103/10",
+    "stored_key": [
+      "B"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P084",
+    "expected_label_set": [
+      "B",
+      "D"
+    ],
+    "derived_value": "(a A)^(-1)=A^(-1)/a for a != 0",
+    "stored_key": [
+      "B"
+    ],
+    "stored_key_correct_unique": false
+  },
+  {
+    "blind_id": "P095",
+    "expected_label_set": [
+      "B"
+    ],
+    "derived_value": "8",
+    "stored_key": [
+      "B"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P107",
+    "expected_label_set": [],
+    "derived_value": "-59",
+    "stored_key": [
+      "A"
+    ],
+    "stored_key_correct_unique": false
+  },
+  {
+    "blind_id": "P109",
+    "expected_label_set": [
+      "B"
+    ],
+    "derived_value": "40",
+    "stored_key": [
+      "B"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P195",
+    "expected_label_set": [],
+    "derived_value": "-4",
+    "stored_key": [
+      "D"
+    ],
+    "stored_key_correct_unique": false
+  },
+  {
+    "blind_id": "P204",
+    "expected_label_set": [
+      "C"
+    ],
+    "derived_value": "(1, 2, 3)",
+    "stored_key": [
+      "C"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P227",
+    "expected_label_set": [
+      "D"
+    ],
+    "derived_value": "192/125",
+    "stored_key": [
+      "D"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P229",
+    "expected_label_set": [
+      "C"
+    ],
+    "derived_value": "15",
+    "stored_key": [
+      "C"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P240",
+    "expected_label_set": [
+      "C"
+    ],
+    "derived_value": "-46",
+    "stored_key": [
+      "C"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P266",
+    "expected_label_set": [
+      "C"
+    ],
+    "derived_value": "-2",
+    "stored_key": [
+      "C"
+    ],
+    "stored_key_correct_unique": true
+  },
+  {
+    "blind_id": "P302",
+    "expected_label_set": [
+      "A",
+      "B"
+    ],
+    "derived_value": "2",
+    "stored_key": [
+      "A"
+    ],
+    "stored_key_correct_unique": false
+  }
+]

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2460" viewBox="0 0 2400 2460"><rect width="100%" height="100%" fill="white"/>
+<text x="1200" y="65.0" font-family="Times New Roman,serif" font-size="47" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">LUỒNG TẠO SINH CÂU HỎI QUA RABBITMQ</text>
+<rect x="130" y="145" width="1000" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="199.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">1. Client → Gateway → AI Service</text>
+<text x="630.0" y="252.5" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tiếp nhận yêu cầu tạo sinh câu hỏi</text>
+<rect x="130" y="385" width="1000" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="439.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">2. AI Service tạo và lưu job</text>
+<text x="630.0" y="492.5" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu trạng thái ban đầu trong ai_db</text>
+<polyline points="630,310 630,385" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="630,385 620.4307582495529,365.1901637482411 639.5692417504471,365.1901637482411" fill="#134d8b"/>
+<rect x="130" y="625" width="1000" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="679.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">3. Publish tới ai.exchange</text>
+<text x="630.0" y="732.5" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Routing key: ai.generation.requested</text>
+<polyline points="630,550 630,625" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="630,625 620.4307582495529,605.1901637482412 639.5692417504471,605.1901637482412" fill="#134d8b"/>
+<rect x="130" y="865" width="1000" height="145" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="919.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">4. ai.generation.queue</text>
+<text x="630.0" y="962.5" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Queue chính</text>
+<polyline points="630,790 630,865" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="630,865 620.4307582495529,845.1901637482412 639.5692417504471,845.1901637482412" fill="#134d8b"/>
+<rect x="130" y="1085" width="1000" height="220" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="1139.0" font-family="Times New Roman,serif" font-size="36" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">5. AiJobConsumer / AiJobProcessor</text>
+<text x="630.0" y="1178.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nằm trong AI Service</text>
+<text x="630.0" y="1220.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chuẩn bị ngữ cảnh · gọi GPT/Gemini</text>
+<text x="630.0" y="1262.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra và lưu kết quả</text>
+<polyline points="630,1010 630,1085" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="630,1085 620.4307582495529,1065.190163748241 639.5692417504471,1065.190163748241" fill="#134d8b"/>
+<rect x="130" y="1420" width="1000" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="1474.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">6. Publish kết quả tới ai.exchange</text>
+<text x="630.0" y="1527.5" font-family="Times New Roman,serif" font-size="35" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ai.generation.completed / failed</text>
+<polyline points="630,1305 630,1420" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="630,1420 620.4307582495529,1400.190163748241 639.5692417504471,1400.190163748241" fill="#134d8b"/>
+<text x="885" y="1360.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kết quả xử lý</text>
+<rect x="130" y="1745" width="1000" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="630.0" y="1799.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">7a. question.ai-generation.queue</text>
+<text x="630.0" y="1842.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Chỉ nhận completed → Question Service</text>
+<text x="630.0" y="1883.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Kiểm tra, nhập câu hỏi vào quy trình nháp</text>
+<polyline points="480,1585 480,1745" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="480,1745 470.4307582495529,1725.190163748241 489.5692417504471,1725.190163748241" fill="#134d8b"/>
+<rect x="1300" y="1745" width="1000" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1800.0" y="1799.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">7b. notification.events.queue</text>
+<text x="1800.0" y="1842.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Nhận completed / failed → Notification</text>
+<text x="1800.0" y="1883.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Lưu thông báo · cập nhật người nhận</text>
+<polyline points="1130,1502 1800,1502 1800,1745" fill="none" stroke="#134d8b" stroke-width="3"/>
+<polygon points="1800,1745 1790.430758249553,1725.190163748241 1809.569241750447,1725.190163748241" fill="#134d8b"/>
+<text x="1780" y="1445.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Mỗi queue có consumer riêng</text>
+<rect x="1300" y="385" width="1000" height="920" rx="10" fill="white" stroke="#b6a382" stroke-width="3"/>
+<text x="1800" y="440.0" font-family="Times New Roman,serif" font-size="37" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">NHÁNH LỖI CỦA CONSUMER AI</text>
+<rect x="1370" y="510" width="860" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1800.0" y="564.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Lỗi có thể thử lại, còn lượt</text>
+<text x="1800.0" y="597.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ai.retry.exchange</text>
+<text x="1800.0" y="638.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">→ ai.generation.retry.queue</text>
+<rect x="1370" y="750" width="860" height="165" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1800.0" y="804.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Hết TTL của retry queue</text>
+<text x="1800.0" y="837.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Dead-letter về ai.exchange</text>
+<text x="1800.0" y="878.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">→ ai.generation.requested</text>
+<polyline points="1800,675 1800,750" fill="none" stroke="#927342" stroke-width="3"/>
+<polygon points="1800,750 1790.430758249553,730.1901637482412 1809.569241750447,730.1901637482412" fill="#927342"/>
+<polyline points="1370,832 1200,832 1200,937 1130,937" fill="none" stroke="#927342" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1130,937 1149.809836251759,927.4307582495529 1149.809836251759,946.5692417504471" fill="#927342"/>
+<rect x="1370" y="1020" width="860" height="185" rx="10" fill="#f2f6fa" stroke="#64748b" stroke-width="3"/>
+<text x="1800.0" y="1074.0" font-family="Times New Roman,serif" font-size="35" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">Lỗi không thử lại / hết lượt</text>
+<text x="1800.0" y="1117.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ai.dlx → ai.generation.dlq</text>
+<text x="1800.0" y="1158.0" font-family="Times New Roman,serif" font-size="33" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ghi nhận thông điệp lỗi</text>
+<polyline points="1130,1195 1240,1195 1240,1090 1370,1090" fill="none" stroke="#927342" stroke-width="3"/>
+<polygon points="1370,1090 1350.190163748241,1099.569241750447 1350.190163748241,1080.430758249553" fill="#927342"/>
+<polyline points="1130,1150 1175,1150 1175,590 1370,590" fill="none" stroke="#927342" stroke-width="3" stroke-dasharray="12 12"/>
+<polygon points="1370,590 1350.190163748241,599.5692417504471 1350.190163748241,580.4307582495529" fill="#927342"/>
+<text x="1200" y="2040.0" font-family="Times New Roman,serif" font-size="36" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">ACK, số lần thử và định danh event/job được xử lý trong consumer.</text>
+<text x="1200" y="2120.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Question và Notification có cơ chế retry/DLQ riêng theo topology của từng dịch vụ.</text>
+<rect x="180" y="2230" width="2040" height="120" rx="10" fill="#f2f6fa" stroke="#c2ccd8" stroke-width="2"/>
+<text x="1200" y="2290.0" font-family="Times New Roman,serif" font-size="34" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">API trả HTTP 202 và jobId; client theo dõi qua API và nhận thông báo từ Notification.</text>
+</svg>

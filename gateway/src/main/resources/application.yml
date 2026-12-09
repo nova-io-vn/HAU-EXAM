@@ -40,6 +40,19 @@ spring:
                     redis-rate-limiter.replenishRate: ${AUTH_RATE_REPLENISH:2}
                     redis-rate-limiter.burstCapacity: ${AUTH_RATE_BURST:5}
                     redis-rate-limiter.requestedTokens: 1
+            - id: auth-register
+              uri: lb://AUTH-SERVICE
+              predicates:
+                - Path=/api/v1/auth/register
+              filters:
+                # Each request costs 60 tokens and one token is added per second:
+                # three requests at once, then about one per minute per client address.
+                - name: RequestRateLimiter
+                  args:
+                    key-resolver: '#{@clientAddressKeyResolver}'
+                    redis-rate-limiter.replenishRate: ${PUBLIC_FORM_RATE_REPLENISH:1}
+                    redis-rate-limiter.burstCapacity: ${PUBLIC_FORM_RATE_BURST:180}
+                    redis-rate-limiter.requestedTokens: ${PUBLIC_FORM_RATE_COST:60}
             - id: auth-service
               uri: lb://AUTH-SERVICE
               predicates:
@@ -75,6 +88,19 @@ spring:
               uri: lb:ws://NOTIFICATION-SERVICE
               predicates:
                 - Path=/ws/**
+            - id: public-contact
+              uri: lb://NOTIFICATION-SERVICE
+              predicates:
+                - Path=/api/v1/public/contact
+              filters:
+                # Each request costs 60 tokens and one token is added per second:
+                # three requests at once, then about one per minute per client address.
+                - name: RequestRateLimiter
+                  args:
+                    key-resolver: '#{@clientAddressKeyResolver}'
+                    redis-rate-limiter.replenishRate: ${PUBLIC_FORM_RATE_REPLENISH:1}
+                    redis-rate-limiter.burstCapacity: ${PUBLIC_FORM_RATE_BURST:180}
+                    redis-rate-limiter.requestedTokens: ${PUBLIC_FORM_RATE_COST:60}
             - id: notification-service
               uri: lb://NOTIFICATION-SERVICE
               predicates:

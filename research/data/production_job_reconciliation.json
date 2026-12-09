@@ -1,0 +1,103 @@
+{
+  "checkedAt": "2026-12-01T16:55:31.481Z",
+  "jobsVisible": 109,
+  "questionGenerationVisible": 109,
+  "documentsVisible": 44,
+  "corpusJobsVisible": 83,
+  "latestCorpusTrace": "2026-12-01T15:37:54.593965Z",
+  "currentGenerationStatusCounts": {
+    "COMPLETED": 93,
+    "FAILED": 14,
+    "RETRIED": 2
+  },
+  "allVisibleRecordedGeneratedCount": 403,
+  "corpusRecordedGeneratedCount": 340,
+  "postSnapshotGenerationJobs": [],
+  "originalSourceMatches": [
+    {
+      "sourceId": "S01",
+      "matches": [
+        {
+          "id": "3fa69948-5395-4263-99e9-918b4e923df1",
+          "createdAt": "2026-12-01T08:05:49.396100Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S02",
+      "matches": [
+        {
+          "id": "294a4d5d-2909-4910-9f36-d9e96ac9523a",
+          "createdAt": "2026-12-01T08:05:50.475879Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S03",
+      "matches": [
+        {
+          "id": "ac1fcd15-c86c-4818-b83f-01e546bed8fd",
+          "createdAt": "2026-12-01T08:05:53.505326Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S04",
+      "matches": [
+        {
+          "id": "36423bc6-7783-4b98-96e8-735742710f9f",
+          "createdAt": "2026-12-01T08:05:54.521575Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S05",
+      "matches": [
+        {
+          "id": "0bd26200-b6b3-4b12-9211-f8a19f544586",
+          "createdAt": "2026-12-01T14:40:41.973738Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S06",
+      "matches": [
+        {
+          "id": "574b8c0b-5b2d-435d-a2e0-81f37f580def",
+          "createdAt": "2026-12-01T14:40:46.800998Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S07",
+      "matches": [
+        {
+          "id": "a6c81e0f-4fd5-4348-8a02-204d8b95f429",
+          "createdAt": "2026-12-01T14:40:56.203443Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S08",
+      "matches": [
+        {
+          "id": "b7aa9097-134a-434e-a005-c8b9633de139",
+          "createdAt": "2026-12-01T14:41:06.725648Z"
+        }
+      ]
+    },
+    {
+      "sourceId": "S09",
+      "matches": []
+    },
+    {
+      "sourceId": "S10",
+      "matches": [
+        {
+          "id": "3535e1fd-30bf-4d51-a2f3-4673dc8f3362",
+          "createdAt": "2026-12-01T02:56:32.658998Z"
+        }
+      ]
+    }
+  ]
+}

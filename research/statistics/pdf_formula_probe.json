@@ -1,0 +1,14 @@
+{
+  "blocks": 8,
+  "documents": 3,
+  "pdfbox": "3.0.5",
+  "pdfbox_status": {
+    "LAYOUT_LOSS": 6,
+    "READABLE": 2
+  },
+  "pymupdf_status": {
+    "LAYOUT_LOSS": 7,
+    "READABLE": 1
+  },
+  "known_source_typos": 1
+}

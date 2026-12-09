@@ -1,0 +1,9 @@
+﻿condition,reference_condition,outcome,points,bootstrap95_low,bootstrap95_high,clusters
+COVERAGE_RAG,FULL_DOCUMENT,right_unique,0.0,-25.0,25.0,8
+COVERAGE_RAG,FULL_DOCUMENT,ready_content,-31.25,-43.75,-12.5,8
+COVERAGE_RAG,NO_CONTEXT,right_unique,0.0,-31.25,37.5,8
+COVERAGE_RAG,NO_CONTEXT,ready_content,-31.25,-56.25,-6.25,8
+COVERAGE_RAG,BM25_RAG,right_unique,-6.25,-25.0,12.5,8
+COVERAGE_RAG,BM25_RAG,ready_content,-31.25,-43.75,-12.5,8
+EVIDENCE_RAG,COVERAGE_RAG,right_unique,0.0,-37.5,31.25,8
+EVIDENCE_RAG,COVERAGE_RAG,ready_content,25.0,0.0,50.0,8

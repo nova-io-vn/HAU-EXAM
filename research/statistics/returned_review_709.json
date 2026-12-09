@@ -1,0 +1,363 @@
+{
+  "source_workbook": "Toan_bo_709_cau_hoi_Da_cham.xlsx",
+  "workbook_sha256": "f8e394d842530ec99fc0ba7f8abfb794391fc3e6857bc4a5e65fc4261d3711a9",
+  "issued_workbook_sha256": "e5e9fbe881f9b0a5ce7faa721267d5b7a33cdb481a3f054fad54d313ff8bca7c",
+  "experiment": {
+    "returned": 279,
+    "resolved": 264,
+    "correct": 234,
+    "right_unique": 226,
+    "ready_content": 164
+  },
+  "quality_by_condition": {
+    "NO_CONTEXT": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 23,
+        "correct": 20,
+        "right_unique": 19,
+        "ready_content": 13
+      },
+      "GEMINI": {
+        "returned": 24,
+        "resolved": 22,
+        "correct": 19,
+        "right_unique": 19,
+        "ready_content": 13
+      }
+    },
+    "FULL_DOCUMENT": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 24,
+        "correct": 21,
+        "right_unique": 18,
+        "ready_content": 13
+      },
+      "GEMINI": {
+        "returned": 21,
+        "resolved": 20,
+        "correct": 20,
+        "right_unique": 19,
+        "ready_content": 14
+      }
+    },
+    "RAG": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 24,
+        "correct": 19,
+        "right_unique": 18,
+        "ready_content": 12
+      },
+      "GEMINI": {
+        "returned": 24,
+        "resolved": 23,
+        "correct": 22,
+        "right_unique": 22,
+        "ready_content": 17
+      }
+    },
+    "BM25_RAG": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 23,
+        "correct": 17,
+        "right_unique": 17,
+        "ready_content": 15
+      },
+      "GEMINI": {
+        "returned": 21,
+        "resolved": 20,
+        "correct": 20,
+        "right_unique": 20,
+        "ready_content": 16
+      }
+    },
+    "COVERAGE_RAG": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 21,
+        "correct": 18,
+        "right_unique": 17,
+        "ready_content": 13
+      },
+      "GEMINI": {
+        "returned": 21,
+        "resolved": 21,
+        "correct": 20,
+        "right_unique": 19,
+        "ready_content": 11
+      }
+    },
+    "EVIDENCE_RAG": {
+      "OPENAI": {
+        "returned": 24,
+        "resolved": 24,
+        "correct": 22,
+        "right_unique": 22,
+        "ready_content": 15
+      },
+      "GEMINI": {
+        "returned": 24,
+        "resolved": 19,
+        "correct": 16,
+        "right_unique": 16,
+        "ready_content": 12
+      }
+    }
+  },
+  "condition_intervals": {
+    "NO_CONTEXT": {
+      "right_unique": {
+        "points": 79.16666666666667,
+        "low": 58.333333333333336,
+        "high": 95.83333333333334
+      },
+      "ready_content": {
+        "points": 54.16666666666667,
+        "low": 39.583333333333336,
+        "high": 68.75
+      }
+    },
+    "FULL_DOCUMENT": {
+      "right_unique": {
+        "points": 77.08333333333334,
+        "low": 56.25000000000001,
+        "high": 95.83333333333334
+      },
+      "ready_content": {
+        "points": 56.25000000000001,
+        "low": 39.583333333333336,
+        "high": 72.91666666666667
+      }
+    },
+    "RAG": {
+      "right_unique": {
+        "points": 83.33333333333334,
+        "low": 70.83333333333334,
+        "high": 93.75
+      },
+      "ready_content": {
+        "points": 60.41666666666667,
+        "low": 47.91666666666667,
+        "high": 75.0
+      }
+    },
+    "BM25_RAG": {
+      "right_unique": {
+        "points": 77.08333333333334,
+        "low": 62.50000000000001,
+        "high": 91.66666666666667
+      },
+      "ready_content": {
+        "points": 64.58333333333334,
+        "low": 47.91666666666667,
+        "high": 83.33333333333334
+      }
+    },
+    "COVERAGE_RAG": {
+      "right_unique": {
+        "points": 75.0,
+        "low": 58.333333333333336,
+        "high": 91.66666666666667
+      },
+      "ready_content": {
+        "points": 50.0,
+        "low": 35.41666666666667,
+        "high": 64.58333333333334
+      }
+    },
+    "EVIDENCE_RAG": {
+      "right_unique": {
+        "points": 79.16666666666667,
+        "low": 60.41666666666667,
+        "high": 95.83333333333334
+      },
+      "ready_content": {
+        "points": 56.25000000000001,
+        "low": 33.333333333333336,
+        "high": 79.16666666666667
+      }
+    }
+  },
+  "decision_counts": {
+    "NO_CONTEXT": {
+      "Dùng ngay": 28,
+      "Sửa nhẹ": 11,
+      "Sửa nhiều": 9
+    },
+    "FULL_DOCUMENT": {
+      "Dùng ngay": 27,
+      "Sửa nhẹ": 9,
+      "Sửa nhiều": 9
+    },
+    "RAG": {
+      "Dùng ngay": 29,
+      "Sửa nhiều": 7,
+      "Sửa nhẹ": 12
+    },
+    "BM25_RAG": {
+      "Dùng ngay": 32,
+      "Sửa nhiều": 7,
+      "Sửa nhẹ": 6
+    },
+    "COVERAGE_RAG": {
+      "Dùng ngay": 24,
+      "Sửa nhẹ": 13,
+      "Sửa nhiều": 8
+    },
+    "EVIDENCE_RAG": {
+      "Dùng ngay": 27,
+      "Sửa nhẹ": 11,
+      "Cần xác minh": 4,
+      "Sửa nhiều": 6
+    }
+  },
+  "unique_minor_facet": 12,
+  "agreement_earlier_labels": {
+    "shared": 93,
+    "comparable": 89,
+    "matches": 84,
+    "mismatches": 5,
+    "kappa": 0.918183489612061
+  },
+  "quality_by_model": {
+    "OPENAI": {
+      "returned": 144,
+      "resolved": 139,
+      "correct": 117,
+      "right_unique": 111,
+      "ready_content": 81
+    },
+    "GEMINI": {
+      "returned": 135,
+      "resolved": 125,
+      "correct": 117,
+      "right_unique": 115,
+      "ready_content": 83
+    }
+  },
+  "quality_effects": {
+    "FULL_DOCUMENT": {
+      "points": -2.0833333333333335,
+      "low": -16.666666666666668,
+      "high": 14.583333333333334,
+      "exact_p": 1.0
+    },
+    "BM25_RAG": {
+      "points": -2.0833333333333335,
+      "low": -14.583333333333334,
+      "high": 12.5,
+      "exact_p": 1.0
+    }
+  },
+  "bank": {
+    "ALL": {
+      "returned": 430,
+      "resolved": 420,
+      "correct": 397,
+      "right_unique": 387,
+      "ready_content": 296
+    },
+    "AI": {
+      "returned": 403,
+      "resolved": 394,
+      "correct": 371,
+      "right_unique": 361,
+      "ready_content": 274
+    },
+    "MANUAL": {
+      "returned": 27,
+      "resolved": 26,
+      "correct": 26,
+      "right_unique": 26,
+      "ready_content": 22
+    }
+  },
+  "bank_unresolved_multiple": 1,
+  "bank_unique_content": 424,
+  "retrieval": {
+    "statuses": {
+      "Có": 18,
+      "Không tìm thấy": 1,
+      "Một phần": 4
+    },
+    "natural": {
+      "NO_CONTEXT": 0,
+      "FULL_DOCUMENT": 18,
+      "RAG": 9,
+      "BM25_RAG": 13,
+      "COVERAGE_RAG": 10,
+      "EVIDENCE_RAG": 9,
+      "BGE-M3": 9,
+      "BM25+BGE-M3-RRF": 12
+    },
+    "fixed": {
+      "128": {
+        "RAG": 4,
+        "BM25_RAG": 7,
+        "COVERAGE_RAG": 6,
+        "BGE-M3": 6,
+        "BM25+BGE-M3-RRF": 7,
+        "MMR": 7
+      },
+      "192": {
+        "RAG": 5,
+        "BM25_RAG": 8,
+        "COVERAGE_RAG": 9,
+        "BGE-M3": 7,
+        "BM25+BGE-M3-RRF": 8,
+        "MMR": 8
+      },
+      "256": {
+        "RAG": 9,
+        "BM25_RAG": 12,
+        "COVERAGE_RAG": 10,
+        "BGE-M3": 9,
+        "BM25+BGE-M3-RRF": 12,
+        "MMR": 13
+      }
+    }
+  },
+  "verification": {
+    "total": 48,
+    "decided": 43,
+    "good": 38,
+    "defects": 5,
+    "metrics": {
+      "V0": {
+        "kept": 48,
+        "good_kept": 38,
+        "true_defect_detected": 0,
+        "good_rejected": 0
+      },
+      "V1": {
+        "kept": 45,
+        "good_kept": 38,
+        "true_defect_detected": 0,
+        "good_rejected": 0
+      },
+      "V2": {
+        "kept": 31,
+        "good_kept": 26,
+        "true_defect_detected": 2,
+        "good_rejected": 12
+      }
+    },
+    "evidence_by_provider": {
+      "OPENAI": {
+        "matched": 18,
+        "matched_and_supports_key": 8
+      },
+      "GEMINI": {
+        "matched": 19,
+        "matched_and_supports_key": 9
+      }
+    },
+    "gpt_cost": {
+      "correct_unique": 22,
+      "usd_per_correct_unique": "0.0007823454545454545454545454545"
+    }
+  }
+}

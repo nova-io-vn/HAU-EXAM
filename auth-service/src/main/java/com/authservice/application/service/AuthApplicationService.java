@@ -2,6 +2,7 @@ package com.authservice.application.service;
 
 import com.authservice.application.dto.AuthDtos;
 import com.authservice.application.port.out.AuthEventPublisher;
+import com.authservice.application.port.out.LoginAttemptGuard;
 import com.authservice.application.port.out.OtpStore;
 import com.authservice.application.port.out.PasswordHasher;
 import com.authservice.application.port.out.RefreshTokenHasher;
@@ -35,11 +36,14 @@ public class AuthApplicationService {
     private final RefreshTokenStore refreshTokens;
     private final OtpStore otpStore;
     private final AuthEventPublisher events;
+    private final LoginAttemptGuard loginAttempts;
+    /** Compared against when the lecturer code does not exist, so response time does not reveal it. */
+    private final String unknownAccountHash;
 
     public AuthApplicationService(AuthAccountRepository accounts, PasswordHasher passwordHasher,
                                  RefreshTokenHasher refreshTokenHasher,
                                  TokenService tokens, RefreshTokenStore refreshTokens,
-                                 OtpStore otpStore, AuthEventPublisher events) {
+                                 OtpStore otpStore, AuthEventPublisher events, LoginAttemptGuard loginAttempts) {
         this.accounts = accounts;
         this.passwordHasher = passwordHasher;
         this.refreshTokenHasher = refreshTokenHasher;
@@ -47,6 +51,8 @@ public class AuthApplicationService {
         this.refreshTokens = refreshTokens;
         this.otpStore = otpStore;
         this.events = events;
+        this.loginAttempts = loginAttempts;
+        this.unknownAccountHash = passwordHasher.hash(UUID.randomUUID().toString());
     }
 
     public AuthDtos.Registration register(AuthDtos.RegistrationInput input, UUID correlationId) {
@@ -71,16 +77,24 @@ public class AuthApplicationService {
 
     public AuthDtos.Session login(String lecturerCode, String password) { return login(lecturerCode, password, null); }
     public AuthDtos.Session login(String lecturerCode, String password, UUID correlationId) {
-        AuthAccount account = accounts.findByLecturerCode(lecturerCode)
-                .orElseThrow(() -> new AuthException("INVALID_CREDENTIALS", "Invalid credentials"));
+        String identity = normalize(lecturerCode);
+        if (identity == null || loginAttempts.isBlocked(identity))
+            throw new AuthException("TOO_MANY_LOGIN_ATTEMPTS", "Too many failed login attempts. Try again later");
+        AuthAccount account = accounts.findByLecturerCode(lecturerCode).orElse(null);
+        // Check the password before revealing anything about the account, and spend the same
+        // BCrypt time when the account does not exist.
+        boolean passwordMatches = passwordHasher.matches(password, account == null ? unknownAccountHash : account.getPasswordHash());
+        if (account == null || !passwordMatches) {
+            loginAttempts.recordFailure(identity);
+            throw new AuthException("INVALID_CREDENTIALS", "Invalid credentials");
+        }
+        loginAttempts.reset(identity);
         if (account.getStatus() == AccountStatus.PENDING_APPROVAL)
             throw new AuthException("ACCOUNT_PENDING_APPROVAL", "Account is pending approval");
         if (account.getStatus() == AccountStatus.REJECTED)
             throw new AuthException("ACCOUNT_REJECTED", "Account was rejected");
         if (account.getStatus() == AccountStatus.LOCKED || account.getStatus() == AccountStatus.DELETED)
             throw new AuthException("ACCOUNT_LOCKED", "Account is locked");
-        if (!passwordHasher.matches(password, account.getPasswordHash()))
-            throw new AuthException("INVALID_CREDENTIALS", "Invalid credentials");
         Map<String,Object> payload = new HashMap<>();
         payload.put("userId", account.getId()); payload.put("lecturerCode", account.getLecturerCode());
         payload.put("occurredAt", Instant.now().toString());
@@ -112,6 +126,8 @@ public class AuthApplicationService {
     public AuthDtos.Accepted forgotPassword(String lecturerCode, UUID correlationId) {
         accounts.findByLecturerCode(lecturerCode).ifPresent(account -> {
             if (account.getSecurityEmail() == null) return;
+            // Same response either way, so throttled requests do not reveal anything either.
+            if (!otpStore.tryAcquireIssue(account.getLecturerCode())) return;
             String otp = "%06d".formatted(RANDOM.nextInt(1_000_000));
             Instant expiresAt = Instant.now().plus(OTP_TTL);
             otpStore.save(account.getLecturerCode(), passwordHasher.hash(otp), expiresAt);
@@ -144,6 +160,7 @@ public class AuthApplicationService {
         accounts.save(account.changePasswordHash(passwordHasher.hash(newPassword), Instant.now()));
         refreshTokens.revokeAllForAccount(account.getId(), Instant.now());
         otpStore.invalidate(identity);
+        loginAttempts.reset(identity);
     }
 
     public void changePassword(UUID accountId, String currentPassword, String newPassword) {

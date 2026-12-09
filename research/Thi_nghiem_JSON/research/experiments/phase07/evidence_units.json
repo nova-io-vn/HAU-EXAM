@@ -1,0 +1,231 @@
+﻿[
+  {
+    "task": "history-tan-trao",
+    "id": "H1",
+    "fact": "Hội nghị toàn quốc họp ở Tân Trào và nhận định thời cơ giành chính quyền",
+    "chunk_indices": [
+      14
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "history-tan-trao",
+    "id": "H2",
+    "fact": "Chủ trương giành chính quyền từ Nhật trước khi quân Đồng minh vào Đông Dương",
+    "chunk_indices": [
+      15
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "history-dong-khoi",
+    "id": "H3",
+    "fact": "Hội nghị Trung ương 15 diễn ra tháng 1/1959",
+    "chunk_indices": [
+      35
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "history-dong-khoi",
+    "id": "H4",
+    "fact": "Đại hội III tháng 9/1960 hoàn chỉnh đường lối hai miền",
+    "chunk_indices": [
+      35
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "history-dong-khoi",
+    "id": "H5",
+    "fact": "Học liệu giải thích cụ thể quan hệ giữa Hội nghị 15 và sự kiện Đồng Khởi tại Bến Tre",
+    "chunk_indices": [],
+    "status": "NO_SUPPORT_LOCATED_IN_SUPPLIED_EXTRACT",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "cache",
+    "id": "T1",
+    "fact": "Cache-aside đọc kho chính và điền cache khi hụt",
+    "chunk_indices": [
+      0
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "cache",
+    "id": "T2",
+    "fact": "Vô hiệu hóa mục cache sau khi ghi kho chính thành công",
+    "chunk_indices": [
+      0
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "cache",
+    "id": "T3",
+    "fact": "TTL giới hạn vòng đời và có mục đích khác với vô hiệu hóa dữ liệu sau cập nhật",
+    "chunk_indices": [
+      1
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "queue",
+    "id": "T4",
+    "fact": "ACK thủ công sau khi xử lý và lưu thành công",
+    "chunk_indices": [
+      1
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "queue",
+    "id": "T5",
+    "fact": "Ngắt kết nối trước ACK có thể dẫn đến nhận lại",
+    "chunk_indices": [
+      2
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "queue",
+    "id": "T6",
+    "fact": "Thao tác ghi cần lũy đẳng để tránh nhân đôi kết quả",
+    "chunk_indices": [
+      2
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-bayes",
+    "id": "M1",
+    "fact": "Định nghĩa và ký hiệu xác suất điều kiện",
+    "chunk_indices": [
+      4
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-bayes",
+    "id": "M2",
+    "fact": "Công thức xác suất toàn phần trên hệ đầy đủ",
+    "chunk_indices": [
+      11
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-bayes",
+    "id": "M3",
+    "fact": "Biểu thức Bayes với tử và mẫu xác định được từ văn bản PDF",
+    "chunk_indices": [
+      11
+    ],
+    "status": "PARTIAL_EXTRACT",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-binomial",
+    "id": "M4",
+    "fact": "Các phép thử độc lập cùng xác suất thành công p không đổi",
+    "chunk_indices": [
+      17,
+      22
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-binomial",
+    "id": "M5",
+    "fact": "Đúng k lần thành công từ n phép thử và giới hạn k",
+    "chunk_indices": [
+      18
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "math-binomial",
+    "id": "M6",
+    "fact": "Công thức Bernoulli còn nguyên vị trí hệ số và số mũ trong văn bản PDF",
+    "chunk_indices": [
+      18
+    ],
+    "status": "PARTIAL_EXTRACT",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-3nf",
+    "id": "D1",
+    "fact": "Phụ thuộc hàm bắc cầu thông qua tập thuộc tính trung gian",
+    "chunk_indices": [
+      7,
+      9,
+      12
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-3nf",
+    "id": "D2",
+    "fact": "Định nghĩa thuộc tính khóa xét mọi khóa ứng viên",
+    "chunk_indices": [
+      20
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-3nf",
+    "id": "D3",
+    "fact": "Điều kiện 3NF tổng quát với siêu khóa hoặc thuộc tính khóa",
+    "chunk_indices": [
+      23
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-bcnf",
+    "id": "D4",
+    "fact": "Điều kiện BCNF với vế trái của phụ thuộc hàm là siêu khóa",
+    "chunk_indices": [
+      24
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-bcnf",
+    "id": "D5",
+    "fact": "Phép nối tự nhiên có thể sinh bộ giả dù các thành phần ở BCNF",
+    "chunk_indices": [
+      29
+    ],
+    "status": "CONFIRMED",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  },
+  {
+    "task": "db-bcnf",
+    "id": "D6",
+    "fact": "Tiêu chí kiểm tra phép tách nối không mất mát đầy đủ",
+    "chunk_indices": [],
+    "status": "NO_SUPPORT_LOCATED_IN_SUPPLIED_EXTRACT",
+    "annotation": "AI-assisted manual reading; indices zero based"
+  }
+]

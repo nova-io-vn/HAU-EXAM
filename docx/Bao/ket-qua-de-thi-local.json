@@ -1,0 +1,85 @@
+{
+  "startedAt": "2026-11-30T17:00:31.463Z",
+  "environment": "Docker local, PostgreSQL compose volume",
+  "checks": [
+    {
+      "step": "Login role 1",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Login role 2",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Login role 3",
+      "http": 200,
+      "code": "LOGIN_SUCCESS"
+    },
+    {
+      "step": "Three role sessions",
+      "status": "PASS"
+    },
+    {
+      "step": "Create assignment",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer reads assigned work",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Create draft question",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer submits question",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Lecturer cannot approve",
+      "http": 403,
+      "code": "SUBJECT_ACCESS_DENIED"
+    },
+    {
+      "step": "Subject administrator approves",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Read approval progress",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Create exam matrix",
+      "http": 201,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Read approved questions",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Check exam matrix capacity",
+      "http": 200,
+      "code": "SUCCESS"
+    },
+    {
+      "step": "Generate exam",
+      "http": 500,
+      "code": "INTERNAL_ERROR"
+    }
+  ],
+  "approvedProgress": 1,
+  "candidateTotal": 3,
+  "capacityOk": true,
+  "examIssue": "HTTP 500 INTERNAL_ERROR",
+  "finishedAt": "2026-11-30T17:00:43.103Z"
+}

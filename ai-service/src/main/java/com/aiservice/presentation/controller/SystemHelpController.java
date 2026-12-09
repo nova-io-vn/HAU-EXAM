@@ -16,10 +16,12 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/v1/ai/system-help")
 public class SystemHelpController {
     private final SystemHelpService service;
-    public SystemHelpController(SystemHelpService service) { this.service = service; }
+    private final com.aiservice.application.service.AiUsagePolicy usage;
+    public SystemHelpController(SystemHelpService service, com.aiservice.application.service.AiUsagePolicy usage) { this.service = service; this.usage = usage; }
 
     @PostMapping
     public ApiResponse<SystemHelpService.Result> ask(@AuthenticationPrincipal Jwt jwt, @Valid @RequestBody Request request) {
+        usage.checkHelpQuestion(java.util.UUID.fromString(jwt.getSubject()));
         return ApiResponse.ok(service.ask(jwt.getClaimAsString("role"), request.message().trim(), request.previousQuestion()));
     }
 

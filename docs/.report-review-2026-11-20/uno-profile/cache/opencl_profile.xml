@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <version>LibreOffice v1</version>
+ <device>
+  <type>opencl</type>
+  <name>gfx902</name>
+  <driver>3075.13 (PAL,HSAIL)</driver>
+  <time>92182</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>opencl</type>
+  <name>NVIDIA GeForce GTX 1650 Ti</name>
+  <driver>581.57</driver>
+  <time>50354</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>native</type>
+  <time>2368512</time>
+  <errors>false</errors>
+ </device>
+</profile>

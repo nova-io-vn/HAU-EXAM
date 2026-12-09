@@ -1,0 +1,479 @@
+Pinning Without a Trust Anchor: Compensating 
+Controls for a Camera Control API with Per-Session 
+TLS Key Rotation 
+Vu Le Nhu(1), Trung Tran(2) 
+(1) Faculty of Information Technology, Hanoi Architectural University, Hanoi, Vietnam 
+(2) Faculty of Information Technology, Electric Power University, Hanoi, Vietnam 
+lenhuvu.dev@gmail.com, trungt@epu.edu.vn 
+Abstract. Local control interfaces on consumer imaging hardware are widely 
+assumed to expose plaintext HTTP. We show this assumption fails for the 
+Canon EOS R8: its Camera Control API is served exclusively over HTTPS on 
+port 443, with nothing listening on the configured cleartext port. The certificate 
+is issued by a private Canon authority whose root is never transmitted, so no 
+trust anchor reaches the client. More consequentially, the camera mints a fresh 
+certificate and a fresh keypair at every power cycle: five observed sessions 
+produced five distinct public keys, while the key stayed stable across client 
+restarts within one session. Certificate pinning and public-key pinning are 
+therefore both structurally unusable here. We present CamLink, an Android 
+client responding with trust-on-first-use public-key pinning and consent-gated 
+re-enrolment, and report the hardware measurements, a 406-method test suite, 
+and an explicit account of what the design does not guarantee. 
+Keywords: Mobile security, Android security, IoT device control, TLS, 
+Certificate pinning, Trust on first use, Empirical measurement, CWE-22. 
+1 Introduction 
+Applications that remotely control imaging hardware are now a standard extension of 
+the camera itself. Manufacturers expose this surface through two transports: a 
+wireless channel, where the camera hosts its own Wi-Fi access point and serves an 
+HTTP-based protocol, and a wired channel over USB using a vendor-extended 
+Picture Transfer Protocol. Canon's Camera Control API (CCAPI) and its EOS-series 
+PTP opcodes are representative of each. The pattern recurs well beyond cameras: a 
+mobile application as primary control surface for a resource-constrained companion 
+device is among the most common consumer IoT architectures [1]. 
+It is also demonstrably exposed. A measurement of 83 million devices across 16 
+million households found weak credentials and openly reachable services pervasive, 
+with surveillance cameras the dominant class in South Asia [2]; an evaluation of 
+forty-five home IoT deployments locates recurring failures on the local device-to-
+application path [3]. The prevailing expectation is that this channel is the weakest 
+link, and frequently that it carries no transport encryption at all. 
+This paper reports a case where that expectation is wrong in an instructive way. 
+Our initial design for CamLink, an Android client for the Canon EOS R8, assumed 
+CCAPI in access-point mode serves plaintext HTTP. Hardware testing disproved it. 
+The camera listens only on TCP 443 and negotiates TLS; the configured cleartext port 
+accepts no connections. The security problem is therefore not absent transport 
+encryption. It is the absence of anything to authenticate the encrypted endpoint 
+against — and, as we establish empirically, the absence of any stable cryptographic 
+identity to pin, because the device regenerates its keypair on every power cycle. 
+We treat this as a measurement result first and an engineering problem second. 
+Our contributions are: 
+1. An empirical characterisation of the EOS R8's CCAPI TLS behaviour: the device 
+mints a new certificate and keypair at each power cycle while holding both stable 
+across client restarts within a session. We report the certificate structure, the 
+absent trust anchor, and five distinct public keys across five observed sessions. 
+2. A demonstration that this makes both certificate pinning and public-key pinning 
+unusable as static controls, established by two successive falsified 
+implementations rather than by argument. 
+3. The design and implementation of the controls that remain available: trust-on-first-
+use enrolment with consent-gated re-enrolment, hardware-backed credential 
+storage, a reject-not-strip filename sanitizer, and a persisted brute-force lockout. 
+4. An explicit account of what the design does not guarantee, including one 
+mechanism our hardware trials failed to exercise, reported as a negative result 
+rather than omitted. 
+Section 2 reviews related work. Section 3 describes the measurement setup and 
+Section 4 the findings. Section 5 states the resulting threat model. Section 6 presents 
+the controls, Section 7 their verification, Section 8 the limitations, and Section 9 
+concludes. 
+2 Related Work 
+2.1 Weakly Protected Local Channels 
+Offensive studies repeatedly identify the local, same-network path as the least 
+protected component of consumer IoT deployments. Biondi et al.'s penetration test of 
+a consumer IP camera found its cloud path protected by TLS with pinning while its 
+direct RTSP and ONVIF paths transmitted video in plaintext to any peer on the 
+segment [6]. OConnor et al. examined companion apps for twenty smart-home 
+vendors and found sixteen relying on naive encodings with no message-integrity 
+mechanism, enabling man-in-the-middle manipulation of device state and imagery; 
+only four enforced pinning correctly [7]. 
+Our finding qualifies this consensus rather than contradicting it: the device we 
+study deploys TLS on its local interface, and exclusively so. What it does not deploy 
+is a usable trust anchor. The exposure is comparable, but the remedy differs. 
+2.2 TLS on Embedded Devices 
+Weak local transport security is not explained by absent standards. RFC 7925 profiled 
+TLS and DTLS 1.2 for constrained IoT devices in 2016, explicitly to counter 
+eavesdropping, tampering and forgery [4]. Yet IoTLS, a two-year measurement of 
+consumer IoT devices, found that devices adopting TLS frequently fail to validate 
+certificates or continue negotiating deprecated versions, and that such behaviour 
+persists across firmware updates rather than improving; at least eight probed devices 
+retained deprecated or explicitly distrusted roots [8]. 
+The EOS R8 sits at an unusual point in this space. It did not adopt TLS carelessly 
+— the transport is TLS-only and uses contemporary primitives — but its certificate 
+provisioning makes client-side endpoint authentication impossible by conventional 
+means. 
+2.3 Pinning, Standards, and Test Oracles 
+Where a public key infrastructure is unavailable, pinning is the standard substitute. 
+Oltrogge et al. studied pinning deployment among Android developers and the tooling 
+required to make it practical [14]; Possemato and Fratantonio showed a substantial 
+share of Android applications fail to fully enforce HTTPS even where the server 
+supports it [9]. Both describe configuration failures. Our case differs in kind — as 
+Section 4 establishes, no static pin can succeed here, because the pinned value does 
+not survive a power cycle. To our knowledge a commercial device whose TLS 
+identity rotates faster than any enrolment can persist has not previously been 
+characterised. 
+The OWASP MASVS supplies standard vocabulary for these controls [5] but is 
+protocol-agnostic: it enumerates properties a control should achieve without 
+prescribing how to derive one when the canonical control is unobtainable. Barr et al. 
+[12] supply the vocabulary for Section 7. 
+3 Measurement Setup 
+3.1 Device and Software Under Test 
+All measurements were taken against a physical Canon EOS R8 running firmware 
+1.6.0 with CCAPI 1.4.0d, activated through Canon's Activation Tool [13], configured 
+in its own access-point mode. Its network settings specify an HTTP port of 8080 and 
+an HTTPS port of 00443. The client is CamLink, an Android application (minSdk 26, 
+targetSdk 34) on a physical handset. 
+Figure 1 shows the camera's connection screen during an active session. It 
+advertises SSID EOSR8_2B66BE-339_Canon0A and displays its endpoint as 
+https://192.168.1.2:443/ccapi. The display is itself evidence: the device 
+announces an HTTPS scheme and port 443 to the user, not the cleartext port its 
+configuration menu also exposes. Figure 2 summarises the resulting architecture and 
+trust boundaries. 
+ 
+Fig. 1. photograph of the EOS R8 rear screen during an active CCAPI session, showing the 
+SSID and the https://192.168.1.2:443/ccapi endpoint. 
+ 
+Fig. 2. Figure_Architecture_Trust_Boundaries 
+3.2 Instrumentation 
+Rather than infer TLS behaviour from connection outcomes, we instrumented the 
+client's X509TrustManager to dump the complete presented chain on every 
+handshake, before any trust decision. For each certificate the instrument records 
+subject and issuer distinguished names, whether subject equals issuer, serial number, 
+validity window, key and signature algorithms, the SHA-256 digest of the DER 
+encoding, and the SHA-256 digest of the SubjectPublicKeyInfo. It then records the 
+stored pin, if any, and the resulting verdict. 
+The instrument is deliberately neither debug-gated nor truncated, because it must 
+produce data on the failing attempt on a real device. Nothing secret is written: a server 
+certificate and its public key are public by definition. Measurements were captured 
+over Android Debug Bridge across two independent trials, separated by roughly 
+twenty-five minutes and by intervening power cycles. 
+4 Findings 
+4.1 The Transport Is HTTPS-Only 
+Two hardware observations are jointly decisive. A connection to port 443 fails with 
+CertPathValidatorException: Trust anchor for certification path not 
+found. A certificate-path error can only be raised after TCP connect and after the 
+server's ServerHello, so the camera is listening on 443 and presenting a certificate. 
+A connection to port 8080 — the cleartext port named in the camera's own 
+configuration menu — fails with Connection timed out, indicating nothing is 
+listening. 
+For a client developer there is thus no cleartext path to fall back to, and none to 
+accidentally prefer. The question is not whether to encrypt but how to authenticate. 
+4.2 The Chain Carries No Trust Anchor 
+The camera presents a chain of exactly one certificate. Its subject is 
+CN=192.168.1.2, O="Canon Inc,", ST=Tokyo, C=JP — a common name bound 
+to the private LAN address the camera assigns itself. Its issuer is CN=Canon Digital 
+Camera, O="Canon Inc,", L=Shimomaruko, ST=Tokyo, C=JP, and subject does 
+not equal issuer. 
+This is worth stating precisely, because it is easy to describe loosely. The leaf is 
+not self-signed; it is issued by a private Canon authority. But that authority's 
+certificate is never transmitted, is absent from the Android trust store, and is not 
+published for installation. The chain terminates in an issuer the client cannot obtain — 
+hence the trust-anchor exception. The certificate is functionally unverifiable, but 
+because no distributable root exists, not because it is self-signed. 
+The certificate carries serial number 1 in every observed session. Its validity 
+window opens at camera power-on and extends one year. The public key algorithm is 
+EC; the signature algorithm is SHA256withRSA. 
+4.3 The Keypair Rotates on Every Power Cycle 
+Table 1 lists every distinct certificate observed across both trials, keyed by the 
+notBefore timestamp, which tracks camera power-on. 
+Table 1. Distinct TLS identities presented by the EOS R8 across five observed sessions (two 
+trials). All five public keys differ; serial number and distinguished names are identical 
+throughout. 
+Session notBefore (camera boot) SPKI SHA-256 digest 
+(truncated) 
+S1 19:09:03 exlSMMLx2CufAn+kXYlQ… 
+S2 19:10:28 4y+ZxjyjFNGcPVk8evqH… 
+S3 19:12:40 HU4qQ1zqDoDYdPB8z9kk… 
+S4 19:14:53 asmdmfYi8Ur0+FfDrTZX… 
+S5 19:40:30 8rDIcoztW1Dp6p+Sjszx… 
+ 
+Five observed power cycles produced five distinct public keys; no value recurs. The 
+static fields — serial, subject, issuer — are identical across all five, so a client 
+inspecting only those would observe no change while the underlying key changed 
+completely. 
+Equally important is what does not rotate. The identity established in S4 was 
+observed at 19:16:08 and 19:16:09, and again at 19:38:51, some twenty-two minutes 
+later and across an intervening restart of the client application. The key was 
+unchanged and the connection was accepted without user interaction. Rotation is 
+therefore scoped to the camera's power cycle — not to the TLS session, the 
+connection, or the client lifecycle. 
+4.4 Consequences for Pinning 
+We arrived at this by falsification. Our first implementation pinned the SHA-256 
+digest of the certificate's DER encoding, enrolled on first use: the first connection 
+succeeded, the second was rejected. Attributing this to re-issuance around a stable 
+keypair — a known failure mode of DER pinning — we moved the pin to the 
+SubjectPublicKeyInfo, which survives re-issuance. Again the first connection 
+succeeded and the second was rejected, with the public key itself now mismatched. 
+Only then did the instrumentation make the actual behaviour visible. Both 
+hypotheses were wrong in the same direction: the device does not re-issue a certificate 
+around a retained key, it generates an entirely new keypair. Both strategies are 
+therefore unusable, and their failure is a property of the device rather than a defect in 
+either implementation. 
+The resulting constraint is stated plainly. No static cryptographic pin can survive 
+this hardware. Any client pinning a value derived from the camera's key material will 
+reject the camera after its next power cycle. Any client that does not pin has no basis 
+on which to authenticate the endpoint, because no trust anchor is obtainable. This is 
+the design space the remaining controls must occupy. 
+5 Threat Model 
+We adopt an informal adversary model in the spirit of Dolev and Yao [10], restricted 
+to a single-segment wireless network. The adversary is computationally bounded but 
+network-omnipotent within the shared broadcast domain: able to eavesdrop, intercept, 
+replay and modify any message on the wireless medium once associated. The 
+primitives used elsewhere — AES-GCM, AES-SIV, HMAC-SHA256, the platform 
+SecureRandom — are assumed sound. 
+In scope. First, an adversary who obtains the camera's WPA2 pre-shared key. This 
+is low-effort: the key is displayed in plaintext on the camera's own screen for manual 
+entry, and is therefore subject to shoulder-surfing and casual disclosure. Once 
+associated, this adversary shares the broadcast domain with the legitimate client. 
+Second, and consequently, the camera's HTTP responses must be treated as untrusted 
+input: a directory listing carries filename strings the client uses to construct on-device 
+paths, creating a path-traversal risk (CWE-22) if used unvalidated. Third, an 
+adversary with physical or privileged software access to the handset attempting to 
+extract stored credentials. 
+Out of scope. We assume physical-link trust on USB/PTP: Canon's dialect 
+provides no cryptographic handshake into which an integrity check could be inserted 
+without violating the vendor protocol, and a peripheral the user knowingly cabled is a 
+physical-security concern. We assume platform integrity: the handset is unrooted and 
+free of platform-level malware. 
+A boundary we state rather than defend. Because no trust anchor is obtainable 
+and no static pin survives, the client cannot cryptographically distinguish the genuine 
+camera from an adversary presenting any well-formed certificate on first contact. 
+What gates the adversary in practice is WPA2 association: the handset will not join a 
+network advertising the camera's SSID without the correct pre-shared key. The pre-
+shared key, not the certificate, is the real trust boundary here. 
+6 Design and Implementation of Compensating Controls 
+6.1 Trust-on-First-Use with Consent-Gated Rotation 
+The client pins the SHA-256 digest of the SubjectPublicKeyInfo, enrolled on first 
+contact and stored in the encrypted preference store of Section 6.2. On every 
+subsequent handshake the presented key is compared against the stored pin. Figure 3 
+shows the state machine. 
+ 
+Fig. 3. Figure_TOFU_State_Machine 
+Three outcomes are possible. A match yields ACCEPTED; an absent pin yields 
+ENROLLED. A mismatch is where the design decision lies, because Section 4.3 
+establishes that mismatches are the normal consequence of a power cycle rather than 
+evidence of attack. 
+The client resolves a mismatch using a secondary identifier that does not rotate: 
+the BSSID of the associated access point, compared against the BSSID recorded at 
+pairing. On a match it concludes this is the same physical radio with a rotated key, 
+silently re-enrols, and proceeds. On a mismatch, an unreadable BSSID, or none 
+recorded at pairing, it records the presented key as pending and aborts with a 
+CertificateException, surfacing a confirmation prompt. Approval promotes the 
+pending key; the next connection succeeds. 
+Two properties deserve emphasis. The design fails closed: the mismatch branch 
+always throws before any trust decision, and a pending key never completes a 
+handshake. Consent is fail-then-retry rather than fail-and-wait, because the trust 
+callback runs on an OkHttp dispatcher thread where blocking for input would 
+reintroduce a deadlock. 
+We record the security assessment honestly, because it weakens the control. A 
+BSSID is a MAC address broadcast in plaintext, trivially spoofable by an adversary 
+impersonating the access point; in isolation it authenticates nothing. Its role is 
+narrower: distinguishing routine rotation on a known network from the anomalous 
+case, so that unavoidable rotation forces neither a prompt on every reconnection nor a 
+reversion to trusting all certificates. What actually gates an adversary remains WPA2 
+association. We claim the BSSID check as a usability mechanism preserving fail-
+closed behaviour, not as endpoint authentication. 
+6.2 Storage and Key Management 
+The device token, camera credentials and enrolled pin are the only long-lived secrets 
+the client must protect. Rather than a software keystore, exposed to memory 
+extraction by any root-privileged process [11], the client requests keys through the 
+Android Keystore, specifying StrongBox with a Trusted Execution Environment 
+fallback where no secure element is present. 
+This reflects a documented trade-off. Large-scale measurement shows just over 
+five percent (5.03%) of applications self-reporting sensitive-data collection invoke 
+StrongBox, deterred by symmetric-encryption costs of roughly 35 to 55 times TEE 
+latency for megabyte-scale payloads [11]. The payloads here are small fixed-size 
+records — a token, an IP, a BSSID, a base64 pin — so that penalty is immaterial 
+while the isolation gain is retained. On disk, values reside in 
+EncryptedSharedPreferences with keys wrapped under AES-256-SIV and values 
+under AES-256-GCM, so the raw file is unrecoverable without the Keystore-resident 
+master key. 
+6.3 Input Validation 
+Because an adversary sharing the broadcast domain can rewrite response bodies, 
+filename strings in directory listings are untrusted input used to construct local paths 
+— a direct CWE-22 risk. The client applies a nine-rule sanitizer before any filesystem 
+interaction, under a reject-not-strip policy: input violating any rule is rejected outright 
+rather than silently transformed into a superficially safe form that could reintroduce 
+the vulnerability along an unanticipated path. Figure 4 shows the pipeline. 
+ 
+Fig. 4. Figure_CWE22_Sanitizer_Logic 
+Rule order is deliberate. Blank or whitespace-only names and embedded control 
+characters are rejected first, on the raw input. Unicode Normalization Form KC is 
+then applied — after those checks but before all path-structure rules — closing 
+bypasses in which fullwidth or compatibility-form characters such as U+FF0F 
+FULLWIDTH SOLIDUS evade pattern checks aimed at their canonical equivalents. 
+The blank and control-character checks are re-evaluated on the normalized string, 
+since normalization can itself emit new control characters. 
+The remaining rules eliminate traversal vectors: cross-platform separators, 
+absolute and drive-letter-relative paths, dot-only names, inputs exploiting OS-level 
+silent stripping such as trailing dots or whitespace, reserved device names, and over-
+length names. A containment check then resolves both the sanitized filename and 
+destination directory to canonical form before confirming containment, closing the 
+naive-prefix error in which a sibling sharing a name prefix is wrongly accepted. 
+6.4 Resilience and Operational Hygiene 
+Repeated incorrect pairing attempts are constrained by a persisted lockout: three 
+attempts within a sixty-second window, with counter and timestamp written to the 
+same encrypted store as the credentials rather than to process memory, so the lockout 
+survives process termination rather than being reset by an adversary able to force it 
+(CWE-307). Ephemeral key material used during token generation is zero-filled 
+immediately after use, and the in-memory token cache is zero-filled on eviction. 
+Two further properties were verified rather than assumed. No trust-all 
+X509TrustManager or hostname-verifier bypass exists anywhere in the codebase 
+(CWE-295), confirmed by exhaustive search; the hostname verifier the camera's 
+certificate would otherwise fail — its common name is a bare IP with no matching 
+SubjectAltName — re-checks the enrolled public key rather than returning true. 
+Regarding log leakage (CWE-532), no call in the pairing or security modules emits a 
+raw token, PIN or key, and release builds suppress token emission entirely because 
+the HTTP logging interceptor is gated on BuildConfig.DEBUG at Level.NONE. 
+Debug builds deliberately log full headers for diagnostics; that path is excluded from 
+every production artefact. We report the qualification rather than claim an unqualified 
+absence. 
+7 Verification 
+7.1 Coverage and Its Boundaries 
+We state first what is not covered. An earlier IP-pinning interceptor remains in the 
+codebase alongside the certificate-pinning layer and has no automated tests exercising 
+its request-blocking behaviour, because a deterministic harness around an OkHttp 
+chain depending on WifiManager state is only partially constructible under 
+Robolectric and not at all under a pure JVM runner. Its correctness rests on manual 
+inspection; we report this as a limitation, not a completed verification. 
+The controls that are covered are exercised by a deterministic suite of 406 test 
+methods across 43 files, all passing, none requiring network access or wall-clock 
+tolerances. Table 2 summarises the security-relevant subset. 
+Table 2. Security-relevant test inventory, classified by the kind of oracle each file's assertions 
+consult. 
+Test file Methods Oracle type 
+CameraCertificatePinnerTest 16 Synthetic chains; asserts on 
+trust verdict 
+SecurityManagerTest 18 Injected preference store 
+under Robolectric 
+FileNameSanitizerTest 16 Specification-based unit 
+assertions 
+PairingUseCaseTest 12 In-memory fake persistence 
+ImportEngineSecurityTest 3 Real post-hoc filesystem 
+state 
+ImportEngineTest 3 Recorded HTTP wire 
+behaviour, mock server 
+Total (security-relevant) 68  
+ 
+The pinning layer is covered by sixteen methods spanning every branch of Figure 3: 
+first-use enrolment, stable reconnection, rejection of a substituted certificate, rotated 
+key with matching BSSID, rotated key with mismatched BSSID (rejected, stored pin 
+untouched), unreadable BSSID (rejected, failing closed), absent recorded BSSID 
+(rejected), empty chain, client-authentication refusal, and the hostname verifier's 
+accept, reject and fail-closed paths. 
+7.2 What a Test Can Detect 
+The methodological point is not the count but what a test can detect — the oracle 
+problem, the difficulty of distinguishing correct from incorrect behaviour when no 
+specification independent of the implementation exists [12]. A test constructing its 
+expected value by re-executing the logic under test passes even when that logic 
+contains the exact defect it was written to catch, since the flaw appears on both sides 
+of the assertion. Such a test verifies internal consistency, not correctness. 
+Both patterns coexist in our suite. ImportEngineSecurityTest does not 
+recompute an expected path for comparison. It supplies a mocked repository writing 
+genuine bytes to whatever stream the engine actually opens, for adversarial filenames 
+including relative-traversal and absolute-path smuggling, then independently walks 
+the real temporary filesystem and asserts no file exists outside the sandbox and the 
+benign control case was written inside it. Because that assertion consults filesystem 
+state from the real code path rather than a recomputed value, it detects a regression in 
+which the sanitizer's verdict was correct but silently ignored downstream — a defect a 
+self-referential test structurally cannot observe. 
+By contrast, the lockout-persistence test backs its state with an in-memory fake, so 
+the property motivating it — that a lockout survives process death — rests on reading 
+the persistence code, not on demonstration. We regard this coexistence as an 
+informative result: passing count is an unreliable proxy for verification strength. 
+7.3 Hardware Validation 
+Two independent trials were conducted, separated by roughly twenty-five minutes 
+and by intervening camera power cycles, with the client relaunched independently of 
+the camera's state. Table 3 reports the outcomes. 
+Table 3. Handshake outcomes observed across two independent hardware trials. 
+Outcome Occurrences Interpretation 
+ENROLLED 2 No stored pin; key enrolled 
+on first use 
+ACCEPTED 3 Presented key matched 
+stored pin 
+PENDING_CONSENT 3 Key rotated, anchor 
+unavailable; handshake 
+aborted 
+REPINNED 0 Not observed; see Section 8 
+ 
+The trials confirm two claims. Key rotation across power cycles is real and complete 
+(Table 1). And the mismatch path fails closed: all three PENDING_CONSENT events 
+aborted their handshake, each followed by success only after explicit approval 
+promoted the pending key — a separate attempt one to four seconds later, never a 
+silent continuation. 
+The trials also produced a negative result, which we report rather than omit. The 
+REPINNED path — silent re-enrolment when the current BSSID matches the one 
+recorded at pairing — was never exercised, because in both trials the diagnostic 
+recorded no BSSID at pairing and an unreadable BSSID at reconnection, even with 
+system location services enabled and the location permission granted. The branch is 
+covered by unit tests, but we have not observed it on hardware, and the repeated 
+failure to obtain a BSSID at all is itself evidence about the fragility of that identifier 
+as an anchor. 
+8 Limitations and Threats to Validity 
+Single-device generalisation. All measurements come from one EOS R8 on one 
+firmware and CCAPI version. We do not claim other bodies, firmware, or vendors 
+exhibit per-session rotation. The method of Section 3.2 is portable, and establishing 
+how widely this occurs is the obvious next step. 
+An unexercised branch. As Section 7.3 reports, silent re-enrolment was never 
+reached on hardware; its correctness rests on unit tests against synthetic inputs. More 
+consequentially, the reason it was never reached — no BSSID obtainable at either 
+pairing or reconnection despite correct permissions — suggests that on some handsets 
+the intended usability benefit may not materialise, leaving users with a prompt after 
+every power cycle. This is an open engineering problem, not a solved one. 
+The anchor is weak by construction. BSSID comparison cannot withstand an 
+adversary who spoofs the access point's MAC address, and we do not claim 
+otherwise. An adversary who obtains the pre-shared key, associates with the genuine 
+access point, and conducts on-path manipulation such as ARP spoofing is entirely 
+outside what these controls address. Given that the key is displayed in plaintext for 
+manual entry, disclosure is not a negligible path. This residual scenario, not any 
+implementation defect, marks the outer edge of what a client-side control can deliver 
+against a device offering no obtainable trust anchor. Relatedly, trust-on-first-use 
+leaves initial pairing unauthenticated: an adversary present at that moment can enrol 
+their own key, mitigated only by the WPA2 association requirement. 
+Lockout persistence is argued, not demonstrated. The claim that the brute-force 
+lockout survives process death rests on code review confirming the counter is written 
+through the encrypted disk-backed path, not on a test that terminates and recreates the 
+process. It is held to a lower evidentiary standard than the CWE-22 sanitizer 
+presented alongside it. 
+9 Conclusion 
+We set out to build a client for a camera we believed spoke plaintext HTTP, and 
+found a device that speaks TLS exclusively, presents a certificate no client can verify, 
+and discards its keypair every time it is switched off. Two successive pinning 
+implementations had to fail on hardware before the actual behaviour became visible. 
+We report that sequence deliberately, because the falsification is the evidence: the 
+constraint that no static pin can survive this device is established by two disproved 
+hypotheses and five distinct observed public keys, not by argument from the 
+specification. 
+The engineering response we describe — trust-on-first-use enrolment, consent-
+gated re-enrolment, and fail-closed behaviour whenever the secondary anchor is 
+unavailable — is not a substitute for endpoint authentication, and we have been 
+explicit about where it falls short. It is what remains available when the canonical 
+control is unobtainable rather than merely misconfigured. 
+Two things generalise beyond this camera. The first is methodological: when a 
+client cannot verify a peer, instrumenting the trust decision and reading the resulting 
+data is more productive than reasoning from vendor documentation, which here 
+described neither the rotation behaviour nor the absent anchor. The second concerns 
+verification: a passing suite evidences a control's correctness only when its assertions 
+consult ground truth independent of the implementation under test. 
+References 
+1. Allen, A., Mylonas, A., Vidalis, S., Gritzalis, D.: Security Evaluation of Companion Android 
+Applications in IoT: The Case of Smart Security Devices. Sensors 24(17), 5465 (2024) 
+2. Kumar, D., Shen, K., Case, B., Garg, D., Alperovich, G., Kuznetsov, D., Gupta, R., 
+Durumeric, Z.: All Things Considered: An Analysis of IoT Devices on Home 
+Networks. In: 28th USENIX Security Symposium, pp. 1169--1185. USENIX 
+Association, Santa Clara (2019) 
+3. Alrawi, O., Lever, C., Antonakakis, M., Monrose, F.: SoK: Security Evaluation of 
+Home-Based IoT Deployments. In: IEEE Symposium on Security and Privacy, 
+pp. 1362--1380. IEEE, San Francisco (2019) 
+4. Tschofenig, H., Fossati, T.: Transport Layer Security (TLS)/Datagram Transport 
+Layer Security (DTLS) Profiles for the Internet of Things. IETF RFC 7925 
+(2016) 
+5. OWASP Foundation: OWASP Mobile Application Security Verification Standard 
+(MASVS), https://mas.owasp.org/MASVS/, last accessed 2026/08/31 
+6. Biondi, P., Bognanni, S., Bella, G.: Vulnerability Assessment and Penetration 
+Testing on IP Cameras. arXiv:2202.06597 (2022) 
+7. OConnor, T., Jessee, D., Campos, D.: Through the Spyglass: Towards IoT 
+Companion App Man-in-the-Middle Attacks. In: Cyber Security Experimentation 
+and Test Workshop (CSET '21), pp. 1--5. ACM, Virtual (2021) 
+8. Paracha, M.T., Dubois, D.J., Vallina-Rodriguez, N., Choffnes, D.: IoTLS: 
+Understanding TLS Usage in Consumer IoT Devices. In: 21st ACM Internet 
+Measurement Conference (IMC '21), pp. 165--178. ACM, Virtual (2021) 
+9. Possemato, A., Fratantonio, Y.: Towards HTTPS Everywhere on Android: We Are 
+Not There Yet. In: 29th USENIX Security Symposium, pp. 343--360. USENIX 
+Association, Boston (2020) 
+10. Dolev, D., Yao, A.: On the Security of Public Key Protocols. IEEE Trans. Inf. 
+Theory 29(2), 198--208 (1983) 
+11. Blessing, J., Anderson, R.J., Beresford, A.R.: KeyDroid: A Large-Scale Analysis 
+of Secure Key Storage in Android Apps. arXiv:2507.07927 (2025) 
+12. Barr, E.T., Harman, M., McMinn, P., Shahbaz, M., Yoo, S.: The Oracle Problem 
+in Software Testing: A Survey. IEEE Trans. Softw. Eng. 41(5), 507--525 (2015) 
+13. Canon Inc.: Camera Control API Operation Guide. Canon Inc. (2019) 
+14. Oltrogge, M., Acar, Y., Dechand, S., Smith, M., Fahl, S.: To Pin or Not to Pin---
+Helping App Developers Bullet Proof Their TLS Connections. In: 24th USENIX 
+Security Symposium, pp. 239--254. USENIX Association, Washington D.C. 
+(2015) 

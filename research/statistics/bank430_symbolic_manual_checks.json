@@ -1,0 +1,72 @@
+[
+  {
+    "bank_id": "7caa9cd8-b73f-4f30-b4ca-1c87e53738b5",
+    "verified_option_blind": "C",
+    "derived_value": "4*pi",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "29d15eaa-8ef5-4504-97e2-034ef905ebe6",
+    "verified_option_blind": "B",
+    "derived_value": "2*pi",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "fe1b1d01-df09-477a-825b-58cf7c798c86",
+    "verified_option_blind": "A",
+    "derived_value": "exp(-t*R)/t <= exp(-R) for t in [1,2], R>=0",
+    "bank_key_agrees": true,
+    "method": "definition"
+  },
+  {
+    "bank_id": "a99d8cf4-3f3f-4410-bffa-e3e2b6a99c06",
+    "verified_option_blind": "A",
+    "derived_value": "3*t",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "f1c9a6d7-0ada-4bd5-91f2-f7c7b52832b7",
+    "verified_option_blind": "D",
+    "derived_value": "36",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "12a3aeb0-efe0-43ae-9ff2-e5a21173121d",
+    "verified_option_blind": "D",
+    "derived_value": "x**2*y + y**2*z",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "ea52d68f-d454-4df8-8352-52ecfbb7842e",
+    "verified_option_blind": "C",
+    "derived_value": "22",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "2ffe2310-8598-4f46-919e-4193522111a3",
+    "verified_option_blind": "A",
+    "derived_value": "y = 0",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "546a0b58-13d8-412d-aee5-29f7986f6a87",
+    "verified_option_blind": "D",
+    "derived_value": "4",
+    "bank_key_agrees": true,
+    "method": "symbolic"
+  },
+  {
+    "bank_id": "7b2f93d9-b4a1-4a35-9785-3cc9ce0a5437",
+    "verified_option_blind": "D",
+    "derived_value": "f'(a) by first derivative definition",
+    "bank_key_agrees": true,
+    "method": "definition"
+  }
+]

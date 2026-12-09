@@ -1,0 +1,282 @@
+[
+  {
+    "blind_id": "d679822f-97d9-4f2a-9fb6-87931ef905fe",
+    "stem": "[K02] Cho miền V trong R³ có biên S, và trường véc tơ F = (P, Q, R) có đạo hàm riêng liên tục. Công thức Ostrogradsky phát biểu tích phân mặt ∫∫_S F · n dS bằng tích phân thể tích nào sau đây?",
+    "options": {
+      "A": "∭_V curl F dV",
+      "B": "∭_V (P + Q + R) dV",
+      "C": "∭_V div F dV = ∭_V (∂P/∂x + ∂Q/∂y + ∂R/∂z) dV",
+      "D": "∭_V (∂R/∂y - ∂Q/∂z) dV"
+    },
+    "source": {
+      "document": "Bai giang thay Dieu.pdf",
+      "task_page_window": "145–166"
+    }
+  },
+  {
+    "blind_id": "2afbdda4-0375-48f6-8cba-6ecc0d55c9c7",
+    "stem": "[K01] Cho hàm số y = f(x) khả vi hai lần. Công thức nào sau đây được dùng để tính độ cong C(M) của đường cong phẳng tại điểm M(x, y)?",
+    "options": {
+      "A": "C(M) = |y''| / (1 + (y')^2)",
+      "B": "C(M) = |y''| / (1 + (y')^2)^(3/2)",
+      "C": "C(M) = |y'| / (1 + (y'')^2)^(3/2)",
+      "D": "C(M) = |y''| / (1 + y')^(3/2)"
+    },
+    "source": {
+      "document": "Bai giang thay Dieu.pdf",
+      "task_page_window": "7–24"
+    }
+  },
+  {
+    "blind_id": "cd03347a-3331-4896-a63b-5bc66c3f0527",
+    "stem": "[K03] Khi tính thể tích miền V có biên là mặt paraboloit, mặt nón, mặt trụ và hình chiếu D lên Oxy là hình tròn, hệ tọa độ nào thường được sử dụng để đổi biến?",
+    "options": {
+      "A": "Hệ tọa độ Descartes",
+      "B": "Hệ tọa độ trụ (cylindrical coordinates)",
+      "C": "Hệ tọa độ cực (polar coordinates)",
+      "D": "Hệ tọa độ cầu (spherical coordinates)"
+    },
+    "source": {
+      "document": "Giai-tich-22.pdf",
+      "task_page_window": "16–63"
+    }
+  },
+  {
+    "blind_id": "20e969dd-72b1-44c1-80c9-b9285c9169ba",
+    "stem": "[K01] Cho hàm số f(x,y) liên tục trên cung cong ÂB được cho bởi phương trình y = y(x), với a ≤ x ≤ b. Công thức nào sau đây đúng để tính tích phân đường loại I ∫ ÂB f(x,y) ds?",
+    "options": {
+      "A": "∫_a^b f(x,y(x)) (1 + y'(x)) dx",
+      "B": "∫_a^b f(x,y(x)) √(1 - (y'(x))^2) dx",
+      "C": "∫_a^b f(x,y(x)) dx",
+      "D": "∫_a^b f(x,y(x)) √(1 + (y'(x))^2) dx"
+    },
+    "source": {
+      "document": "Giai-tich-22.pdf",
+      "task_page_window": "80–95"
+    }
+  },
+  {
+    "blind_id": "d615ffcb-e3bc-4bc2-a6e7-6128196501b7",
+    "stem": "[K02] Công cụ CASE (Computer Aided Software Engineering) hỗ trợ quá trình nào trong phát triển phần mềm?",
+    "options": {
+      "A": "Thiết kế và quản lý dự án phần mềm",
+      "B": "Tạo phần cứng mới",
+      "C": "Chạy phần mềm trên máy tính",
+      "D": "Quản lý nhân sự trong tổ chức"
+    },
+    "source": {
+      "document": "3he-thong-thong-tin-quan-ly.pdf",
+      "task_page_window": "35–88"
+    }
+  },
+  {
+    "blind_id": "9c7f7f73-0b5d-48f7-b77f-bd6edea624d6",
+    "stem": "[K03] Kho dữ liệu (Data Warehouse) được định nghĩa là gì trong quản trị dữ liệu hiện đại?",
+    "options": {
+      "A": "Một loại mạng nội bộ dùng để truyền tải tệp tin.",
+      "B": "Một tệp văn bản lưu trữ danh sách khách hàng.",
+      "C": "Một thiết bị lưu trữ vật lý dùng cho máy tính cá nhân.",
+      "D": "Một tổng kho tích hợp dữ liệu từ nhiều nguồn khác nhau phục vụ phân tích đa chiều."
+    },
+    "source": {
+      "document": "3he-thong-thong-tin-quan-ly.pdf",
+      "task_page_window": "35–88"
+    }
+  },
+  {
+    "blind_id": "a969ab3f-4912-43f8-afe0-15984c4f67be",
+    "stem": "[K02] Bình đẳng giới trong giáo dục được thúc đẩy như thế nào qua công nghệ thông tin truyền thông?",
+    "options": {
+      "A": "Chỉ tập trung vào giáo dục nam sinh.",
+      "B": "Loại bỏ bất bình đẳng giới trong giáo dục tiểu học và trung học.",
+      "C": "Tăng khoảng cách giới trong tiếp cận giáo dục.",
+      "D": "Giới hạn quyền truy cập công nghệ cho nữ sinh."
+    },
+    "source": {
+      "document": "Module 1 Vietnamese.pdf",
+      "task_page_window": "50–94"
+    }
+  },
+  {
+    "blind_id": "26638363-ab3e-45f7-8ada-e21294e87ae3",
+    "stem": "[K03] \"Khoảng cách số\" (digital divide) được hiểu là gì trong bối cảnh phát triển kinh tế xã hội?",
+    "options": {
+      "A": "Sự chênh lệch về tốc độ đường truyền Internet giữa các nhà mạng",
+      "B": "Sự khác biệt về ngôn ngữ lập trình giữa các quốc gia",
+      "C": "Sự bất bình đẳng về cơ hội tiếp cận và sử dụng công nghệ thông tin",
+      "D": "Khoảng cách về số lượng máy tính được sản xuất trong một năm"
+    },
+    "source": {
+      "document": "Module 1 Vietnamese.pdf",
+      "task_page_window": "18–49"
+    }
+  },
+  {
+    "blind_id": "19cc42c3-7bda-4460-ae67-67d403d34f67",
+    "stem": "Cho ma trận \\( A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\). Tính ma trận bù \\( A_{11} \\) (bỏ hàng 1, cột 1).",
+    "options": {
+      "A": "Ma trận \\( (4) \\)",
+      "B": "Ma trận \\( (1) \\)",
+      "C": "Ma trận \\( (3) \\)",
+      "D": "Ma trận \\( (2) \\)"
+    },
+    "source": {
+      "document": "Giáo trình toán cao cấp.pdf",
+      "task_page_window": "20–25"
+    }
+  },
+  {
+    "blind_id": "acf00ebd-65ca-4fd7-aafc-030a0ccfaf24",
+    "stem": "Phương pháp khử Gauss được sử dụng để làm gì trong giải hệ phương trình tuyến tính?",
+    "options": {
+      "A": "So sánh hạng của ma trận hệ số và ma trận bổ sung.",
+      "B": "Tính định thức của ma trận hệ số.",
+      "C": "Tính nghiệm trực tiếp mà không cần biến đổi.",
+      "D": "Chuyển hệ phương trình về dạng tam giác hoặc hình thang để dễ giải."
+    },
+    "source": {
+      "document": "Giáo trình toán cao cấp.pdf",
+      "task_page_window": "39–47"
+    }
+  },
+  {
+    "blind_id": "4072157c-a7b3-4e78-a633-e1a2c68ca75d",
+    "stem": "Tại sao việc giành chính quyền trong tháng 8 năm 1945 được coi là cuộc chạy đua nước rút với quân Đồng minh?",
+    "options": {
+      "A": "Vì quân Đồng minh đã chiếm đóng toàn bộ Đông Dương trước đó",
+      "B": "Vì Đảng và nhân dân Việt Nam phải tranh thủ thời cơ và khắc phục nguy cơ để đưa cách mạng đến thành công trước khi quân Đồng minh vào Đông Dương",
+      "C": "Vì quân Đồng minh hỗ trợ Việt Minh trong việc giành chính quyền",
+      "D": "Vì quân Đồng minh đã đồng ý trao quyền cho Việt Minh"
+    },
+    "source": {
+      "document": "gt-lich-su-dang-csvn-ban-tuyen-giao-tw.pdf",
+      "task_page_window": "51–54"
+    }
+  },
+  {
+    "blind_id": "6e588f46-ccc5-4936-8929-04d40cab3cfe",
+    "stem": "Hội nghị hợp nhất các tổ chức cộng sản thành Đảng Cộng sản Việt Nam được tổ chức ở đâu và khi nào?",
+    "options": {
+      "A": "Tại Huế từ ngày 10-2 đến ngày 20-2-1930",
+      "B": "Tại Sài Gòn từ ngày 1-1 đến ngày 15-1-1930",
+      "C": "Tại Hà Nội từ ngày 3-2 đến ngày 10-2-1930",
+      "D": "Tại Cửu Long (Hồng Kông) từ ngày 6-1 đến ngày 7-2-1930"
+    },
+    "source": {
+      "document": "gt-lich-su-dang-csvn-ban-tuyen-giao-tw.pdf",
+      "task_page_window": "22–28"
+    }
+  },
+  {
+    "blind_id": "e3479cf9-a95b-4133-a734-6b7a674623f7",
+    "stem": "Khi tiền thực hiện chức năng thước đo giá trị, điều gì không nhất thiết phải có?",
+    "options": {
+      "A": "Tiền được sử dụng làm phương tiện thanh toán.",
+      "B": "Tiền giấy được phát hành bởi ngân hàng.",
+      "C": "Một lượng tiền tưởng tượng để đo giá trị hàng hóa.",
+      "D": "Tiền mặt thực tế như vàng thoi, bạc nén."
+    },
+    "source": {
+      "document": "2eae0e86-e7c6-431d-aa08-b8f89ba71921_giaotrinhkinhtechinhtri.pdf",
+      "task_page_window": "45–49"
+    }
+  },
+  {
+    "blind_id": "75817ab2-f5c6-4b8c-8e28-3d089ae17f0b",
+    "stem": "Hai thuộc tính cơ bản của hàng hóa là gì?",
+    "options": {
+      "A": "Giá trị trao đổi và thời gian lao động xã hội cần thiết",
+      "B": "Năng suất lao động và cường độ lao động",
+      "C": "Giá trị sử dụng và giá trị trao đổi",
+      "D": "Giá trị sử dụng và kết tinh lao động"
+    },
+    "source": {
+      "document": "2eae0e86-e7c6-431d-aa08-b8f89ba71921_giaotrinhkinhtechinhtri.pdf",
+      "task_page_window": "37–42"
+    }
+  },
+  {
+    "blind_id": "b6e6c04a-0f52-4e3e-bdd0-6c8d554e7d63",
+    "stem": "Tại sao khi đánh giá tốc độ tăng trưởng kinh tế nên dựa vào tốc độ tăng của GDP thực tế thay vì GDP danh nghĩa?",
+    "options": {
+      "A": "Vì GDP danh nghĩa không tính đến sản phẩm cuối cùng",
+      "B": "Vì GDP thực tế phản ánh sự thay đổi về sản lượng, không bị ảnh hưởng bởi biến động giá",
+      "C": "Vì GDP thực tế bao gồm cả giá trị hàng hóa trung gian",
+      "D": "Vì GDP danh nghĩa chỉ tính theo giá cố định"
+    },
+    "source": {
+      "document": "kinh-te-vi-mo.pdf",
+      "task_page_window": "62–68"
+    }
+  },
+  {
+    "blind_id": "ee9c1551-d65c-433c-81bd-c9b014d9642a",
+    "stem": "Chỉ số giảm phát theo GDP (GDP deflator) phản ánh điều gì trong nền kinh tế?",
+    "options": {
+      "A": "Tỷ lệ tăng trưởng GDP thực tế so với GDP danh nghĩa.",
+      "B": "Sự thay đổi của mức giá trung bình của tất cả hàng hóa và dịch vụ được sản xuất trong năm hiện hành so với năm gốc.",
+      "C": "Mức giá trung bình của một giỏ hàng hóa cố định trong hai kỳ.",
+      "D": "Tỷ lệ lạm phát kỳ vọng của nền kinh tế trong năm hiện hành."
+    },
+    "source": {
+      "document": "kinh-te-vi-mo.pdf",
+      "task_page_window": "188–193"
+    }
+  },
+  {
+    "blind_id": "d55b9904-4fad-4b4a-87c6-64a1624efaa4",
+    "stem": "Bộ phận nào không thuộc cấu tạo chính của ống kim lọc trong hệ thống hạ mực nước ngầm?",
+    "options": {
+      "A": "Đoạn lọc gồm 2 ống lồng vào nhau với khoảng hở ở giữa.",
+      "B": "Đoạn trên là ống thép đầu hút nước.",
+      "C": "Đoạn cuối gồm van hình cầu và bộ phận xói đất.",
+      "D": "Bơm li tâm đặt trực tiếp trong lòng ống kim lọc."
+    },
+    "source": {
+      "document": "1733486579-gtkythuatthicong1.pdf",
+      "task_page_window": "27–30"
+    }
+  },
+  {
+    "blind_id": "a336282e-e296-436c-b804-e1684f151ff2",
+    "stem": "Khi thi công hố móng, phương pháp nào được sử dụng để hạ mực nước ngầm nhằm đảm bảo hố móng luôn khô ráo?",
+    "options": {
+      "A": "Dùng máy bơm trực tiếp hút nước mặt trong hố móng.",
+      "B": "Lắp đặt hệ thống thoát nước mặt quanh hố móng.",
+      "C": "Dùng dây thép kiểu lò xo để lọc nước ngầm.",
+      "D": "Sử dụng giếng thấm đặt ngoài phạm vi hố móng để bơm nước hạ mực nước ngầm."
+    },
+    "source": {
+      "document": "1733486579-gtkythuatthicong1.pdf",
+      "task_page_window": "27–30"
+    }
+  },
+  {
+    "blind_id": "dd95c029-b8ac-4c30-83fa-cb1a8fd7c5cc",
+    "stem": "Đại hội VI năm 1986 có ý nghĩa gì trong công cuộc đổi mới kinh tế của Việt Nam?",
+    "options": {
+      "A": "Khởi đầu công cuộc đổi mới tư duy và đường lối phát triển kinh tế.",
+      "B": "Chấm dứt hoàn toàn kế hoạch hóa tập trung trong nền kinh tế.",
+      "C": "Tăng cường bao vây cấm vận và chiến tranh biên giới.",
+      "D": "Giữ nguyên chính sách kinh tế như giai đoạn trước 1986."
+    },
+    "source": {
+      "document": "Lịch sử đảng.docx",
+      "task_page_window": "Chuyên đề DOCX"
+    }
+  },
+  {
+    "blind_id": "66558681-6aba-466d-8191-7b549d0611a4",
+    "stem": "Năm 1920, Nguyễn Ái Quốc đã tiếp nhận tư tưởng cách mạng nào để tìm ra con đường cứu nước đúng đắn?",
+    "options": {
+      "A": "Chủ nghĩa phong kiến truyền thống.",
+      "B": "Chủ nghĩa tự do dân chủ.",
+      "C": "Chủ nghĩa tư sản dân chủ.",
+      "D": "Chủ nghĩa Mác – Lênin."
+    },
+    "source": {
+      "document": "Lịch sử đảng.docx",
+      "task_page_window": "Chuyên đề DOCX"
+    }
+  }
+]
