@@ -55,7 +55,24 @@ public class AiResultRestClient implements AiResultClient {
             os.add(new GeneratedOption(label, text(o, "content"), null, null, label.equals(correct), i++));
         }
         UUID topic = optionalTopic(n.get("topicId"));
-        return new GeneratedQuestion(source, content, null, null, QuestionType.SINGLE_CHOICE, d, topic, List.copyOf(os));
+        String imageUrl = optionalImageUrl(n), storageKey = imageUrl == null ? null : n.get("storageKey").asText();
+        return new GeneratedQuestion(source, content, imageUrl, storageKey, QuestionType.SINGLE_CHOICE, d, topic, List.copyOf(os));
+    }
+
+    /**
+     * AI Service writes imageUrl only after storing the picture through this service, together with its storageKey.
+     * Anything else (a model-invented link, a non-HTTP scheme) is ignored.
+     */
+    static String optionalImageUrl(JsonNode n) {
+        JsonNode url = n.get("imageUrl"), key = n.get("storageKey");
+        if (url == null || key == null || !url.isTextual() || !key.isTextual() || key.asText().isBlank()) return null;
+        try {
+            var uri = java.net.URI.create(url.asText().trim());
+            boolean web = "https".equalsIgnoreCase(uri.getScheme()) || "http".equalsIgnoreCase(uri.getScheme());
+            return web && uri.getHost() != null && url.asText().length() <= 1000 ? uri.toString() : null;
+        } catch (IllegalArgumentException e) {
+            return null;
+        }
     }
 
     private UUID optionalTopic(JsonNode node) {

@@ -19,9 +19,15 @@ public final class AiRequests {
                                   @Size(max = 2000) String retrievalQuery,
                                   @Min(1) @Max(20) Integer retrievalTopK,
                                   @Min(100) @Max(2000) Integer chunkSize,
-                                  @Min(0) @Max(500) Integer chunkOverlap) {
+                                  @Min(0) @Max(500) Integer chunkOverlap,
+                                  com.aiservice.domain.model.ImageMode imageMode) {
         public OutputLanguage languageOrDefault() { return language == null ? OutputLanguage.VI : language; }
         public boolean includeImagesOrDefault() { return Boolean.TRUE.equals(includeImages); }
+        /** NONE, DOCUMENT, GENERATE or AUTO; the older includeImages=true means AUTO. */
+        public com.aiservice.domain.model.ImageMode imageModeOrDefault() {
+            if (imageMode != null) return imageMode;
+            return includeImagesOrDefault() ? com.aiservice.domain.model.ImageMode.AUTO : com.aiservice.domain.model.ImageMode.NONE;
+        }
         public ContextMode contextModeOrDefault() {
             return contextMode == null ? (documentId == null ? ContextMode.NO_CONTEXT : ContextMode.FULL_DOCUMENT) : contextMode;
         }

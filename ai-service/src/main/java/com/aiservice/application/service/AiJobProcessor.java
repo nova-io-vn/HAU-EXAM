@@ -26,11 +26,22 @@ public class AiJobProcessor {
     private final GenerationTraceRepository generationTraces;
     private final AiRuntimeMetadataPort runtimeMetadata;
     private final Clock clock;
+    private final QuestionImageService questionImages;
 
     public AiJobProcessor(AiJobRepository j, DocumentRepository d, StoragePort s, TextExtractor x, AiProvider p,
                           AiResultRepository r, ProcessedEventRepository i, AiEventPublisher e,
                           StructuredOutputValidator v, GenerationContextService generationContexts,
                           GenerationTraceRepository generationTraces, AiRuntimeMetadataPort runtimeMetadata, Clock c) {
+        this(j, d, s, x, p, r, i, e, v, generationContexts, generationTraces, runtimeMetadata, c, null);
+    }
+
+    @org.springframework.beans.factory.annotation.Autowired
+    public AiJobProcessor(AiJobRepository j, DocumentRepository d, StoragePort s, TextExtractor x, AiProvider p,
+                          AiResultRepository r, ProcessedEventRepository i, AiEventPublisher e,
+                          StructuredOutputValidator v, GenerationContextService generationContexts,
+                          GenerationTraceRepository generationTraces, AiRuntimeMetadataPort runtimeMetadata, Clock c,
+                          QuestionImageService questionImages) {
+        this.questionImages = questionImages;
         jobs = j;
         docs = d;
         storage = s;
@@ -61,9 +72,11 @@ public class AiJobProcessor {
             events.processing(job, correlation);
         }
         String source = "";
+        DocumentMetadata document = null;
         try {
             if (job.documentId() != null) {
                 var d = docs.findById(job.documentId()).orElseThrow(() -> new NotFoundException("Document not found"));
+                document = d;
                 source = extractor.extract(d.contentType(), storage.read(d.storageKey()));
             }
             var requestNode = new tools.jackson.databind.ObjectMapper().readTree(job.requestJson());
@@ -91,11 +104,18 @@ public class AiJobProcessor {
             inbox.record(eventId, "AI_GENERATION_REQUESTED");
             return;
         }
+        ImageMode imageMode = job.type() == JobType.QUESTION_GENERATION && questionImages != null
+                ? QuestionImageService.mode(job.requestJson()) : ImageMode.NONE;
+        List<SourceImage> images = imageMode == ImageMode.NONE ? List.of()
+                : questionImages.documentImages(document, imageMode, provider.supportsVision());
+        String imageHint = imageMode == ImageMode.NONE ? "" : questionImages.instructions(imageMode, images);
         try {
             String raw = switch (job.type()) {
-                case QUESTION_GENERATION -> provider.generateQuestions(
-                        source, evidenceMode(job.requestJson())
-                            ? job.requestJson() + "\n" + EvidenceContract.INSTRUCTIONS : job.requestJson());
+                case QUESTION_GENERATION -> {
+                    String request = (evidenceMode(job.requestJson())
+                            ? job.requestJson() + "\n" + EvidenceContract.INSTRUCTIONS : job.requestJson()) + imageHint;
+                    yield images.isEmpty() ? provider.generateQuestions(source, request) : provider.generateQuestions(source, request, images);
+                }
                 case ANALYSIS -> provider.analyze(source, job.requestJson());
                 case CHAT -> provider.chat(source, job.requestJson());
             };
@@ -105,6 +125,10 @@ public class AiJobProcessor {
                 if (auditMode(job.requestJson())) {
                     valid = EvidenceProbe.audit(valid, source, provider, new tools.jackson.databind.ObjectMapper());
                 }
+            }
+            if (job.type() == JobType.QUESTION_GENERATION && questionImages != null) {
+                // Also runs for NONE: it strips any image URL the model invented.
+                valid = questionImages.attach(valid, imageMode, images, job.id());
             }
             String ref = results.save(job.id(), valid);
             job.complete(ref, Instant.now(clock));

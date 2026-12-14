@@ -23,3 +23,5 @@ Request generation trả job theo pattern 202; consumer xử lý `ai.generation.
 JWT bảo vệ API người dùng. Internal result endpoint yêu cầu `X-Internal-Service-Token`; token bắt buộc trong Docker/prod. Provider mặc định dùng `AI_API_KEY`; khi SYSTEM_ADMIN lưu cấu hình Gemini trong DB, runtime dùng key/model đã lưu. Trợ lý hướng dẫn hệ thống có fallback theo role khi provider tạm thời lỗi. Storage mặc định local profile. Port `8085`.
 
 Xem [các chế độ tạo sinh](../08-AI.md) và [API AI](../../ai-service/docs/API.md).
+
+Ảnh minh họa câu hỏi AI (`imageMode`: trích ảnh tài liệu hoặc tạo ảnh bằng Gemini/OpenAI): xem [08-AI.md](../08-AI.md#ảnh-minh-họa-cho-câu-hỏi-ai).

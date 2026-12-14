@@ -20,6 +20,12 @@ spring:
         acknowledge-mode: manual
 
 ai:
+  image:
+    # Illustrations for AI questions: Gemini image model or OpenAI Images, per the provider in AI settings.
+    gemini-model: ${AI_IMAGE_GEMINI_MODEL:gemini-2.5-flash-image}
+    openai-model: ${AI_IMAGE_OPENAI_MODEL:gpt-image-1}
+    max-document-images: ${AI_IMAGE_MAX_DOCUMENT_IMAGES:8}
+    max-generated-per-job: ${AI_IMAGE_MAX_GENERATED_PER_JOB:5}
   document:
     max-size-bytes: ${AI_DOCUMENT_MAX_SIZE_BYTES:10485760}
   rabbitmq:

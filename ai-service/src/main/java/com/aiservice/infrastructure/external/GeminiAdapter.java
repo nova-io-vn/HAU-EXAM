@@ -2,6 +2,7 @@ package com.aiservice.infrastructure.external;
 
 import com.aiservice.application.port.out.AiProvider;
 import com.aiservice.domain.exception.ProviderException;
+import com.aiservice.domain.model.SourceImage;
 
 import java.util.*;
 
@@ -30,8 +31,22 @@ public class GeminiAdapter implements AiProvider {
     }
 
     public String generateQuestions(String source, String request, String runtimeKey, String model) {
+        return generateQuestions(source, request, runtimeKey, model, List.of());
+    }
+
+    @Override
+    public String generateQuestions(String source, String request, List<SourceImage> images) {
+        return generateQuestions(source, request, key, null, images);
+    }
+
+    @Override
+    public boolean supportsVision() {
+        return true;
+    }
+
+    public String generateQuestions(String source, String request, String runtimeKey, String model, List<SourceImage> images) {
         String language = request.contains("\"language\":\"EN\"") ? "English" : "Vietnamese";
-        return invoke("Return only valid JSON questions with question, options(label/content), correctAnswer, difficulty, topicId, explanation, language, requiresImage and optional imagePrompt/imageUrl. Generate the question, answer options and explanation entirely in " + language + ". Do not translate only the labels.\nSOURCE:\n" + source + "\nREQUEST:\n" + request, runtimeKey, model);
+        return invoke("Return only valid JSON questions with question, options(label/content), correctAnswer, difficulty, topicId, explanation and language, plus the image fields described in REQUEST when it asks for them. Generate the question, answer options and explanation entirely in " + language + ". Do not translate only the labels.\nSOURCE:\n" + source + "\nREQUEST:\n" + request, runtimeKey, model, null, images);
     }
 
     public String analyze(String source, String request) {
@@ -70,10 +85,21 @@ public class GeminiAdapter implements AiProvider {
     }
 
     private String invoke(String prompt, String runtimeKey, String model, String instructions) {
+        return invoke(prompt, runtimeKey, model, instructions, List.of());
+    }
+
+    private String invoke(String prompt, String runtimeKey, String model, String instructions, List<SourceImage> images) {
         if (runtimeKey == null || runtimeKey.isBlank()) throw new ProviderException("AI provider credential is not configured", false, null);
         try {
             Map<String, Object> body = new HashMap<>();
-            body.put("contents", List.of(Map.of("parts", List.of(Map.of("text", prompt)))));
+            List<Map<String, Object>> parts = new ArrayList<>();
+            parts.add(Map.of("text", prompt));
+            for (SourceImage image : images == null ? List.<SourceImage>of() : images) {
+                // Each picture is preceded by its label so the model can cite it as imageRef.
+                parts.add(Map.of("text", image.ref() + (image.page() == null ? "" : " (page " + image.page() + ")") + ":"));
+                parts.add(Map.of("inline_data", Map.of("mime_type", image.mimeType(), "data", Base64.getEncoder().encodeToString(image.bytes()))));
+            }
+            body.put("contents", List.of(Map.of("parts", parts)));
             if (instructions != null) {
                 body.put("systemInstruction", Map.of("parts", List.of(Map.of("text", instructions))));
             }

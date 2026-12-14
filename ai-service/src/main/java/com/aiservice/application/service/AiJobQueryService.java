@@ -20,7 +20,7 @@ import java.util.stream.Collectors;
 @Transactional(readOnly = true)
 public class AiJobQueryService {
     private static final DateTimeFormatter CODE_DATE=DateTimeFormatter.ofPattern("yyyyMMdd").withZone(ZoneOffset.UTC);
-    private static final Set<String> SAFE_CONFIG=Set.of("count","difficulty","language","includeImages","additionalRequirements","analysisType",
+    private static final Set<String> SAFE_CONFIG=Set.of("count","difficulty","language","includeImages","imageMode","additionalRequirements","analysisType",
             "contextMode","retrievalQuery","retrievalTopK","chunkSize","chunkOverlap");
     private final AiJobRepository jobs; private final AiResultRepository results; private final DocumentRepository documents;
     private final UserDirectoryPort users; private final CatalogDirectoryPort catalogs; private final AiRuntimeMetadataPort runtime; private final GenerationTraceRepository traces; private final ObjectMapper mapper; private final Clock clock; private final Duration stuckThreshold;
