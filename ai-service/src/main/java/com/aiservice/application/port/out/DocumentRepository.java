@@ -7,4 +7,5 @@ public interface DocumentRepository {
     DocumentMetadata save(DocumentMetadata d);
     Optional<DocumentMetadata> findById(UUID id);
     com.aiservice.application.model.WorkspacePage<DocumentMetadata> findByOwner(UUID owner, int page, int size);
+    void delete(UUID id);
 }

@@ -39,7 +39,7 @@ class AuthApplicationServiceTest {
 
     @Test void registerCreatesPendingCredentialAndPublishesEvent() {
         when(accounts.existsByLecturerCode("GV001")).thenReturn(false);
-        when(hasher.hash("password123")).thenReturn("hash");
+        when(hasher.hash("Demo-MatKhau92")).thenReturn("hash");
         when(accounts.save(any())).thenAnswer(invocation -> invocation.getArgument(0));
         UUID correlationId = UUID.randomUUID();
         AuthDtos.Registration result = service.register(registrationInput(), correlationId);
@@ -194,9 +194,9 @@ class AuthApplicationServiceTest {
         AuthAccount account = account(AccountStatus.ACTIVE);
         when(otpStore.verify("GV001", "123456")).thenReturn(OtpStore.Verification.VALID);
         when(accounts.findByLecturerCode("GV001")).thenReturn(Optional.of(account));
-        when(hasher.hash("newpassword")).thenReturn("new-hash");
+        when(hasher.hash("Demo-River42!")).thenReturn("new-hash");
         when(accounts.save(any())).thenAnswer(invocation -> invocation.getArgument(0));
-        service.resetPassword("GV001", "123456", "newpassword");
+        service.resetPassword("GV001", "123456", "Demo-River42!");
         verify(refreshTokens).revokeAllForAccount(eq(account.getId()), any());
         verify(otpStore).invalidate("GV001");
     }
@@ -205,11 +205,11 @@ class AuthApplicationServiceTest {
         AuthAccount account = account(AccountStatus.ACTIVE);
         when(accounts.findById(account.getId())).thenReturn(Optional.of(account));
         when(hasher.matches("current-password", "hash")).thenReturn(true);
-        when(hasher.matches("new-password", "hash")).thenReturn(false);
-        when(hasher.hash("new-password")).thenReturn("new-hash");
+        when(hasher.matches("Demo-River42!", "hash")).thenReturn(false);
+        when(hasher.hash("Demo-River42!")).thenReturn("new-hash");
         when(accounts.save(any())).thenAnswer(invocation -> invocation.getArgument(0));
 
-        service.changePassword(account.getId(), "current-password", "new-password");
+        service.changePassword(account.getId(), "current-password", "Demo-River42!");
 
         verify(accounts).save(argThat(saved -> "new-hash".equals(saved.getPasswordHash())));
         verify(refreshTokens).revokeAllForAccount(eq(account.getId()), any());
@@ -220,7 +220,7 @@ class AuthApplicationServiceTest {
         when(accounts.findById(account.getId())).thenReturn(Optional.of(account));
         when(hasher.matches("wrong-password", "hash")).thenReturn(false);
 
-        assertThatThrownBy(() -> service.changePassword(account.getId(), "wrong-password", "new-password"))
+        assertThatThrownBy(() -> service.changePassword(account.getId(), "wrong-password", "Demo-River42!"))
                 .hasFieldOrPropertyWithValue("code", "INVALID_CURRENT_PASSWORD");
         verify(accounts, never()).save(any());
         verifyNoInteractions(refreshTokens);
@@ -232,8 +232,14 @@ class AuthApplicationServiceTest {
     }
 
     private AuthDtos.RegistrationInput registrationInput() {
-        return new AuthDtos.RegistrationInput("GV001", "password123", "Giang vien 1",
+        return new AuthDtos.RegistrationInput("GV001", "Demo-MatKhau92", "Giang vien 1",
                 LocalDate.of(1990, 1, 1), "0900000000", "gv001@hau.edu.vn",
                 "Ha Noi", null, "CNTT");
+    }
+
+    @org.junit.jupiter.api.Test
+    void rejectsWeakReplacementBeforeCheckingOtp() {
+        assertThatThrownBy(() -> service.resetPassword("GV001","123456","aaaaaaaaaaaa"))
+            .hasMessageContaining("chưa đủ mạnh");
     }
 }

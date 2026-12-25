@@ -46,6 +46,22 @@ class SupportChatServiceTest {
 
     private SupportChatService service;
 
+    @Test
+    void sendsCaptionAndScreenshotTogether() {
+        var user = UUID.randomUUID();
+        var chat = conversation(user,UUID.randomUUID());
+        byte[] bytes = {(byte)137,80,78,71,13,10,26,10,0};
+        var file = new org.springframework.mock.web.MockMultipartFile("file","error.png","image/png",bytes);
+        when(conversations.findById(chat.getId())).thenReturn(Optional.of(chat));
+        when(storage.maxSize()).thenReturn(5242880L);
+        when(storage.upload(any(),any(),any(),org.mockito.ArgumentMatchers.anyLong()))
+            .thenReturn(new SupportImageStorage.StoredImage("https://example.org/error.png","id","error.png","image/png",bytes.length));
+        when(messages.save(any())).thenAnswer(invocation -> invocation.getArgument(0));
+        var result=service.send(chat.getId(),user,"USER","CNTT","Lỗi xem đề",file);
+        assertThat(result.content()).isEqualTo("Lỗi xem đề");
+        verify(attachments).save(org.mockito.ArgumentMatchers.argThat(a -> result.id().equals(a.getMessageId())));
+    }
+
     @BeforeEach
     void setUp() {
         service = new SupportChatService(conversations, messages, attachments, storage, realtime, contacts, writer, audience);

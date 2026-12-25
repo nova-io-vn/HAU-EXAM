@@ -55,7 +55,9 @@ public class SystemHelpService {
         if (articles == null) throw new IllegalArgumentException("Unsupported role");
         if (KuteSafety.requestsSecret(message)) return plain(SECRET_REFUSAL);
         if (KuteSafety.requestsMutation(message)) return plain(CHANGE_REFUSAL);
-        String contextQuestion = previousQuestion == null || KuteSafety.requestsSecret(previousQuestion)
+        String identity = KuteSafety.identityReply(message);
+        if (identity != null) return plain(identity);
+        String contextQuestion = previousQuestion == null || KuteSafety.identityReply(previousQuestion) != null || KuteSafety.requestsSecret(previousQuestion)
                 || KuteSafety.requestsMutation(previousQuestion) ? "" : previousQuestion.trim();
         Result simple = simpleAnswer(message);
         if (simple != null) return simple;
@@ -72,6 +74,7 @@ public class SystemHelpService {
             var root = mapper.readTree(provider.systemHelp(source, request));
             String answer = root.path("answer").asText("").trim();
             if (answer.isBlank()) throw new InvalidAiOutputException("System help answer is empty");
+            if (KuteSafety.disclosesOrigin(answer)) return plain(KuteSafety.INTRO);
             if (KuteSafety.containsSecret(answer)) return plain(SECRET_REFUSAL);
             if (KuteSafety.claimsMutation(answer)) return plain(CHANGE_REFUSAL);
             Map<String, String> allowed = articles.stream().collect(java.util.stream.Collectors.toUnmodifiableMap(Article::routeKey, Article::title));

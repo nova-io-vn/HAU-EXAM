@@ -30,6 +30,14 @@ public final class PersistenceAdapters {
             return new com.aiservice.application.model.WorkspacePage<>(p.getContent().stream().map(m::toDomain).toList(), page, size, p.getTotalElements(), p.getTotalPages());
         }
 
+        public void delete(UUID id) {
+            if (r.active(id) > 0) throw new IllegalArgumentException("Tài liệu đang được xử lý. Vui lòng thử lại khi tác vụ kết thúc.");
+            r.unlinkFinished(id);
+            r.detach(id);
+            r.deleteById(id);
+            r.flush();
+        }
+
         public DocumentMetadata save(DocumentMetadata d) {
             return m.toDomain(r.save(m.toEntity(d)));
         }

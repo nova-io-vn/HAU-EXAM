@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2900" height="2930" viewBox="0 0 2900 2930"><rect width="100%" height="100%" fill="white"/>
+<text x="1450.0" y="60" font-family="Times New Roman,serif" font-size="46" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#134d8b">USE CASE TỔNG QUÁT HỆ THỐNG HAU EXAM</text>
+<rect x="560" y="560" width="1780" height="2225" rx="10" fill="white" stroke="#134d8b" stroke-width="3"/>
+<text x="585" y="588" font-family="Times New Roman,serif" font-size="30" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#134d8b">Hệ thống HAU Exam</text>
+<rect x="600" y="615" width="1700" height="290" rx="14" fill="#f3f6fb" stroke="#334e74" stroke-width="2.5"/>
+<text x="624" y="651" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#334e74">Chức năng chung</text>
+<ellipse cx="812" cy="790" rx="200" ry="75" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="812" y="790.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đăng ký tài khoản</text>
+<ellipse cx="1237" cy="790" rx="200" ry="75" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1237" y="768.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Đăng nhập, đăng xuất,</text>
+<text x="1237" y="812.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">khôi phục mật khẩu</text>
+<ellipse cx="1662" cy="790" rx="200" ry="75" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1662" y="768.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý hồ sơ</text>
+<text x="1662" y="812.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">cá nhân</text>
+<ellipse cx="2087" cy="790" rx="200" ry="75" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="2087" y="768.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem thông báo, chat,</text>
+<text x="2087" y="812.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">hỏi đáp trợ lý Kute</text>
+<circle cx="1662" cy="180" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="1662,218 1662,332" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="1582,260 1742,260" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="1662,332 1597,412" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="1662,332 1727,412" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="1662" y="450" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Người dùng</text>
+<text x="1662" y="496" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">(đã được duyệt)</text>
+<polyline points="1662.0,520 1237,715" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="1662,520 1662,715" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="1662.0,520 2087,715" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="300" cy="700" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="300,738 300,852" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="220,780 380,780" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="300,852 235,932" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="300,852 365,932" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="300" y="970" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Khách</text>
+<text x="300" y="1016" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">(người đăng ký)</text>
+<polyline points="380,780 612,790" fill="none" stroke="#64748b" stroke-width="3"/>
+<rect x="1480" y="945" width="820" height="890" rx="14" fill="#effaf3" stroke="#2e7d4f" stroke-width="2.5"/>
+<text x="1504" y="981" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#2e7d4f">Chức năng QTV chuyên môn (SUBJECT_ADMIN)</text>
+<ellipse cx="1890.0" cy="1070" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1070.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý môn, chương, chủ đề, kiến thức</text>
+<ellipse cx="1890.0" cy="1205" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1205.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xét duyệt, yêu cầu sửa câu hỏi</text>
+<ellipse cx="1890.0" cy="1340" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1340.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Phân công biên soạn câu hỏi</text>
+<ellipse cx="1890.0" cy="1475" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1475.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Theo dõi độ bao phủ kiến thức</text>
+<ellipse cx="1890.0" cy="1610" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1610.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý ma trận đề thi</text>
+<ellipse cx="1890.0" cy="1745" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="1745.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Sinh bộ đề và xuất PDF</text>
+<rect x="1480" y="1875" width="820" height="890" rx="14" fill="#f6f1fc" stroke="#6b3fa0" stroke-width="2.5"/>
+<text x="1504" y="1911" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#6b3fa0">Chức năng QTV hệ thống (SYSTEM_ADMIN)</text>
+<ellipse cx="1890.0" cy="2000" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2000.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Duyệt đăng ký tài khoản</text>
+<ellipse cx="1890.0" cy="2135" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2135.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Khóa/mở tài khoản, gán vai trò</text>
+<ellipse cx="1890.0" cy="2270" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2270.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý khoa, gán QTV chuyên môn</text>
+<ellipse cx="1890.0" cy="2405" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2405.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Giám sát tác vụ AI toàn hệ thống</text>
+<ellipse cx="1890.0" cy="2540" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2540.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Cấu hình model AI, email, Telegram</text>
+<ellipse cx="1890.0" cy="2675" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1890.0" y="2675.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản lý tài liệu Kute, yêu cầu liên hệ</text>
+<rect x="600" y="945" width="820" height="1820" rx="14" fill="#eef5ff" stroke="#1f5fae" stroke-width="2.5"/>
+<text x="624" y="981" font-family="Times New Roman,serif" font-size="33" font-weight="bold" text-anchor="start" dominant-baseline="central" fill="#1f5fae">Chức năng Giảng viên (USER)</text>
+<ellipse cx="1010.0" cy="1070.0" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="1070.0" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tạo, sửa câu hỏi của mình</text>
+<ellipse cx="1010.0" cy="1302.142857142857" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="1302.142857142857" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Gửi câu hỏi xét duyệt</text>
+<ellipse cx="1010.0" cy="1534.2857142857142" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="1534.2857142857142" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tìm kiếm, lưu trữ câu hỏi theo quyền</text>
+<ellipse cx="1010.0" cy="1766.4285714285716" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="1766.4285714285716" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Tải học liệu lên hệ thống</text>
+<ellipse cx="1010.0" cy="1998.5714285714284" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="1998.5714285714284" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Yêu cầu AI tạo sinh câu hỏi</text>
+<ellipse cx="1010.0" cy="2230.714285714286" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="2230.714285714286" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Theo dõi tác vụ và kết quả AI</text>
+<ellipse cx="1010.0" cy="2462.857142857143" rx="370" ry="55" fill="white" stroke="#64748b" stroke-width="3"/>
+<text x="1010.0" y="2462.857142857143" font-family="Times New Roman,serif" font-size="37" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Xem công việc được giao</text>
+<circle cx="300" cy="1686.4285714285716" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="300,1724.4285714285716 300,1838.4285714285716" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="220,1766.4285714285716 380,1766.4285714285716" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="300,1838.4285714285716 235,1918.4285714285716" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="300,1838.4285714285716 365,1918.4285714285716" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="300" y="1956.4285714285716" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Giảng viên</text>
+<text x="300" y="2002.4285714285716" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">USER</text>
+<polyline points="380,1766.4285714285716 640.0,1070.0" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,1302.142857142857" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,1534.2857142857142" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,1766.4285714285716" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,1998.5714285714284" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,2230.714285714286" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="380,1766.4285714285716 640.0,2462.857142857143" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="2560" cy="1327.5" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,1365.5 2560,1479.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2480,1407.5 2640,1407.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,1479.5 2495,1559.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,1479.5 2625,1559.5" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="2560" y="1597.5" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản trị viên</text>
+<text x="2560" y="1643.5" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">chuyên môn</text>
+<polyline points="2480,1407.5 2260.0,1070" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,1407.5 2260.0,1205" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,1407.5 2260.0,1340" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,1407.5 2260.0,1475" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,1407.5 2260.0,1610" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,1407.5 2260.0,1745" fill="none" stroke="#64748b" stroke-width="3"/>
+<circle cx="2560" cy="2257.5" r="38" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,2295.5 2560,2409.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2480,2337.5 2640,2337.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,2409.5 2495,2489.5" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,2409.5 2625,2489.5" fill="none" stroke="#172033" stroke-width="3"/>
+<text x="2560" y="2527.5" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">Quản trị viên</text>
+<text x="2560" y="2573.5" font-family="Times New Roman,serif" font-size="39" font-weight="bold" text-anchor="middle" dominant-baseline="central" fill="#172033">hệ thống</text>
+<polyline points="2480,2337.5 2260.0,2000" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,2337.5 2260.0,2135" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,2337.5 2260.0,2270" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,2337.5 2260.0,2405" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,2337.5 2260.0,2540" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="2480,2337.5 2260.0,2675" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="300,1648.4285714285716 300,1596.4285714285716 90,1596.4285714285716 90,300 1648,300" fill="none" stroke="#172033" stroke-width="3"/>
+<polygon points="1650,300 1616,280 1616,320" fill="white" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,1289.5 2560,300 1676,300" fill="none" stroke="#172033" stroke-width="3"/>
+<polyline points="2560,2219.5 2560,2167.5 2810,2167.5 2810,300 2560,300" fill="none" stroke="#172033" stroke-width="3"/>
+<polygon points="1674,300 1708,280 1708,320" fill="white" stroke="#172033" stroke-width="3"/>
+<text x="1450.0" y="2850" font-family="Times New Roman,serif" font-size="31" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">Ba vai trò kế thừa chức năng chung của tác nhân Người dùng. Chức năng chuyên môn giới hạn trong khoa được phân công;</text>
+<text x="1450.0" y="2890" font-family="Times New Roman,serif" font-size="31" font-weight="normal" text-anchor="middle" dominant-baseline="central" fill="#172033">quản trị viên hệ thống không xét duyệt câu hỏi. Hệ thống không có vai trò sinh viên.</text>
+</svg>

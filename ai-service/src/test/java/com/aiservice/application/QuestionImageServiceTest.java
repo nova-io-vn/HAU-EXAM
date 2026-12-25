@@ -27,6 +27,7 @@ class QuestionImageServiceTest {
         return drawn;
     };
     private final StoragePort storage = new StoragePort() {
+            public void deleteAfterCommit(String key) { throw new UnsupportedOperationException(); }
         public StoredFile store(String name, InputStream data) { throw new UnsupportedOperationException(); }
         public InputStream read(String key) { return new ByteArrayInputStream(new byte[]{9}); }
     };

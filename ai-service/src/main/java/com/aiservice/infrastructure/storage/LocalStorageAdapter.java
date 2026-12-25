@@ -44,4 +44,20 @@ public class LocalStorageAdapter implements StoragePort {
             throw new DomainException("Cannot read document", e);
         }
     }
+
+    public void deleteAfterCommit(String key) {
+        Path path = root.resolve(key).normalize();
+        if (!path.startsWith(root) || path.equals(root)) throw new DomainException("Invalid storage path");
+        org.springframework.transaction.support.TransactionSynchronizationManager.registerSynchronization(
+            new org.springframework.transaction.support.TransactionSynchronization() {
+                @Override public void afterCommit() {
+                    try { Files.deleteIfExists(path); }
+                    catch (IOException failure) {
+                        org.slf4j.LoggerFactory.getLogger(LocalStorageAdapter.class)
+                            .error("Document cleanup pending for storage key {}", key);
+                    }
+                }
+            });
+    }
+
 }

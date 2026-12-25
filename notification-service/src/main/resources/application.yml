@@ -2,6 +2,10 @@ server:
   port: ${SERVER_PORT:8086}
 
 spring:
+  servlet:
+    multipart:
+      max-file-size: ${CLOUDINARY_IMAGE_MAX_SIZE_BYTES:5242880}
+      max-request-size: 6MB
   application:
     name: notification-service
   jpa:

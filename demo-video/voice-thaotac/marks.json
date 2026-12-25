@@ -1,0 +1,110 @@
+[
+  {
+    "key": "intro1",
+    "at": 4.426
+  },
+  {
+    "key": "intro2",
+    "at": 18.031
+  },
+  {
+    "key": "regCard",
+    "at": 29.294
+  },
+  {
+    "key": "regFill",
+    "at": 40.336
+  },
+  {
+    "key": "regDone",
+    "at": 73.631
+  },
+  {
+    "key": "admLogin",
+    "at": 90.434
+  },
+  {
+    "key": "admReg",
+    "at": 120.8
+  },
+  {
+    "key": "admDone",
+    "at": 149.986
+  },
+  {
+    "key": "userLogin",
+    "at": 167.111
+  },
+  {
+    "key": "userNew",
+    "at": 196.717
+  },
+  {
+    "key": "userOpts",
+    "at": 217.162
+  },
+  {
+    "key": "userSubmit",
+    "at": 248.986
+  },
+  {
+    "key": "userAi",
+    "at": 262.177
+  },
+  {
+    "key": "userAiSent",
+    "at": 283.051
+  },
+  {
+    "key": "userAiProg",
+    "at": 293.719
+  },
+  {
+    "key": "userAiDone",
+    "at": 301.943
+  },
+  {
+    "key": "userAiImg",
+    "at": 311.049
+  },
+  {
+    "key": "saLogin",
+    "at": 329.985
+  },
+  {
+    "key": "saReview",
+    "at": 350.017
+  },
+  {
+    "key": "saApprove",
+    "at": 361.681
+  },
+  {
+    "key": "saExam",
+    "at": 392.351
+  },
+  {
+    "key": "saExamCheck",
+    "at": 412.266
+  },
+  {
+    "key": "saExamDone",
+    "at": 424.791
+  },
+  {
+    "key": "userBack",
+    "at": 462.578
+  },
+  {
+    "key": "kute",
+    "at": 469.434
+  },
+  {
+    "key": "outro1",
+    "at": 483.071
+  },
+  {
+    "key": "outro2",
+    "at": 493.61
+  }
+]

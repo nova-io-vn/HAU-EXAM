@@ -56,6 +56,7 @@ public class AuthApplicationService {
     }
 
     public AuthDtos.Registration register(AuthDtos.RegistrationInput input, UUID correlationId) {
+        requireStrongPassword(input.password());
         if (accounts.existsByLecturerCode(input.lecturerCode())) throw new LecturerCodeAlreadyExistsException();
         Instant now = Instant.now();
         AuthAccount account = accounts.save(AuthAccount.pending(input.lecturerCode(), passwordHasher.hash(input.password()),
@@ -151,6 +152,7 @@ public class AuthApplicationService {
     }
 
     public void resetPassword(String lecturerCode, String otp, String newPassword) {
+        requireStrongPassword(newPassword);
         String identity = normalize(lecturerCode);
         OtpStore.Verification result = otpStore.verify(identity, otp);
         if (result != OtpStore.Verification.VALID)
@@ -169,6 +171,7 @@ public class AuthApplicationService {
         if (!passwordHasher.matches(currentPassword, account.getPasswordHash())) {
             throw new AuthException("INVALID_CURRENT_PASSWORD", "Current password is incorrect");
         }
+        requireStrongPassword(newPassword);
         if (passwordHasher.matches(newPassword, account.getPasswordHash())) {
             throw new AuthException("PASSWORD_UNCHANGED", "New password must be different from the current password");
         }
@@ -198,5 +201,17 @@ public class AuthApplicationService {
 
     public static final class AuthException extends DomainException {
         public AuthException(String code, String message) { super(code, message); }
+    }
+
+    static void requireStrongPassword(String value) {
+        if (value != null && value.getBytes(java.nio.charset.StandardCharsets.UTF_8).length <= 72
+                && value.codePointCount(0, value.length()) >= 12 && value.codePoints().distinct().count() >= 8) {
+            int groups = (value.matches("(?s).*[a-z].*") ? 1 : 0)
+                    + (value.matches("(?s).*[A-Z].*") ? 1 : 0)
+                    + (value.matches("(?s).*[0-9].*") ? 1 : 0)
+                    + (value.matches("(?s).*[^a-zA-Z0-9\\p{L}\\p{N}\\s].*") ? 1 : 0);
+            if (groups >= 3) return;
+        }
+        throw new AuthException("WEAK_PASSWORD", "Mật khẩu chưa đủ mạnh. Hãy kiểm tra độ dài và các nhóm ký tự.");
     }
 }

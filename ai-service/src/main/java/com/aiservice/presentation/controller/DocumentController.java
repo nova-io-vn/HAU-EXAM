@@ -19,8 +19,29 @@ import org.springframework.web.multipart.MultipartFile;
 public class DocumentController {
     private final DocumentService service;
 
-    public DocumentController(DocumentService s) {
+    private final java.util.List<com.aiservice.application.port.out.DocumentTextExtractor> extractors;
+
+    public DocumentController(DocumentService s, java.util.List<com.aiservice.application.port.out.DocumentTextExtractor> extractors) {
+        this.extractors = extractors;
         service = s;
+    }
+
+    @GetMapping("/{id}/preview")
+    public ResponseEntity<byte[]> preview(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt) throws IOException {
+        var doc = service.get(id, UUID.fromString(jwt.getSubject()));
+        var response = ResponseEntity.ok().cacheControl(CacheControl.noStore())
+                .header("X-Content-Type-Options", "nosniff");
+        try (var input = service.open(doc)) {
+            if ("application/pdf".equals(doc.contentType())) {
+                return response.contentType(MediaType.APPLICATION_PDF).body(input.readAllBytes());
+            }
+            var extractor = extractors.stream().filter(x -> x.supports(doc.originalName(), doc.contentType()))
+                    .findFirst().orElseThrow(() -> new IllegalArgumentException("Unsupported document"));
+            String text = extractor.extract(doc.originalName(), doc.contentType(), input);
+            if (text.length() > 100000) text = text.substring(0, 100000) + "\n… (hết phần xem trước)";
+            return response.contentType(MediaType.parseMediaType("text/plain;charset=UTF-8"))
+                    .body(text.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+        }
     }
 
     @PostMapping(consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
@@ -32,5 +53,11 @@ public class DocumentController {
     @GetMapping("/{id}")
     public ApiResponse<DocumentView> get(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt) {
         return ApiResponse.ok(DocumentView.from(service.get(id, UUID.fromString(jwt.getSubject()))));
+    }
+
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> delete(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt) {
+        service.delete(id, UUID.fromString(jwt.getSubject()));
+        return ResponseEntity.noContent().build();
     }
 }

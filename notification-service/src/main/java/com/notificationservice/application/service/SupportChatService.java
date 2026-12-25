@@ -20,8 +20,60 @@ import com.notificationservice.application.port.out.SupportImageStorage; import 
  @Transactional(readOnly=true) public long broadcastCount(UUID actor,String role,String faculty,BroadcastGroup group){return broadcastRecipients(actor,role,faculty,group).size();}
  @Transactional public int broadcast(UUID actor,String role,String faculty,BroadcastGroup group,String content,MultipartFile file){String body=content==null?null:content.trim();if((body==null||body.isBlank())&&(file==null||file.isEmpty()))throw new IllegalArgumentException("Broadcast content or image is required");var recipients=broadcastRecipients(actor,role,faculty,group);var stored=file==null||file.isEmpty()?null:store(file);String subject="SUBJECT_ADMIN".equals(role)?"Thông báo Khoa "+faculty:"Thông báo hệ thống";for(UUID recipient:recipients){var opened=create(actor,role,faculty,subject,"",recipient);var conversation=conversations.findById(opened.id()).orElseThrow(()->new NotificationNotFoundException(opened.id()));saveMessage(conversation,actor,role,body,stored);}return recipients.size();}
  private List<UUID> broadcastRecipients(UUID actor,String role,String faculty,BroadcastGroup group){var unique=new LinkedHashSet<UUID>();if("SYSTEM_ADMIN".equals(role)){if(group==BroadcastGroup.USER||group==BroadcastGroup.ALL)audience.resolve("USER",null).forEach(item->unique.add(item.userId()));if(group==BroadcastGroup.SUBJECT_ADMIN||group==BroadcastGroup.ALL)audience.resolve("SUBJECT_ADMIN",null).forEach(item->unique.add(item.userId()));if(group==BroadcastGroup.ALL)audience.resolve("SYSTEM_ADMIN",null).forEach(item->unique.add(item.userId()));if(group==BroadcastGroup.FACULTY_USERS)throw new ForbiddenNotificationAccessException();}else if("SUBJECT_ADMIN".equals(role)){if(group!=BroadcastGroup.FACULTY_USERS||faculty==null||faculty.isBlank())throw new ForbiddenNotificationAccessException();audience.resolve("USER",faculty).forEach(item->unique.add(item.userId()));}else throw new ForbiddenNotificationAccessException();unique.remove(actor);return List.copyOf(unique);}
- private SupportResponses.Message saveMessage(SupportConversationEntity c,UUID actor,String role,String body,SupportImageStorage.StoredImage stored){var now=Instant.now();var m=new SupportMessageEntity();m.setId(UUID.randomUUID());m.setConversationId(c.getId());m.setSenderId(actor);m.setSenderRole(role);m.setContent(body==null||body.isBlank()?null:body);m.setCreatedAt(now);var saved=messages.save(m);if(stored!=null){var a=new SupportAttachmentEntity();a.setId(UUID.randomUUID());a.setMessageId(saved.getId());a.setType("IMAGE");a.setFileName(stored.fileName());a.setContentType(stored.contentType());a.setFileSize(stored.fileSize());a.setUrl(stored.url());a.setPublicId(stored.publicId());a.setCreatedAt(now);attachments.save(a);}c.setDeletedAtCreator(null);c.setDeletedAtAdmin(null);c.setUpdatedAt(now);c.setLastMessageAt(now);conversations.save(c);var dto=SupportResponses.Message.from(saved,attachments.findByMessageId(saved.getId()));Map<String,Object> event=new HashMap<>();event.put("eventType","SUPPORT_MESSAGE_CREATED");event.put("conversationId",c.getId());event.put("messageId",saved.getId());event.put("sender",actor);event.put("senderRole",role);event.put("createdAt",now);event.put("message",dto);realtime.convertAndSend("/topic/support/admin",(Object)event);realtime.convertAndSendToUser(c.getCreatedByUserId().toString(),"/queue/support",event);if(c.getAssignedAdminId()!=null&&!c.getAssignedAdminId().equals(c.getCreatedByUserId()))realtime.convertAndSendToUser(c.getAssignedAdminId().toString(),"/queue/support",event);return dto;}
- private SupportImageStorage.StoredImage store(MultipartFile f){String type=f.getContentType()==null?"":f.getContentType().toLowerCase(Locale.ROOT);if(!TYPES.contains(type))throw new IllegalArgumentException("Unsupported image type");if(f.getSize()<=0||f.getSize()>storage.maxSize())throw new IllegalArgumentException("Image size is invalid");String name=f.getOriginalFilename()==null?"image":f.getOriginalFilename().replaceAll("[^A-Za-z0-9._-]","_");try{byte[] b=f.getBytes();if(!signatureMatches(b,type))throw new IllegalArgumentException("Image signature is invalid");return storage.upload(b,name,type,f.getSize());}catch(java.io.IOException e){throw new IllegalArgumentException("Upload failed",e);}}
+ private SupportResponses.Message saveMessage(SupportConversationEntity c,UUID actor,String role,String body,SupportImageStorage.StoredImage stored){var now=Instant.now();var m=new SupportMessageEntity();m.setId(UUID.randomUUID());m.setConversationId(c.getId());m.setSenderId(actor);m.setSenderRole(role);m.setContent(body==null||body.isBlank()?null:body);m.setCreatedAt(now);var saved=messages.save(m);if(stored!=null){var a=new SupportAttachmentEntity();a.setId(UUID.randomUUID());a.setMessageId(saved.getId());a.setType(stored.contentType().startsWith("image/") ? "IMAGE" : "DOCUMENT");a.setFileName(stored.fileName());a.setContentType(stored.contentType());a.setFileSize(stored.fileSize());a.setUrl("IMAGE".equals(a.getType()) ? stored.url() : "/api/v1/support/attachments/"+a.getId()+"/download");a.setPublicId(stored.publicId());a.setCreatedAt(now);attachments.save(a);}c.setDeletedAtCreator(null);c.setDeletedAtAdmin(null);c.setUpdatedAt(now);c.setLastMessageAt(now);conversations.save(c);var dto=SupportResponses.Message.from(saved,attachments.findByMessageId(saved.getId()));Map<String,Object> event=new HashMap<>();event.put("eventType","SUPPORT_MESSAGE_CREATED");event.put("conversationId",c.getId());event.put("messageId",saved.getId());event.put("sender",actor);event.put("senderRole",role);event.put("createdAt",now);event.put("message",dto);realtime.convertAndSend("/topic/support/admin",(Object)event);realtime.convertAndSendToUser(c.getCreatedByUserId().toString(),"/queue/support",event);if(c.getAssignedAdminId()!=null&&!c.getAssignedAdminId().equals(c.getCreatedByUserId()))realtime.convertAndSendToUser(c.getAssignedAdminId().toString(),"/queue/support",event);return dto;}
+
+ @Transactional(readOnly=true)
+ public String download(UUID id, UUID actor, String role, String faculty) {
+     var attachment = attachments.findById(id).orElseThrow(() -> new NotificationNotFoundException(id));
+     var message = messages.findById(attachment.getMessageId()).orElseThrow(() -> new NotificationNotFoundException(id));
+     access(message.getConversationId(),actor,role,faculty);
+     if (message.isDeleted() || !"DOCUMENT".equals(attachment.getType())) throw new NotificationNotFoundException(id);
+     return storage.downloadUrl(attachment.getPublicId());
+ }
+
+ private SupportImageStorage.StoredImage store(MultipartFile file) {
+     String type = Objects.toString(file.getContentType(),"").toLowerCase(Locale.ROOT);
+     String name = Objects.toString(file.getOriginalFilename(),"attachment").replaceAll("[^\\p{L}\\p{N}._-]","_");
+     if (name.length()>240) name=name.substring(name.length()-240);
+     if (file.getSize()<=0 || file.getSize()>storage.maxSize()) throw new IllegalArgumentException("Image size is invalid");
+     try {
+         byte[] bytes = file.getBytes();
+         if (TYPES.contains(type)) {
+             if (!signatureMatches(bytes,type)) throw new IllegalArgumentException("Image signature is invalid");
+         } else {
+             type = documentType(name,bytes);
+         }
+         return storage.upload(bytes,name,type,file.getSize());
+     } catch (java.io.IOException ex) {
+         throw new IllegalArgumentException("Upload failed",ex);
+     }
+ }
+
+ private String documentType(String name,byte[] bytes) throws java.io.IOException {
+     String extension = name.substring(name.lastIndexOf('.')+1).toLowerCase(Locale.ROOT);
+     String header = new String(bytes,0,Math.min(8,bytes.length),java.nio.charset.StandardCharsets.ISO_8859_1);
+     if (extension.equals("pdf") && header.startsWith("%PDF-")) return "application/pdf";
+     if (Set.of("txt","md").contains(extension) && !new String(bytes,java.nio.charset.StandardCharsets.UTF_8).contains("\0"))
+         return "text/plain";
+     if (Set.of("doc","xls","ppt").contains(extension) && header.startsWith("\u00d0\u00cf\u0011\u00e0"))
+         return "application/octet-stream";
+     var entries = Map.of("docx","word/document.xml","xlsx","xl/workbook.xml","pptx","ppt/presentation.xml");
+     if (entries.containsKey(extension) && header.startsWith("PK")) {
+         try (var zip = new java.util.zip.ZipInputStream(new java.io.ByteArrayInputStream(bytes))) {
+             long remaining = 32L*1024*1024;
+             byte[] buffer = new byte[8192];
+             for (var entry=zip.getNextEntry();entry!=null;entry=zip.getNextEntry()) {
+                 if (entry.getName().equals(entries.get(extension))) return "application/octet-stream";
+                 int n;
+                 while ((n=zip.read(buffer))!=-1) {
+                     remaining-=n;
+                     if (remaining<0) throw new IllegalArgumentException("Unsupported image type");
+                 }
+             }
+         }
+     }
+     throw new IllegalArgumentException("Unsupported image type");
+ }
  private boolean signatureMatches(byte[] b,String type){if("image/png".equals(type))return b.length>8&&b[0]==(byte)137&&b[1]==80&&b[2]==78&&b[3]==71;if("image/jpeg".equals(type))return b.length>3&&(b[0]&255)==255&&(b[1]&255)==216&&(b[2]&255)==255;if("image/webp".equals(type))return b.length>12&&b[0]=='R'&&b[1]=='I'&&b[2]=='F'&&b[3]=='F'&&b[8]=='W'&&b[9]=='E'&&b[10]=='B'&&b[11]=='P';return false;}
  private SupportConversationEntity access(UUID id,UUID actor,String role,String faculty){var c=conversations.findById(id).orElseThrow(()->new NotificationNotFoundException(id));boolean participant=actor.equals(c.getCreatedByUserId())||actor.equals(c.getAssignedAdminId());boolean allowed="SYSTEM_ADMIN".equals(role)||("USER".equals(role)&&participant)||("SUBJECT_ADMIN".equals(role)&&participant&&faculty!=null&&faculty.equals(c.getFacultyId()));if(!allowed)throw new ForbiddenNotificationAccessException();return c;}
  private SupportResponses.Conversation reuse(SupportConversationEntity current,UUID actor,String role,String content){if(actor.equals(current.getCreatedByUserId()))current.setDeletedAtCreator(null);else if(actor.equals(current.getAssignedAdminId()))current.setDeletedAtAdmin(null);else throw new ForbiddenNotificationAccessException();conversations.save(current);if(content!=null&&!content.isBlank())saveMessage(current,actor,role,content,null);return conversation(current,actor);}

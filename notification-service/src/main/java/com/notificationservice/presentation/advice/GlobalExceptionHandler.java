@@ -25,7 +25,18 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(EmailDeliveryException.class)
     ResponseEntity<ApiErrorResponse> email(EmailDeliveryException e, HttpServletRequest r) { String message = switch (e.getCode()) { case "EMAIL_DELIVERY_DISABLED" -> "Gửi email đang bị tắt."; case "SMTP_CONFIGURATION_INVALID" -> e.getMessage(); case "SMTP_CREDENTIAL_DECRYPTION_FAILED" -> "Không thể đọc thông tin xác thực SMTP đã lưu."; case "SMTP_CONNECTION_FAILED" -> "Không thể kết nối tới máy chủ SMTP. Hãy kiểm tra host, cổng và chế độ bảo mật."; case "SMTP_AUTHENTICATION_FAILED" -> "SMTP từ chối thông tin đăng nhập. Hãy kiểm tra tài khoản và mật khẩu ứng dụng."; case "SMTP_TLS_FAILED" -> "Không thể thiết lập kết nối TLS với máy chủ SMTP."; default -> "Không thể gửi email kiểm tra."; }; HttpStatus status = switch (e.getCode()) { case "EMAIL_DELIVERY_DISABLED", "SMTP_CONFIGURATION_INVALID", "SMTP_CREDENTIAL_DECRYPTION_FAILED" -> HttpStatus.BAD_REQUEST; default -> HttpStatus.BAD_GATEWAY; }; return response(status, e.getCode(), message, r); }
     @ExceptionHandler({MethodArgumentNotValidException.class, IllegalArgumentException.class})
-    ResponseEntity<ApiErrorResponse> bad(Exception e, HttpServletRequest r) { return response(HttpStatus.BAD_REQUEST, "VALIDATION_ERROR", "Cấu hình hoặc yêu cầu chưa hợp lệ.", r); }
+    ResponseEntity<ApiErrorResponse> bad(Exception e, HttpServletRequest r) {
+        if (e instanceof IllegalArgumentException && e.getMessage() != null) {
+            switch (e.getMessage()) {
+                case "Image storage is not configured", "Could not upload support image", "Upload failed":
+                    return response(HttpStatus.BAD_GATEWAY, "CHAT_IMAGE_UPLOAD_FAILED", "Không lưu được tệp. Vui lòng thử lại hoặc báo quản trị viên kiểm tra kho ảnh.", r);
+                case "Unsupported image type", "Image signature is invalid":
+                    return response(HttpStatus.BAD_REQUEST, "CHAT_IMAGE_TYPE", "Tệp không hợp lệ. Chọn PNG, JPEG, WebP, PDF, Word, Excel, PowerPoint, TXT hoặc MD.", r);
+                case "Image size is invalid":
+                    return response(HttpStatus.BAD_REQUEST, "CHAT_IMAGE_SIZE", "Tệp trống hoặc vượt giới hạn dung lượng.", r);
+            }
+        }
+        return response(HttpStatus.BAD_REQUEST, "VALIDATION_ERROR", "Cấu hình hoặc yêu cầu chưa hợp lệ.", r); }
     @ExceptionHandler(AccessDeniedException.class)
     ResponseEntity<ApiErrorResponse> accessDenied(HttpServletRequest r) { return response(HttpStatus.FORBIDDEN, "FORBIDDEN", "This operation is not allowed", r); }
     /** Malformed or unsupported requests are the client's fault: answer 4xx instead of a 500. */

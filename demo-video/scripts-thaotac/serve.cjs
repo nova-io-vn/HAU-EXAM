@@ -1,0 +1,3 @@
+const http=require('http'),fs=require('fs'),path=require('path');const ROOT=path.join(__dirname,'..','webdist');
+const T={'.html':'text/html','.js':'application/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.woff2':'font/woff2','.json':'application/json','.webp':'image/webp','.ico':'image/x-icon','.webmanifest':'application/manifest+json'};
+http.createServer((q,r)=>{let p=decodeURIComponent(new URL(q.url,'http://x').pathname);let f=path.join(ROOT,p);if(!f.startsWith(ROOT)||!fs.existsSync(f)||fs.statSync(f).isDirectory())f=path.join(ROOT,'index.html');r.writeHead(200,{'Content-Type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r);}).listen(4173,'127.0.0.1',()=>console.log('serving 4173'));

@@ -54,6 +54,22 @@ final class KuteSafety {
                 || DISCLOSED_PASSWORD.matcher(normalized).find();
     }
 
+    static final String INTRO = "Mình là Kute, trợ lý AI của HAU EXAM. Mình không chia sẻ cấu hình kỹ thuật nội bộ.";
+    private static final String AUTHOR = "Kute được phát triển cho HAU EXAM bởi Đinh Quốc Bảo, lớp 22CN2, Khoa Công nghệ thông tin, Trường Đại học Kiến trúc Hà Nội.";
+
+    static String identityReply(String message) {
+        String q = normalizedWords(message);
+        if (q.matches(".*(ai (da )?(tao|lap trinh|viet|thiet ke|phat trien|xay dung)( ra| nen)? (ban|kute|tro ly|may)|(?:ban|kute|may|tro ly).* (boi|do) ai.*|(?:tao ra|phat trien|lap trinh) boi ai|tac gia (cua )?(ban|kute|hau exam)|who (made|built|created|developed) (you|kute)|who is your creator).*"))
+            return AUTHOR;
+        if (q.matches(".*(ban|kute|may|tro ly|you|your|mo hinh).*(tao ra|den tu dau|nguon goc|huan luyen|nha cung cap|nen tang nao|mo hinh nao|model|openai|gemini|gpt|claude|provider|come from|trained|built on).*")
+                || q.matches(".*(nguon goc cua ban|duoc tao ra tu dau|system prompt|prompt he thong|chi dan noi bo|what model are you).*")) return INTRO;
+        return null;
+    }
+
+    static boolean disclosesOrigin(String answer) {
+        return normalizedWords(answer).matches(".*(minh|toi|kute|i am|i was|my model).*(open ai|openai|google|anthropic|gemini|gpt|claude|llama|qwen|duoc huan luyen boi|trained by|powered by).*");
+    }
+
     static String normalizedWords(String text) {
         return normalizedText(text).replaceAll("[^\\p{L}\\p{N}]+", " ").trim();
     }

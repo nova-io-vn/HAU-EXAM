@@ -6,4 +6,5 @@ public interface StoragePort {
     InputStream read(String key);
     record StoredFile(String key, String checksum) {
     }
+    void deleteAfterCommit(String key);
 }

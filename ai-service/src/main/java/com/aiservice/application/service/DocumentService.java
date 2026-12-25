@@ -23,7 +23,7 @@ public class DocumentService {
         storage = s;
         repo = r;
         clock = c;
-        max = Long.parseLong(e.getProperty("ai.document.max-size-bytes", "10485760"));
+        max = Long.parseLong(e.getProperty("ai.document.max-size-bytes", "20971520"));
     }
 
     @Transactional
@@ -36,6 +36,10 @@ public class DocumentService {
         return repo.save(new DocumentMetadata(UUID.randomUUID(), owner, name, normalized, size, f.key(), f.checksum(), Instant.now(clock)));
     }
 
+    public InputStream open(DocumentMetadata document) {
+        return storage.read(document.storageKey());
+    }
+
     private boolean matches(String ext,String type){return switch(ext){case "txt"->"text/plain".equals(type);case "md"->"text/plain".equals(type)||"text/markdown".equals(type);case "pdf"->"application/pdf".equals(type);case "doc"->"application/msword".equals(type);case "docx"->"application/vnd.openxmlformats-officedocument.wordprocessingml.document".equals(type);case "xls"->"application/vnd.ms-excel".equals(type);case "xlsx"->"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet".equals(type);case "ppt"->"application/vnd.ms-powerpoint".equals(type);case "pptx"->"application/vnd.openxmlformats-officedocument.presentationml.presentation".equals(type);default->false;};}
 
     @Transactional(readOnly = true)
@@ -43,5 +47,12 @@ public class DocumentService {
         var d = repo.findById(id).orElseThrow(() -> new NotFoundException("Document not found"));
         if (!d.ownerId().equals(user)) throw new NotFoundException("Document not found");
         return d;
+    }
+
+    @Transactional
+    public void delete(UUID id, UUID owner) {
+        DocumentMetadata document = get(id,owner);
+        repo.delete(document.id());
+        storage.deleteAfterCommit(document.storageKey());
     }
 }
