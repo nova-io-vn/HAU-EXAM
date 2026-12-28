@@ -8,7 +8,7 @@ node_modules/
 dist/
 *.local
 .vite/
-
+demo/
 ### Environment ###
 .env
 fedu/.env
