@@ -25,10 +25,13 @@ import org.springframework.stereotype.Service;import org.springframework.transac
  private static final Pattern NUMBERED = Pattern.compile(
      "^(\\d{1,3})\\.(\\d{1,3})(?:\\.(\\d{1,3}))?[.):]?\\s+([\\p{L}].*)$");
 
+ // PDF text extraction often separates the dots of a contents leader with spaces.
+ private static final Pattern PAGE_LEADER = Pattern.compile(
+     "(?U)(?:[.·•…‥⋯]\\s*){2,}\\d{1,5}\\s*$|[…⋯]\\s*\\d{1,5}\\s*$");
+
  static Structure parse(String text) {
      String[] lines = java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFC)
-         .replace('\u00a0',' ').lines().map(line -> line.trim().replaceAll("\\s+", " ")
-             .replaceFirst("(?:\\.{2,}|…+|·{3,})\\s*\\d+\\s*$","").trim())
+         .replace('\u00a0',' ').lines().map(line -> PAGE_LEADER.matcher(line.trim().replaceAll("\\s+", " ")).replaceFirst("").trim())
          .filter(line -> !line.isEmpty()).toArray(String[]::new);
      Map<String,MutableChapter> chapters = new LinkedHashMap<>();
      MutableChapter chapter = null;
