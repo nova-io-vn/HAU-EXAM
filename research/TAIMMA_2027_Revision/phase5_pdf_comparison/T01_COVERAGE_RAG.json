@@ -1,0 +1,124 @@
+{
+  "task": "T01",
+  "pdfSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "COVERAGE_RAG",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "ngăn xếp và hàng đợi",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "documentId": "8d380ac6-f145-41dc-899c-fe75af9d2bb2"
+  },
+  "status": "COMPLETED",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:06:52.033595+00:00",
+  "jobId": "8a869d02-cfe5-4eb3-821c-40bb5c4c614d",
+  "result": [
+    {
+      "question": "Ngăn xếp (stack) hoạt động theo nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO) - Vào trước ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO) - Vào sau ra trước"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO) - Vào trước ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO) - Vào sau ra sau"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước tiên. Đây là đặc điểm cơ bản giúp ngăn xếp xử lý các phép toán như gọi hàm đệ quy, undo trong phần mềm."
+    },
+    {
+      "question": "Trong hàng đợi (queue), thao tác nào sau đây được thực hiện ở đầu hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Enqueue - Thêm phần tử mới"
+        },
+        {
+          "label": "B",
+          "content": "Peek - Xem phần tử cuối cùng"
+        },
+        {
+          "label": "C",
+          "content": "Dequeue - Lấy phần tử ra"
+        },
+        {
+          "label": "D",
+          "content": "Push - Đẩy phần tử vào ngăn xếp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong hàng đợi, thao tác Dequeue là lấy phần tử ra khỏi đầu hàng đợi (phần tử được thêm vào đầu tiên). Enqueue là thêm phần tử vào cuối hàng đợi. Đây là nguyên tắc hoạt động FIFO (First In First Out) của hàng đợi."
+    },
+    {
+      "question": "Ưu điểm lớn nhất của ngăn xếp và hàng đợi so với mảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cho phép truy cập phần tử ngẫu nhiên nhanh chóng"
+        },
+        {
+          "label": "B",
+          "content": "Dễ dàng thay đổi kích thước và quản lý bộ nhớ động"
+        },
+        {
+          "label": "C",
+          "content": "Tất cả phần tử được lưu trữ liên tục trong bộ nhớ"
+        },
+        {
+          "label": "D",
+          "content": "Không cần sử dụng con trỏ hay tham chiếu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp và hàng đợi thường được cài đặt bằng danh sách liên kết hoặc cấu trúc động, giúp dễ dàng thay đổi kích thước và quản lý bộ nhớ linh hoạt hơn so với mảng, vốn có kích thước cố định và yêu cầu vùng nhớ liên tục."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8a869d02-cfe5-4eb3-821c-40bb5c4c614d",
+    "contextMode": "COVERAGE_RAG",
+    "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 145,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 373626,
+    "contextCharacters": 2254,
+    "retrievedChunks": [
+      {
+        "index": 54,
+        "score": 0.097759,
+        "characters": 2223
+      }
+    ],
+    "createdAt": "2026-12-28T12:07:02.223027Z"
+  },
+  "errorCode": null,
+  "completedAt": "2026-12-28T12:07:11.500507Z"
+}

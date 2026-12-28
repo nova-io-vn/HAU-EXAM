@@ -1,0 +1,290 @@
+[
+  {
+    "id": "T01",
+    "file": "BG Cấu trúc dữ liệu và giải thuật - 2016.pdf",
+    "sha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+    "pages": [
+      75,
+      79
+    ],
+    "words": 1477,
+    "text_hash": "f34f123a8b7145cf05240312f746c097ec8db2102cfee02ccd9ae8dd33ade2e1",
+    "topic": "ngăn xếp và hàng đợi"
+  },
+  {
+    "id": "T02",
+    "file": "Bài giảng Khởi sự kinh doanh - 2018.pdf",
+    "sha256": "9d600b9ea18a820f4c3647b1555a446ac66d66dc64e4ad886b9135193222b3fc",
+    "pages": [
+      34,
+      38
+    ],
+    "words": 3262,
+    "text_hash": "7a113cc591eae6fe241573ff54266e7590d68923be7cb9399fd0f688dbd9f38c",
+    "topic": "tính đại diện của mẫu khảo sát thị trường"
+  },
+  {
+    "id": "T03",
+    "file": "Bài giảng Kế toán quản trị - 2019.pdf",
+    "sha256": "378c9570c859c1bf941705866f68b724c5a3893a55b44402f2fe12b34e377df2",
+    "pages": [
+      49,
+      53
+    ],
+    "words": 2071,
+    "text_hash": "ae575ee1e890e8c5a7a21807039e67540ef7f15673ca2c44ed85f0b0d85a6797",
+    "topic": "giá thành thực tế và chi phí sản xuất chung"
+  },
+  {
+    "id": "T04",
+    "file": "Bài giảng Marketing qua phương tiện truyền thông xã hội - 2018.pdf",
+    "sha256": "0f2365407136390cb14d5c092d29a733bfcfc794c0e1178a5af0dd7e37487311",
+    "pages": [
+      48,
+      52
+    ],
+    "words": 2295,
+    "text_hash": "151ed585c57abe1d681f533aaae41349e52bc268ec1737d2566e6ef836ecca2d",
+    "topic": "tương tác và chia sẻ trên mạng xã hội"
+  },
+  {
+    "id": "T05",
+    "file": "Bài giảng Pháp luật đại cương - 2019.pdf",
+    "sha256": "ff0399417680e6f880761209f0d142a7a959ffd45fed75941961c04985956d3f",
+    "pages": [
+      89,
+      93
+    ],
+    "words": 2501,
+    "text_hash": "fcf31c01d6fc0aefb858333ed8acb98c3ed612d46b329aaaf4f33ae878da62fd",
+    "topic": "khen thưởng và kỷ luật công chức theo giáo trình"
+  },
+  {
+    "id": "T06",
+    "file": "Bài giảng Quản lý dự án phần mềm.pdf",
+    "sha256": "70ea2a86c02c0576958f7f37701fbb24122c216ce90ed1f38ffdea96de2e1622",
+    "pages": [
+      42,
+      46
+    ],
+    "words": 1145,
+    "text_hash": "ccf3ccfc94b1ab7afd42b8e679d6e6a15f12c0a51d56a2e4da17016b6b9b5aae",
+    "topic": "cấu trúc phân rã công việc WBS"
+  },
+  {
+    "id": "T07",
+    "file": "Bài giảng Quản trị kinh doanh bán lẻ trực tuyến - 2018.pdf",
+    "sha256": "875f4fa7a8fe4f627e0229b1e98d66696f0ac1ed2c287299832675f7c6a481f9",
+    "pages": [
+      42,
+      46
+    ],
+    "words": 2588,
+    "text_hash": "527753435f85706206274902cf88d1f71d084e73f9ca9105668cdd129f6ae153",
+    "topic": "quy trình đặt hàng trực tuyến"
+  },
+  {
+    "id": "T08",
+    "file": "Bài giảng Thương mại điện tử căn bản - 2019.pdf",
+    "sha256": "ebf7214bad8c1118c6df3484951be7d425b84fe434bf5f7f6d3735d369e3466c",
+    "pages": [
+      55,
+      59
+    ],
+    "words": 2996,
+    "text_hash": "f35d31a63517af85f7eb1e6503a4b37b2e205dc9daa6063f2d30d1307c467445",
+    "topic": "nội dung hợp đồng thương mại điện tử"
+  },
+  {
+    "id": "T09",
+    "file": "Bài giảng Tổng quan biên tập Web - 2018.pdf",
+    "sha256": "daf6ca6a50a6a5823d7d8eb3c28e359e77086021e8ea8f626a054c617289a071",
+    "pages": [
+      32,
+      36
+    ],
+    "words": 2421,
+    "text_hash": "eaccb523d03fb8c51b065e961a61756163ef6614e2150a4a404ffb5888508d74",
+    "topic": "phân loại thẻ trong tổ chức nội dung web"
+  },
+  {
+    "id": "T10",
+    "file": "Các hệ thống dựa trên tri thức - 2017.pdf",
+    "sha256": "5207efd13f1e56855a2cf75b424d1677de1016f9e22f9e589386a4a54b9acd0e",
+    "pages": [
+      40,
+      44
+    ],
+    "words": 1758,
+    "text_hash": "609f190801731babb77cab4162afd2a2d7e9648560197ed63138b6cb6b5b6102",
+    "topic": "mô hình nơ ron nhân tạo"
+  },
+  {
+    "id": "T11",
+    "file": "Cơ sở điều khiển tự động - 2014.pdf",
+    "sha256": "2d1ee884a6b34c2d62f35b115369b79388790cb46d762f9b6d958b9a8803ca19",
+    "pages": [
+      53,
+      57
+    ],
+    "words": 1497,
+    "text_hash": "26cf20b0c7d6c3455a6662f0e5821dbb90c8db077213aaf1a9e3fccd5f383296",
+    "topic": "hệ số truyền và hằng số thời gian của khâu quán tính"
+  },
+  {
+    "id": "T12",
+    "file": "E Learning - 2016.pdf",
+    "sha256": "f274a8e3a3fab248be3236407ca1ead3f9a34173f0b188370c0cad27ec55dfd9",
+    "pages": [
+      159,
+      163
+    ],
+    "words": 2521,
+    "text_hash": "087afe960e0fd0e5337448e26bdd5e2fdd2e97753cd5100e8780e15d1f3083e7",
+    "topic": "đạo đức và giao tiếp trên mạng"
+  },
+  {
+    "id": "T13",
+    "file": "Giáo trình Kho dữ liệu và kỹ thuật khai phá - 2018.pdf",
+    "sha256": "8900c556434eb4d2c554198373082fedec634b04c06f7fdf2f6173511daa255c",
+    "pages": [
+      64,
+      68
+    ],
+    "words": 1195,
+    "text_hash": "3fc59a6101cf0d5ea2aa15f67896ee7b4b076fe2f7c3f008622e50f3f2138f94",
+    "topic": "trộn lược đồ thực thể và quan hệ"
+  },
+  {
+    "id": "T14",
+    "file": "Giáo trình phân tích và thiết kế hệ thống thông tin - 2013.pdf",
+    "sha256": "7767151a0bd82efa4c2ea5c53ce43910f6d6ff2031fc2cef581eaa11b14e4fe7",
+    "pages": [
+      77,
+      81
+    ],
+    "words": 2034,
+    "text_hash": "b4ccff3434ec07276c011193f6434ce178aa9640d8ca11a358f6f1b71a127b3d",
+    "topic": "tác nhân và yêu cầu hệ thống đăng ký học"
+  },
+  {
+    "id": "T15",
+    "file": "Hành vi khách hàng - 2014.pdf",
+    "sha256": "6116890803f566e497165fc569bbe5796cc52a36353d4169c7ee4f5f50ea80c8",
+    "pages": [
+      28,
+      32
+    ],
+    "words": 2504,
+    "text_hash": "467119aebc6b5579e819dce0eebbd9f62631483f5740ad88f014d29f0668a1fa",
+    "topic": "niềm tin và thái độ người tiêu dùng"
+  },
+  {
+    "id": "T16",
+    "file": "Kỹ thuật Vi xử lý - 2014.pdf",
+    "sha256": "b24c09f11dc440da552b66faba25f6ae348df38c582ff413c289a92373c3a218",
+    "pages": [
+      37,
+      41
+    ],
+    "words": 1760,
+    "text_hash": "6099a8212a2c5232981281947a015b58a720051f4f937fe1456a037337838bcf",
+    "topic": "lệnh xử lý dữ liệu trên thanh ghi"
+  },
+  {
+    "id": "T17",
+    "file": "Lập trình mạng - 2013.pdf",
+    "sha256": "1f79676a7a6f7123026b2a66acfda37622e51c190837dcf2a0a31cf46de3eedc",
+    "pages": [
+      62,
+      66
+    ],
+    "words": 672,
+    "text_hash": "97317c8402531eda3300934ee90d8ea2afc6fed72f3536508e4224b2f5d2cf4c",
+    "topic": "lập trình ứng dụng mạng với socket"
+  },
+  {
+    "id": "T18",
+    "file": "Nghiên cứu Marketing - 2013.pdf",
+    "sha256": "eb6e169740c51ecec6cc3b12af92433287525520d6e9967e964c436634a0965d",
+    "pages": [
+      33,
+      37
+    ],
+    "words": 2798,
+    "text_hash": "ade5730daed0a89501cb10b55da2b357f1939c6423a3e21102847e12ea7af0a8",
+    "topic": "phỏng vấn và thu thập dữ liệu định tính"
+  },
+  {
+    "id": "T19",
+    "file": "Nhập môn trí tuệ nhân tạo - 2015.pdf",
+    "sha256": "dc8d44e5e9027d614fa6d36f5a5acc9b1fedbd7b555108a3c3dc891dd5526493",
+    "pages": [
+      68,
+      72
+    ],
+    "words": 3134,
+    "text_hash": "644c52ce63ebed878f3630d89d0871886e49b7540f60a2000ef1ee6f3f9b6f00",
+    "topic": "chọn lọc và đột biến trong tìm kiếm"
+  },
+  {
+    "id": "T20",
+    "file": "Phát triển phần mềm hướng dịch vụ.pdf",
+    "sha256": "b2669880982a8134244f0d8f69f23c4c4d1e8b94f1637e09ec03d1e3db61ffaa",
+    "pages": [
+      39,
+      43
+    ],
+    "words": 2772,
+    "text_hash": "c05fe2b1376d3b4935cb70cba83c06e1c67b151787e35f5a2a2600fbc4761d9f",
+    "topic": "phối hợp và tương tác giữa các dịch vụ"
+  },
+  {
+    "id": "T21",
+    "file": "Quản trị học - 2016.pdf",
+    "sha256": "7dd18a1671a2d8dac7079258cd12bf760202a9881509f84d64b1fdb695044164",
+    "pages": [
+      76,
+      80
+    ],
+    "words": 3091,
+    "text_hash": "e8c13f0d877c34fe5ab8f2a73accb4549c641d6c9da2a7e0c16cb0831424d513",
+    "topic": "nguồn lực và môi trường quản trị"
+  },
+  {
+    "id": "T22",
+    "file": "Thanh toán và tín dụng quốc tế - 2014.pdf",
+    "sha256": "6ca953001863d5a8e08b90410c1505672bf563eb91ff3e546c4ad2b0c5613c4b",
+    "pages": [
+      38,
+      42
+    ],
+    "words": 3394,
+    "text_hash": "7cff67f055af6e1e2a1b551dc4818dc02a4158be209d3bf9e8dd24649815a705",
+    "topic": "chênh lệch tỷ giá mua và bán"
+  },
+  {
+    "id": "T23",
+    "file": "Điện tử tương tự - 2013.pdf",
+    "sha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+    "pages": [
+      47,
+      51
+    ],
+    "words": 1358,
+    "text_hash": "0aac2f6a811ca91fd8f404133f0f9b5dc878768a2ac86265107031de8548dafc",
+    "topic": "lệch không và bù trong khuếch đại thuật toán"
+  },
+  {
+    "id": "T24",
+    "file": "Đảm bảo chất lượng phần mềm.pdf",
+    "sha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+    "pages": [
+      64,
+      68
+    ],
+    "words": 2827,
+    "text_hash": "bc92da383922a978da714a74452246f54c7dd358427341b0cef6121bb271ae6d",
+    "topic": "chính sách phát triển và phiên bản phần mềm"
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "name": "T02_dense_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "b1398157-0236-4de0-8ede-896bc02aaa29"
+  },
+  "source_sha256": "556bb0ae333693a0f06b4285733f4d963b8db8fa81d6b71bcae9bca3ba8e586a",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 234,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:14.128860+00:00",
+  "status": "COMPLETED",
+  "jobId": "51317e02-8c26-461a-b254-d34e2f14d1dc",
+  "startedAt": "2026-12-28T10:09:30.657280Z",
+  "completedAt": "2026-12-28T10:09:39.518620Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "51317e02-8c26-461a-b254-d34e2f14d1dc",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 904,
+    "contextCharacters": 904,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 904
+      }
+    ],
+    "createdAt": "2026-12-28T10:09:30.664216Z"
+  },
+  "questions": [
+    {
+      "question": "Tính đại diện của mẫu khảo sát thị trường được đảm bảo khi nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mẫu được chọn ngẫu nhiên, mỗi người có cơ hội được lựa chọn ngang nhau."
+        },
+        {
+          "label": "B",
+          "content": "Mẫu được chọn từ những người tình nguyện tham gia khảo sát."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu chỉ gồm những người có thời gian rảnh để tham gia khảo sát."
+        },
+        {
+          "label": "D",
+          "content": "Mẫu được lấy từ các cuộc bình chọn trên tạp chí hoặc hộp thư truyền hình."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tính đại diện của mẫu được đảm bảo khi mẫu được chọn ngẫu nhiên, nghĩa là mỗi người trong tổng thể đều có cơ hội ngang nhau để được lựa chọn. Điều này giúp kết quả khảo sát có thể khái quát hóa cho toàn bộ dân số."
+    },
+    {
+      "question": "Tại sao các cuộc khảo sát qua hộp thư truyền hình hoặc bình chọn tạp chí thường không đáng tin cậy?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mẫu khảo sát được chọn ngẫu nhiên và đại diện."
+        },
+        {
+          "label": "B",
+          "content": "Vì người tham gia là những người tự chọn, không đại diện cho tổng thể."
+        },
+        {
+          "label": "C",
+          "content": "Vì khảo sát được tiến hành trực tiếp tại nhà người dân."
+        },
+        {
+          "label": "D",
+          "content": "Vì khảo sát có số lượng mẫu quá lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Các cuộc khảo sát qua hộp thư truyền hình hoặc bình chọn tạp chí thường dựa trên mẫu tự chọn, nghĩa là người tham gia tự nguyện tham gia, dẫn đến mẫu không đại diện cho toàn bộ dân số, làm giảm độ tin cậy của kết quả."
+    },
+    {
+      "question": "Điều nào sau đây không phải là đặc điểm của mẫu khảo sát có tính đại diện cao?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mẫu được chọn một cách ngẫu nhiên từ tổng thể."
+        },
+        {
+          "label": "B",
+          "content": "Mỗi cá nhân trong tổng thể có cơ hội ngang nhau để được chọn."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu chỉ gồm những người có thời gian tham gia khảo sát."
+        },
+        {
+          "label": "D",
+          "content": "Mẫu không được chọn từ những người tình nguyện tham gia."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Mẫu chỉ gồm những người có thời gian tham gia khảo sát thường không đại diện cho toàn bộ dân số vì không phải ai cũng có thời gian, dẫn đến sự thiên lệch trong kết quả."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 892,
+    "output_tokens_estimate": 790,
+    "cost_usd_estimate": 0.0028364,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

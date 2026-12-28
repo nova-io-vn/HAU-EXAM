@@ -1,0 +1,131 @@
+{
+  "name": "T04_no_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "NO_CONTEXT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2
+  },
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 0,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:09.153175+00:00",
+  "status": "COMPLETED",
+  "jobId": "d6a1fb53-4492-40e3-9ac0-722dfbccac52",
+  "startedAt": "2026-12-28T10:11:08.898382Z",
+  "completedAt": "2026-12-28T10:11:16.354949Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "d6a1fb53-4492-40e3-9ac0-722dfbccac52",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T10:11:08.901709Z"
+  },
+  "questions": [
+    {
+      "question": "Tương tác trên mạng xã hội có vai trò gì trong việc xây dựng cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp tăng cường sự kết nối và giao tiếp giữa các thành viên."
+        },
+        {
+          "label": "B",
+          "content": "Làm giảm sự quan tâm của người dùng đối với nội dung."
+        },
+        {
+          "label": "C",
+          "content": "Ngăn cản việc chia sẻ thông tin cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Giúp người dùng tránh xa các hoạt động xã hội."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tương tác trên mạng xã hội giúp các thành viên giao tiếp, chia sẻ và hỗ trợ lẫn nhau, từ đó xây dựng và phát triển cộng đồng trực tuyến vững mạnh."
+    },
+    {
+      "question": "Khi chia sẻ thông tin trên mạng xã hội, điều nào sau đây là quan trọng để bảo vệ quyền riêng tư cá nhân?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chia sẻ tất cả thông tin cá nhân để tăng tương tác."
+        },
+        {
+          "label": "B",
+          "content": "Kiểm soát cài đặt quyền riêng tư và chỉ chia sẻ với người tin cậy."
+        },
+        {
+          "label": "C",
+          "content": "Không bao giờ đăng ảnh hoặc bài viết nào lên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ chia sẻ thông tin khi được yêu cầu bởi người lạ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc kiểm soát cài đặt quyền riêng tư giúp người dùng hạn chế người xem không mong muốn và bảo vệ thông tin cá nhân khi chia sẻ trên mạng xã hội."
+    },
+    {
+      "question": "Một cách hiệu quả để tăng tương tác trên bài viết mạng xã hội là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đăng bài viết vào thời điểm ít người online."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hình ảnh hoặc video hấp dẫn kèm theo nội dung."
+        },
+        {
+          "label": "C",
+          "content": "Không trả lời bình luận để tránh tranh luận."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ đăng bài viết dài và chi tiết."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hình ảnh và video hấp dẫn giúp thu hút sự chú ý của người dùng, từ đó tăng khả năng tương tác như like, bình luận và chia sẻ."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 573,
+    "output_tokens_estimate": 711,
+    "cost_usd_estimate": 0.0023919,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

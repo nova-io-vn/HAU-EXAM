@@ -1,0 +1,123 @@
+{
+  "name": "T01_no_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "NO_CONTEXT"
+  },
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:33:59.068181+00:00",
+  "status": "COMPLETED",
+  "jobId": "f0f61eb3-e8f5-4a76-a6c1-3c26434bbb23",
+  "startedAt": "2026-12-28T09:34:06.867941Z",
+  "completedAt": "2026-12-28T09:34:15.761919Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (stack) hoạt động theo nguyên tắc nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Random Access"
+        },
+        {
+          "label": "D",
+          "content": "Priority Based"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO, nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước."
+    },
+    {
+      "question": "Điều nào sau đây không phải là đặc điểm của hàng đợi (queue)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thêm phần tử ở cuối hàng đợi"
+        },
+        {
+          "label": "B",
+          "content": "Lấy phần tử ở đầu hàng đợi"
+        },
+        {
+          "label": "C",
+          "content": "Truy cập ngẫu nhiên đến phần tử bất kỳ"
+        },
+        {
+          "label": "D",
+          "content": "Nguyên tắc hoạt động FIFO"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi chỉ cho phép truy cập phần tử ở đầu hoặc cuối theo nguyên tắc FIFO, không hỗ trợ truy cập ngẫu nhiên."
+    },
+    {
+      "question": "Trong ngôn ngữ lập trình, khi nào ta thường sử dụng ngăn xếp thay vì hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự đến trước xử lý trước"
+        },
+        {
+          "label": "B",
+          "content": "Khi cần lưu trữ và truy xuất dữ liệu theo nguyên tắc LIFO"
+        },
+        {
+          "label": "C",
+          "content": "Khi cần xử lý các tác vụ ưu tiên cao trước"
+        },
+        {
+          "label": "D",
+          "content": "Khi cần truy cập ngẫu nhiên đến dữ liệu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp được sử dụng khi cần lưu trữ và truy xuất dữ liệu theo nguyên tắc LIFO, ví dụ như trong việc gọi hàm đệ quy hoặc hoàn tác thao tác."
+    }
+  ],
+  "trace": {
+    "jobId": "f0f61eb3-e8f5-4a76-a6c1-3c26434bbb23",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T09:34:06.872759Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 544,
+    "output_tokens_estimate": 629,
+    "cost_usd_estimate": 0.002142,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

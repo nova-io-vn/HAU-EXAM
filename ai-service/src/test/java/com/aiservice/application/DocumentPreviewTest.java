@@ -20,7 +20,7 @@ class DocumentPreviewTest {
     private final DocumentService service = new DocumentService(storage,repo,Clock.systemUTC(),new MockEnvironment());
     private final UUID owner = UUID.randomUUID();
     private final byte[] bytes = "%PDF-1.4".getBytes();
-    private final int limit = 20*1024*1024;
+    private final int limit = 30*1024*1024;
 
     @Test void acceptsLimitAndReturnsPdfOnlyToOwner() throws Exception {
         when(storage.store(anyString(),any())).thenReturn(new StoragePort.StoredFile("file","checksum"));

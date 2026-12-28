@@ -1,0 +1,1 @@
+{"jobId": "b676f7f0-2faa-4d6c-a210-270cc4735f23", "contextMode": "NO_CONTEXT", "retrievalMethod": "NONE", "provider": "OPENAI", "model": "gpt-4.1-mini", "chunkSize": 500, "chunkOverlap": 80, "topK": 3, "totalChunks": 0, "retrievedChunkCount": 0, "sourceCharacters": 0, "contextCharacters": 0, "retrievedChunks": [], "createdAt": "2026-12-28T09:27:51.917941Z"}

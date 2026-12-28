@@ -1,0 +1,1 @@
+{"model": "5617a9f61b028005a4858fdac845db406aefb181", "selected": {"no": [], "full": [0, 1, 2, 3, 4, 5, 6, 7], "cosine": [6, 1], "bm25": [6, 1], "aspect": [6], "evidence": [6], "dense": [0, 3], "hybrid": [6, 1]}, "bge_tokens": {"no": 0, "full": 2214, "cosine": 603, "bm25": 603, "aspect": 314, "evidence": 314, "dense": 700, "hybrid": 603}, "bm25_whitespace": [6, 1]}

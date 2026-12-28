@@ -1,0 +1,138 @@
+{
+  "name": "T04_aspect_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "42084913-ff73-4535-81ce-6e1c44624fc7"
+  },
+  "source_sha256": "c2b802414a4eb5464bf9556f05bd1dab5aee1c828a942e269fbf1586d03f4eab",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 248,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:09.585668+00:00",
+  "status": "COMPLETED",
+  "jobId": "8ec07e56-245a-439e-a3dd-32caae375de6",
+  "startedAt": "2026-12-28T10:11:16.366236Z",
+  "completedAt": "2026-12-28T10:11:24.601998Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "8ec07e56-245a-439e-a3dd-32caae375de6",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 958,
+    "contextCharacters": 958,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 958
+      }
+    ],
+    "createdAt": "2026-12-28T10:11:16.371102Z"
+  },
+  "questions": [
+    {
+      "question": "Theo nội dung chương 1, dấu chân xã hội trên mạng xã hội thể hiện điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bằng chứng cho thấy bạn đang ở đâu và đã từng tương tác với ai trên mạng xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Là số lượng bạn bè bạn có trên mạng xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Là các bài đăng quảng cáo bạn đã xem trên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Là các tin nhắn riêng tư bạn gửi cho người khác."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Dấu chân xã hội là những bằng chứng cho thấy bạn đang ở đâu và đã tương tác với ai trong cộng đồng mạng xã hội, phản ánh xu hướng hành động và xã hội của bạn trên nền tảng trực tuyến."
+    },
+    {
+      "question": "Theo tài liệu, nhóm người nào có tỷ lệ tham gia hoạt động trực tuyến thấp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Người lớn tuổi trên 65 tuổi."
+        },
+        {
+          "label": "B",
+          "content": "Thanh thiếu niên dưới 18 tuổi."
+        },
+        {
+          "label": "C",
+          "content": "Người trưởng thành từ 25 đến 40 tuổi."
+        },
+        {
+          "label": "D",
+          "content": "Sinh viên đại học."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chỉ khoảng 38% người lớn hơn 65 tuổi tham gia hoạt động trực tuyến, thấp hơn nhiều so với các nhóm tuổi khác."
+    },
+    {
+      "question": "Sự cải thiện nào được đề cập trong chương 1 về chất lượng truy cập mạng hiện nay so với trước đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ truy cập mạng đã tăng lên nhờ các kết nối cáp modem và DSL thay cho dial-up."
+        },
+        {
+          "label": "B",
+          "content": "Số lượng người dùng mạng giảm nên mạng nhanh hơn."
+        },
+        {
+          "label": "C",
+          "content": "Mạng xã hội đã loại bỏ hoàn toàn các quảng cáo gây phiền nhiễu."
+        },
+        {
+          "label": "D",
+          "content": "Mạng xã hội hiện nay chỉ cho phép truy cập qua điện thoại di động."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chất lượng truy cập mạng được cải thiện ngoạn mục nhờ việc chuyển từ kết nối dial-up chậm sang các kết nối tốc độ cao như cable modem và DSL."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 916,
+    "output_tokens_estimate": 724,
+    "cost_usd_estimate": 0.0026683999999999996,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "T01_hybrid_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "450f5057-8e57-46aa-8266-839e127ba16b"
+  },
+  "source_sha256": "545ab5b1b6c79303edd97c96537d295d090cb32de4b3e803c9a7c2811c535380",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:34:59.337396+00:00",
+  "status": "COMPLETED",
+  "jobId": "5c31688a-2d88-4f5f-8513-f8f58521fdec",
+  "startedAt": "2026-12-28T09:35:09.755736Z",
+  "completedAt": "2026-12-28T09:35:17.650596Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (Stack) hoạt động theo nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO) - Vào trước ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO) - Vào sau ra trước"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO) - Vào trước ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO) - Vào sau ra sau"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước tiên."
+    },
+    {
+      "question": "Trong hàng đợi (Queue), thao tác nào được thực hiện để thêm phần tử mới vào hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Pop"
+        },
+        {
+          "label": "B",
+          "content": "Push"
+        },
+        {
+          "label": "C",
+          "content": "Enqueue"
+        },
+        {
+          "label": "D",
+          "content": "Dequeue"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong hàng đợi, Enqueue là thao tác thêm phần tử mới vào cuối hàng đợi, còn Dequeue là thao tác lấy phần tử ở đầu hàng đợi ra."
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa ngăn xếp và hàng đợi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp cho phép truy cập ngẫu nhiên, hàng đợi không cho phép"
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp hoạt động theo FIFO, hàng đợi theo LIFO"
+        },
+        {
+          "label": "C",
+          "content": "Ngăn xếp hoạt động theo LIFO, hàng đợi theo FIFO"
+        },
+        {
+          "label": "D",
+          "content": "Ngăn xếp và hàng đợi đều hoạt động theo cùng một nguyên tắc"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), trong khi hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out). Đây là điểm khác biệt cơ bản giữa hai cấu trúc dữ liệu này."
+    }
+  ],
+  "trace": {
+    "jobId": "5c31688a-2d88-4f5f-8513-f8f58521fdec",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 945,
+    "contextCharacters": 945,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 945
+      }
+    ],
+    "createdAt": "2026-12-28T09:35:09.764359Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1023,
+    "output_tokens_estimate": 677,
+    "cost_usd_estimate": 0.0026117,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

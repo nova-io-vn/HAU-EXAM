@@ -1,0 +1,124 @@
+{
+  "task": "T15",
+  "pdfSha256": "6116890803f566e497165fc569bbe5796cc52a36353d4169c7ee4f5f50ea80c8",
+  "request": {
+    "subjectId": "15f2416c-0874-477f-b243-ffed97491903",
+    "chapterId": "fa87207b-fa26-43bc-8ed7-9e1ac2853bb7",
+    "topicId": "126f878f-efc9-420f-96bd-a1f4e5390c0a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "COVERAGE_RAG",
+    "description": "Soạn ba câu hỏi trắc nghiệm về niềm tin và thái độ người tiêu dùng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "niềm tin và thái độ người tiêu dùng",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "documentId": "ba6525c6-fd39-4b29-a1d0-ec820dcce21d"
+  },
+  "status": "COMPLETED",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:06:53.156716+00:00",
+  "jobId": "5dc10430-8f1b-4512-ad6d-29ba442cf373",
+  "result": [
+    {
+      "question": "Niềm tin của người tiêu dùng vào sản phẩm hoặc dịch vụ ảnh hưởng như thế nào đến thái độ và hành vi mua sắm của họ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Niềm tin không ảnh hưởng đến thái độ và hành vi mua sắm."
+        },
+        {
+          "label": "B",
+          "content": "Niềm tin chỉ ảnh hưởng đến thái độ nhưng không ảnh hưởng đến hành vi mua sắm."
+        },
+        {
+          "label": "C",
+          "content": "Niềm tin ảnh hưởng rất lớn đến thái độ và hành vi mua sắm của người tiêu dùng."
+        },
+        {
+          "label": "D",
+          "content": "Niềm tin chỉ ảnh hưởng đến hành vi mua sắm nhưng không ảnh hưởng đến thái độ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Niềm tin của người tiêu dùng vào người bán, sản phẩm hoặc dịch vụ có ảnh hưởng rất lớn đến thái độ và hành vi mua sắm của họ, vì niềm tin tạo nên sự ổn định trong thái độ và quyết định mua hàng."
+    },
+    {
+      "question": "Tại sao các doanh nghiệp cần nỗ lực xây dựng hình ảnh thương hiệu và trách nhiệm xã hội trong marketing?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giảm chi phí quảng cáo."
+        },
+        {
+          "label": "B",
+          "content": "Để tạo niềm tin và thái độ tích cực của người tiêu dùng."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng giá sản phẩm một cách nhanh chóng."
+        },
+        {
+          "label": "D",
+          "content": "Để thay đổi hoàn toàn sở thích của người tiêu dùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Các doanh nghiệp thường nỗ lực trong các hoạt động marketing như xây dựng hình ảnh thương hiệu và trách nhiệm xã hội nhằm tạo dựng niềm tin và thái độ tích cực của người tiêu dùng, từ đó ảnh hưởng đến quyết định mua hàng."
+    },
+    {
+      "question": "Theo nội dung, niềm tin và thái độ của người tiêu dùng có thể thay đổi nhanh chóng khi môi trường marketing thay đổi không?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có, niềm tin và thái độ thay đổi ngay lập tức."
+        },
+        {
+          "label": "B",
+          "content": "Không, niềm tin và thái độ thường ổn định và không thay đổi ngay."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ thái độ thay đổi nhanh, niềm tin thì không."
+        },
+        {
+          "label": "D",
+          "content": "Niềm tin và thái độ không liên quan đến môi trường marketing."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Niềm tin và thái độ của người tiêu dùng thường ổn định và có thể không thay đổi ngay cả khi tình hình hoặc bối cảnh môi trường marketing của doanh nghiệp thay đổi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5dc10430-8f1b-4512-ad6d-29ba442cf373",
+    "contextMode": "COVERAGE_RAG",
+    "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 113,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 228433,
+    "contextCharacters": 2271,
+    "retrievedChunks": [
+      {
+        "index": 80,
+        "score": 0.186198,
+        "characters": 2240
+      }
+    ],
+    "createdAt": "2026-12-28T12:07:33.998563Z"
+  },
+  "errorCode": null,
+  "completedAt": "2026-12-28T12:07:44.315019Z"
+}

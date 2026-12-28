@@ -1,0 +1,30 @@
+{
+  "name": "T04_full_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "533265ce-d603-4963-86c5-f3e864b0d918"
+  },
+  "source_sha256": "151ed585c57abe1d681f533aaae41349e52bc268ec1737d2566e6ef836ecca2d",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 2807,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:38.750763+00:00",
+  "status": "BLOCKED_USAGE_LIMIT",
+  "errorCode": "AI_USAGE_LIMIT_EXCEEDED",
+  "errorType": "RATE_LIMIT"
+}

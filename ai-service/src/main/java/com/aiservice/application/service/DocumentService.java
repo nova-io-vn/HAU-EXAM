@@ -23,7 +23,7 @@ public class DocumentService {
         storage = s;
         repo = r;
         clock = c;
-        max = Long.parseLong(e.getProperty("ai.document.max-size-bytes", "20971520"));
+        max = Long.parseLong(e.getProperty("ai.document.max-size-bytes", "31457280"));
     }
 
     @Transactional

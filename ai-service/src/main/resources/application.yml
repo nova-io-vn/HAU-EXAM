@@ -12,8 +12,8 @@ spring:
     enabled: true
   servlet:
     multipart:
-      max-file-size: 20MB
-      max-request-size: 22MB
+      max-file-size: 30MB
+      max-request-size: 32MB
   rabbitmq:
     listener:
       simple:
@@ -27,7 +27,7 @@ ai:
     max-document-images: ${AI_IMAGE_MAX_DOCUMENT_IMAGES:8}
     max-generated-per-job: ${AI_IMAGE_MAX_GENERATED_PER_JOB:5}
   document:
-    max-size-bytes: ${AI_DOCUMENT_MAX_SIZE_BYTES:20971520}
+    max-size-bytes: ${AI_DOCUMENT_MAX_SIZE_BYTES:31457280}
   rabbitmq:
     retry-delay-ms: ${AI_RETRY_DELAY_MS:10000}
     max-retries: ${AI_MAX_RETRIES:3}

@@ -1,0 +1,138 @@
+{
+  "name": "T03_hybrid_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "e5dfa8a1-c8ae-4810-83d5-70c9b91d6837",
+    "chapterId": "9e73faa6-5713-4478-be67-9be595d7116d",
+    "topicId": "bdcb34d6-bd25-406b-9f2d-fc006506cb5c",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về giá thành thực tế và chi phí sản xuất chung, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "f61ef0bb-9fad-4795-8f6f-9e0e9fd33f58"
+  },
+  "source_sha256": "4030be8feb2101a72b8e825152350856d85cd020311e019c48df5709d8857a93",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 250,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:10:40.463083+00:00",
+  "status": "COMPLETED",
+  "jobId": "0afb7d46-c489-4d9d-97fe-a040061b5897",
+  "startedAt": "2026-12-28T10:10:40.233801Z",
+  "completedAt": "2026-12-28T10:10:49.080658Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "0afb7d46-c489-4d9d-97fe-a040061b5897",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 894,
+    "contextCharacters": 894,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 894
+      }
+    ],
+    "createdAt": "2026-12-28T10:10:40.238266Z"
+  },
+  "questions": [
+    {
+      "question": "Khi chi phí sản xuất chung thực tế lớn hơn chi phí sản xuất chung tạm phân bổ, kế toán cần thực hiện điều chỉnh như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Điều chỉnh giảm chi phí sản xuất chung trên phiếu tính giá thành."
+        },
+        {
+          "label": "B",
+          "content": "Điều chỉnh tăng (ghi dương) phần chi phí sản xuất chung còn thiếu trên phiếu tính giá thành và tính lại giá thành sản phẩm."
+        },
+        {
+          "label": "C",
+          "content": "Không cần điều chỉnh vì chi phí tạm phân bổ đã đủ chính xác."
+        },
+        {
+          "label": "D",
+          "content": "Chuyển toàn bộ chi phí sản xuất chung sang chi phí quản lý doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chi phí sản xuất chung thực tế lớn hơn chi phí tạm phân bổ, kế toán phải điều chỉnh tăng phần chi phí còn thiếu trên phiếu tính giá thành và tính lại giá thành sản phẩm để phản ánh chính xác chi phí thực tế."
+    },
+    {
+      "question": "Nếu mức chênh lệch giữa chi phí sản xuất chung thực tế và chi phí sản xuất chung tạm phân bổ nhỏ hơn 5%, kế toán thường xử lý như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân bổ lại toàn bộ chi phí sản xuất chung cho các sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Đưa toàn bộ mức chênh lệch vào giá vốn hàng bán trong kỳ."
+        },
+        {
+          "label": "C",
+          "content": "Ghi nhận mức chênh lệch vào chi phí quản lý doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Bỏ qua mức chênh lệch vì không đáng kể."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi mức chênh lệch nhỏ (thường dưới 5% chi phí sản xuất chung thực tế), toàn bộ mức chênh lệch được đưa ngay vào giá vốn hàng bán trong kỳ để đơn giản hóa việc xử lý kế toán."
+    },
+    {
+      "question": "Chi phí sản xuất chung được sử dụng để tính giá thành sản phẩm trong kỳ thường là loại chi phí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí sản xuất chung thực tế đã phát sinh trong kỳ."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí sản xuất chung ước tính được phân bổ tạm thời."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí sản xuất chung của kỳ trước."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí sản xuất chung dự kiến của kỳ sau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong quá trình tính giá thành sản phẩm, chi phí sản xuất chung được sử dụng thường là chi phí ước tính tạm thời, sau đó mới điều chỉnh khi có chi phí thực tế để xử lý chênh lệch."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 919,
+    "output_tokens_estimate": 838,
+    "cost_usd_estimate": 0.0029896999999999996,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "task": "T11",
+  "pdfSha256": "2d1ee884a6b34c2d62f35b115369b79388790cb46d762f9b6d958b9a8803ca19",
+  "request": {
+    "subjectId": "b56b69ac-2abc-43db-a7fd-e9e9c0621fb9",
+    "chapterId": "9370fb8f-2a07-4756-abf9-b1bb9b3a2992",
+    "topicId": "6ba66a57-66f7-4310-89e7-d1b252fae95a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về hệ số truyền và hằng số thời gian của khâu quán tính. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "hệ số truyền và hằng số thời gian của khâu quán tính",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2
+  },
+  "status": "BLOCKED_QUOTA",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:08:17.569957+00:00"
+}

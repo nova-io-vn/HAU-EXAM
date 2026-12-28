@@ -34,8 +34,8 @@ Sort: createdAt descending, then ID. Invalid pagination: 400. Missing or another
 owner's resource: 404. Result before COMPLETED: 409. Standard API envelopes apply.
 
 Upload is multipart `file`. Supported types include text, Markdown, PDF, Word, Excel and PowerPoint, with matching MIME type and extension. The service size limit
-defaults to 20971520 bytes (`AI_DOCUMENT_MAX_SIZE_BYTES`). Multipart file/request
-limits are 20 MB per file and 22 MB per request.
+defaults to 31457280 bytes (`AI_DOCUMENT_MAX_SIZE_BYTES`). Multipart file/request
+limits are 30 MB per file and 32 MB per request.
 GET /api/v1/documents/{id}/preview returns the owner’s PDF or up to 100,000 characters of extracted text.
 HTTP 201 returns `{id,originalName,contentType,size,storageKey,checksum,createdAt}`.
 There is no independent document processing status; extraction runs in AI jobs.

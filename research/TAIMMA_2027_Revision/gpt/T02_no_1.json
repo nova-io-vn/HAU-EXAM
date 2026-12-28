@@ -1,0 +1,131 @@
+{
+  "name": "T02_no_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "NO_CONTEXT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2
+  },
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 0,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:08:44.114767+00:00",
+  "status": "COMPLETED",
+  "jobId": "41d256ad-6786-4aa2-a579-f4f82d73d56e",
+  "startedAt": "2026-12-28T10:08:51.583700Z",
+  "completedAt": "2026-12-28T10:08:59.475114Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "41d256ad-6786-4aa2-a579-f4f82d73d56e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T10:08:51.587729Z"
+  },
+  "questions": [
+    {
+      "question": "Tính đại diện của mẫu khảo sát thị trường được hiểu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mẫu khảo sát phản ánh chính xác đặc điểm của toàn bộ dân số nghiên cứu."
+        },
+        {
+          "label": "B",
+          "content": "Mẫu khảo sát có kích thước càng lớn càng tốt."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu khảo sát chỉ bao gồm những người dễ tiếp cận nhất."
+        },
+        {
+          "label": "D",
+          "content": "Mẫu khảo sát chỉ tập trung vào một nhóm nhỏ đặc thù."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tính đại diện của mẫu khảo sát thể hiện ở việc mẫu phản ánh đúng và đầy đủ các đặc điểm của toàn bộ dân số mục tiêu, giúp kết quả khảo sát có thể tổng quát hóa cho toàn bộ nhóm nghiên cứu."
+    },
+    {
+      "question": "Yếu tố nào sau đây ảnh hưởng lớn nhất đến tính đại diện của mẫu khảo sát thị trường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp chọn mẫu và cách thức thu thập dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Số lượng câu hỏi trong bảng khảo sát."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian tiến hành khảo sát."
+        },
+        {
+          "label": "D",
+          "content": "Mức độ thân thiện của người khảo sát."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp chọn mẫu và cách thức thu thập dữ liệu quyết định mẫu có đại diện cho dân số mục tiêu hay không, do đó ảnh hưởng trực tiếp đến tính đại diện của mẫu."
+    },
+    {
+      "question": "Khi nào mẫu khảo sát thị trường được coi là không đại diện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi mẫu chỉ bao gồm những người có đặc điểm khác biệt so với dân số mục tiêu."
+        },
+        {
+          "label": "B",
+          "content": "Khi mẫu có kích thước lớn hơn dân số mục tiêu."
+        },
+        {
+          "label": "C",
+          "content": "Khi mẫu được chọn ngẫu nhiên từ dân số mục tiêu."
+        },
+        {
+          "label": "D",
+          "content": "Khi mẫu được phân bổ theo tỷ lệ các nhóm trong dân số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mẫu không đại diện khi nó chỉ bao gồm những người có đặc điểm khác biệt hoặc không phản ánh đúng đặc điểm của dân số mục tiêu, dẫn đến kết quả khảo sát bị sai lệch và không thể áp dụng rộng rãi."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 568,
+    "output_tokens_estimate": 735,
+    "cost_usd_estimate": 0.0024556,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

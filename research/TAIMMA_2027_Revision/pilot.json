@@ -1,0 +1,89 @@
+{
+  "request": {
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "subjectId": "9c1c96ee-89ab-41f7-afaf-c980d8d0947c",
+    "chapterId": "95673ef5-8733-4a07-8878-1ea32e85047c",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về mô hình nơ ron nhân tạo, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "jobId": "b676f7f0-2faa-4d6c-a210-270cc4735f23",
+  "status": "COMPLETED",
+  "result": [
+    {
+      "question": "Mô hình nơ ron nhân tạo gồm những thành phần chính nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nơ ron đầu vào, nơ ron ẩn, nơ ron đầu ra"
+        },
+        {
+          "label": "B",
+          "content": "Nơ ron đầu vào, lớp kết nối, lớp đầu ra"
+        },
+        {
+          "label": "C",
+          "content": "Nơ ron đầu vào, nơ ron đầu ra, bộ nhớ"
+        },
+        {
+          "label": "D",
+          "content": "Nơ ron đầu vào, nơ ron ẩn, bộ xử lý trung tâm"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mô hình nơ ron nhân tạo thường bao gồm các nơ ron đầu vào nhận dữ liệu, các nơ ron ẩn xử lý thông tin và nơ ron đầu ra cho kết quả."
+    },
+    {
+      "question": "Hàm kích hoạt (activation function) trong nơ ron nhân tạo có vai trò gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng tốc độ truyền dữ liệu giữa các nơ ron"
+        },
+        {
+          "label": "B",
+          "content": "Chuyển đổi tín hiệu đầu vào thành tín hiệu đầu ra phi tuyến tính"
+        },
+        {
+          "label": "C",
+          "content": "Lưu trữ trọng số của các kết nối giữa các nơ ron"
+        },
+        {
+          "label": "D",
+          "content": "Giúp mô hình học nhanh hơn bằng cách giảm lỗi"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàm kích hoạt giúp mô hình nơ ron nhân tạo có khả năng học và biểu diễn các quan hệ phi tuyến tính bằng cách biến đổi tín hiệu đầu vào thành tín hiệu đầu ra phi tuyến."
+    },
+    {
+      "question": "Quá trình học của mô hình nơ ron nhân tạo thường sử dụng phương pháp nào để điều chỉnh trọng số?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thuật toán di truyền"
+        },
+        {
+          "label": "B",
+          "content": "Thuật toán lan truyền ngược (backpropagation)"
+        },
+        {
+          "label": "C",
+          "content": "Phân cụm K-means"
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp tối ưu gradient ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thuật toán lan truyền ngược (backpropagation) là phương pháp phổ biến để điều chỉnh trọng số trong mô hình nơ ron nhân tạo dựa trên sai số đầu ra nhằm cải thiện hiệu suất học."
+    }
+  ]
+}

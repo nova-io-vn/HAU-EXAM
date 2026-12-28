@@ -1,0 +1,138 @@
+{
+  "name": "T02_full_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "d4db386d-a03c-4b0d-8776-510b64cb3b14"
+  },
+  "source_sha256": "7a113cc591eae6fe241573ff54266e7590d68923be7cb9399fd0f688dbd9f38c",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 3819,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:42.217165+00:00",
+  "status": "COMPLETED",
+  "jobId": "90e99b60-b1b9-41ef-bd26-59c27c818026",
+  "startedAt": "2026-12-28T10:09:41.955981Z",
+  "completedAt": "2026-12-28T10:09:51.569337Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "90e99b60-b1b9-41ef-bd26-59c27c818026",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 14777,
+    "contextCharacters": 14777,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 14777
+      }
+    ],
+    "createdAt": "2026-12-28T10:09:41.960730Z"
+  },
+  "questions": [
+    {
+      "question": "Tính đại diện của mẫu khảo sát thị trường được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mẫu khảo sát bao gồm tất cả các cá nhân trong dân số."
+        },
+        {
+          "label": "B",
+          "content": "Mẫu khảo sát được chọn sao cho mỗi người trong dân số có cơ hội ngang nhau được lựa chọn."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu khảo sát chỉ bao gồm những người tình nguyện tham gia."
+        },
+        {
+          "label": "D",
+          "content": "Mẫu khảo sát chỉ tập trung vào nhóm khách hàng tiềm năng nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tính đại diện của mẫu khảo sát thể hiện ở việc mẫu được chọn theo cách đảm bảo mỗi người trong dân số có cơ hội ngang nhau được lựa chọn, giúp kết quả khảo sát có thể khái quát hóa cho toàn bộ dân số."
+    },
+    {
+      "question": "Tại sao mẫu khảo sát không đại diện sẽ làm giảm tính khái quát hóa của kết quả nghiên cứu thị trường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mẫu không đủ lớn để phân tích."
+        },
+        {
+          "label": "B",
+          "content": "Vì mẫu không được chọn ngẫu nhiên và không phản ánh đúng đặc điểm của tổng thể."
+        },
+        {
+          "label": "C",
+          "content": "Vì mẫu khảo sát không có sự tham gia của chuyên gia."
+        },
+        {
+          "label": "D",
+          "content": "Vì mẫu khảo sát chỉ tập trung vào một khu vực địa lý."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mẫu không đại diện thường do không được chọn ngẫu nhiên hoặc chỉ dựa trên những người tình nguyện, dẫn đến kết quả không phản ánh đúng đặc điểm của tổng thể, từ đó làm giảm tính khái quát hóa của nghiên cứu."
+    },
+    {
+      "question": "Phương pháp nào dưới đây giúp đảm bảo tính đại diện của mẫu khảo sát thị trường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chọn mẫu dựa trên những người có ý kiến tích cực về sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Chọn mẫu ngẫu nhiên từ toàn bộ dân số nghiên cứu."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ khảo sát những khách hàng thân thiết của công ty."
+        },
+        {
+          "label": "D",
+          "content": "Chọn mẫu dựa trên sự thuận tiện và dễ tiếp cận."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chọn mẫu ngẫu nhiên từ toàn bộ dân số giúp đảm bảo mỗi cá nhân có cơ hội được chọn như nhau, từ đó mẫu khảo sát có tính đại diện cao và kết quả nghiên cứu có thể áp dụng cho tổng thể."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 5378,
+    "output_tokens_estimate": 788,
+    "cost_usd_estimate": 0.005971,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

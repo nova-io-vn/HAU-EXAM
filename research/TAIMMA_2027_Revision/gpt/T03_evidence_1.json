@@ -1,0 +1,138 @@
+{
+  "name": "T03_evidence_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "e5dfa8a1-c8ae-4810-83d5-70c9b91d6837",
+    "chapterId": "9e73faa6-5713-4478-be67-9be595d7116d",
+    "topicId": "bdcb34d6-bd25-406b-9f2d-fc006506cb5c",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về giá thành thực tế và chi phí sản xuất chung, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "9ec1025b-1a1b-4700-be1a-8e133d691820"
+  },
+  "source_sha256": "0504b966ce1054e32d912c9c99ce66e98ebae33fbf11f063e44d4caba8b8399a",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 284,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:10:40.887026+00:00",
+  "status": "COMPLETED",
+  "jobId": "174bfff5-6690-4d56-8623-fd7ae4dab500",
+  "startedAt": "2026-12-28T10:10:49.089677Z",
+  "completedAt": "2026-12-28T10:10:57.906423Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "174bfff5-6690-4d56-8623-fd7ae4dab500",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 874,
+    "contextCharacters": 874,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 874
+      }
+    ],
+    "createdAt": "2026-12-28T10:10:49.093602Z"
+  },
+  "questions": [
+    {
+      "question": "Tại sao phải xử lí chênh lệch giữa chi phí sản xuất chung thực tế và chi phí sản xuất chung tạm phân bổ cuối kỳ kế toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì chi phí sản xuất chung tạm phân bổ là chi phí ước tính, cần điều chỉnh để phản ánh chính xác chi phí thực tế."
+        },
+        {
+          "label": "B",
+          "content": "Vì chi phí sản xuất chung thực tế luôn thấp hơn chi phí tạm phân bổ."
+        },
+        {
+          "label": "C",
+          "content": "Vì chi phí sản xuất chung tạm phân bổ không ảnh hưởng đến giá thành sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Vì chi phí sản xuất chung thực tế không cần tính vào giá thành sản phẩm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, \"chi phí sản xuất chung được sử dụng để tính giá thành... chỉ là chi phí sản xuất chung ước tính\" nên \"đến cuối kỳ kế toán, khi đã xác định được chi phí sản xuất chung thực tế thì phải tiến hành xử lí chênh lệch\". Điều này nhằm đảm bảo giá thành phản ánh đúng chi phí thực tế."
+    },
+    {
+      "question": "Trong bảng giá thành thực tế, hệ số của sản phẩm Y là 1,2. Ý nghĩa của hệ số này là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số phản ánh mức độ tiêu hao chi phí sản xuất chung của sản phẩm Y so với sản phẩm X."
+        },
+        {
+          "label": "B",
+          "content": "Hệ số thể hiện số lượng sản phẩm Y sản xuất được trong kỳ."
+        },
+        {
+          "label": "C",
+          "content": "Hệ số dùng để tính giá thành sản phẩm X."
+        },
+        {
+          "label": "D",
+          "content": "Hệ số biểu thị chi phí nguyên vật liệu của sản phẩm Y."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tài liệu ghi rõ \"Sản phẩm Y Hệ số 1,2\" và trong ngữ cảnh này, hệ số dùng để phân bổ chi phí sản xuất chung theo mức độ tiêu hao, tức là \"hệ số phản ánh mức độ tiêu hao chi phí sản xuất chung của sản phẩm Y so với sản phẩm X\"."
+    },
+    {
+      "question": "Quy trình tính giá thành theo công việc sử dụng chi phí sản xuất chung tạm phân bổ có ưu điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp thông tin giá thành kịp thời trong kỳ kế toán."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ hoàn toàn sai lệch chi phí sản xuất chung."
+        },
+        {
+          "label": "C",
+          "content": "Không cần xử lí chênh lệch chi phí cuối kỳ."
+        },
+        {
+          "label": "D",
+          "content": "Giảm chi phí sản xuất chung thực tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo đoạn văn, \"Qui trình tính giá thành ở trên sẽ cung cấp thông tin\" tức là quy trình sử dụng chi phí tạm phân bổ giúp có thông tin giá thành trong kỳ, mặc dù vẫn phải xử lí chênh lệch cuối kỳ."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1762,
+    "output_tokens_estimate": 906,
+    "cost_usd_estimate": 0.0037702,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "T01_cosine_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "450f5057-8e57-46aa-8266-839e127ba16b"
+  },
+  "source_sha256": "545ab5b1b6c79303edd97c96537d295d090cb32de4b3e803c9a7c2811c535380",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:34:59.609134+00:00",
+  "status": "COMPLETED",
+  "jobId": "c1f43e79-85fa-4586-af96-6a433ebffb5b",
+  "startedAt": "2026-12-28T09:35:17.664472Z",
+  "completedAt": "2026-12-28T09:35:24.375172Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (stack) hoạt động theo nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO)"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc Last In First Out (LIFO), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước tiên."
+    },
+    {
+      "question": "Trong hàng đợi (queue), thao tác nào dùng để thêm phần tử vào hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Pop"
+        },
+        {
+          "label": "B",
+          "content": "Push"
+        },
+        {
+          "label": "C",
+          "content": "Enqueue"
+        },
+        {
+          "label": "D",
+          "content": "Dequeue"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thao tác Enqueue dùng để thêm phần tử vào cuối hàng đợi, trong khi Dequeue dùng để lấy phần tử ở đầu hàng đợi ra."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa ngăn xếp và hàng đợi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp sử dụng FIFO, hàng đợi sử dụng LIFO"
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp sử dụng LIFO, hàng đợi sử dụng FIFO"
+        },
+        {
+          "label": "C",
+          "content": "Cả hai đều sử dụng FIFO"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều sử dụng LIFO"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), còn hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out). Đây là điểm khác biệt cơ bản giữa hai cấu trúc dữ liệu này."
+    }
+  ],
+  "trace": {
+    "jobId": "c1f43e79-85fa-4586-af96-6a433ebffb5b",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 945,
+    "contextCharacters": 945,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 945
+      }
+    ],
+    "createdAt": "2026-12-28T09:35:17.670259Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1023,
+    "output_tokens_estimate": 614,
+    "cost_usd_estimate": 0.0024352999999999996,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

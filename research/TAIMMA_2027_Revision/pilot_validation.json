@@ -1,0 +1,27 @@
+{
+  "jobs": 9,
+  "requested": 27,
+  "returned": 27,
+  "structural_invalid": 0,
+  "exact_duplicate_excess": 6,
+  "repeated_stems": {
+    "ngăn xếp stack khác hàng đợi queue ở điểm nào sau đây": 2,
+    "phép toán nào sau đây không phải là phép toán cơ bản của ngăn xếp": 2,
+    "ngăn xếp stack hoạt động theo nguyên tắc nào sau đây": 3,
+    "điểm khác biệt cơ bản giữa ngăn xếp và hàng đợi là gì": 2,
+    "ngăn xếp stack có đặc điểm nào sau đây": 2
+  },
+  "answer_position": {
+    "B": 17,
+    "C": 8,
+    "D": 1,
+    "A": 1
+  },
+  "provider_model_counts": [
+    [
+      "OPENAI",
+      "gpt-4.1-mini"
+    ]
+  ],
+  "invalid": []
+}

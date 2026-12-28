@@ -1,0 +1,138 @@
+{
+  "name": "T02_aspect_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "128e6c51-098a-4b2d-9b5d-ef4eb44484af"
+  },
+  "source_sha256": "9ea926d8aa01df3617ec8ec30dc6807807936895f09b6242e51d37b3ea563e35",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 156,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:13.095207+00:00",
+  "status": "COMPLETED",
+  "jobId": "fdf35565-2c01-4b6f-b41f-05c7ab6ce649",
+  "startedAt": "2026-12-28T10:09:12.925664Z",
+  "completedAt": "2026-12-28T10:09:22.667083Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "fdf35565-2c01-4b6f-b41f-05c7ab6ce649",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 589,
+    "contextCharacters": 589,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 589
+      }
+    ],
+    "createdAt": "2026-12-28T10:09:12.930488Z"
+  },
+  "questions": [
+    {
+      "question": "Tại sao mẫu tham gia trong hình thức thảo luận nhóm không thể đại diện cho toàn bộ khách hàng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì số lượng người tham gia quá lớn và khó kiểm soát."
+        },
+        {
+          "label": "B",
+          "content": "Vì những người tham gia không được chọn theo mẫu ngẫu nhiên."
+        },
+        {
+          "label": "C",
+          "content": "Vì các câu hỏi khảo sát không rõ ràng."
+        },
+        {
+          "label": "D",
+          "content": "Vì thời gian thảo luận quá ngắn không đủ để thu thập dữ liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mẫu tham gia trong thảo luận nhóm thường không được chọn theo phương pháp ngẫu nhiên nên không thể đại diện cho toàn bộ khách hàng, dẫn đến kết quả không thể khái quát hóa cho nhóm lớn hơn."
+    },
+    {
+      "question": "Điểm yếu chính của phương pháp thảo luận nhóm trong khảo sát thị trường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khó thu thập ý kiến đa dạng từ khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí thực hiện quá cao."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu không đại diện nên kết quả không thể suy rộng ra tổng thể."
+        },
+        {
+          "label": "D",
+          "content": "Người tham gia không có kiến thức về sản phẩm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Do mẫu tham gia không đại diện cho toàn bộ khách hàng, kết quả từ thảo luận nhóm không thể được suy rộng ra cho toàn bộ thị trường, đây là điểm yếu chính của phương pháp này."
+    },
+    {
+      "question": "Khi nào kết quả từ mẫu thảo luận nhóm có thể được áp dụng rộng rãi cho thị trường lớn hơn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi mẫu được chọn ngẫu nhiên và đại diện cho thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Khi số lượng người tham gia thảo luận nhóm lớn hơn 100 người."
+        },
+        {
+          "label": "C",
+          "content": "Khi các câu hỏi khảo sát được thiết kế kỹ lưỡng."
+        },
+        {
+          "label": "D",
+          "content": "Khi nhóm thảo luận diễn ra trong thời gian dài hơn một giờ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Để kết quả khảo sát từ thảo luận nhóm có thể áp dụng rộng rãi, mẫu tham gia phải được chọn theo phương pháp ngẫu nhiên và đại diện cho toàn bộ thị trường mục tiêu."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 801,
+    "output_tokens_estimate": 753,
+    "cost_usd_estimate": 0.0026690999999999998,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

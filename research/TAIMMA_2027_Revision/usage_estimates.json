@@ -1,0 +1,11 @@
+{
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "completed_jobs": 20,
+  "questions_returned": 60,
+  "input_tokens_estimate": 26328,
+  "output_tokens_estimate": 15863,
+  "cost_usd_estimate": 0.062846,
+  "scope": "This experiment folder only; provider usage/billing is not exposed by AI job API.",
+  "updated_at": "2026-12-28T10:14:03.905777+00:00"
+}

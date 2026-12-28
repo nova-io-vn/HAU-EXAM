@@ -1,0 +1,138 @@
+{
+  "name": "T03_cosine_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "e5dfa8a1-c8ae-4810-83d5-70c9b91d6837",
+    "chapterId": "9e73faa6-5713-4478-be67-9be595d7116d",
+    "topicId": "bdcb34d6-bd25-406b-9f2d-fc006506cb5c",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về giá thành thực tế và chi phí sản xuất chung, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "8c73a49f-26d8-4805-9fab-a86ef2a213e5"
+  },
+  "source_sha256": "f669f71364da7b2d509030c7c2fca8e9ff9e881849a53edbebbe57585b70cfc0",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 165,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:43.108497+00:00",
+  "status": "COMPLETED",
+  "jobId": "8d39ab0d-bc84-42c2-83d7-aeff8e937ca0",
+  "startedAt": "2026-12-28T10:10:00.966310Z",
+  "completedAt": "2026-12-28T10:10:09.842353Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "8d39ab0d-bc84-42c2-83d7-aeff8e937ca0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 569,
+    "contextCharacters": 569,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 569
+      }
+    ],
+    "createdAt": "2026-12-28T10:10:00.972305Z"
+  },
+  "questions": [
+    {
+      "question": "Chi phí sản xuất chung thực tế khác với chi phí sản xuất chung tạm phân bổ vì lý do nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí sản xuất chung thực tế được xác định sau khi kết thúc kỳ kế toán, còn chi phí tạm phân bổ là ước tính trước đó."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí sản xuất chung tạm phân bổ luôn lớn hơn chi phí thực tế."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí sản xuất chung thực tế không bao gồm chi phí nhân công."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí sản xuất chung tạm phân bổ chỉ áp dụng cho sản phẩm hoàn thành."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chi phí sản xuất chung tạm phân bổ là chi phí ước tính dùng để tính giá thành trong kỳ, còn chi phí sản xuất chung thực tế được xác định chính xác sau khi kết thúc kỳ kế toán. Do đó, sự chênh lệch giữa hai loại chi phí này là khách quan và cần được xử lý."
+    },
+    {
+      "question": "Nếu phân xưởng 2 có 6.800 giờ công và chi phí sản xuất chung thực tế là 160.500.000đ, tỷ lệ phân bổ chi phí sản xuất chung thực tế ở phân xưởng 2 được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỷ lệ phân bổ = Chi phí sản xuất chung thực tế / Tổng số giờ công của phân xưởng 2."
+        },
+        {
+          "label": "B",
+          "content": "Tỷ lệ phân bổ = Tổng số giờ công của phân xưởng 2 / Chi phí sản xuất chung thực tế."
+        },
+        {
+          "label": "C",
+          "content": "Tỷ lệ phân bổ = Chi phí sản xuất chung tạm phân bổ x 6.800 giờ."
+        },
+        {
+          "label": "D",
+          "content": "Tỷ lệ phân bổ = Chi phí sản xuất chung thực tế x Tổng số giờ công của phân xưởng 2."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tỷ lệ phân bổ chi phí sản xuất chung thực tế được tính bằng cách lấy chi phí sản xuất chung thực tế chia cho tổng số giờ công của phân xưởng đó, nhằm xác định chi phí trên mỗi giờ công."
+    },
+    {
+      "question": "Khi phát hiện chênh lệch giữa chi phí sản xuất chung thực tế và chi phí sản xuất chung tạm phân bổ, doanh nghiệp cần thực hiện bước nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xử lý chênh lệch chi phí để điều chỉnh giá thành sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Bỏ qua chênh lệch vì không ảnh hưởng đến báo cáo tài chính."
+        },
+        {
+          "label": "C",
+          "content": "Tăng chi phí sản xuất chung tạm phân bổ lên bằng chi phí thực tế."
+        },
+        {
+          "label": "D",
+          "content": "Chuyển toàn bộ chi phí sang chi phí quản lý doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chênh lệch giữa chi phí sản xuất chung thực tế và tạm phân bổ là khách quan và cần được xử lý để đảm bảo giá thành sản phẩm phản ánh đúng chi phí thực tế, từ đó giúp doanh nghiệp quản lý và báo cáo chính xác."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 809,
+    "output_tokens_estimate": 948,
+    "cost_usd_estimate": 0.0032207,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

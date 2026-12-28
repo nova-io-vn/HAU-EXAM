@@ -1,0 +1,130 @@
+{
+  "name": "T02_bm25_1",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "6a94d895-88b3-48e5-84ad-f35650bc7f91"
+  },
+  "source_sha256": "48b358ad9d9eb97c1581803e8dd03a6aa664c25cf9603d2fe0d023195217f9dc",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:35:28.253807+00:00",
+  "status": "COMPLETED",
+  "jobId": "ded1c3ff-0c89-4612-ab3d-5e63762e05cc",
+  "startedAt": "2026-12-28T09:35:43.408938Z",
+  "completedAt": "2026-12-28T09:35:51.002422Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Tại sao mẫu khảo sát không đại diện có thể vẫn mang lại những ý tưởng mới cho công ty?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mẫu khảo sát không đại diện giúp tiết kiệm chi phí nghiên cứu."
+        },
+        {
+          "label": "B",
+          "content": "Vì mẫu khảo sát không đại diện có thể phản ánh các nhu cầu đặc thù và sáng tạo."
+        },
+        {
+          "label": "C",
+          "content": "Vì mẫu khảo sát không đại diện luôn có số lượng người tham gia lớn."
+        },
+        {
+          "label": "D",
+          "content": "Vì mẫu khảo sát không đại diện giúp công ty tránh được các câu hỏi khó."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mặc dù mẫu khảo sát không đại diện không có tính khoa học cao, nhưng nó có thể phản ánh các nhu cầu đặc thù, dẫn đến những ý tưởng sáng tạo và sản phẩm mới cho công ty."
+    },
+    {
+      "question": "Một trong những phương pháp các công ty sử dụng để sáng tạo ý tưởng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổ chức các ủy ban tư vấn khách hàng để thảo luận thường xuyên."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ dựa vào dữ liệu bán hàng cũ."
+        },
+        {
+          "label": "C",
+          "content": "Không hỏi ý kiến khách hàng để tránh bị ảnh hưởng."
+        },
+        {
+          "label": "D",
+          "content": "Tuyển dụng nhân viên mới mà không khảo sát thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Các công ty thành lập các ủy ban tư vấn khách hàng để gặp gỡ và thảo luận về nhu cầu, mong muốn cũng như các vấn đề khách hàng đang gặp phải, từ đó sáng tạo ra ý tưởng mới."
+    },
+    {
+      "question": "Tại sao các cuộc điều tra thường bao gồm cả câu hỏi đóng và mở?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giới hạn số lượng câu trả lời của người tham gia."
+        },
+        {
+          "label": "B",
+          "content": "Để người tham gia có cơ hội cung cấp thêm thông tin chi tiết."
+        },
+        {
+          "label": "C",
+          "content": "Để giảm thời gian khảo sát xuống tối đa."
+        },
+        {
+          "label": "D",
+          "content": "Để tránh người tham gia trả lời sai."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Câu hỏi đóng giúp thu thập dữ liệu có cấu trúc, trong khi câu hỏi mở cho phép người tham gia cung cấp thêm thông tin chi tiết và ý kiến cá nhân, giúp công ty hiểu rõ hơn về nhu cầu khách hàng."
+    }
+  ],
+  "trace": {
+    "jobId": "ded1c3ff-0c89-4612-ab3d-5e63762e05cc",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 872,
+    "contextCharacters": 872,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 872
+      }
+    ],
+    "createdAt": "2026-12-28T09:35:43.415443Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 864,
+    "output_tokens_estimate": 765,
+    "cost_usd_estimate": 0.0027468,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

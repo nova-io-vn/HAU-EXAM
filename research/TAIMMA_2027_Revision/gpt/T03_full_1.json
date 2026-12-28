@@ -1,0 +1,138 @@
+{
+  "name": "T03_full_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "e5dfa8a1-c8ae-4810-83d5-70c9b91d6837",
+    "chapterId": "9e73faa6-5713-4478-be67-9be595d7116d",
+    "topicId": "bdcb34d6-bd25-406b-9f2d-fc006506cb5c",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về giá thành thực tế và chi phí sản xuất chung, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "cce1216b-4b21-48b0-8a28-4dd198f0787c"
+  },
+  "source_sha256": "ae575ee1e890e8c5a7a21807039e67540ef7f15673ca2c44ed85f0b0d85a6797",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 2856,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:10:41.453551+00:00",
+  "status": "COMPLETED",
+  "jobId": "1d64d12b-1433-4cc2-95b8-c36dd51c26c0",
+  "startedAt": "2026-12-28T10:10:57.916975Z",
+  "completedAt": "2026-12-28T10:11:06.946126Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "1d64d12b-1433-4cc2-95b8-c36dd51c26c0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 9355,
+    "contextCharacters": 9355,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 9355
+      }
+    ],
+    "createdAt": "2026-12-28T10:10:57.925454Z"
+  },
+  "questions": [
+    {
+      "question": "Trong phương pháp tạm phân bổ chi phí sản xuất chung, tỷ lệ phân bổ chi phí sản xuất chung được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng chi phí sản xuất chung thực tế chia cho tổng mức hoạt động thực tế."
+        },
+        {
+          "label": "B",
+          "content": "Tổng chi phí sản xuất chung dự toán chia cho tổng mức hoạt động dự toán."
+        },
+        {
+          "label": "C",
+          "content": "Tổng chi phí nguyên vật liệu trực tiếp chia cho tổng chi phí nhân công trực tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Tổng chi phí sản xuất chung thực tế chia cho tổng chi phí sản xuất chung dự toán."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tỷ lệ phân bổ chi phí sản xuất chung trong phương pháp tạm phân bổ được tính dựa trên chi phí sản xuất chung dự toán chia cho mức hoạt động dự toán, nhằm phân bổ chi phí ước tính cho từng đơn hàng hoặc sản phẩm khi chưa có chi phí thực tế đầy đủ."
+    },
+    {
+      "question": "Khi chi phí sản xuất chung thực tế lớn hơn chi phí sản xuất chung ước tính tạm phân bổ, kế toán cần thực hiện điều chỉnh như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Điều chỉnh giảm chi phí sản xuất chung trên phiếu tính giá thành."
+        },
+        {
+          "label": "B",
+          "content": "Không cần điều chỉnh vì đây là sự chênh lệch khách quan."
+        },
+        {
+          "label": "C",
+          "content": "Điều chỉnh tăng (ghi dương) phần chi phí sản xuất chung còn thiếu trên phiếu tính giá thành và tính lại giá thành sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Chuyển toàn bộ chi phí sản xuất chung sang chi phí quản lý doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chi phí sản xuất chung thực tế lớn hơn chi phí ước tính tạm phân bổ, kế toán phải điều chỉnh tăng phần chi phí còn thiếu trên phiếu tính giá thành để phản ánh chính xác chi phí sản xuất, đồng thời tính lại giá thành sản phẩm."
+    },
+    {
+      "question": "Trong ví dụ về phân xưởng 2, nếu số giờ máy thực tế là 6.800 giờ và chi phí sản xuất chung thực tế là 160.500.000 đồng, tỷ lệ phân bổ chi phí sản xuất chung thực tế ở phân xưởng 2 là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "23.000 đồng/giờ máy hoạt động."
+        },
+        {
+          "label": "B",
+          "content": "23.602 đồng/giờ máy hoạt động."
+        },
+        {
+          "label": "C",
+          "content": "24.000 đồng/giờ máy hoạt động."
+        },
+        {
+          "label": "D",
+          "content": "22.500 đồng/giờ máy hoạt động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tỷ lệ phân bổ chi phí sản xuất chung thực tế = Chi phí sản xuất chung thực tế / Số giờ máy thực tế = 160.500.000 đồng / 6.800 giờ = 23.602 đồng/giờ máy hoạt động."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 4174,
+    "output_tokens_estimate": 906,
+    "cost_usd_estimate": 0.005458599999999999,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

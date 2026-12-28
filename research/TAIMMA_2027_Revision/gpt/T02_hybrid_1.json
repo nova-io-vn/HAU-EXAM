@@ -1,0 +1,138 @@
+{
+  "name": "T02_hybrid_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "2bdeec5d-f07c-45b8-9d44-7bf12992a2aa"
+  },
+  "source_sha256": "7e29a60444a4ae25c7d69034b6cd804578097222547e52e74fd25f68f0d5d43e",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 235,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:08:43.793200+00:00",
+  "status": "COMPLETED",
+  "jobId": "fb35a645-c323-4726-8b1e-c60441609471",
+  "startedAt": "2026-12-28T10:08:43.542053Z",
+  "completedAt": "2026-12-28T10:08:51.567944Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "fb35a645-c323-4726-8b1e-c60441609471",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 903,
+    "contextCharacters": 903,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 903
+      }
+    ],
+    "createdAt": "2026-12-28T10:08:43.547763Z"
+  },
+  "questions": [
+    {
+      "question": "Tính đại diện của mẫu khảo sát thị trường được quyết định chủ yếu bởi yếu tố nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mục đích và cách thức tiến hành cuộc điều tra"
+        },
+        {
+          "label": "B",
+          "content": "Số lượng người tham gia khảo sát"
+        },
+        {
+          "label": "C",
+          "content": "Thời gian tiến hành khảo sát"
+        },
+        {
+          "label": "D",
+          "content": "Địa điểm tiến hành khảo sát"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chất lượng thông tin của cuộc điều tra chủ yếu được quyết định bởi mục đích và cách thức tiến hành cuộc điều tra, vì điều này ảnh hưởng đến tính đại diện và độ tin cậy của mẫu khảo sát."
+    },
+    {
+      "question": "Tại sao các cuộc khảo sát qua hộp thư truyền hình hay bình chọn tạp chí thường không đáng tin cậy trong việc đại diện cho tổng thể dân cư?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do số lượng người tham gia quá ít"
+        },
+        {
+          "label": "B",
+          "content": "Do người tham gia là cuộc bỏ phiếu tự chọn, không đại diện cho mẫu ngẫu nhiên"
+        },
+        {
+          "label": "C",
+          "content": "Do khảo sát không có câu hỏi phù hợp"
+        },
+        {
+          "label": "D",
+          "content": "Do khảo sát được tiến hành quá nhanh"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Các cuộc khảo sát qua hộp thư truyền hình hay bình chọn tạp chí thường là cuộc bỏ phiếu tự chọn, nghĩa là người tham gia không được chọn ngẫu nhiên nên không đại diện cho tổng thể."
+    },
+    {
+      "question": "Điểm yếu lớn nhất của nhóm thảo luận trong khảo sát thị trường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí tổ chức nhóm thảo luận quá cao"
+        },
+        {
+          "label": "B",
+          "content": "Người tham gia không đại diện cho mẫu ngẫu nhiên, kết quả không thể khái quát hóa cho nhóm lớn hơn"
+        },
+        {
+          "label": "C",
+          "content": "Khó thu thập ý kiến đa chiều từ người tham gia"
+        },
+        {
+          "label": "D",
+          "content": "Thời gian thảo luận quá ngắn, không đủ để khai thác thông tin"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Điểm yếu của nhóm thảo luận là do người tham gia không đại diện cho mẫu ngẫu nhiên nên kết quả không thể suy rộng ra cho tổng thể lớn hơn."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 899,
+    "output_tokens_estimate": 725,
+    "cost_usd_estimate": 0.0026593,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

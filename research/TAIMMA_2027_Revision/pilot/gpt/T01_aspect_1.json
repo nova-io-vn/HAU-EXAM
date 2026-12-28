@@ -1,0 +1,130 @@
+{
+  "name": "T01_aspect_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "d858c988-4701-4b27-8c4e-dfc2c13d6c55"
+  },
+  "source_sha256": "94376ec58b007fa665c3ec05af094568dcc33d9892d35d96511fde606478b95b",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:35:27.784276+00:00",
+  "status": "COMPLETED",
+  "jobId": "7b69618f-8909-494a-890e-3ba9f484cad3",
+  "startedAt": "2026-12-28T09:35:35.020451Z",
+  "completedAt": "2026-12-28T09:35:43.396230Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (stack) khác hàng đợi (queue) ở điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp truy cập phần tử theo nguyên tắc FIFO, hàng đợi theo nguyên tắc LIFO."
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp truy cập phần tử theo nguyên tắc LIFO, hàng đợi theo nguyên tắc FIFO."
+        },
+        {
+          "label": "C",
+          "content": "Ngăn xếp và hàng đợi đều truy cập phần tử theo nguyên tắc FIFO."
+        },
+        {
+          "label": "D",
+          "content": "Ngăn xếp và hàng đợi đều truy cập phần tử theo nguyên tắc LIFO."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp (stack) hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên. Ngược lại, hàng đợi (queue) hoạt động theo nguyên tắc FIFO (First In First Out), phần tử được thêm vào trước sẽ được lấy ra trước."
+    },
+    {
+      "question": "Khi nào nên sử dụng hàng đợi thay vì ngăn xếp trong giải thuật?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự ngược lại với thứ tự nhập."
+        },
+        {
+          "label": "B",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự nhập vào."
+        },
+        {
+          "label": "C",
+          "content": "Khi cần truy cập ngẫu nhiên các phần tử trong danh sách."
+        },
+        {
+          "label": "D",
+          "content": "Khi cần lưu trữ dữ liệu tạm thời mà không quan tâm thứ tự."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi được sử dụng khi cần xử lý các tác vụ theo thứ tự nhập vào (FIFO), ví dụ như xử lý các yêu cầu trong hệ thống hoặc các tác vụ theo thứ tự thời gian. Ngược lại, ngăn xếp dùng khi cần xử lý theo thứ tự ngược lại (LIFO)."
+    },
+    {
+      "question": "Phép toán nào sau đây không phải là phép toán cơ bản của ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Push"
+        },
+        {
+          "label": "B",
+          "content": "Pop"
+        },
+        {
+          "label": "C",
+          "content": "Enqueue"
+        },
+        {
+          "label": "D",
+          "content": "Peek (Top)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Phép toán Enqueue là phép thêm phần tử vào hàng đợi, không phải ngăn xếp. Ngăn xếp có các phép toán cơ bản là Push (thêm phần tử), Pop (lấy phần tử ra), và Peek hoặc Top (xem phần tử trên cùng mà không lấy ra)."
+    }
+  ],
+  "trace": {
+    "jobId": "7b69618f-8909-494a-890e-3ba9f484cad3",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 923,
+    "contextCharacters": 923,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 923
+      }
+    ],
+    "createdAt": "2026-12-28T09:35:35.027193Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1012,
+    "output_tokens_estimate": 815,
+    "cost_usd_estimate": 0.0029904000000000003,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": "T04_bm25_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "2b442544-769c-4ed9-a807-5f08361323a9"
+  },
+  "source_sha256": "059d8e2184a25fc93e777a57445933576c8251494c0647e4fbcef472beddde71",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 248,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:37.731262+00:00",
+  "status": "COMPLETED",
+  "jobId": "24a8f7af-a11b-4e4a-980b-7edd8abaa121",
+  "questions": [
+    {
+      "question": "Điều gì ảnh hưởng đến xu hướng cuộc sống số của một người trên mạng xã hội?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Số lượng bạn bè trên mạng xã hội"
+        },
+        {
+          "label": "B",
+          "content": "Lĩnh vực và loại phương tiện truyền thông xã hội mà người đó tham gia"
+        },
+        {
+          "label": "C",
+          "content": "Thời gian sử dụng mạng xã hội mỗi ngày"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng bài đăng được chia sẻ trong một tháng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Xu hướng cuộc sống số phụ thuộc vào lĩnh vực của các phương tiện truyền thông xã hội mà một người tham gia, bao gồm các bài đăng, cập nhật trạng thái, hình ảnh và sự kiện liên quan đến lĩnh vực đó."
+    },
+    {
+      "question": "Tại sao việc tạo ra một tên thương hiệu số riêng biệt trên mạng xã hội lại quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp người khác dễ dàng nhận diện bản sắc vật lý của bạn"
+        },
+        {
+          "label": "B",
+          "content": "Tăng số lượng bạn bè và người theo dõi"
+        },
+        {
+          "label": "C",
+          "content": "Giúp bạn tránh bị các nhà tuyển dụng tương lai phát hiện"
+        },
+        {
+          "label": "D",
+          "content": "Giúp bạn đăng tải nhiều nội dung hơn trên mạng xã hội"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc tạo ra một tên thương hiệu số riêng biệt giúp người khác dễ dàng nhận diện bản sắc vật lý của bạn, đồng thời cân bằng giữa tính bảo mật riêng tư và sự được nhận biết."
+    },
+    {
+      "question": "Khi bạn tiếp tục tham gia các mạng xã hội như Facebook hay YouTube, điều gì sẽ xảy ra với dấu chân xã hội của bạn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dấu chân xã hội sẽ bị xóa tự động sau một thời gian"
+        },
+        {
+          "label": "B",
+          "content": "Bạn sẽ không để lại bất kỳ dấu vết nào trên mạng xã hội"
+        },
+        {
+          "label": "C",
+          "content": "Bạn sẽ để lại dấu chân và xu hướng hoạt động trên mạng xã hội"
+        },
+        {
+          "label": "D",
+          "content": "Dấu chân xã hội chỉ xuất hiện khi bạn chia sẻ hình ảnh"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi bạn tiếp tục tham gia các mạng xã hội, bạn sẽ để lại dấu chân và xu hướng hoạt động, thể hiện sự tương tác và sự hiện diện của bạn trên các nền tảng này."
+    }
+  ],
+  "trace": {
+    "jobId": "24a8f7af-a11b-4e4a-980b-7edd8abaa121",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 939,
+    "contextCharacters": 939,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 939
+      }
+    ],
+    "createdAt": "2026-12-28T10:11:37.485759Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 916,
+    "output_tokens_estimate": 737,
+    "cost_usd_estimate": 0.0027048,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

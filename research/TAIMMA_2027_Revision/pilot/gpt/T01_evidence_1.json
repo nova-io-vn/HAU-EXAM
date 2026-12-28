@@ -1,0 +1,130 @@
+{
+  "name": "T01_evidence_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "d858c988-4701-4b27-8c4e-dfc2c13d6c55"
+  },
+  "source_sha256": "94376ec58b007fa665c3ec05af094568dcc33d9892d35d96511fde606478b95b",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:33:59.602331+00:00",
+  "status": "COMPLETED",
+  "jobId": "376c6a8c-8362-4631-aeda-6fe8857e27dd",
+  "startedAt": "2026-12-28T09:34:15.778784Z",
+  "completedAt": "2026-12-28T09:34:24.031400Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (stack) khác hàng đợi (queue) ở điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp truy cập phần tử theo nguyên tắc FIFO, hàng đợi theo LIFO."
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp truy cập phần tử theo nguyên tắc LIFO, hàng đợi theo FIFO."
+        },
+        {
+          "label": "C",
+          "content": "Ngăn xếp và hàng đợi đều truy cập phần tử theo nguyên tắc FIFO."
+        },
+        {
+          "label": "D",
+          "content": "Ngăn xếp và hàng đợi đều truy cập phần tử theo nguyên tắc LIFO."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, ngăn xếp là kiểu dữ liệu trừu tượng với phép toán truy cập phần tử theo nguyên tắc LIFO (Last In First Out), trong khi hàng đợi truy cập theo nguyên tắc FIFO (First In First Out). Câu trích dẫn: \"Ngăn xếp, hàng đợi là các kiểu dữ liệu trừu tượng với các phép toán đặc trưng khác nhau.\" Điều này chứng minh sự khác biệt cơ bản trong cách truy cập phần tử giữa hai cấu trúc."
+    },
+    {
+      "question": "Trong ngăn xếp, phép toán nào sau đây dùng để loại bỏ phần tử ở đầu ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Push"
+        },
+        {
+          "label": "B",
+          "content": "Pop"
+        },
+        {
+          "label": "C",
+          "content": "Enqueue"
+        },
+        {
+          "label": "D",
+          "content": "Dequeue"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phép toán Pop được dùng để loại bỏ phần tử ở đầu ngăn xếp theo nguyên tắc LIFO. Tài liệu có đoạn: \"Ngăn xếp, hàng đợi là các kiểu dữ liệu trừu tượng với các phép toán đặc trưng khác nhau,\" trong đó Pop là phép toán đặc trưng của ngăn xếp để lấy phần tử ra."
+    },
+    {
+      "question": "Tại sao mảng không phải lúc nào cũng phù hợp để cài đặt ngăn xếp hoặc hàng đợi trong các bài toán có dữ liệu lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mảng không cho phép truy cập trực tiếp vào phần tử."
+        },
+        {
+          "label": "B",
+          "content": "Vì mảng có số lượng phần tử không thay đổi, gây thừa hoặc thiếu bộ nhớ."
+        },
+        {
+          "label": "C",
+          "content": "Vì mảng không hỗ trợ các phép toán push và pop."
+        },
+        {
+          "label": "D",
+          "content": "Vì mảng không thể lưu trữ dữ liệu kiểu trừu tượng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tài liệu nêu rõ: \"Hạn chế lớn nhất của mảng là số lượng phần tử không thay đổi gây nên hiện tượng thừa bộ nhớ trong một số trường hợp và thiếu bộ nhớ trong một số trường hợp khác.\" Điều này làm cho mảng không phải lúc nào cũng phù hợp để cài đặt ngăn xếp hoặc hàng đợi khi dữ liệu lớn."
+    }
+  ],
+  "trace": {
+    "jobId": "376c6a8c-8362-4631-aeda-6fe8857e27dd",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 923,
+    "contextCharacters": 923,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 923
+      }
+    ],
+    "createdAt": "2026-12-28T09:34:15.786290Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1816,
+    "output_tokens_estimate": 904,
+    "cost_usd_estimate": 0.0038023999999999996,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

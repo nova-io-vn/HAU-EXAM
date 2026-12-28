@@ -1,0 +1,135 @@
+{
+  "name": "T04_dense_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "1c51210b-3fc3-488d-87c7-c33e114ec50d"
+  },
+  "source_sha256": "b81fa3f963a349a03638eb94ae7811e71f4c094f1041b43c7c87a9174389ddea",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 238,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:38.204094+00:00",
+  "status": "COMPLETED",
+  "jobId": "615cfec6-6b66-469b-bcef-9a80f6e60488",
+  "questions": [
+    {
+      "question": "Người tiêu dùng xã hội (social consumer) được hiểu là gì trong môi trường số?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Người chỉ sử dụng mạng xã hội để giải trí."
+        },
+        {
+          "label": "B",
+          "content": "Người chia sẻ thông tin và tương tác qua ngôn ngữ, hình ảnh, âm thanh và video trên mạng xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Người chỉ đọc thông tin mà không tham gia tương tác trên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Người dùng thiết bị công nghệ nhưng không sử dụng mạng xã hội."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Người tiêu dùng xã hội là những người tạo nên bản sắc xã hội của mình thông qua việc chia sẻ và tương tác với ngôn ngữ, hình ảnh, âm thanh và video trên các nền tảng mạng xã hội."
+    },
+    {
+      "question": "Trong một ngày, người dùng mạng xã hội có thể tiếp xúc với những loại nội dung nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ các bài viết văn bản."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ hình ảnh và video."
+        },
+        {
+          "label": "C",
+          "content": "Ngôn ngữ, hình ảnh, âm thanh và video trên nhiều thiết bị và kênh khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ các thông tin thời tiết và thời sự."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Người dùng mạng xã hội tiếp xúc với đa dạng các loại nội dung như ngôn ngữ, hình ảnh, âm thanh và video trên nhiều thiết bị và kênh khác nhau trong ngày."
+    },
+    {
+      "question": "Tại sao việc chia sẻ thông tin trên mạng xã hội lại giúp chúng ta giới thiệu về bản thân?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì chỉ có thể chia sẻ thông tin cá nhân trên mạng xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Vì các hoạt động trực tuyến và thông tin chia sẻ tạo nên bản sắc xã hội của mỗi người."
+        },
+        {
+          "label": "C",
+          "content": "Vì mạng xã hội bắt buộc người dùng phải giới thiệu về mình."
+        },
+        {
+          "label": "D",
+          "content": "Vì chỉ có video mới thể hiện được con người thật của chúng ta."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc chia sẻ thông tin và hoạt động trực tuyến trên mạng xã hội giúp tạo nên bản sắc xã hội, từ đó giới thiệu về chính mình với người khác."
+    }
+  ],
+  "trace": {
+    "jobId": "615cfec6-6b66-469b-bcef-9a80f6e60488",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 916,
+    "contextCharacters": 916,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 916
+      }
+    ],
+    "createdAt": "2026-12-28T10:11:46.074747Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 906,
+    "output_tokens_estimate": 760,
+    "cost_usd_estimate": 0.0027622,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

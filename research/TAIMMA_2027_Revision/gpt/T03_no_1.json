@@ -1,0 +1,131 @@
+{
+  "name": "T03_no_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "e5dfa8a1-c8ae-4810-83d5-70c9b91d6837",
+    "chapterId": "9e73faa6-5713-4478-be67-9be595d7116d",
+    "topicId": "bdcb34d6-bd25-406b-9f2d-fc006506cb5c",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về giá thành thực tế và chi phí sản xuất chung, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "NO_CONTEXT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2
+  },
+  "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 0,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:42.483134+00:00",
+  "status": "COMPLETED",
+  "jobId": "b683be53-d1db-4eaa-be4e-f24847ea0df0",
+  "startedAt": "2026-12-28T10:09:51.581055Z",
+  "completedAt": "2026-12-28T10:10:00.953032Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "b683be53-d1db-4eaa-be4e-f24847ea0df0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T10:09:51.584851Z"
+  },
+  "questions": [
+    {
+      "question": "Giá thành thực tế được xác định như thế nào trong quá trình sản xuất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng chi phí nguyên vật liệu trực tiếp và chi phí nhân công trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng chi phí sản xuất chung cộng với chi phí nguyên vật liệu trực tiếp và chi phí nhân công trực tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Là chi phí sản xuất chung trừ đi chi phí nguyên vật liệu trực tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Là chi phí nhân công trực tiếp cộng với chi phí sản xuất chung."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá thành thực tế bao gồm tất cả các chi phí liên quan trực tiếp đến sản xuất sản phẩm, gồm chi phí nguyên vật liệu trực tiếp, chi phí nhân công trực tiếp và chi phí sản xuất chung."
+    },
+    {
+      "question": "Chi phí sản xuất chung bao gồm những khoản chi phí nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí nguyên vật liệu trực tiếp và chi phí nhân công trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí quản lý doanh nghiệp và chi phí bán hàng."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí điện, nước, khấu hao máy móc và chi phí bảo trì trong nhà máy."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí nguyên vật liệu gián tiếp và chi phí nhân công gián tiếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Chi phí sản xuất chung bao gồm các chi phí gián tiếp phục vụ cho quá trình sản xuất như điện, nước, khấu hao máy móc, chi phí bảo trì, không bao gồm chi phí nguyên vật liệu và nhân công trực tiếp."
+    },
+    {
+      "question": "Khi nào doanh nghiệp cần phân bổ chi phí sản xuất chung vào giá thành sản phẩm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi chi phí sản xuất chung chiếm tỷ trọng lớn trong tổng chi phí sản xuất."
+        },
+        {
+          "label": "B",
+          "content": "Khi chi phí nguyên vật liệu trực tiếp không được ghi nhận đầy đủ."
+        },
+        {
+          "label": "C",
+          "content": "Khi sản phẩm được sản xuất theo đơn đặt hàng riêng biệt."
+        },
+        {
+          "label": "D",
+          "content": "Khi muốn xác định chính xác giá thành sản phẩm để định giá bán hợp lý."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân bổ chi phí sản xuất chung giúp doanh nghiệp tính toán chính xác giá thành sản phẩm, từ đó có cơ sở để định giá bán hợp lý và quản lý chi phí hiệu quả."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 568,
+    "output_tokens_estimate": 783,
+    "cost_usd_estimate": 0.0025899999999999994,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

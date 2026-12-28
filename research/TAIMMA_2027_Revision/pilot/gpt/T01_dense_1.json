@@ -1,0 +1,130 @@
+{
+  "name": "T01_dense_1",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "documentId": "bd963f19-7c7a-453a-a225-2f60593b89f8"
+  },
+  "source_sha256": "6d377528b6276136cb4406b65a6e228cf35f838d64aab9c25f9ee33aaa75fe59",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T09:34:59.037259+00:00",
+  "status": "COMPLETED",
+  "jobId": "2f983ec0-a00c-4dfb-b6b4-9ee830551563",
+  "startedAt": "2026-12-28T09:34:58.898922Z",
+  "completedAt": "2026-12-28T09:35:09.739144Z",
+  "errorCode": null,
+  "questions": [
+    {
+      "question": "Ngăn xếp (stack) có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được thêm vào ở cuối và lấy ra ở đầu."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được thêm vào và lấy ra theo nguyên tắc FIFO (First In First Out)."
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được thêm vào và lấy ra theo nguyên tắc LIFO (Last In First Out)."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được truy cập ngẫu nhiên bất kỳ vị trí nào trong ngăn xếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp là cấu trúc dữ liệu hoạt động theo nguyên tắc LIFO, nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên."
+    },
+    {
+      "question": "Hàng đợi (queue) khác ngăn xếp ở điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi cho phép truy cập ngẫu nhiên phần tử."
+        },
+        {
+          "label": "B",
+          "content": "Hàng đợi hoạt động theo nguyên tắc FIFO, ngăn xếp theo nguyên tắc LIFO."
+        },
+        {
+          "label": "C",
+          "content": "Hàng đợi không thể thêm phần tử mới khi đầy."
+        },
+        {
+          "label": "D",
+          "content": "Hàng đợi lưu trữ phần tử theo thứ tự ngẫu nhiên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi là cấu trúc dữ liệu hoạt động theo nguyên tắc FIFO (phần tử vào trước sẽ ra trước), trong khi ngăn xếp hoạt động theo nguyên tắc LIFO."
+    },
+    {
+      "question": "Phép toán nào sau đây KHÔNG phải là phép toán cơ bản của ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Push (đẩy phần tử vào ngăn xếp)."
+        },
+        {
+          "label": "B",
+          "content": "Pop (lấy phần tử ra khỏi ngăn xếp)."
+        },
+        {
+          "label": "C",
+          "content": "Peek (xem phần tử trên cùng mà không lấy ra)."
+        },
+        {
+          "label": "D",
+          "content": "Enqueue (thêm phần tử vào cuối ngăn xếp)."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Enqueue là phép toán thêm phần tử vào cuối hàng đợi, không phải ngăn xếp. Ngăn xếp sử dụng Push để thêm phần tử."
+    }
+  ],
+  "trace": {
+    "jobId": "2f983ec0-a00c-4dfb-b6b4-9ee830551563",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 945,
+    "contextCharacters": 945,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 945
+      }
+    ],
+    "createdAt": "2026-12-28T09:34:58.905034Z"
+  },
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1026,
+    "output_tokens_estimate": 737,
+    "cost_usd_estimate": 0.0027817999999999996,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

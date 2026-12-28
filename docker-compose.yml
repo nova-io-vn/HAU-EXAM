@@ -27,7 +27,7 @@ services:
       args:
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080}
         VITE_WS_BASE_URL: ${VITE_WS_BASE_URL:-ws://localhost:8080}
-        VITE_AI_DOCUMENT_MAX_SIZE_BYTES: ${VITE_AI_DOCUMENT_MAX_SIZE_BYTES:-20971520}
+        VITE_AI_DOCUMENT_MAX_SIZE_BYTES: ${VITE_AI_DOCUMENT_MAX_SIZE_BYTES:-31457280}
     ports:
       - "${WEB_PORT:-3000}:80"
     depends_on:
@@ -288,6 +288,7 @@ services:
       AI_API_KEY: ${AI_API_KEY:?Set AI_API_KEY in .env}
       AI_SETTINGS_ENCRYPTION_KEY: ${AI_SETTINGS_ENCRYPTION_KEY:-}
       AI_API_URL: ${AI_API_URL:-https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=}
+      AI_DOCUMENT_MAX_SIZE_BYTES: ${AI_DOCUMENT_MAX_SIZE_BYTES:-31457280}
       AI_STORAGE_ROOT: /data/ai-documents
       USER_SERVICE_URL: http://user-service:8082
       QUESTION_SERVICE_URL: http://question-service:8083

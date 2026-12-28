@@ -1,0 +1,129 @@
+{
+  "task": "T15",
+  "pdfSha256": "6116890803f566e497165fc569bbe5796cc52a36353d4169c7ee4f5f50ea80c8",
+  "request": {
+    "subjectId": "15f2416c-0874-477f-b243-ffed97491903",
+    "chapterId": "fa87207b-fa26-43bc-8ed7-9e1ac2853bb7",
+    "topicId": "126f878f-efc9-420f-96bd-a1f4e5390c0a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "BM25_RAG",
+    "description": "Soạn ba câu hỏi trắc nghiệm về niềm tin và thái độ người tiêu dùng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "niềm tin và thái độ người tiêu dùng",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "documentId": "ba6525c6-fd39-4b29-a1d0-ec820dcce21d"
+  },
+  "status": "COMPLETED",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:06:53.734626+00:00",
+  "jobId": "35fc3319-a14c-4c22-833b-65ef1bf568b2",
+  "result": [
+    {
+      "question": "Niềm tin của người tiêu dùng ảnh hưởng như thế nào đến thái độ và hành vi mua hàng của họ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Niềm tin không ảnh hưởng đến thái độ và hành vi mua hàng."
+        },
+        {
+          "label": "B",
+          "content": "Niềm tin giúp hình thành thái độ tích cực và thúc đẩy hành vi mua hàng."
+        },
+        {
+          "label": "C",
+          "content": "Niềm tin chỉ ảnh hưởng đến cảm xúc, không ảnh hưởng đến hành vi mua hàng."
+        },
+        {
+          "label": "D",
+          "content": "Niềm tin chỉ ảnh hưởng khi người tiêu dùng có kinh nghiệm tiêu dùng trước đó."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Niềm tin là yếu tố quan trọng quyết định thái độ của người tiêu dùng đối với sản phẩm/dịch vụ, từ đó ảnh hưởng trực tiếp đến hành vi mua hàng. Người tiêu dùng có niềm tin tích cực sẽ có thái độ tích cực và dễ dàng đưa ra quyết định mua."
+    },
+    {
+      "question": "Theo nội dung đã học, tại sao các nhà marketing cần xây dựng niềm tin của người tiêu dùng về sản phẩm và doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giảm chi phí quảng cáo."
+        },
+        {
+          "label": "B",
+          "content": "Để tạo ra hình ảnh thương hiệu và thúc đẩy hành vi mua hàng."
+        },
+        {
+          "label": "C",
+          "content": "Để người tiêu dùng không quan tâm đến giá cả."
+        },
+        {
+          "label": "D",
+          "content": "Để người tiêu dùng chỉ dựa vào cảm xúc khi mua hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Niềm tin của người tiêu dùng góp phần tạo nên hình ảnh sản phẩm và thương hiệu, từ đó ảnh hưởng đến thái độ và quyết định mua hàng. Vì vậy, các nhà marketing luôn cố gắng xây dựng niềm tin nhằm thúc đẩy hành vi mua hàng có lợi cho doanh nghiệp."
+    },
+    {
+      "question": "Yếu tố nào dưới đây KHÔNG phải là nguyên nhân khiến niềm tin và thái độ của người tiêu dùng khó thay đổi ngay cả khi môi trường marketing thay đổi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Niềm tin và thái độ thường ổn định và dựa trên kinh nghiệm lâu dài."
+        },
+        {
+          "label": "B",
+          "content": "Người tiêu dùng có xu hướng duy trì thông tin có chọn lọc để bảo vệ niềm tin."
+        },
+        {
+          "label": "C",
+          "content": "Các yếu tố hoàn cảnh như giá cả và thời gian mua hàng luôn làm thay đổi niềm tin nhanh chóng."
+        },
+        {
+          "label": "D",
+          "content": "Niềm tin và thái độ được hình thành dựa trên sự tin tưởng vào thương hiệu và sản phẩm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Mặc dù các yếu tố hoàn cảnh có thể ảnh hưởng đến hành vi mua, nhưng niềm tin và thái độ của người tiêu dùng thường ổn định và khó thay đổi nhanh chóng do chúng dựa trên kinh nghiệm và sự duy trì thông tin có chọn lọc. Do đó, yếu tố hoàn cảnh không phải là nguyên nhân chính khiến niềm tin và thái độ thay đổi ngay lập tức."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "35fc3319-a14c-4c22-833b-65ef1bf568b2",
+    "contextMode": "BM25_RAG",
+    "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 113,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 228433,
+    "contextCharacters": 4619,
+    "retrievedChunks": [
+      {
+        "index": 37,
+        "score": 8.804175,
+        "characters": 2315
+      },
+      {
+        "index": 80,
+        "score": 8.770439,
+        "characters": 2240
+      }
+    ],
+    "createdAt": "2026-12-28T12:07:46.503974Z"
+  },
+  "errorCode": null,
+  "completedAt": "2026-12-28T12:07:59.420086Z"
+}

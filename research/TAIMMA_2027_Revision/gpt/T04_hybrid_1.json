@@ -1,0 +1,138 @@
+{
+  "name": "T04_hybrid_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "9bdf8762-65c1-4dd2-9e20-4e942e8f26d6",
+    "topicId": "512356be-3f6d-40cd-ac4d-d08c1a8524db",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tương tác và chia sẻ trên mạng xã hội, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "bafaedca-c88a-4515-969a-acc14ed4df6e"
+  },
+  "source_sha256": "72f8071450cbe94a4aee4f1e95b295f178a641ee9ec6825b2bfd3b6b9acbab46",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 247,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:11:10.077353+00:00",
+  "status": "COMPLETED",
+  "jobId": "1819ff15-3a83-46c0-a85a-21c6b61bb7f7",
+  "startedAt": "2026-12-28T10:11:24.612368Z",
+  "completedAt": "2026-12-28T10:11:33.643877Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "1819ff15-3a83-46c0-a85a-21c6b61bb7f7",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 936,
+    "contextCharacters": 936,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 936
+      }
+    ],
+    "createdAt": "2026-12-28T10:11:24.617674Z"
+  },
+  "questions": [
+    {
+      "question": "Trong cuộc sống kết nối, người dùng mạng xã hội thường tiếp xúc với những loại nội dung nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ các bài đăng về thời tiết và tin tức thời sự."
+        },
+        {
+          "label": "B",
+          "content": "Các bài đăng trên blog, cập nhật trạng thái, hình ảnh và sự kiện."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ các video giải trí và quảng cáo."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ các tin nhắn cá nhân và email."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Người dùng mạng xã hội tiếp xúc với nhiều loại nội dung đa dạng như bài đăng trên blog, cập nhật trạng thái, hình ảnh và sự kiện, tạo nên bản tóm tắt điện tử về cuộc sống số của họ."
+    },
+    {
+      "question": "Tại sao người dùng mạng xã hội cần cân nhắc khi chia sẻ thông tin cá nhân?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì thông tin có thể bị nhà tuyển dụng hoặc đối tác tương lai xem được."
+        },
+        {
+          "label": "B",
+          "content": "Vì mạng xã hội không an toàn cho việc chia sẻ thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Vì thông tin cá nhân không quan trọng trên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Vì chia sẻ thông tin cá nhân sẽ làm giảm lượt theo dõi."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Người dùng cần cân nhắc chia sẻ thông tin cá nhân vì những người như nhà tuyển dụng hoặc đối tác tương lai có thể xem được, ảnh hưởng đến hình ảnh và cơ hội của họ."
+    },
+    {
+      "question": "Điều gì tạo nên xu hướng cuộc sống số của một người trên mạng xã hội?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ dựa vào số lượng bạn bè trên mạng xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Bản tóm tắt điện tử về các hoạt động và nội dung mà người đó tham gia."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa vào các video mà người đó xem."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dựa vào các bình luận mà người đó viết."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Xu hướng cuộc sống số được tạo nên bởi bản tóm tắt điện tử về các bài đăng, cập nhật trạng thái, hình ảnh và sự kiện mà người dùng tham gia trên mạng xã hội."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 914,
+    "output_tokens_estimate": 747,
+    "cost_usd_estimate": 0.0027313999999999997,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

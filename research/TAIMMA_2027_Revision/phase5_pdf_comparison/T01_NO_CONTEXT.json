@@ -1,0 +1,117 @@
+{
+  "task": "T01",
+  "pdfSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "ngăn xếp và hàng đợi",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2
+  },
+  "status": "COMPLETED",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:06:51.435872+00:00",
+  "jobId": "25a0cdfd-fb1f-4936-a2a1-2af695edc77d",
+  "result": [
+    {
+      "question": "Ngăn xếp (stack) hoạt động theo nguyên tắc nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Random Access"
+        },
+        {
+          "label": "D",
+          "content": "Priority Based"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc Last In First Out (LIFO), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa hàng đợi (queue) và ngăn xếp (stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi sử dụng LIFO, ngăn xếp sử dụng FIFO"
+        },
+        {
+          "label": "B",
+          "content": "Hàng đợi sử dụng FIFO, ngăn xếp sử dụng LIFO"
+        },
+        {
+          "label": "C",
+          "content": "Cả hai đều sử dụng FIFO"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều sử dụng LIFO"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc First In First Out (FIFO), trong khi ngăn xếp hoạt động theo Last In First Out (LIFO). Đây là điểm khác biệt cơ bản giữa hai cấu trúc dữ liệu này."
+    },
+    {
+      "question": "Trong ngôn ngữ lập trình, khi nào ta thường sử dụng ngăn xếp thay vì hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự đến trước xử lý trước"
+        },
+        {
+          "label": "B",
+          "content": "Khi cần lưu trữ trạng thái và quay lui trong thuật toán đệ quy"
+        },
+        {
+          "label": "C",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự ưu tiên"
+        },
+        {
+          "label": "D",
+          "content": "Khi cần xử lý các phần tử theo thứ tự ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp thường được sử dụng để lưu trữ trạng thái trong các thuật toán đệ quy hoặc khi cần quay lui, vì nó cho phép truy cập phần tử được thêm vào cuối cùng trước."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "25a0cdfd-fb1f-4936-a2a1-2af695edc77d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T12:06:51.305307Z"
+  },
+  "errorCode": null,
+  "completedAt": "2026-12-28T12:06:59.923509Z"
+}

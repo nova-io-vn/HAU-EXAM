@@ -1,0 +1,138 @@
+{
+  "name": "T02_evidence_1",
+  "condition": "natural_context",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "f6ac5d40-8d2e-4e98-bcc3-648944d17d13",
+    "topicId": "dd4fc51b-d575-45d0-8d4c-200a3ca0befb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "description": "Soạn ba câu hỏi trắc nghiệm về tính đại diện của mẫu khảo sát thị trường, mỗi câu bốn phương án, một đáp án đúng và giải thích. Đánh giá khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "retrievalTopK": 2,
+    "documentId": "128e6c51-098a-4b2d-9b5d-ef4eb44484af"
+  },
+  "source_sha256": "9ea926d8aa01df3617ec8ec30dc6807807936895f09b6242e51d37b3ea563e35",
+  "context_tokenizer": "o200k_base",
+  "context_token_budget": null,
+  "context_tokens": 156,
+  "provider_setting": "OPENAI",
+  "model_setting": "gpt-4.1-mini",
+  "time": "2026-12-28T10:09:13.444248+00:00",
+  "status": "COMPLETED",
+  "jobId": "3c9b1610-f2a7-49a8-b140-0cdb6a2f35ae",
+  "startedAt": "2026-12-28T10:09:22.680647Z",
+  "completedAt": "2026-12-28T10:09:30.643479Z",
+  "errorCode": null,
+  "trace": {
+    "jobId": "3c9b1610-f2a7-49a8-b140-0cdb6a2f35ae",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 100,
+    "chunkOverlap": 15,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 589,
+    "contextCharacters": 589,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 589
+      }
+    ],
+    "createdAt": "2026-12-28T10:09:22.687165Z"
+  },
+  "questions": [
+    {
+      "question": "Tại sao mẫu khảo sát trong hình thức thảo luận nhóm không thể đại diện cho toàn bộ khách hàng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì các người tham gia không đại diện được một mẫu ngẫu nhiên."
+        },
+        {
+          "label": "B",
+          "content": "Vì số lượng người tham gia quá lớn."
+        },
+        {
+          "label": "C",
+          "content": "Vì các người tham gia không có kiến thức về sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Vì các người tham gia không muốn trả lời câu hỏi."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên văn: \"Điểm yếu của 34 PTIT hình thức này chính là do những người tham gia không đại diện được một mẫu ngẫu nhiên nên các kết quả không thể khái quát hóa cho những nhóm lớn hơn được.\" Điều này cho thấy mẫu không đại diện vì không phải là mẫu ngẫu nhiên."
+    },
+    {
+      "question": "Điều gì làm cho kết quả từ mẫu khảo sát thảo luận nhóm không thể suy rộng ra toàn bộ tổng thể?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mẫu khảo sát quá nhỏ và không ngẫu nhiên."
+        },
+        {
+          "label": "B",
+          "content": "Mẫu khảo sát có quá nhiều người tham gia."
+        },
+        {
+          "label": "C",
+          "content": "Mẫu khảo sát được chọn từ nhiều vùng khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Mẫu khảo sát chỉ tập trung vào một nhóm khách hàng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên văn: \"...do những người tham gia không đại diện được một mẫu ngẫu nhiên nên các kết quả không thể khái quát hóa cho những nhóm lớn hơn được.\" Mẫu nhỏ và không ngẫu nhiên dẫn đến không thể suy rộng."
+    },
+    {
+      "question": "Mục đích chính của việc sử dụng thảo luận nhóm trong khảo sát thị trường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp các công ty khám phá khách hàng nghĩ gì thông qua trao đổi."
+        },
+        {
+          "label": "B",
+          "content": "Để thu thập dữ liệu đại diện cho toàn bộ thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Để kiểm tra tính ngẫu nhiên của mẫu khảo sát."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm chi phí khảo sát thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên văn: \"Điểm mạnh của nhóm là giúp các công ty có thể khám phá ra khách hàng của họ nghĩ gì, thông qua bản chất cho và nhận của một cuộc thảo luận nhóm.\" Đây là mục đích chính của hình thức này."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "usage_estimate": {
+    "input_tokens_estimate": 1605,
+    "output_tokens_estimate": 786,
+    "cost_usd_estimate": 0.0033242999999999997,
+    "price_input_per_million": 0.7,
+    "price_output_per_million": 2.8,
+    "estimation": "o200k_base; 25% input and 20% output margin; excludes unknown provider-specific usage; not billing usage"
+  }
+}

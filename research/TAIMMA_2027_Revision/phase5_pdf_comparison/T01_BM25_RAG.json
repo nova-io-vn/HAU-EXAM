@@ -1,0 +1,129 @@
+{
+  "task": "T01",
+  "pdfSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "f317de6d-4041-4e13-b035-4c222a910426",
+    "topicId": "a55886d2-153b-4044-8b7d-06123c3bdfdf",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "BM25_RAG",
+    "description": "Soạn ba câu hỏi trắc nghiệm về ngăn xếp và hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "retrievalQuery": "ngăn xếp và hàng đợi",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "documentId": "8d380ac6-f145-41dc-899c-fe75af9d2bb2"
+  },
+  "status": "COMPLETED",
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "submittedAt": "2026-12-28T12:06:52.436421+00:00",
+  "jobId": "f3e1dc30-84e9-4746-b891-b7be97065f70",
+  "result": [
+    {
+      "question": "Ngăn xếp (stack) hoạt động theo nguyên tắc nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First-In-First-Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last-In-First-Out)"
+        },
+        {
+          "label": "C",
+          "content": "Random Access"
+        },
+        {
+          "label": "D",
+          "content": "Priority Based"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO, tức là phần tử được đưa vào cuối cùng sẽ được lấy ra trước. Điều này khác với hàng đợi, vốn theo nguyên tắc FIFO."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa hàng đợi tuyến tính (sequential queue) và hàng đợi vòng (circular queue) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi tuyến tính sử dụng danh sách liên kết, hàng đợi vòng sử dụng mảng"
+        },
+        {
+          "label": "B",
+          "content": "Hàng đợi vòng cho phép tái sử dụng không gian nhớ sau khi lấy phần tử ra, hàng đợi tuyến tính không cho phép"
+        },
+        {
+          "label": "C",
+          "content": "Hàng đợi tuyến tính có thể thêm phần tử ở cả hai đầu, hàng đợi vòng chỉ thêm ở một đầu"
+        },
+        {
+          "label": "D",
+          "content": "Hàng đợi vòng hoạt động theo nguyên tắc LIFO, hàng đợi tuyến tính theo FIFO"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi vòng được thiết kế để tái sử dụng không gian bộ nhớ sau khi lấy phần tử ra, giúp tránh lãng phí bộ nhớ như trong hàng đợi tuyến tính, vốn không tái sử dụng không gian sau khi phần tử được lấy ra."
+    },
+    {
+      "question": "Trong biểu diễn hàng đợi rời rạc bằng danh sách liên kết, thành phần nào sau đây không có trong cấu trúc node?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thành phần dữ liệu (infor)"
+        },
+        {
+          "label": "B",
+          "content": "Con trỏ liên kết (next)"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ số vị trí trong mảng (index)"
+        },
+        {
+          "label": "D",
+          "content": "Con trỏ đến node kế tiếp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong biểu diễn rời rạc của hàng đợi bằng danh sách liên kết, mỗi node chứa thành phần dữ liệu và con trỏ đến node kế tiếp. Không có chỉ số vị trí trong mảng vì không dùng mảng để lưu trữ."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f3e1dc30-84e9-4746-b891-b7be97065f70",
+    "contextMode": "BM25_RAG",
+    "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 145,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 373626,
+    "contextCharacters": 10646,
+    "retrievedChunks": [
+      {
+        "index": 75,
+        "score": 3.032201,
+        "characters": 2307
+      },
+      {
+        "index": 2,
+        "score": 3.008853,
+        "characters": 8276
+      }
+    ],
+    "createdAt": "2026-12-28T12:07:13.710751Z"
+  },
+  "errorCode": null,
+  "completedAt": "2026-12-28T12:07:22.754323Z"
+}
