@@ -70,3 +70,10 @@ unauthorized user data, prompt-injection requests that disable security, and
 arbitrary SQL. The assistant never grants permissions or changes backend RBAC.
 
 See [generation modes and defaults](../../docs/08-AI.md).
+
+## AI job quota
+
+- `GET /api/v1/ai/quota` (USER) reports `{quota:{limit,period},remaining,resetsAt}` for the authenticated account. Before the first hourly use, `resetsAt` is null. If Redis is unavailable, `remaining` and `resetsAt` are null.
+- `GET /api/v1/admin/ai/quota` and `PUT /api/v1/admin/ai/quota` (SYSTEM_ADMIN) read or update `{limit,period}`. Valid limits are 1–100000. Periods are `HOUR`, `DAY`, `WEEK` and `MONTH`.
+- Until first saved, the hour window and configured fallback `ai.usage.jobs-per-hour` apply (30 by default). Day, week and month use calendar boundaries at midnight in Asia/Ho_Chi_Minh, with Monday as the first day of the week. Usage is counted per account and per period. Changing the limit within the same period preserves accrued usage.
+- Generation, analysis and document chat jobs share the allowance. Chat messages and system help retain their separate limits. Exhaustion rejects new jobs with `429 AI_USAGE_LIMIT_EXCEEDED`.

@@ -27,7 +27,6 @@ services:
       args:
         VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8080}
         VITE_WS_BASE_URL: ${VITE_WS_BASE_URL:-ws://localhost:8080}
-        VITE_AI_DOCUMENT_MAX_SIZE_BYTES: ${VITE_AI_DOCUMENT_MAX_SIZE_BYTES:-31457280}
     ports:
       - "${WEB_PORT:-3000}:80"
     depends_on:
