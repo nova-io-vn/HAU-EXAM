@@ -1,0 +1,134 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nThang đo loại này được sử dụng để tính toán đặc trưng chung của tổng thể một cách tương đối, trong một số trường hợp như tính cấp bậc bình quân của một doanh nghiệp, một đơn vị, bộ phận. Ví dụ: trong câu hỏi phỏng vấn: Thu nhập của ông (bà) hàng tháng: 1. < 4 triệu đồng 2. Từ 4 đến 7 triệu đồng 3. > 7 triệu đồng - Thang đo khoảng là thang đo thứ bậc có các khoảng cách đều nhau. Có thể đánh giá sự khác biệt giữa các biểu hiện bằng thang đo\n\ncủa một tiêu thức. Như giới tính biểu hiện “nam” được đánh số 1 và nữ đánh số 2. Giữa các con số ở đây không có quan hệ hơn, kém. Cho nên các phép tính với chúng đều vô nghĩa. Loại thang đo này dùng để đếm tần số của biểu hiện tiêu thức. Ví dụ: thang đo định danh trong câu hỏi phỏng vấn: Tình trạng hôn nhân của ông (bà): 1. Có gia đình 2. Độc thân 3. Ly dị 4. Tr"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "222f13637b7ad1bc22cf7c65e4e77a95c245a7edbc9fc04b5e30c6ea6a5201e6",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 18,
+      "page": 17
+    },
+    {
+      "id": 15,
+      "page": 16
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "4f106868-6daa-4dc5-a5d8-46291fd2ef9e",
+  "result": [
+    {
+      "question": "Trong nghiên cứu thống kê, thang đo nào được sử dụng chủ yếu để đếm tần số của các biểu hiện tiêu thức và không thể thực hiện các phép tính số học (hơn, kém) giữa các giá trị?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo định danh dùng để phân loại đối tượng (ví dụ: giới tính, tình trạng hôn nhân). Các con số được gán chỉ mang tính chất định danh, không có ý nghĩa về mặt thứ bậc hay số lượng, do đó không thể thực hiện các phép tính toán học.",
+      "language": "VI"
+    },
+    {
+      "question": "Loại thang đo nào được mô tả là thang đo thứ bậc nhưng có các khoảng cách bằng nhau giữa các đơn vị, cho phép đánh giá sự khác biệt giữa các biểu hiện của tiêu thức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo khoảng là thang đo thứ bậc có các khoảng cách bằng nhau giữa các điểm trên thang đo, cho phép xác định và so sánh khoảng cách giữa các giá trị một cách có ý nghĩa.",
+      "language": "VI"
+    },
+    {
+      "question": "Xét ví dụ về câu hỏi phỏng vấn: 'Thu nhập hàng tháng: 1. < 4 triệu đồng; 2. Từ 4 đến 7 triệu đồng; 3. > 7 triệu đồng'. Đây là ví dụ của loại thang đo nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Ví dụ trên thể hiện các mức thu nhập được sắp xếp theo một trật tự nhất định (từ thấp đến cao), đây là đặc điểm của thang đo thứ bậc, dùng để tính toán cấp bậc bình quân.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4f106868-6daa-4dc5-a5d8-46291fd2ef9e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:07:07.799114Z"
+  },
+  "errorCode": null
+}

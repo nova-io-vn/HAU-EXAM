@@ -1,0 +1,128 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a495f318-6b40-4646-be3e-a877fd5c4f88"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:25:13.367905+00:00",
+  "jobId": "41841f7d-773a-4fa6-8e15-e8574ab379ac",
+  "result": [
+    {
+      "question": "Thuộc tính 'giá trị sử dụng' của hàng hóa được định nghĩa như thế nào trong Kinh tế chính trị Mác - Lênin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là công dụng của hàng hóa nhằm thỏa mãn nhu cầu nào đó của con người."
+        },
+        {
+          "label": "B",
+          "content": "Là lượng lao động xã hội của người sản xuất kết tinh trong hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Là tỷ lệ trao đổi giữa các hàng hóa với nhau trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Là giá trị trao đổi của hàng hóa khi đem ra mua bán."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Theo giáo trình, giá trị sử dụng của hàng hóa là công dụng của hàng hóa đó nhằm thỏa mãn nhu cầu nhất định của con người (nhu cầu vật chất hoặc tinh thần). Các thuộc tính tự nhiên của hàng hóa quyết định giá trị sử dụng của nó.",
+      "language": "VI"
+    },
+    {
+      "question": "Cơ sở chung để các hàng hóa khác nhau có thể trao đổi được với nhau là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì chúng đều có giá trị sử dụng giống nhau."
+        },
+        {
+          "label": "B",
+          "content": "Vì chúng đều có giá trị trao đổi bằng nhau."
+        },
+        {
+          "label": "C",
+          "content": "Vì chúng đều là sản phẩm của lao động, đều có lao động kết tinh trong đó."
+        },
+        {
+          "label": "D",
+          "content": "Vì chúng đều được sản xuất bởi những người sản xuất hàng hóa có tay nghề như nhau."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Hai hàng hóa có giá trị sử dụng hoàn toàn khác nhau nhưng vẫn trao đổi được với nhau là vì giữa chúng có một cơ sở chung: đều là sản phẩm của lao động, đều có hao phí lao động xã hội kết tinh trong đó. Lao động đó chính là cơ sở tạo nên giá trị của hàng hóa.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa giá trị sử dụng và giá trị của hàng hóa được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là hai thuộc tính độc lập, không liên quan đến nhau trong cùng một hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Một hàng hóa có thể chỉ cần có giá trị hoặc chỉ cần có giá trị sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Là hai thuộc tính thống nhất trong một hàng hóa, nhưng quá trình thực hiện chúng lại tách rời nhau về không gian và thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Giá trị sử dụng quyết định giá trị của hàng hóa."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Giá trị sử dụng và giá trị cùng tồn tại trong một hàng hóa (tính thống nhất), nhưng quá trình thực hiện chúng tách rời nhau: giá trị được thực hiện trước trong lĩnh vực lưu thông (khi bán hàng), còn giá trị sử dụng được thực hiện sau trong lĩnh vực tiêu dùng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "41841f7d-773a-4fa6-8e15-e8574ab379ac",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 464960,
+    "contextCharacters": 464960,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 464960
+      }
+    ],
+    "createdAt": "2026-12-29T09:25:16.147896Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

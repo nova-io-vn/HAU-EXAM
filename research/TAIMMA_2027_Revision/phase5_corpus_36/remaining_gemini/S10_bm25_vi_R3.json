@@ -1,0 +1,136 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\ncấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và lợi nhuận. • Mặc dù tăng trưởng kinh tế không phải là một bảo đảm để giảm nghèo, nhưng nó là điều cần thiết cho duy trì xóa đói giảm nghèo về lâu dài. • Can thiệp Công nghệ thông tin truyền thông trực tiếp xoá đói giảm nghèo nhờ liên kết những người nghèo đến các thị trường và thị trường thông tin. • Can thiệp như vậy có thể dưới hình thức các chương trình của chính phủ, phi chính phủ can thiệp"
+  },
+  "contextTokens": 229,
+  "contextSha256": "26c57bf6160b42c84a05e4b3f51ed26447a452bd2596861ce9afead46f660e07",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 12,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:23:04.910855+00:00",
+  "jobId": "eecf22fe-e0a4-471d-bc16-d6504683f97c",
+  "result": [
+    {
+      "question": "Theo tài liệu, việc các doanh nghiệp vừa và nhỏ sử dụng công nghệ thông tin truyền thông (ICT) mang lại lợi ích gì trong việc cải tiến thực tiễn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ hoàn toàn sự cần thiết của quản lý hàng tồn kho."
+        },
+        {
+          "label": "B",
+          "content": "Giảm chi phí giao dịch, hỗ trợ quản lý hàng tồn kho và mở rộng khả năng tiếp cận thị trường toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường quy mô nhân sự trực tiếp tại các điểm bán hàng."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn vai trò của các tổ chức phi chính phủ trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Dựa trên tài liệu, việc sử dụng ICT giúp các doanh nghiệp vừa và nhỏ giảm chi phí giao dịch, hỗ trợ quản lý hàng tồn kho và cung cấp truy cập đến các thị trường toàn cầu, từ đó tăng năng suất và lợi nhuận.",
+      "language": "VI"
+    },
+    {
+      "question": "Công nghệ thông tin truyền thông (ICT) đóng góp như thế nào vào quá trình xóa đói giảm nghèo theo nội dung đã nêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tự động hóa hoàn toàn việc phân phát trợ cấp chính phủ cho người nghèo."
+        },
+        {
+          "label": "B",
+          "content": "Cung cấp vốn vay trực tiếp để người nghèo mở doanh nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Kết nối những người nghèo với các thị trường và thông tin thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Đảm bảo tăng trưởng kinh tế bền vững tuyệt đối cho các quốc gia đang phát triển."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu chỉ rõ rằng can thiệp ICT giúp xóa đói giảm nghèo trực tiếp nhờ vào việc liên kết những người nghèo đến với các thị trường và thị trường thông tin.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa tăng trưởng kinh tế và việc xóa đói giảm nghèo được mô tả như thế nào trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng trưởng kinh tế chắc chắn sẽ dẫn đến xóa đói giảm nghèo ngay lập tức."
+        },
+        {
+          "label": "B",
+          "content": "Tăng trưởng kinh tế là điều kiện đủ để xóa đói giảm nghèo bền vững."
+        },
+        {
+          "label": "C",
+          "content": "Tăng trưởng kinh tế không đảm bảo giảm nghèo nhưng là điều cần thiết để duy trì xóa đói giảm nghèo lâu dài."
+        },
+        {
+          "label": "D",
+          "content": "Tăng trưởng kinh tế không có tác động gì đến tiến trình xóa đói giảm nghèo."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nhấn mạnh rằng mặc dù tăng trưởng kinh tế không phải là bảo đảm cho việc giảm nghèo, nhưng nó đóng vai trò thiết yếu để duy trì việc xóa đói giảm nghèo về lâu dài.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "eecf22fe-e0a4-471d-bc16-d6504683f97c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:23:05.906045Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

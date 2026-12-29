@@ -1,0 +1,130 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđộ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn. Người ta phân biệt lượng vận động bên trong và lượng vận động bên ngoài - Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hện bài tập. Trong điều kiện nhất định thì lượng vận động bên ngoài và lượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận\n\n16 - Tạo nên quan hệ đua tranh căng thẳng giữa cá nhân và các nhóm người có tính xúc cảm cao. Sự quan hệ này được xây dựng theo kiểu hợp tác (giữa người cùng đội) vừa theo kiểu tranh đua (giữa các đối thủ). Điều đó tạo nên cảm xúc cao có tác động đến sự biểu hiện các phẩm chất đạo đức cá nhân. - Chương trình hoá hành động và định mức chính xác lượng vận động bị hạn chế. - Khả năng đạt mục đích chơi bằng nhiều hình thức khác nhau sự thay đổi"
+  },
+  "contextTokens": 236,
+  "contextSha256": "2106dc66e79d3df459033f942bba9a97f95c15626eede46c777875f8374c89d4",
+  "passages": [
+    {
+      "id": 16,
+      "page": 14
+    },
+    {
+      "id": 29,
+      "page": 16
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:29:24.135719+00:00",
+  "jobId": "290d7a56-e79b-46bd-b957-e15badb232b5",
+  "result": [
+    {
+      "question": "Khối lượng vận động khác cường độ vận động ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là mức độ biến đổi sinh lý sinh hoá trong cơ thể, còn cường độ vận động là tổng thời gian tập luyện."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động là tổng thời gian và số lần tập luyện, còn cường độ vận động là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hiện bài tập."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động đều là mức độ biến đổi sinh lý sinh hoá trong cơ thể."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động là mức độ căng thẳng tâm lý khi tập luyện, còn cường độ vận động là số lần tập luyện."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, 'Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hiện bài tập.' Điều này tương ứng với cường độ vận động, còn khối lượng vận động là tổng thời gian và số lần tập luyện, tức là lượng vận động bên ngoài."
+    },
+    {
+      "question": "Mối quan hệ giữa khối lượng vận động và cường độ vận động được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ bài tập càng cao thì khối lượng vận động càng lớn và cường độ vận động không thay đổi."
+        },
+        {
+          "label": "B",
+          "content": "Độ bài tập càng cao thì khối lượng vận động càng nhỏ và cường độ vận động càng cao."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động luôn tăng đồng thời."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động và cường độ vận động không liên quan đến nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ: 'độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại.' Điều này có nghĩa khi cường độ vận động tăng (độ bài tập cao), khối lượng vận động sẽ giảm."
+    },
+    {
+      "question": "Trong những bài tập có cường độ trung bình, khối lượng vận động có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động thường rất nhỏ do cường độ trung bình."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động có thể đạt tới những trị số lớn."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động không thay đổi bất kể cường độ."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động luôn bằng cường độ vận động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu: 'Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn.' Điều này cho thấy khối lượng vận động có thể lớn khi cường độ vận động ở mức trung bình."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "290d7a56-e79b-46bd-b957-e15badb232b5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:29:24.841483Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

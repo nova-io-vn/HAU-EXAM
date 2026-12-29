@@ -1,0 +1,16 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "CHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các",
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "contextTokens": 165,
+  "status": "PREPARED"
+}

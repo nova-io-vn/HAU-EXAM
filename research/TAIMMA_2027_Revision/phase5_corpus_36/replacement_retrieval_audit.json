@@ -1,0 +1,305 @@
+{
+  "sources": 3,
+  "methods": [
+    "hashed_cosine",
+    "bm25_vi",
+    "aspect",
+    "bge_m3",
+    "hybrid_rrf60"
+  ],
+  "contexts": 15,
+  "tokenizer": "o200k_base",
+  "budgetTokens": 256,
+  "vietnameseWordSegmentation": "underthesea word_tokenize(format=text)",
+  "denseEncoder": "BAAI/bge-m3; locally cached revision recorded per context",
+  "chunking": "physical page window ±2 around the task reference; 85-word stride, 100-word chunk",
+  "selectedPassagesPerMethod": "up to 2",
+  "status": "PREPARED_AND_HASH_VERIFIED",
+  "rows": [
+    {
+      "source": 37,
+      "method": "hashed_cosine",
+      "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "contextSha256": "a900d54dbf2af372303252b38a0003bea0c5af2c9aeb0015fbd13e87ffc1344d",
+      "contextTokens": 246,
+      "passages": [
+        {
+          "id": 22,
+          "page": 14
+        },
+        {
+          "id": 19,
+          "page": 14
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 37,
+      "method": "bm25_vi",
+      "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "contextSha256": "68cbe237cacbee96700eee96b9f2d3012ea1513accc36927f6754cba7bf5b257",
+      "contextTokens": 248,
+      "passages": [
+        {
+          "id": 22,
+          "page": 14
+        },
+        {
+          "id": 20,
+          "page": 14
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 37,
+      "method": "aspect",
+      "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "contextSha256": "56ec6acbcad06935f6ef8c1f5cddeba855a197c29999ebd6e87cd084e6e56284",
+      "contextTokens": 150,
+      "passages": [
+        {
+          "id": 22,
+          "page": 14
+        },
+        {
+          "id": 9,
+          "page": 12
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 37,
+      "method": "bge_m3",
+      "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "contextSha256": "e4aa08fc47cc8dcf6f79cb071a69f6907795eb53b7c3753987615f7e7adb8aef",
+      "contextTokens": 243,
+      "passages": [
+        {
+          "id": 20,
+          "page": 14
+        },
+        {
+          "id": 19,
+          "page": 14
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 37,
+      "method": "hybrid_rrf60",
+      "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "contextSha256": "6e61d00cbddbcced2aca8eac458b76c42a363d2713972a7d6acc21b51813e1c3",
+      "contextTokens": 248,
+      "passages": [
+        {
+          "id": 20,
+          "page": 14
+        },
+        {
+          "id": 22,
+          "page": 14
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 38,
+      "method": "hashed_cosine",
+      "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "contextSha256": "0345988db660980e091fe008b0c5e681e15f6f602b0d0254c0fdae54c394f355",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 1,
+          "page": 48
+        },
+        {
+          "id": 10,
+          "page": 49
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 38,
+      "method": "bm25_vi",
+      "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "contextSha256": "0d73a9f65de4d9cbdea0d27d28302e97604bbbf799ad47ca446a9a81aa288141",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 1,
+          "page": 48
+        },
+        {
+          "id": 18,
+          "page": 50
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 38,
+      "method": "aspect",
+      "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "contextSha256": "c03ac127ef6428358dc262e6516933cd0ff4e09a4d218b20a45bce4ee40f6299",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 4,
+          "page": 48
+        },
+        {
+          "id": 18,
+          "page": 50
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 38,
+      "method": "bge_m3",
+      "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "contextSha256": "cb5cc55eefa6cc8528bd4ccba5488168911c6cf0f1e8911d84cb75bd7a423d89",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 18,
+          "page": 50
+        },
+        {
+          "id": 20,
+          "page": 50
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 38,
+      "method": "hybrid_rrf60",
+      "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "contextSha256": "ebbac1af4f1b54edc23dede410e3594ca8b4d20847e9f9d7832bad85b9145eeb",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 18,
+          "page": 50
+        },
+        {
+          "id": 1,
+          "page": 48
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 40,
+      "method": "hashed_cosine",
+      "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "contextSha256": "5fa4622d020d687cb1051efaa894321e71e667813b3eb41bbc778d97d2b6f138",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 21,
+          "page": 102
+        },
+        {
+          "id": 10,
+          "page": 101
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 40,
+      "method": "bm25_vi",
+      "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "contextSha256": "448ec941f3cf9146c36667923bd2470de563c3070836198157a962ff717aa027",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 10,
+          "page": 101
+        },
+        {
+          "id": 12,
+          "page": 101
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 40,
+      "method": "aspect",
+      "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 10,
+          "page": 101
+        },
+        {
+          "id": 21,
+          "page": 102
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 40,
+      "method": "bge_m3",
+      "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 10,
+          "page": 101
+        },
+        {
+          "id": 21,
+          "page": 102
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    },
+    {
+      "source": 40,
+      "method": "hybrid_rrf60",
+      "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+      "contextTokens": 256,
+      "passages": [
+        {
+          "id": 10,
+          "page": 101
+        },
+        {
+          "id": 21,
+          "page": 102
+        }
+      ],
+      "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "status": "PREPARED"
+    }
+  ]
+}

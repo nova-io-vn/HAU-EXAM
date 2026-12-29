@@ -1,0 +1,136 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nliên kết đơn (Single Linked List) Như ta đã biết mảng (array) là tập có thứ tự các phần tử có cùng chung một kiểu dữ liệu và được tổ chức liên tục nhau trong bộ nhớ. Ưu điểm lớn nhất của mảng là đơn giản và sử lý nhanh nhờ cơ chế tru cập phần tử trực tiếp vào các phần tử của m"
+  },
+  "contextTokens": 256,
+  "contextSha256": "525b2f42003a63eb585eac0d1f143b2a98f3d2c4a14d10cc591aa6f38c06f612",
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 8,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:42:10.322678+00:00",
+  "jobId": "ed82acd9-08dc-4f1d-be88-cc16ac9a6d73",
+  "result": [
+    {
+      "question": "Trong cấu trúc dữ liệu ngăn xếp (stack), nguyên tắc hoạt động nào được áp dụng để quản lý việc thêm và lấy phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "C",
+          "content": "Truy cập ngẫu nhiên theo chỉ số"
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên phần tử có giá trị nhỏ nhất"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp tuân thủ nguyên tắc LIFO, nghĩa là phần tử vào sau cùng sẽ được lấy ra đầu tiên. Theo học liệu: 'Ngăn xếp, hàng đợi, danh sách liên kết', ngăn xếp được thiết kế để xử lý dữ liệu theo cơ chế chồng lên nhau, nơi phần tử cuối cùng được thêm vào sẽ là phần tử đầu tiên được lấy ra.",
+      "language": "VI"
+    },
+    {
+      "question": "Nguyên tắc hoạt động của hàng đợi (queue) khác với ngăn xếp (stack) như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi sử dụng LIFO, ngăn xếp sử dụng FIFO"
+        },
+        {
+          "label": "B",
+          "content": "Hàng đợi không cho phép thêm phần tử"
+        },
+        {
+          "label": "C",
+          "content": "Hàng đợi sử dụng FIFO (First In, First Out)"
+        },
+        {
+          "label": "D",
+          "content": "Hàng đợi và ngăn xếp đều hoạt động theo cơ chế truy cập trực tiếp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) vận hành theo nguyên tắc FIFO (vào trước ra trước), đối lập với ngăn xếp. Học liệu khẳng định: 'Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi', trong đó hàng đợi quản lý các đối tượng theo thứ tự thời gian vào.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao mảng (array) không được coi là một cấu trúc dữ liệu hoạt động theo nguyên tắc LIFO hay FIFO mặc định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mảng chỉ lưu trữ dữ liệu kiểu số"
+        },
+        {
+          "label": "B",
+          "content": "Vì mảng cho phép truy cập phần tử trực tiếp thông qua chỉ số"
+        },
+        {
+          "label": "C",
+          "content": "Vì mảng không có kích thước cố định"
+        },
+        {
+          "label": "D",
+          "content": "Vì mảng bắt buộc phải xóa toàn bộ dữ liệu khi lấy một phần tử"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Mảng hỗ trợ truy cập ngẫu nhiên thay vì tuần tự như ngăn xếp hay hàng đợi. Học liệu nêu rõ: 'Ưu điểm lớn nhất của mảng là đơn giản và sử lý nhanh nhờ cơ chế tru cập phần tử trực tiếp vào các phần tử của mảng', cho thấy nó không bị giới hạn bởi các nguyên tắc LIFO hay FIFO.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ed82acd9-08dc-4f1d-be88-cc16ac9a6d73",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:42:12.037873Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,115 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:05:11.186860+00:00",
+  "jobId": "dfb9ebf9-f776-465a-914d-3a024e57c0fb",
+  "result": [
+    {
+      "question": "Tại sao tần số lấy mẫu lại quan trọng trong quá trình số hóa tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số lấy mẫu quyết định độ phân giải màu sắc của video."
+        },
+        {
+          "label": "B",
+          "content": "Tần số lấy mẫu ảnh hưởng đến khả năng tái tạo chính xác tín hiệu gốc."
+        },
+        {
+          "label": "C",
+          "content": "Tần số lấy mẫu chỉ ảnh hưởng đến kích thước file video."
+        },
+        {
+          "label": "D",
+          "content": "Tần số lấy mẫu không ảnh hưởng đến chất lượng video."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu quyết định số lần tín hiệu được đo trong một giây, ảnh hưởng trực tiếp đến khả năng tái tạo chính xác tín hiệu gốc. Nếu tần số lấy mẫu quá thấp, hiện tượng aliasing sẽ xảy ra, làm mất thông tin và giảm chất lượng video."
+    },
+    {
+      "question": "Theo định lý Nyquist, tần số lấy mẫu tối thiểu cần thiết để số hóa tín hiệu video là bao nhiêu so với tần số tín hiệu gốc?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bằng tần số tín hiệu gốc."
+        },
+        {
+          "label": "B",
+          "content": "Gấp đôi tần số tín hiệu gốc."
+        },
+        {
+          "label": "C",
+          "content": "Bằng một nửa tần số tín hiệu gốc."
+        },
+        {
+          "label": "D",
+          "content": "Gấp ba lần tần số tín hiệu gốc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Định lý Nyquist cho biết tần số lấy mẫu phải lớn hơn hoặc bằng gấp đôi tần số tín hiệu gốc để tránh hiện tượng aliasing và đảm bảo tái tạo chính xác tín hiệu."
+    },
+    {
+      "question": "Nếu tần số lấy mẫu trong số hóa tín hiệu video quá thấp, điều gì sẽ xảy ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Video sẽ có màu sắc sống động hơn."
+        },
+        {
+          "label": "B",
+          "content": "Kích thước file video sẽ tăng lên đáng kể."
+        },
+        {
+          "label": "C",
+          "content": "Xuất hiện hiện tượng méo tín hiệu (aliasing), làm giảm chất lượng video."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu video sẽ được tái tạo chính xác hơn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tần số lấy mẫu thấp hơn mức cần thiết, hiện tượng aliasing xảy ra, gây méo tín hiệu và làm giảm chất lượng hình ảnh trong video."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dfb9ebf9-f776-465a-914d-3a024e57c0fb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:05:11.024145Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

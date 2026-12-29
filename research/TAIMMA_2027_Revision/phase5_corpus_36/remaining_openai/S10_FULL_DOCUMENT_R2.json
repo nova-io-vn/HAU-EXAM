@@ -1,0 +1,122 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:57:34.312743+00:00",
+  "jobId": "04b5fef7-56dc-451c-8ff7-9a7551a2f061",
+  "result": [
+    {
+      "question": "Ứng dụng công nghệ thông tin truyền thông (CNTT&TT) có vai trò như thế nào trong việc nâng cao năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp giảm chi phí giao dịch và cải thiện quản lý nội bộ doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ giúp tăng số lượng lao động mà không ảnh hưởng đến năng suất."
+        },
+        {
+          "label": "C",
+          "content": "Không có tác động đáng kể đến năng suất kinh tế."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ hỗ trợ các doanh nghiệp lớn mà không giúp doanh nghiệp vừa và nhỏ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công nghệ thông tin truyền thông giúp các doanh nghiệp vừa và nhỏ nâng cao hiệu quả hoạt động kinh doanh bằng cách giảm chi phí giao tiếp, quản lý hàng tồn kho và mở rộng thị trường, từ đó tăng năng suất và lợi nhuận."
+    },
+    {
+      "question": "Tại sao việc đầu tư vào công nghệ thông tin truyền thông không phải lúc nào cũng đảm bảo giảm nghèo bền vững?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì công nghệ chỉ hỗ trợ phát triển kinh tế mà không tác động trực tiếp đến người nghèo."
+        },
+        {
+          "label": "B",
+          "content": "Do người nghèo không có nhu cầu sử dụng công nghệ."
+        },
+        {
+          "label": "C",
+          "content": "Vì công nghệ thông tin truyền thông không liên quan đến các chính sách phát triển."
+        },
+        {
+          "label": "D",
+          "content": "Do công nghệ thông tin truyền thông chỉ dành cho các nước phát triển."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mặc dù công nghệ thông tin truyền thông thúc đẩy tăng trưởng kinh tế, nhưng người nghèo thường hưởng lợi ít hơn nếu không có các chính sách và can thiệp trực tiếp nhằm giải quyết các khía cạnh đa chiều của nghèo đói."
+    },
+    {
+      "question": "Một trong những yếu tố quan trọng để dự án công nghệ thông tin truyền thông phục vụ phát triển thành công là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào phát triển phần cứng và cơ sở hạ tầng."
+        },
+        {
+          "label": "B",
+          "content": "Xác định rõ mục tiêu phát triển và nhóm đối tượng cụ thể."
+        },
+        {
+          "label": "C",
+          "content": "Không cần sự tham gia của cộng đồng và các bên liên quan."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ sử dụng công nghệ mới nhất mà không quan tâm đến điều kiện địa phương."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc xác định rõ mục tiêu phát triển và nhóm đối tượng giúp dự án tập trung vào nhu cầu thực tế, tăng khả năng thành công và tránh lãng phí nguồn lực, đồng thời tạo điều kiện cho việc lựa chọn công nghệ và phương pháp phù hợp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "04b5fef7-56dc-451c-8ff7-9a7551a2f061",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 210003,
+    "contextCharacters": 210003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 210003
+      }
+    ],
+    "createdAt": "2026-12-28T19:58:34.441079Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

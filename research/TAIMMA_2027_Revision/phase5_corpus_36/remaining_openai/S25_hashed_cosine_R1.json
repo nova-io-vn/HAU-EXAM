@@ -1,0 +1,130 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\nthuận không nối trực tiếp xuống đất mà thông qua một điện trở R có trị số: R = R1//Rht. Đối với mạch khuếch đại thuận (hình 2-8) điện áp vào không đưa trực tiếp tới của thuận mà thông qua một điện trở R có trị số: R = R1//Rht. 2.3. Các mạch điện ứng dụng bộ KĐTT 2"
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bedccf2a362ab39e82cda051a4dc773b1ef54235f90c9bf6bdb0a3d8511a767",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 13,
+      "page": 49
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:26:08.967481+00:00",
+  "jobId": "6c72b1e9-adba-41d1-b661-88c3a23a1ab2",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào trong trường hợp lý tưởng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bằng 1"
+        },
+        {
+          "label": "B",
+          "content": "Bằng 0"
+        },
+        {
+          "label": "C",
+          "content": "Bằng vô cùng"
+        },
+        {
+          "label": "D",
+          "content": "Bằng -1"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, đối với mạch khuếch đại đảo lý tưởng, hệ số khuếch đại đồng pha Kđp = 0, nghĩa là tín hiệu ra không có thành phần đồng pha với tín hiệu vào do hồi tiếp âm hoàn hảo."
+    },
+    {
+      "question": "Trong mạch khuếch đại đảo, điện trở R được tính như thế nào khi xét đến điện trở R1 và điện trở hồi tiếp Rht?",
+      "options": [
+        {
+          "label": "A",
+          "content": "R = R1 + Rht"
+        },
+        {
+          "label": "B",
+          "content": "R = R1 - Rht"
+        },
+        {
+          "label": "C",
+          "content": "R = R1 // Rht (điện trở song song)"
+        },
+        {
+          "label": "D",
+          "content": "R = R1 / Rht"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Tài liệu cho biết điện trở R được tính bằng điện trở tương đương của R1 và Rht mắc song song, tức là R = R1 // Rht, để đảm bảo tính chính xác của mạch khuếch đại."
+    },
+    {
+      "question": "Ý nghĩa của hệ số nén đồng pha G trong mạch khuếch đại đảo dùng hồi tiếp âm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G càng lớn thì bộ khuếch đại càng xa lý tưởng"
+        },
+        {
+          "label": "B",
+          "content": "G càng nhỏ thì bộ khuếch đại càng gần lý tưởng"
+        },
+        {
+          "label": "C",
+          "content": "G càng lớn thì bộ khuếch đại càng gần lý tưởng"
+        },
+        {
+          "label": "D",
+          "content": "G không ảnh hưởng đến tính lý tưởng của bộ khuếch đại"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ số nén đồng pha G được định nghĩa để đánh giá độ gần với lý tưởng của bộ khuếch đại. Giá trị G càng lớn (thường từ 10^3 đến 10^5) thì bộ khuếch đại càng hoạt động gần với mạch lý tưởng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6c72b1e9-adba-41d1-b661-88c3a23a1ab2",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:26:10.401521Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

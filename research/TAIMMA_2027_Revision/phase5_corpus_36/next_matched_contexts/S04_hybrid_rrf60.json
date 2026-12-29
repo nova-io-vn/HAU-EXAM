@@ -1,0 +1,20 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 14,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "dữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\ntại giao diện người sử dụng (humanface). Đa phương tiện tăng cường sự tối giản và cải thiện sự lưu trữ thông tin và khi nó được xây dựng đúng cách, đa phương tiện cũng có thể hoàn toàn là công cụ giải trí cũng như là một tiện ích cho người sử dụng. Ứng dụng đa phương tiện điển hình phải có các đặc điểm có nhiều phương tiện thể hiện, dùng kĩ thuật số, tương tác với người dùng, tích hợp nhiều loại dữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác",
+  "contextSha256": "1ea5baca2e3396ca00ab33f461a107a28e68e133e3d7e729439ce4a7553cb41b",
+  "contextTokens": 247,
+  "status": "PREPARED"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:41:52.368632+00:00",
+  "jobId": "e8a69b4a-c812-4c82-982c-5006ff0aeb4e",
+  "result": [
+    {
+      "question": "Theo IEEE (1990), hoạt động rà soát (review) phần mềm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là quá trình sửa lỗi code bằng cách chạy chương trình với nhiều bộ dữ liệu khác nhau."
+        },
+        {
+          "label": "B",
+          "content": "Là một quá trình hoặc một cuộc họp mà trong đó sản phẩm công việc được đưa ra tới các cá nhân liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Là quy trình thiết lập các tiêu chuẩn quản lý chất lượng như ISO hay CMMI cho dự án."
+        },
+        {
+          "label": "D",
+          "content": "Là quá trình chuyển đổi thiết kế chi tiết thành mã nguồn để thực thi yêu cầu của khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo chương 3, mục 3.1.1, IEEE định nghĩa rà soát là một quá trình hoặc cuộc họp để trình bày sản phẩm công việc trước các bên liên quan nhằm mục đích phê bình và phê chuẩn.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu không phải là một trong những mục đích trực tiếp của hoạt động rà soát?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát hiện lỗi phân tích và thiết kế."
+        },
+        {
+          "label": "B",
+          "content": "Xác định các rủi ro mới trong dự án."
+        },
+        {
+          "label": "C",
+          "content": "Nơi họp mặt không chính thức để trao đổi kiến thức chuyên môn."
+        },
+        {
+          "label": "D",
+          "content": "Xác định sự sai lệch so với mẫu, các kiểu thủ tục và qui ước."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo mục 3.1.2, việc là nơi họp mặt không chính thức để trao đổi kiến thức chuyên môn được xếp vào mục đích gián tiếp, không phải mục đích trực tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao rà soát lại được coi là một hoạt động hỗ trợ hiệu quả cho việc sửa chữa lỗi trong tương lai?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó loại bỏ hoàn toàn nhu cầu phải kiểm thử phần mềm sau này."
+        },
+        {
+          "label": "B",
+          "content": "Vì việc ghi lại các lỗi phân tích và thiết kế trong quá trình rà soát tạo cơ sở dữ liệu cho các hoạt động sửa chữa sau này."
+        },
+        {
+          "label": "C",
+          "content": "Vì rà soát giúp tự động sửa lỗi code mà không cần lập trình viên can thiệp."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó làm giảm thời gian viết mã nguồn cho lập trình viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo mục 3.1.2 về mục đích gián tiếp, việc ghi lại các lỗi phân tích và thiết kế phát hiện được trong các cuộc họp rà soát sẽ hỗ trợ cơ sở cho những hoạt động sửa chữa lỗi trong tương lai.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e8a69b4a-c812-4c82-982c-5006ff0aeb4e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 319082,
+    "contextCharacters": 319082,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 319082
+      }
+    ],
+    "createdAt": "2026-12-29T04:41:54.320428Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

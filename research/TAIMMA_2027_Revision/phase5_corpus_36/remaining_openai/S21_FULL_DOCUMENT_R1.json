@@ -1,0 +1,122 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:20:40.633545+00:00",
+  "jobId": "13f04123-5531-4057-9e19-03f46e8b3a48",
+  "result": [
+    {
+      "question": "Rà soát phần mềm được định nghĩa theo IEEE (1990) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình hoặc cuộc họp để đánh giá sản phẩm công việc hoặc tập các sản phẩm công việc với sự tham gia của các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "B",
+          "content": "Quá trình kiểm thử phần mềm để phát hiện lỗi trong mã nguồn."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình lập kế hoạch và thực hiện kiểm thử phần mềm theo các tiêu chuẩn đã định."
+        },
+        {
+          "label": "D",
+          "content": "Quá trình đào tạo nhân viên kiểm thử để nâng cao chất lượng phần mềm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa của IEEE (1990), rà soát là một quá trình hoặc cuộc họp mà trong đó sản phẩm công việc hoặc tập các sản phẩm công việc được đưa ra cho toàn thể cá nhân tham gia dự án, khách hàng và các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+    },
+    {
+      "question": "Mục tiêu trực tiếp của hoạt động rà soát phần mềm bao gồm những gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát hiện lỗi phân tích và thiết kế, xác định rủi ro mới, xác định sai lệch so với mẫu và phê chuẩn sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung vào việc đào tạo nhân viên kiểm thử."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ thực hiện kiểm thử tự động để phát hiện lỗi phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường giao tiếp giữa các thành viên trong nhóm phát triển."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu trực tiếp của rà soát phần mềm là phát hiện lỗi phân tích và thiết kế, xác định các rủi ro mới, xác định sự sai lệch so với mẫu, các kiểu thủ tục và qui ước, đồng thời phê chuẩn sản phẩm của phân tích hoặc thiết kế."
+    },
+    {
+      "question": "Trong hoạt động rà soát chính thức (Formal Design Reviews), ai thường là người đứng đầu phiên rà soát?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Người đứng đầu kỹ nghệ phần mềm hoặc thành viên cao cấp, có vị trí bên ngoài đội dự án."
+        },
+        {
+          "label": "B",
+          "content": "Người thiết kế hệ thống phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Lập trình viên chính của dự án."
+        },
+        {
+          "label": "D",
+          "content": "Khách hàng hoặc người dùng cuối."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong rà soát chính thức, Review Leader thường là người có kiến thức và kinh nghiệm trong việc phát triển kiểu dự án được review, có thâm niên bằng hoặc cao hơn project leader, có mối quan hệ tốt với đội dự án và vị trí bên ngoài đội dự án."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "13f04123-5531-4057-9e19-03f46e8b3a48",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 319082,
+    "contextCharacters": 319082,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 319082
+      }
+    ],
+    "createdAt": "2026-12-28T19:21:11.949494Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

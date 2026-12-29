@@ -1,0 +1,121 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:05:17.528926+00:00",
+  "jobId": "d24dbbcd-eb9f-4b2d-b247-bb5e180cc914",
+  "result": [
+    {
+      "question": "Trong hệ thống thời gian thực, đâu là đặc điểm chính của thuật toán lập lịch Rate Monotonic (RMS)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ưu tiên cao nhất được cấp cho tác vụ có thời hạn hoàn thành (deadline) gần nhất."
+        },
+        {
+          "label": "B",
+          "content": "Ưu tiên được cấp dựa trên chu kỳ (period) của tác vụ, chu kỳ càng ngắn thì ưu tiên càng cao."
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên của tác vụ thay đổi linh hoạt trong quá trình chạy dựa trên thời gian thực thi còn lại."
+        },
+        {
+          "label": "D",
+          "content": "Các tác vụ được thực hiện theo cơ chế xoay vòng (Round Robin) với các khoảng thời gian bằng nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Rate Monotonic Scheduling (RMS) là thuật toán lập lịch ưu tiên cố định trong đó ưu tiên tỉ lệ nghịch với chu kỳ của tác vụ. Tác vụ có chu kỳ càng ngắn thì tần suất xuất hiện càng cao, do đó được gán mức ưu tiên cao hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi kích hoạt tác vụ thời gian thực, hiện tượng 'Priority Inversion' (nghịch đảo ưu tiên) thường xảy ra trong trường hợp nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi một tác vụ ưu tiên thấp chiếm dụng tài nguyên cần thiết cho một tác vụ ưu tiên cao."
+        },
+        {
+          "label": "B",
+          "content": "Khi tác vụ ưu tiên cao bị chiếm quyền bởi một tác vụ có cùng mức ưu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Khi tổng thời gian thực thi của các tác vụ vượt quá ngưỡng cho phép của bộ vi xử lý."
+        },
+        {
+          "label": "D",
+          "content": "Khi hệ thống chuyển đổi từ chế độ ngắt (interrupt) sang chế độ thăm dò (polling)."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Nghịch đảo ưu tiên xảy ra khi một tác vụ ưu tiên cao phải đợi một tác vụ ưu tiên thấp giải phóng tài nguyên (thường là khóa mutex), làm giảm hiệu năng hệ thống thời gian thực.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lập lịch thời gian thực, thế nào là một tác vụ 'định kỳ' (periodic task)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ chỉ được kích hoạt bởi các tín hiệu ngắt từ phần cứng ngoại vi."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ chạy một lần duy nhất tại một thời điểm xác định trước."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ lặp lại sau những khoảng thời gian cố định và có các yêu cầu thời gian hoàn thành xác định."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ có thời gian thực thi không xác định và phụ thuộc vào dữ liệu đầu vào."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Tác vụ định kỳ (Periodic task) được định nghĩa bởi các tham số như: chu kỳ (period), thời gian thực thi (execution time) và thời hạn hoàn thành (deadline), trong đó tác vụ sẽ tái kích hoạt sau mỗi khoảng chu kỳ cố định.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d24dbbcd-eb9f-4b2d-b247-bb5e180cc914",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:05:17.596187Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

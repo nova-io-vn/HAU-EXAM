@@ -1,0 +1,121 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:14:49.367037+00:00",
+  "jobId": "6b9575a9-3984-4cb4-9997-4155d219fde4",
+  "result": [
+    {
+      "question": "Sự khác biệt cơ bản nhất giữa bộ bán cộng (Half Adder) và bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có ba đầu vào, trong khi bộ cộng đầy đủ chỉ có hai."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng không thể cộng số nhớ từ vị trí trước, còn bộ cộng đầy đủ thì có thể."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ không có đầu ra số nhớ (Carry out)."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng thực hiện phép trừ, còn bộ cộng đầy đủ thực hiện phép cộng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng chỉ cộng hai bit đơn lẻ và cho ra tổng cùng số nhớ, không có đầu vào cho số nhớ từ hàng trước. Bộ cộng đầy đủ có ba đầu vào (hai bit cần cộng và một bit nhớ từ vị trí thấp hơn), cho phép thực hiện cộng các số có nhiều bit.",
+      "language": "VI"
+    },
+    {
+      "question": "Để thiết kế một bộ cộng song song (Parallel Adder) n-bit, người ta thường kết nối các bộ cộng đầy đủ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nối song song các cổng logic AND và OR mà không dùng bộ cộng đầy đủ."
+        },
+        {
+          "label": "B",
+          "content": "Nối đầu ra số nhớ của bộ cộng trước vào đầu vào số nhớ của bộ cộng kế tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Nối tất cả các đầu vào số nhớ vào cùng một nguồn điện."
+        },
+        {
+          "label": "D",
+          "content": "Nối đầu ra của tất cả các bộ cộng vào cùng một dây dẫn chung."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng song song (hay bộ cộng gợn sóng - Ripple Carry Adder) được tạo ra bằng cách ghép nối n bộ cộng đầy đủ sao cho đầu ra số nhớ (Carry out) của bit bậc thấp hơn được nối vào đầu vào số nhớ (Carry in) của bit bậc kế tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Giả sử bạn có hai bộ cộng đầy đủ. Nếu bạn muốn cộng hai số nhị phân 2-bit, thiết kế nào sau đây là chính xác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng một bộ bán cộng cho bit thấp và một bộ cộng đầy đủ cho bit cao."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hai bộ bán cộng nối tiếp nhau."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ cần sử dụng một bộ cộng đầy đủ duy nhất."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng hai bộ cộng đầy đủ, với đầu vào số nhớ của bộ thứ nhất được nối đất (0)."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Để cộng hai số 2-bit, bit thấp nhất (LSB) có thể dùng bộ cộng đầy đủ với đầu vào Carry in bằng 0 (hoặc bộ bán cộng), bit tiếp theo bắt buộc phải dùng bộ cộng đầy đủ để xử lý số nhớ từ bit thấp. Sử dụng hai bộ cộng đầy đủ là phương án chuẩn nhất để đảm bảo tính tổng quát.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6b9575a9-3984-4cb4-9997-4155d219fde4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:14:49.532458Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

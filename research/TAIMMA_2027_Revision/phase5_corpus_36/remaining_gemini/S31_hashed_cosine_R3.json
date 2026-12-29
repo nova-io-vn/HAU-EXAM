@@ -1,0 +1,136 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nlượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận động càng lớn thì mức độ biến đổi sinh lý, sinh hoá trong cơ thể càng mạnh và ngược lại. Khi cơ thể ở những trạng thái khác nhau thì quan hệ giữa lượng vận động bên trong và lượng vận động bên ngoài cũng đổi khác. VD: Khi sử dụng một lượng vận động bên ngoài có hệ thống trong cơ thể đã diễn ra những biến đổi thích nghi khi có lượng vận động không còn gây nên những phản ứng mạnh mẽ\n\nđộ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn. Người ta phân biệt lượng vận động bên trong và lượng vận động bên ngoài - Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hện bài tập. Trong điều kiện nhất định thì lượng vận động bên ngoài và lượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận"
+  },
+  "contextTokens": 227,
+  "contextSha256": "63442118982c5ff7dfb88d34db7cc7e3167243f505c8374f70d32d5d8946d8a7",
+  "passages": [
+    {
+      "id": 17,
+      "page": 14
+    },
+    {
+      "id": 16,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:28:18.958999+00:00",
+  "jobId": "88529f32-0719-4092-a157-222700cf404c",
+  "result": [
+    {
+      "question": "Trong giáo dục thể chất, sự tương quan giữa cường độ và khối lượng vận động thường tuân theo quy luật nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cường độ và khối lượng vận động luôn tỉ lệ thuận với nhau."
+        },
+        {
+          "label": "B",
+          "content": "Khi cường độ bài tập càng cao thì khối lượng vận động thường có xu hướng nhỏ hơn và ngược lại."
+        },
+        {
+          "label": "C",
+          "content": "Cường độ và khối lượng vận động không có mối quan hệ với nhau."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động luôn phải duy trì ở mức thấp bất kể cường độ thay đổi thế nào."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Theo nguyên lý huấn luyện, cường độ và khối lượng vận động có mối quan hệ nghịch đảo trong thực tế thiết kế bài tập: khi cường độ tăng cao (yêu cầu sự gắng sức tối đa), khối lượng vận động thường phải giảm xuống để đảm bảo an toàn và hiệu quả, và ngược lại.",
+      "language": "VI"
+    },
+    {
+      "question": "Lượng vận động bên trong được định nghĩa như thế nào trong huấn luyện thể thao?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng số thời gian và quãng đường mà người tập thực hiện trong một buổi tập."
+        },
+        {
+          "label": "B",
+          "content": "Là số lượng bài tập được huấn luyện viên đề ra trên giấy tờ."
+        },
+        {
+          "label": "C",
+          "content": "Là mức độ biến đổi sinh lý và sinh hóa diễn ra bên trong cơ thể khi thực hiện bài tập."
+        },
+        {
+          "label": "D",
+          "content": "Là tốc độ di chuyển của vận động viên trong suốt quá trình tập luyện."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Lượng vận động bên trong phản ánh phản ứng thực tế của các cơ quan, hệ thống trong cơ thể (biến đổi sinh lý, sinh hóa) đáp ứng lại các tác động từ lượng vận động bên ngoài (bài tập).",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra khi cơ thể đã đạt được trạng thái thích nghi với một lượng vận động bên ngoài nhất định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các phản ứng sinh lý bên trong cơ thể sẽ trở nên mạnh mẽ hơn so với ban đầu."
+        },
+        {
+          "label": "B",
+          "content": "Cơ thể không còn chịu bất kỳ tác động nào từ bài tập."
+        },
+        {
+          "label": "C",
+          "content": "Lượng vận động bên ngoài đó không còn gây ra những phản ứng mạnh mẽ như lúc mới tập nữa."
+        },
+        {
+          "label": "D",
+          "content": "Cơ thể sẽ ngừng trao đổi chất ngay lập tức khi tập luyện."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Khi cơ thể đã thích nghi, các biến đổi sinh lý diễn ra ổn định hơn, do đó cùng một lượng vận động bên ngoài như cũ sẽ không còn gây ra những phản ứng mạnh mẽ như lúc mới bắt đầu tập luyện.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "88529f32-0719-4092-a157-222700cf404c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:28:19.808501Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nquả do có nhiều ngƣời tiêu dùng có nhu cầu khác biệt đã không chấp nhận mua sản phẩm đại trà này. Mức độ cạnh tranh trên thị trƣờng trở nên gay gắt khi các doanh nghiệp đều phát triển các chiến lƣợc không phân biệt nhằm vào số đông khách hàng trên thị trƣờng mà bỏ qua những đoạn có quy mô nhỏ. Doanh nghiệp cũng dễ gặp rủi do khi hoàn cảnh thị trƣờng thay đổi. "
+  },
+  "contextTokens": 256,
+  "contextSha256": "448ec941f3cf9146c36667923bd2470de563c3070836198157a962ff717aa027",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 12,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:48:08.572685+00:00",
+  "jobId": "c717ed5c-1208-4f2a-ab75-2a25cce1a066",
+  "result": [
+    {
+      "question": "Đặc điểm cốt lõi của chiến lược marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thiết kế sản phẩm riêng biệt cho từng nhóm khách hàng mục tiêu."
+        },
+        {
+          "label": "B",
+          "content": "Xây dựng và thực hiện một chiến lược marketing chung cho toàn bộ thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung vào các đoạn thị trường nhỏ có nhu cầu đặc thù."
+        },
+        {
+          "label": "D",
+          "content": "Thay đổi giá cả liên tục dựa trên phản ứng của người tiêu dùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing không phân biệt dựa trên việc cung cấp một sản phẩm đồng nhất với các biện pháp marketing giống nhau cho toàn bộ thị trường để khai thác những đặc điểm chung của khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, tại sao chiến lược marketing không phân biệt có thể dẫn đến việc mất đi một bộ phận khách hàng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do giá thành sản phẩm quá cao so với thu nhập bình quân."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp không quảng cáo sản phẩm rộng khắp."
+        },
+        {
+          "label": "C",
+          "content": "Do nhiều người tiêu dùng có nhu cầu khác biệt không chấp nhận sản phẩm đại trà."
+        },
+        {
+          "label": "D",
+          "content": "Do quy mô thị trường quá nhỏ khiến doanh nghiệp không thể đáp ứng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Chiến lược marketing không phân biệt bỏ qua các nhu cầu cá biệt, do đó những người tiêu dùng có nhu cầu khác biệt thường sẽ không hài lòng và không chấp nhận mua sản phẩm đại trà.",
+      "language": "VI"
+    },
+    {
+      "question": "Rủi ro chính mà doanh nghiệp phải đối mặt khi áp dụng chiến lược marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dễ gặp rủi ro khi hoàn cảnh thị trường có sự thay đổi."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí nghiên cứu thị trường quá cao."
+        },
+        {
+          "label": "C",
+          "content": "Khó khăn trong việc tìm kiếm nguồn nguyên liệu sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Khó quản lý hệ thống phân phối trên phạm vi rộng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Vì doanh nghiệp tập trung vào một chiến lược cố định cho toàn bộ thị trường, nên khi thị trường biến động hoặc thay đổi, doanh nghiệp rất dễ bị tổn thương và gặp rủi ro.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c717ed5c-1208-4f2a-ab75-2a25cce1a066",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:48:13.893320Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

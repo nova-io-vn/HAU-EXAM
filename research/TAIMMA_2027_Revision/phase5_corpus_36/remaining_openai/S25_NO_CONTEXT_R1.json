@@ -1,0 +1,115 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:26:09.284313+00:00",
+  "jobId": "4cb929b1-3932-4cd7-892a-c76a5b314f53",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại điện áp của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "A = -Rf / Rin"
+        },
+        {
+          "label": "B",
+          "content": "A = Rin / Rf"
+        },
+        {
+          "label": "C",
+          "content": "A = Rf + Rin"
+        },
+        {
+          "label": "D",
+          "content": "A = Rf - Rin"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong mạch khuếch đại đảo dùng hồi tiếp âm, hệ số khuếch đại điện áp được tính bằng tỉ số âm của điện trở hồi tiếp (Rf) trên điện trở đầu vào (Rin), tức là A = -Rf / Rin."
+    },
+    {
+      "question": "Tác dụng của hồi tiếp âm trong mạch khuếch đại đảo là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng hệ số khuếch đại lên rất cao"
+        },
+        {
+          "label": "B",
+          "content": "Giảm méo tín hiệu và ổn định hệ số khuếch đại"
+        },
+        {
+          "label": "C",
+          "content": "Làm cho tín hiệu ra cùng pha với tín hiệu vào"
+        },
+        {
+          "label": "D",
+          "content": "Tăng trở kháng đầu vào lên rất thấp"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hồi tiếp âm giúp giảm méo tín hiệu, ổn định hệ số khuếch đại và cải thiện băng thông của mạch khuếch đại đảo."
+    },
+    {
+      "question": "Nếu điện trở hồi tiếp Rf tăng lên trong mạch khuếch đại đảo dùng hồi tiếp âm, điều gì xảy ra với hệ số khuếch đại điện áp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại giảm"
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại không đổi"
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại tăng"
+        },
+        {
+          "label": "D",
+          "content": "Hệ số khuếch đại bằng 0"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ số khuếch đại điện áp A = -Rf / Rin, nên khi Rf tăng thì hệ số khuếch đại cũng tăng theo."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4cb929b1-3932-4cd7-892a-c76a5b314f53",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:26:45.940721Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

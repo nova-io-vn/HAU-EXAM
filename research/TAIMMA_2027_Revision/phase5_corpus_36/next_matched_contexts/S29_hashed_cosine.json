@@ -1,0 +1,20 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 28,
+      "page": 75
+    },
+    {
+      "id": 6,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "thành phần phần cứng sau: • CPU, cache, và MMU. • Thiết lập bản đồ bộ nhớ. • Hỗ trợ xử lý ngắt và các trường hợp đặc biệt. • Truy cập bộ nhớ trực tiếp (DMA).\n\nDo yêu cầu nghiêm ngặt về thời gian trong các hệ điệu thời gian thực, bộ lập lịch phải đảm bảo các tác vụ phải đáp ứng về thời hạn. Do đó, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU. Trên thực tế, bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:",
+  "contextSha256": "25644a26adb0970a5857db68408adf0789a470f732bcdaefaf9406d20063ff99",
+  "contextTokens": 159,
+  "status": "PREPARED"
+}

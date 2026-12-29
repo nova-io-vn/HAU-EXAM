@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu\n\ntự sang dạng số từ Camera truyền hình, máy phát hình, kênh truyền đến máy thu hình. Tuy nhiên, việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM). Việc số hóa tín hiệu truyền hình bao gồm:  Số hóa tín hiệu video  Số hóa tín hiệu Audio. 2.1.4 Bộ nhớ ảnh số Bộ nhớ ảnh số trong khâu xử lý tín hiệu số, cho phép tạo được nhiều hiệu ứng đặc biệt. Nếu số"
+  },
+  "contextTokens": 256,
+  "contextSha256": "da461e26c3bb81a7fea8c4250760a73912d599bc6fca049d9f7edb56879a7049",
+  "passages": [
+    {
+      "id": 16,
+      "page": 56
+    },
+    {
+      "id": 2,
+      "page": 54
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:44:41.057585+00:00",
+  "jobId": "890c2810-a112-4004-93ac-7c451e15f88a",
+  "result": [
+    {
+      "question": "Khi thực hiện lấy mẫu tín hiệu video thành phần (Component Video Signal), yêu cầu cơ bản đối với tần số lấy mẫu tín hiệu chói (f_saY) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "f_saY = f_maxY"
+        },
+        {
+          "label": "B",
+          "content": "f_saY ≥ 2 * f_maxY"
+        },
+        {
+          "label": "C",
+          "content": "f_saY < f_maxY"
+        },
+        {
+          "label": "D",
+          "content": "f_saY = 0.5 * f_maxY"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo định lý lấy mẫu Shannon, để đảm bảo tín hiệu có thể khôi phục hoàn toàn, tần số lấy mẫu phải lớn hơn hoặc bằng hai lần tần số cực đại của tín hiệu. Học liệu khẳng định: 'Tần số lấy mẫu của tín hiệu chói saY  2maxY'. Điều này chứng minh rằng việc chọn tần số lấy mẫu phải tuân thủ định lý lấy mẫu để tránh hiện tượng chồng phổ.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây không gây ảnh hưởng trực tiếp đến việc chọn tần số lấy mẫu khi xử lý tín hiệu video thành phần?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sóng mang phụ"
+        },
+        {
+          "label": "B",
+          "content": "Định lý lấy mẫu"
+        },
+        {
+          "label": "C",
+          "content": "Băng thông tín hiệu chói"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng kênh màu"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Khác với tín hiệu video tổng hợp, đối với video thành phần, việc lựa chọn tần số không phụ thuộc vào sóng mang phụ. Học liệu nêu rõ: 'Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ'. Điều này cho thấy sự khác biệt về kỹ thuật so với các loại tín hiệu video khác.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc số hóa hệ thống truyền hình hiện nay được thực hiện dựa trên nguyên tắc nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ hoàn toàn các tiêu chuẩn tương tự cũ"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung vào số hóa tín hiệu âm thanh"
+        },
+        {
+          "label": "C",
+          "content": "Giữ mối quan hệ với các hệ thống truyền hình tương tự"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ sử dụng phương pháp số hóa tín hiệu tổng hợp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Quá trình chuyển đổi từ analog sang digital vẫn kế thừa các đặc tính từ các hệ thống truyền hình truyền thống. Học liệu chỉ rõ: 'Việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM)'. Điều này giúp đảm bảo sự tương thích và ổn định trong hạ tầng phát sóng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "890c2810-a112-4004-93ac-7c451e15f88a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:44:43.831369Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

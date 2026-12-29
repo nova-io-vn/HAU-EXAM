@@ -84,7 +84,7 @@ public class ExamGenerationService {
 
     @Transactional
     public Exam regenerate(UUID examId, Actor actor) {
-        Exam exam = get(examId, actor);
+        Exam exam = forChange(examId, actor);
         ExamMatrix matrix = matrices.findById(exam.matrixId())
                 .orElseThrow(() -> new NotFoundException("Exam matrix not found"));
         int currentCode = exam.versions().stream().mapToInt(ExamVersion::versionCode).max().orElse(0);
@@ -123,6 +123,78 @@ public class ExamGenerationService {
         Exam exam = exams.findById(id).orElseThrow(() -> new NotFoundException("Exam not found"));
         MatrixService.scope(actor, exam.facultyId());
         return exam;
+    }
+
+    private Exam forChange(UUID id, Actor actor) {
+        MatrixService.role(actor);
+        Exam exam = exams.findForChange(id, actor.facultyId())
+                .orElseThrow(() -> new NotFoundException("Exam not found in this faculty"));
+        MatrixService.scope(actor, exam.facultyId());
+        return exam;
+    }
+
+    @Transactional
+    public Exam update(UUID id, String name, int duration, Actor actor) {
+        Exam exam = forChange(id, actor);
+        return saveChanges(exam, name.trim(), duration, exam.versions(), exam.reuseWarning());
+    }
+
+    @Transactional
+    public void delete(UUID id, Actor actor) {
+        exams.delete(forChange(id, actor).id());
+    }
+
+    @Transactional
+    public Exam replaceQuestion(UUID id, int versionCode, UUID referenceId, UUID requestedQuestionId, Actor actor) {
+        Exam exam = forChange(id, actor);
+        ExamVersion version = exam.versions().stream().filter(item -> item.versionCode() == versionCode)
+                .findFirst().orElseThrow(() -> new NotFoundException("Exam version not found"));
+        ExamQuestionReference current = version.questions().stream().filter(item -> item.id().equals(referenceId))
+                .findFirst().orElseThrow(() -> new NotFoundException("Exam question not found"));
+        ExamMatrix matrix = matrix(exam.matrixId(), actor);
+        ExamMatrixRule rule = matrix.rules().stream().filter(item -> item.id().equals(current.matrixRuleId()))
+                .findFirst().orElseThrow(() -> new InvalidMatrixException("Ma trận đã thay đổi. Hãy tạo lại đề từ ma trận hiện tại."));
+        List<ExamVersion> affected = exam.allowQuestionReplacement() ? List.of(version) : exam.versions().stream()
+                .filter(item -> item.questions().stream().anyMatch(ref -> ref.questionId().equals(current.questionId())
+                        && ref.matrixRuleId().equals(rule.id()))).toList();
+        Set<UUID> unavailable = affected.stream().flatMap(item -> item.questions().stream())
+                .map(ExamQuestionReference::questionId).collect(Collectors.toSet());
+        List<UUID> candidates = questions.approvedQuestions(matrix.facultyId(), matrix.subjectId(), rule.chapterId(),
+                        rule.topicId(), rule.knowledgeItemId(), rule.difficulty(), actor.bearerToken()).stream()
+                .filter(candidate -> matches(matrix, rule, candidate) && !unavailable.contains(candidate.id()))
+                .map(QuestionCatalogPort.QuestionCandidate::id).distinct().toList();
+        if (candidates.isEmpty()) throw new InsufficientQuestionsException("Không có câu thay thế phù hợp với ô ma trận.");
+        UUID replacement = requestedQuestionId == null
+                ? candidates.get(java.util.concurrent.ThreadLocalRandom.current().nextInt(candidates.size()))
+                : requestedQuestionId;
+        if (!candidates.contains(replacement))
+            throw new InvalidMatrixException("Câu thay thế phải đã duyệt, đúng ô ma trận và chưa có trong các mã đề cần cập nhật.");
+        var details = questions.question(replacement, actor.bearerToken());
+        List<ExamVersion> versions = exam.versions().stream().map(item -> {
+            if (!affected.contains(item)) return item;
+            List<ExamQuestionReference> refs = item.questions().stream().map(ref -> {
+                if (!ref.questionId().equals(current.questionId()) || !ref.matrixRuleId().equals(rule.id())) return ref;
+                var ordered = optionOrder(details, exam.shuffleAnswers(), item.generationSeed());
+                var previousIds = ref.options().stream().collect(Collectors.toMap(
+                        ExamOptionReference::displayOrder, ExamOptionReference::id));
+                var options = ordered.stream().map(option -> new ExamOptionReference(
+                        previousIds.getOrDefault(option.displayOrder(), option.id()), option.optionId(),
+                        option.displayOrder())).toList();
+                return new ExamQuestionReference(ref.id(), replacement, ref.position(), ref.matrixRuleId(), options);
+            }).toList();
+            var updated = new ExamVersion(item.id(), item.versionCode(), item.generationSeed(), item.createdBy(), refs, item.createdAt());
+            validateVersion(matrix, updated);
+            return updated;
+        }).toList();
+        return saveChanges(exam, exam.name(), exam.durationMinutes(), versions,
+                exam.allowQuestionReplacement() && reused(versions));
+    }
+
+    private Exam saveChanges(Exam exam, String name, int duration, List<ExamVersion> versions, boolean reuseWarning) {
+        return exams.save(new Exam(exam.id(), name, exam.examCode(), duration, exam.status(),
+                exam.facultyId(), exam.subjectId(), exam.matrixId(), exam.templateId(), exam.createdBy(),
+                exam.versionStartCode(), exam.versionEndCode(), exam.shuffleQuestions(), exam.shuffleAnswers(),
+                exam.allowQuestionReplacement(), reuseWarning, versions, exam.createdAt(), Instant.now(clock)));
     }
 
     private ExamVersion buildVersion(UUID examId, int versionCode, ExamMatrix matrix,

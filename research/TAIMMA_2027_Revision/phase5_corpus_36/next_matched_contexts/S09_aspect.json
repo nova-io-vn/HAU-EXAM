@@ -1,0 +1,20 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 20,
+      "page": 13
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo độ dài dữ liệu Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit. • Với P(n) là một đa thức bậc k thì O(P(n))\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được mở rộng trong khi ước lượng độphức tạp thuật toán. Nguyên tắc tổng: Nếu f1(x) có độ phức tạp là O(g1(x)) và f2(x) có độ phức tạp là O(g2(x)) thì độ phức tạp của (f1(x) + f2(x) là O( Max(g1",
+  "contextSha256": "c3d8049d5b87ee186c9bb61626bde4af28780d74dc69db3452db1f3a05f34c30",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

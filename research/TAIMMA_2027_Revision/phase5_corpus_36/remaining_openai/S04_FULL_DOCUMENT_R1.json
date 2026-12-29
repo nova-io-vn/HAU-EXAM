@@ -1,0 +1,122 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:50:01.865892+00:00",
+  "jobId": "9cd7f11b-6b49-4210-bf9c-fed3e8073fae",
+  "result": [
+    {
+      "question": "Thành phần nào sau đây KHÔNG phải là một trong năm thành phần cơ bản của đa phương tiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Âm thanh"
+        },
+        {
+          "label": "C",
+          "content": "Hình ảnh tĩnh"
+        },
+        {
+          "label": "D",
+          "content": "Phần mềm lập trình"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Năm thành phần cơ bản của đa phương tiện bao gồm văn bản, âm thanh, hình ảnh tĩnh, hình ảnh động và video. Phần mềm lập trình không phải là thành phần cơ bản mà là công cụ hỗ trợ tích hợp các thành phần này."
+    },
+    {
+      "question": "Ứng dụng đa phương tiện trong đào tạo mang lại lợi ích nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp sinh viên học tập chủ động và trải nghiệm thực tế cao hơn"
+        },
+        {
+          "label": "B",
+          "content": "Thay thế hoàn toàn giáo viên truyền thống"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dùng để trình chiếu bài giảng tĩnh"
+        },
+        {
+          "label": "D",
+          "content": "Giảm khả năng tương tác giữa người học và giảng viên"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng đa phương tiện trong đào tạo giúp sinh viên học tập theo cách chủ động, tăng trải nghiệm thực tế, tuy nhiên không thay thế hoàn toàn giáo viên truyền thống mà hỗ trợ nâng cao hiệu quả giảng dạy."
+    },
+    {
+      "question": "Trong kinh doanh, ứng dụng đa phương tiện được sử dụng trong hoạt động nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ dùng để thiết kế website"
+        },
+        {
+          "label": "B",
+          "content": "Thuyết trình, đào tạo, marketing, quảng cáo và trình diễn sản phẩm"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ phục vụ cho việc lưu trữ dữ liệu nội bộ"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dùng để chơi game giải trí"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng đa phương tiện trong kinh doanh rất đa dạng, bao gồm thuyết trình, đào tạo, marketing, quảng cáo, trình diễn sản phẩm và nhiều hoạt động khác nhằm nâng cao hiệu quả và thu hút khách hàng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9cd7f11b-6b49-4210-bf9c-fed3e8073fae",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 150758,
+    "contextCharacters": 150758,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 150758
+      }
+    ],
+    "createdAt": "2026-12-28T18:53:49.700985Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

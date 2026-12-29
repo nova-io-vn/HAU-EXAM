@@ -1,0 +1,128 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "35819d71-8e6d-445a-b453-67005cf9c84e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:44:02.304709+00:00",
+  "jobId": "997d422a-db17-4da9-bf04-d5114a5423ed",
+  "result": [
+    {
+      "question": "Theo quy định tại Thông tư 45/2013/TT-BTC, doanh nghiệp áp dụng phương pháp khấu hao đường thẳng cho một Tài sản cố định (TSCĐ) hữu hình có nguyên giá 120.000.000 đồng, thời gian trích khấu hao dự kiến là 10 năm. Mức trích khấu hao hàng tháng của tài sản này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1.000.000 đồng"
+        },
+        {
+          "label": "B",
+          "content": "1.200.000 đồng"
+        },
+        {
+          "label": "C",
+          "content": "12.000.000 đồng"
+        },
+        {
+          "label": "D",
+          "content": "10.000.000 đồng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo phương pháp đường thẳng: Mức khấu hao năm = Nguyên giá / Thời gian trích khấu hao = 120.000.000 / 10 = 12.000.000 đồng/năm. Mức khấu hao tháng = 12.000.000 / 12 tháng = 1.000.000 đồng/tháng.",
+      "language": "VI"
+    },
+    {
+      "question": "Một TSCĐ của doanh nghiệp có nguyên giá 600.000.000 đồng, thời gian trích khấu hao dự kiến là 15 năm. Sau 2 năm sử dụng, giá trị hao mòn lũy kế là 80.000.000 đồng. Nếu tiếp tục áp dụng phương pháp đường thẳng, mức trích khấu hao hàng năm cho những năm còn lại là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "40.000.000 đồng"
+        },
+        {
+          "label": "B",
+          "content": "520.000.000 đồng"
+        },
+        {
+          "label": "C",
+          "content": "40.000.000 đồng/năm"
+        },
+        {
+          "label": "D",
+          "content": "34.666.667 đồng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Giá trị còn lại = 600.000.000 - 80.000.000 = 520.000.000 đồng. Thời gian còn lại = 15 - 2 = 13 năm. Mức khấu hao năm = 520.000.000 / 13 = 40.000.000 đồng/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi áp dụng phương pháp khấu hao đường thẳng, phát biểu nào sau đây về mức trích khấu hao của TSCĐ là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mức trích khấu hao hàng năm là một hằng số trong suốt thời gian sử dụng hữu ích của tài sản."
+        },
+        {
+          "label": "B",
+          "content": "Mức trích khấu hao hàng năm giảm dần theo từng năm."
+        },
+        {
+          "label": "C",
+          "content": "Mức trích khấu hao hàng năm tăng dần theo từng năm."
+        },
+        {
+          "label": "D",
+          "content": "Mức trích khấu hao phụ thuộc vào số lượng sản phẩm sản xuất thực tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Phương pháp khấu hao đường thẳng là phương pháp mà mức khấu hao hàng năm là không đổi trong suốt thời gian sử dụng hữu ích của TSCĐ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "997d422a-db17-4da9-bf04-d5114a5423ed",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 464972,
+    "contextCharacters": 464972,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 464972
+      }
+    ],
+    "createdAt": "2026-12-29T09:44:05.438946Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

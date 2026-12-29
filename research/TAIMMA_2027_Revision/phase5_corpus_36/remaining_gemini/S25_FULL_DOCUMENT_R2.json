@@ -1,0 +1,128 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:48:53.488088+00:00",
+  "jobId": "3364480d-4749-4736-8a10-73406bcaca40",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (KĐTT) lý tưởng có hồi tiếp âm, công thức nào sau đây xác định đúng hệ số khuếch đại điện áp (K)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = Rht / R1"
+        },
+        {
+          "label": "B",
+          "content": "K = - (Rht / R1)"
+        },
+        {
+          "label": "C",
+          "content": "K = 1 + (Rht / R1)"
+        },
+        {
+          "label": "D",
+          "content": "K = - (R1 / Rht)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Đối với mạch khuếch đại đảo dùng KĐTT lý tưởng, hệ số khuếch đại điện áp được xác định bằng tỉ số giữa điện trở hồi tiếp (Rht) và điện trở đầu vào (R1), đồng thời có dấu âm (-) thể hiện tín hiệu ra ngược pha với tín hiệu vào. Công thức là K = - (Rht / R1).",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra với hệ số khuếch đại của mạch khuếch đại khi áp dụng hồi tiếp âm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại tăng lên đáng kể."
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại không thay đổi."
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại giảm đi 'g' lần (g = 1 + K.Kht)."
+        },
+        {
+          "label": "D",
+          "content": "Hệ số khuếch đại trở nên vô hạn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Hồi tiếp âm trong các tầng khuếch đại làm giảm hệ số khuếch đại của tầng đó đi một lượng gọi là độ sâu hồi tiếp (g = 1 + K.Kht). Mặc dù hệ số khuếch đại giảm, hồi tiếp âm giúp cải thiện các chỉ tiêu khác như giảm méo phi tuyến, méo tần số và ổn định hệ số khuếch đại.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong mạch khuếch đại đảo dùng KĐTT, nếu ta chọn điện trở hồi tiếp Rht = 100kΩ và điện trở đầu vào R1 = 10kΩ, hệ số khuếch đại điện áp của mạch là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "10"
+        },
+        {
+          "label": "B",
+          "content": "-10"
+        },
+        {
+          "label": "C",
+          "content": "11"
+        },
+        {
+          "label": "D",
+          "content": "-0.1"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Sử dụng công thức tính hệ số khuếch đại của mạch khuếch đại đảo: K = - (Rht / R1). Thay số: K = - (100kΩ / 10kΩ) = -10. Kết quả là -10.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3364480d-4749-4736-8a10-73406bcaca40",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 207604,
+    "contextCharacters": 207604,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 207604
+      }
+    ],
+    "createdAt": "2026-12-29T07:48:54.605947Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nthần. Pháp luật chỉ làm rõ những mẫu số chung nhỏ nhất của các hành vi hợp lẽ phải, hành vi đạo lý đúng đắn tồn tại bên trên luật. 1.1.2. Đạo đức kinh doanh 1.1.2.1. Khái niệm Đạo đức kinh doanh đƣợc định nghĩa là ―tập hợp các giá trị của một tổ chức kinh doanh đƣợc sử dụng để đánh giá hành vi của tất cả thành viên trong tổ chức là chấp nhận đƣợc và phù hợp hay"
+  },
+  "contextTokens": 256,
+  "contextSha256": "b93eb0f25c08f27398bb7336bdfb83933a504695ccc6f21545ad4d79e627cdda",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 27,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:23:07.087140+00:00",
+  "jobId": "a901c541-4dd4-4268-931c-2d4fede16171",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức kinh doanh là gì và vai trò của chúng trong hoạt động kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là các quy định pháp luật bắt buộc doanh nghiệp phải tuân theo."
+        },
+        {
+          "label": "B",
+          "content": "Là tập hợp các giá trị và nguyên tắc giúp đánh giá hành vi phù hợp trong tổ chức kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Là các chiến lược marketing nhằm tăng doanh thu cho doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Là các quy trình kỹ thuật để nâng cao hiệu suất sản xuất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức kinh doanh là tập hợp các giá trị và nguyên tắc được sử dụng để đánh giá hành vi của các thành viên trong tổ chức, giúp đảm bảo hoạt động kinh doanh diễn ra một cách chấp nhận được và phù hợp với các giá trị đạo đức chung."
+    },
+    {
+      "question": "Nguyên nhân chính dẫn đến các vấn đề đạo đức trong kinh doanh thường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do sự thiếu hụt nguồn lực tài chính của doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Do xung đột lợi ích giữa các bên liên quan và áp lực cạnh tranh."
+        },
+        {
+          "label": "C",
+          "content": "Do sự phát triển công nghệ không đồng đều."
+        },
+        {
+          "label": "D",
+          "content": "Do các quy định pháp luật quá nghiêm ngặt."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Các vấn đề đạo đức kinh doanh thường phát sinh từ xung đột lợi ích giữa các bên liên quan như khách hàng, nhà cung cấp, cổ đông và áp lực cạnh tranh trong thị trường, dẫn đến các hành vi không phù hợp với chuẩn mực đạo đức."
+    },
+    {
+      "question": "Vai trò của đạo đức kinh doanh trong trách nhiệm xã hội của doanh nghiệp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp doanh nghiệp tăng lợi nhuận ngắn hạn bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Đảm bảo doanh nghiệp hoạt động minh bạch, có trách nhiệm với cộng đồng và môi trường."
+        },
+        {
+          "label": "C",
+          "content": "Giúp doanh nghiệp tránh hoàn toàn các quy định pháp luật."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc quảng bá thương hiệu mà không quan tâm đến hành vi kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Đạo đức kinh doanh đóng vai trò quan trọng trong việc giúp doanh nghiệp thực hiện trách nhiệm xã hội một cách có trách nhiệm, minh bạch, bảo vệ quyền lợi của cộng đồng và môi trường, từ đó xây dựng uy tín và phát triển bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a901c541-4dd4-4268-931c-2d4fede16171",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:25:22.517534Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

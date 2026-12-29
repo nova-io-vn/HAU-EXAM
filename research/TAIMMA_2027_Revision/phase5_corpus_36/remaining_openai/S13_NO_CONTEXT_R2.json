@@ -1,0 +1,115 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:02:27.873886+00:00",
+  "jobId": "9ba567d6-bdd9-4277-941b-9d464ccc96af",
+  "result": [
+    {
+      "question": "Mô hình kho dữ liệu nào thường được sử dụng để tổ chức dữ liệu theo chủ đề và hỗ trợ phân tích đa chiều?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mô hình sao (Star Schema)"
+        },
+        {
+          "label": "B",
+          "content": "Mô hình quan hệ thuần túy (Pure Relational Model)"
+        },
+        {
+          "label": "C",
+          "content": "Mô hình mạng (Network Model)"
+        },
+        {
+          "label": "D",
+          "content": "Mô hình cây (Tree Model)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mô hình sao (Star Schema) là mô hình kho dữ liệu phổ biến, tổ chức dữ liệu theo chủ đề với bảng sự kiện trung tâm và các bảng chiều bao quanh, giúp phân tích dữ liệu đa chiều hiệu quả."
+    },
+    {
+      "question": "Vai trò chính của OLAP trong kho dữ liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lưu trữ dữ liệu thô từ các hệ thống nguồn"
+        },
+        {
+          "label": "B",
+          "content": "Phân tích và truy vấn dữ liệu đa chiều để hỗ trợ ra quyết định"
+        },
+        {
+          "label": "C",
+          "content": "Xử lý giao dịch trực tuyến (OLTP)"
+        },
+        {
+          "label": "D",
+          "content": "Sao lưu và phục hồi dữ liệu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "OLAP (Online Analytical Processing) giúp phân tích dữ liệu đa chiều, hỗ trợ truy vấn phức tạp và ra quyết định nhanh chóng dựa trên dữ liệu tổng hợp từ kho dữ liệu."
+    },
+    {
+      "question": "Mô hình kho dữ liệu nào sau đây giúp giảm sự trùng lặp dữ liệu bằng cách chuẩn hóa các bảng chiều?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mô hình sao (Star Schema)"
+        },
+        {
+          "label": "B",
+          "content": "Mô hình bông tuyết (Snowflake Schema)"
+        },
+        {
+          "label": "C",
+          "content": "Mô hình quan hệ thuần túy (Pure Relational Model)"
+        },
+        {
+          "label": "D",
+          "content": "Mô hình mạng (Network Model)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mô hình bông tuyết (Snowflake Schema) là biến thể của mô hình sao, trong đó các bảng chiều được chuẩn hóa để giảm sự trùng lặp dữ liệu và tăng tính nhất quán."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9ba567d6-bdd9-4277-941b-9d464ccc96af",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:03:14.005479Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

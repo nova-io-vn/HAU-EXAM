@@ -1,0 +1,136 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có\n\n5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu"
+  },
+  "contextTokens": 130,
+  "contextSha256": "d7dd631103d77dba183776715ad2a5b0fbbbef5eeb5f2d7452f714f16fb4384a",
+  "passages": [
+    {
+      "id": 16,
+      "page": 16
+    },
+    {
+      "id": 21,
+      "page": 17
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:14:19.692627+00:00",
+  "jobId": "a2a440ff-fd4e-481b-a8ea-7611b3af7c30",
+  "result": [
+    {
+      "question": "Trong các thang đo, thang đo nào được định nghĩa là thang đo khoảng có thêm một điểm không (0) tuyệt đối để có thể so sánh tỷ lệ giữa các trị số đo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Theo học liệu, \"Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo\". Điều này khẳng định thang đo tỷ lệ là thang đo duy nhất có điểm 0 tuyệt đối, cho phép thực hiện các phép tính tỷ lệ.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây mô tả đúng mối quan hệ giữa thang đo thứ bậc và thang đo định danh dựa trên học liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc và thang đo định danh là hai khái niệm hoàn toàn độc lập"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc cũng là thang đo định danh, nhưng có thêm thứ tự giữa các biểu hiện"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo định danh có các tính chất của thang đo thứ bậc"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều có điểm 0 tuyệt đối"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Học liệu nêu rõ: \"Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có\". Điều này giải thích rằng thang đo thứ bậc thừa hưởng tính chất phân loại của thang đo định danh và bổ sung thêm tính chất thứ tự.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nghiên cứu về thang đo, đặc điểm chính nào giúp phân biệt thang đo tỷ lệ với các loại thang đo còn lại?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng đặt tên các đối tượng"
+        },
+        {
+          "label": "B",
+          "content": "Khả năng xếp hạng đối tượng"
+        },
+        {
+          "label": "C",
+          "content": "Sự tồn tại của điểm không (0) tuyệt đối"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ áp dụng cho các dữ liệu định tính"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Học liệu khẳng định: \"Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo\". Điểm 0 này là tiêu chuẩn quan trọng nhất để phân biệt thang đo tỷ lệ với thang đo khoảng và các thang đo cấp thấp hơn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a2a440ff-fd4e-481b-a8ea-7611b3af7c30",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:14:21.993452Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:16:10.436500+00:00",
+  "jobId": "204902b7-e6e3-4918-a566-70c032dab0d6",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (disposable income) của một hộ gia đình được xác định bằng cách nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập từ tiền lương trừ đi các khoản tiết kiệm."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập cá nhân trừ đi các khoản thuế thu nhập cá nhân và các khoản đóng góp bắt buộc."
+        },
+        {
+          "label": "C",
+          "content": "Tổng thu nhập cá nhân cộng với các khoản trợ cấp xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Tổng sản phẩm quốc nội (GDP) chia cho số dân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng là phần thu nhập thực tế mà hộ gia đình có thể sử dụng để tiêu dùng hoặc tiết kiệm sau khi đã hoàn thành các nghĩa vụ tài chính bắt buộc với nhà nước như thuế thu nhập và bảo hiểm.",
+      "language": "VI"
+    },
+    {
+      "question": "Chỉ tiêu nào sau đây thường được sử dụng để so sánh mức sống giữa các quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng kim ngạch xuất khẩu."
+        },
+        {
+          "label": "B",
+          "content": "GDP danh nghĩa."
+        },
+        {
+          "label": "C",
+          "content": "GDP bình quân đầu người tính theo sức mua tương đương (PPP)."
+        },
+        {
+          "label": "D",
+          "content": "Tỷ lệ tăng trưởng doanh thu của các doanh nghiệp lớn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "GDP bình quân đầu người theo sức mua tương đương (PPP) giúp loại bỏ sự khác biệt về giá cả giữa các quốc gia, từ đó phản ánh chính xác hơn mức sống thực tế và khả năng mua sắm hàng hóa/dịch vụ của người dân.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi một quốc gia chuyển dịch từ GDP sang GNI (Tổng thu nhập quốc gia), yếu tố nào sau đây được tính đến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thu nhập ròng từ tài sản ở nước ngoài."
+        },
+        {
+          "label": "B",
+          "content": "Tổng giá trị hàng hóa nhập khẩu từ nước ngoài."
+        },
+        {
+          "label": "C",
+          "content": "Chi tiêu chính phủ cho các dự án hạ tầng."
+        },
+        {
+          "label": "D",
+          "content": "Tổng số lượng người lao động nước ngoài tại quốc gia đó."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "GNI bằng GDP cộng với thu nhập từ tài sản mà người dân trong nước nhận được từ nước ngoài trừ đi thu nhập từ tài sản mà người nước ngoài nhận được từ trong nước (thu nhập ròng từ tài sản nước ngoài).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "204902b7-e6e3-4918-a566-70c032dab0d6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:16:10.497702Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

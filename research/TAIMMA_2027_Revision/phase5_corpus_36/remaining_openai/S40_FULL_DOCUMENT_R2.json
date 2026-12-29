@@ -1,0 +1,122 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:50:34.967978+00:00",
+  "jobId": "95693e79-f448-4e06-8c01-351a62833974",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt được hiểu như thế nào trong quản trị marketing?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp phát triển và thực hiện một chiến lược marketing chung cho toàn bộ thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp tập trung tất cả nguồn lực để khai thác một đoạn thị trường mục tiêu duy nhất."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp phát triển và thực hiện nhiều chiến lược marketing hỗn hợp nhằm vào nhiều đoạn thị trường khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp chỉ sử dụng một công cụ marketing duy nhất để tiếp cận khách hàng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt là việc doanh nghiệp phát triển và thực hiện nhiều chiến lược marketing hỗn hợp nhằm vào nhiều đoạn thị trường khác nhau. Mỗi nhóm khách hàng được đáp ứng bằng một chiến lược marketing riêng với sản phẩm, giá, phân phối và xúc tiến khác nhau. Đây là cách tiếp cận nhằm đáp ứng đa dạng nhu cầu và mong muốn của khách hàng, tăng hiệu quả khai thác thị trường."
+    },
+    {
+      "question": "Ưu điểm nổi bật của phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí thực hiện thấp và quản lý đơn giản."
+        },
+        {
+          "label": "B",
+          "content": "Đáp ứng đa dạng nhu cầu khách hàng, tăng doanh số và lợi nhuận."
+        },
+        {
+          "label": "C",
+          "content": "Giúp doanh nghiệp tập trung vào một nhóm khách hàng duy nhất."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu rủi ro do chỉ khai thác một đoạn thị trường nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt có ưu điểm là đáp ứng được nhu cầu và mong muốn đa dạng của khách hàng nên đạt hiệu quả khai thác thị trường cao, từ đó tăng doanh số và lợi nhuận. Tuy nhiên, nó cũng có hạn chế là chi phí thực hiện cao và quản lý phức tạp."
+    },
+    {
+      "question": "Khi áp dụng phương thức marketing phân biệt, doanh nghiệp cần lưu ý điều gì để tránh xung đột nội bộ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chọn số đoạn thị trường thích hợp để khai thác và phối hợp các chiến lược marketing."
+        },
+        {
+          "label": "B",
+          "content": "Tập trung toàn bộ nguồn lực vào một đoạn thị trường duy nhất."
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí quảng cáo để tiết kiệm ngân sách."
+        },
+        {
+          "label": "D",
+          "content": "Không cần quan tâm đến sự khác biệt giữa các đoạn thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Doanh nghiệp áp dụng phương thức marketing phân biệt cần chọn số đoạn thị trường thích hợp để khai thác nhằm tránh chi phí quá cao và quản lý phức tạp. Đồng thời cần phối hợp các chiến lược marketing khác nhau cho từng đoạn thị trường để tránh xung đột nội bộ và đạt hiệu quả cao."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "95693e79-f448-4e06-8c01-351a62833974",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 761819,
+    "contextCharacters": 761819,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 761819
+      }
+    ],
+    "createdAt": "2026-12-29T06:50:40.218287Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

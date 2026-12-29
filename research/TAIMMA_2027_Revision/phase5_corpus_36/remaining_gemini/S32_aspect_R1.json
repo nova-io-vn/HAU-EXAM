@@ -1,0 +1,136 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\ndụng web trong tƣơng quan phân công chức năng giữa máy khách (Client) và máy chủ (Server). Ở bên trái, máy khách ―béo‖ (Rich Fat) đảm nhiệm nhiều chức năng, ví dụ gồm lớp trình diễn và lớp lô gic nghiệp vụ, trong khi đó máy chủ đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp truy nhập dữ liệu. Ngƣợc lại ở bên phải, máy khách ―gầy‖ (Thin) đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp trình diễn, trong khi đó"
+  },
+  "contextTokens": 256,
+  "contextSha256": "898a0c5ab9411ca10b58d0e6a7654c4a4457de11a7c9bb6cad7e92d5e173b5f3",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 2,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:12:37.503480+00:00",
+  "jobId": "e759da44-4f36-40f2-a559-cc800f52c84c",
+  "result": [
+    {
+      "question": "Trong mô hình ba lớp bảo mật ứng dụng web, lớp bảo mật máy chủ (Host) đóng vai trò chính là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện bảo vệ ở vòng ngoài cùng của hệ thống mạng."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện bảo vệ nền tảng (platform) của hệ thống."
+        },
+        {
+          "label": "C",
+          "content": "Thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập."
+        },
+        {
+          "label": "D",
+          "content": "Đảm bảo cung cấp hạ tầng mạng an toàn cho ứng dụng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo tài liệu, lớp bảo mật mạng thực hiện bảo vệ vòng ngoài, lớp bảo mật ứng dụng bảo vệ dữ liệu, còn lớp bảo mật máy chủ (Host) có nhiệm vụ bảo vệ nền tảng (platform) vận hành ứng dụng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi xem xét phân công chức năng giữa máy khách (Client) và máy chủ (Server), đặc điểm của máy khách 'béo' (Rich Fat) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ đảm nhiệm lớp trình diễn và không xử lý logic."
+        },
+        {
+          "label": "B",
+          "content": "Đảm nhiệm ít chức năng, chủ yếu là lớp trình diễn."
+        },
+        {
+          "label": "C",
+          "content": "Đảm nhiệm nhiều chức năng, bao gồm cả lớp trình diễn và lớp lô gic nghiệp vụ."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc truy nhập dữ liệu từ máy chủ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Máy khách 'béo' (Rich Fat) được mô tả là đảm nhiệm nhiều chức năng, ví dụ như bao gồm cả lớp trình diễn và lớp lô gic nghiệp vụ, ngược lại với máy khách 'gầy' (Thin) chỉ đảm nhiệm lớp trình diễn.",
+      "language": "VI"
+    },
+    {
+      "question": "Lớp nào trong ba lớp bảo mật ứng dụng web chịu trách nhiệm chính trong việc bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lớp bảo mật mạng (Network)."
+        },
+        {
+          "label": "B",
+          "content": "Lớp bảo mật máy chủ (Host)."
+        },
+        {
+          "label": "C",
+          "content": "Lớp bảo mật ứng dụng (Application)."
+        },
+        {
+          "label": "D",
+          "content": "Lớp bảo mật trình diễn (Presentation)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo học liệu, lớp bảo mật ứng dụng có chức năng cụ thể là thực hiện bảo vệ dữ liệu thông qua việc kiểm soát các quyền truy nhập vào hệ thống.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e759da44-4f36-40f2-a559-cc800f52c84c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 303003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:12:39.395343Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

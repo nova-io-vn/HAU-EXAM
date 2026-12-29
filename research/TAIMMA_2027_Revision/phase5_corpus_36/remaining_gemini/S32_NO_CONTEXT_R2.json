@@ -1,0 +1,121 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:25:19.417011+00:00",
+  "jobId": "41eec1a1-39b9-47a9-a9c7-4a59b09cba1e",
+  "result": [
+    {
+      "question": "Trong mô hình bảo mật nhiều lớp, biện pháp nào sau đây là quan trọng nhất để bảo vệ lớp máy chủ (Host layer) khỏi các truy cập trái phép?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng tường lửa ứng dụng web (WAF)"
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện cập nhật bản vá (patching) và quản lý tài khoản người dùng"
+        },
+        {
+          "label": "C",
+          "content": "Mã hóa toàn bộ dữ liệu trong cơ sở dữ liệu"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng giao thức HTTPS cho tất cả các đường truyền"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Lớp máy chủ tập trung vào việc bảo mật hệ điều hành và phần cứng. Việc quản lý các bản vá bảo mật và kiểm soát quyền truy cập của người dùng là các biện pháp cơ bản nhất để ngăn chặn kẻ tấn công khai thác lỗ hổng hệ thống.",
+      "language": "VI"
+    },
+    {
+      "question": "Lỗ hổng nào sau đây thường phát sinh tại lớp ứng dụng (Application layer) nếu dữ liệu đầu vào của người dùng không được kiểm tra kỹ lưỡng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tấn công từ chối dịch vụ (DDoS) vào đường truyền mạng"
+        },
+        {
+          "label": "B",
+          "content": "Tấn công SQL Injection hoặc Cross-Site Scripting (XSS)"
+        },
+        {
+          "label": "C",
+          "content": "Tấn công làm tràn bộ đệm phần cứng"
+        },
+        {
+          "label": "D",
+          "content": "Tấn công khai thác lỗ hổng firmware của Router"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "SQL Injection và XSS là các lỗ hổng điển hình phát sinh tại lớp ứng dụng khi chương trình tin tưởng dữ liệu đầu vào từ người dùng mà không qua xử lý hoặc kiểm định (sanitize), từ đó cho phép thực thi mã độc.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc áp dụng nguyên tắc 'Đặc quyền tối thiểu' (Least Privilege) lại quan trọng đối với lớp máy chủ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tăng tốc độ xử lý của máy chủ"
+        },
+        {
+          "label": "B",
+          "content": "Để giảm tải cho đội ngũ quản trị mạng"
+        },
+        {
+          "label": "C",
+          "content": "Để hạn chế thiệt hại trong trường hợp tài khoản hoặc dịch vụ bị chiếm quyền"
+        },
+        {
+          "label": "D",
+          "content": "Để tiết kiệm dung lượng lưu trữ trên ổ cứng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Nguyên tắc đặc quyền tối thiểu đảm bảo rằng người dùng hoặc dịch vụ chỉ có quyền truy cập vào những tài nguyên thực sự cần thiết để thực hiện công việc. Nếu một dịch vụ bị tấn công, kẻ tấn công sẽ bị giới hạn quyền hạn, giảm thiểu khả năng leo thang đặc quyền trên máy chủ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "41eec1a1-39b9-47a9-a9c7-4a59b09cba1e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:25:19.496809Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:19:31.148839+00:00",
+  "jobId": "02b5463d-ab66-4693-b362-5577b5a2309c",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại điện áp của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại bằng hệ số khuếch đại không hồi tiếp nhân với độ sâu hồi tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại bằng hệ số hồi tiếp chia cho hệ số khuếch đại không hồi tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại bằng hệ số khuếch đại không hồi tiếp chia cho (1 + hệ số khuếch đại nhân hệ số hồi tiếp)."
+        },
+        {
+          "label": "D",
+          "content": "Hệ số khuếch đại bằng tổng của hệ số khuếch đại không hồi tiếp và hệ số hồi tiếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo công thức (1-3.3.3.1), hệ số khuếch đại của mạch khuếch đại có hồi tiếp âm giảm g lần, được tính bằng hệ số khuếch đại không hồi tiếp chia cho (1 + hệ số khuếch đại nhân hệ số hồi tiếp)."
+    },
+    {
+      "question": "Ảnh hưởng của hồi tiếp âm đến hệ số khuếch đại của mạch khuếch đại đảo là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hồi tiếp âm làm tăng hệ số khuếch đại."
+        },
+        {
+          "label": "B",
+          "content": "Hồi tiếp âm làm giảm hệ số khuếch đại và làm hệ số khuếch đại ổn định hơn."
+        },
+        {
+          "label": "C",
+          "content": "Hồi tiếp âm không ảnh hưởng đến hệ số khuếch đại."
+        },
+        {
+          "label": "D",
+          "content": "Hồi tiếp âm làm hệ số khuếch đại biến thiên không ổn định."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hồi tiếp âm làm giảm hệ số khuếch đại của mạch khuếch đại đảo nhưng đồng thời cải thiện tính ổn định của hệ số khuếch đại, giảm ảnh hưởng của nhiệt độ, tạp nhiễu và các yếu tố khác."
+    },
+    {
+      "question": "Trong mạch khuếch đại đảo dùng hồi tiếp âm, độ sâu hồi tiếp g được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "g = 1 + hệ số khuếch đại không hồi tiếp nhân hệ số hồi tiếp."
+        },
+        {
+          "label": "B",
+          "content": "g = hệ số hồi tiếp nhân hệ số khuếch đại không hồi tiếp."
+        },
+        {
+          "label": "C",
+          "content": "g = hệ số khuếch đại không hồi tiếp chia cho hệ số hồi tiếp."
+        },
+        {
+          "label": "D",
+          "content": "g = hệ số khuếch đại không hồi tiếp cộng hệ số hồi tiếp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ sâu hồi tiếp g được định nghĩa là g = 1 + K.Kht, trong đó K là hệ số khuếch đại không hồi tiếp và Kht là hệ số hồi tiếp. Đây là đại lượng thể hiện mức độ ảnh hưởng của hồi tiếp âm đến mạch khuếch đại."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "02b5463d-ab66-4693-b362-5577b5a2309c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 207604,
+    "contextCharacters": 207604,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 207604
+      }
+    ],
+    "createdAt": "2026-12-28T20:19:58.364328Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđức xã hội. Hành vi đạo đức kinh doanh đồng nhất với hành vi đạo đức xã hội. Đạo đức xả hội chính là đạo đức kinh doanh Việc phát triển và ứng dụng những kỹ thuật và phƣơng tiện sản xuất mới đã tạo tiền đề thuận lợi cho việc phát triển sản xuất lớn, công nghiệp, phức tạp, mang tính chuyên môn hóa và xã hội cao. Phƣơng thức sản xuất đã làm thay đổi về bản chất mối quan hệ con ngƣời trong kinh doanh. Mỗi con ng"
+  },
+  "contextTokens": 255,
+  "contextSha256": "a34b85d471348d2d045e574618ec851ce9a4df27c2744cc2a280bd0065e1c30d",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 31,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:29:19.001475+00:00",
+  "jobId": "ed43b46d-38de-4baf-adb5-a975b3c42da1",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức kinh doanh là gì và vai trò của chúng trong hoạt động kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là các quy tắc pháp luật bắt buộc doanh nghiệp phải tuân thủ."
+        },
+        {
+          "label": "B",
+          "content": "Là các nguyên tắc và quy tắc ứng xử giúp doanh nghiệp duy trì sự tin cậy và phát triển bền vững."
+        },
+        {
+          "label": "C",
+          "content": "Là các chiến lược marketing nhằm tăng doanh số bán hàng."
+        },
+        {
+          "label": "D",
+          "content": "Là các quy định nội bộ không liên quan đến khách hàng và đối tác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức kinh doanh là các nguyên tắc và quy tắc ứng xử giúp doanh nghiệp xây dựng niềm tin với khách hàng, đối tác và xã hội, từ đó phát triển bền vững và có trách nhiệm xã hội."
+    },
+    {
+      "question": "Nguồn gốc của các vấn đề đạo đức trong kinh doanh thường bắt nguồn từ đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do sự thiếu hiểu biết về pháp luật của doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Do mâu thuẫn lợi ích giữa các bên liên quan và áp lực cạnh tranh."
+        },
+        {
+          "label": "C",
+          "content": "Do sự phát triển công nghệ vượt trội."
+        },
+        {
+          "label": "D",
+          "content": "Do sự thay đổi trong cơ cấu tổ chức doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Các vấn đề đạo đức kinh doanh thường phát sinh từ mâu thuẫn lợi ích giữa các bên liên quan như doanh nghiệp, khách hàng, nhà cung cấp và áp lực cạnh tranh trên thị trường."
+    },
+    {
+      "question": "Tại sao hành vi đạo đức kinh doanh đồng nhất với hành vi đạo đức xã hội?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bởi vì doanh nghiệp chỉ quan tâm đến lợi nhuận cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Bởi vì kinh doanh là một phần của xã hội và chịu ảnh hưởng bởi các giá trị xã hội chung."
+        },
+        {
+          "label": "C",
+          "content": "Bởi vì các quy định pháp luật bắt buộc phải giống nhau."
+        },
+        {
+          "label": "D",
+          "content": "Bởi vì doanh nghiệp không cần quan tâm đến trách nhiệm xã hội."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hành vi đạo đức kinh doanh đồng nhất với hành vi đạo đức xã hội vì doanh nghiệp hoạt động trong xã hội và phải tuân thủ các giá trị, chuẩn mực đạo đức chung của xã hội để duy trì sự phát triển bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ed43b46d-38de-4baf-adb5-a975b3c42da1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:29:45.952298Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

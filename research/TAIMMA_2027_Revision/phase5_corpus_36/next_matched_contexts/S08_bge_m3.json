@@ -1,0 +1,20 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 11,
+      "page": 50
+    },
+    {
+      "id": 12,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến tính thuần nhất 2.4.1. Định nghĩa hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính được gọi là thuần nhất khi tất cả các hệ số tự do bằng 0, nghĩa là hệ có dạng 11 1 12 2 1n n 21 1 22 2 2n n m1 1 m2 2 mn n a x\n\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                ",
+  "contextSha256": "ad2e8f2537f2309f2081979d04142b3316da3c737608faae7ee59eec2b398e0e",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

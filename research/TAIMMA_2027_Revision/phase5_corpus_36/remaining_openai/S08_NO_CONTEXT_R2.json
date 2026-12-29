@@ -1,0 +1,115 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:53:32.665545+00:00",
+  "jobId": "81e61d03-1620-4a99-b7ee-3e6bb37281fb",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có bao nhiêu nghiệm khi ma trận hệ số có hạng bằng số ẩn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có nghiệm tầm thường (nghiệm không)"
+        },
+        {
+          "label": "B",
+          "content": "Vô số nghiệm"
+        },
+        {
+          "label": "C",
+          "content": "Không có nghiệm nào"
+        },
+        {
+          "label": "D",
+          "content": "Có đúng một nghiệm không tầm thường"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi ma trận hệ số có hạng bằng số ẩn, hệ thuần nhất chỉ có nghiệm tầm thường (nghiệm không). Điều này là do không còn bậc tự do nào để tạo ra nghiệm khác ngoài nghiệm không."
+    },
+    {
+      "question": "Nếu hệ phương trình tuyến tính thuần nhất có số ẩn là n và hạng của ma trận hệ số là r < n, thì hệ có bao nhiêu nghiệm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ nghiệm tầm thường"
+        },
+        {
+          "label": "B",
+          "content": "Vô số nghiệm, trong đó có nghiệm không tầm thường"
+        },
+        {
+          "label": "C",
+          "content": "Không có nghiệm"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ một nghiệm không tầm thường"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi hạng ma trận hệ số nhỏ hơn số ẩn, hệ thuần nhất có vô số nghiệm, bao gồm nghiệm không tầm thường do tồn tại bậc tự do (n - r) cho các nghiệm."
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng về nghiệm của hệ phương trình tuyến tính thuần nhất Ax = 0?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nghiệm của hệ chỉ là nghiệm không nếu và chỉ nếu hạng của A bằng số ẩn."
+        },
+        {
+          "label": "B",
+          "content": "Hệ luôn có nghiệm không tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Hệ không có nghiệm nếu hạng của A nhỏ hơn số ẩn."
+        },
+        {
+          "label": "D",
+          "content": "Nghiệm của hệ luôn là nghiệm không tầm thường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất Ax = 0 luôn có nghiệm không (nghiệm tầm thường). Nếu hạng của A bằng số ẩn, thì nghiệm không là nghiệm duy nhất. Nếu hạng nhỏ hơn số ẩn, hệ có thêm nghiệm không tầm thường."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "81e61d03-1620-4a99-b7ee-3e6bb37281fb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:54:32.786694Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

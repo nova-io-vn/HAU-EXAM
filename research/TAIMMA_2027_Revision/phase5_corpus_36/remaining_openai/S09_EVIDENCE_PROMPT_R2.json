@@ -1,0 +1,130 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo độ dài dữ liệu Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit. • Với P(n) là một đa thức bậc k thì O(P(n))\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được mở rộng trong khi ước lượng độphức tạp thuật toán. Nguyên tắc tổng: Nếu f1(x) có độ phức tạp là O(g1(x)) và f2(x) có độ phức tạp là O(g2(x)) thì độ phức tạp của (f1(x) + f2(x) là O( Max(g1"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c3d8049d5b87ee186c9bb61626bde4af28780d74dc69db3452db1f3a05f34c30",
+  "passages": [
+    {
+      "id": 20,
+      "page": 13
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:39:07.534468+00:00",
+  "jobId": "91c2fbf3-d206-4225-945f-ffe8f963c907",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn được sử dụng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp về không gian bộ nhớ của thuật toán"
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian thực hiện thuật toán theo kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Số lượng dòng mã trong thuật toán"
+        },
+        {
+          "label": "D",
+          "content": "Số lần lặp tối đa trong thuật toán"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu.\" Điều này cho thấy ký hiệu O lớn dùng để biểu diễn độ phức tạp thời gian thực hiện thuật toán theo kích thước đầu vào."
+    },
+    {
+      "question": "Thuật toán có độ phức tạp O(log n) có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian thực hiện tăng tuyến tính theo kích thước đầu vào"
+        },
+        {
+          "label": "B",
+          "content": "Thời gian thực hiện không phụ thuộc vào kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Thời gian thực hiện tăng theo logarit của kích thước đầu vào, không cần chỉ rõ cơ số logarit"
+        },
+        {
+          "label": "D",
+          "content": "Thời gian thực hiện tăng theo bình phương kích thước đầu vào"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ: \"Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit.\" Do đó, thời gian thực hiện tăng theo logarit của kích thước đầu vào, và cơ số log không quan trọng."
+    },
+    {
+      "question": "Nguyên tắc tổng trong ước lượng độ phức tạp thuật toán được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp của tổng hai hàm là tổng của độ phức tạp từng hàm"
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp của tổng hai hàm là tích của độ phức tạp từng hàm"
+        },
+        {
+          "label": "C",
+          "content": "Độ phức tạp của tổng hai hàm là độ phức tạp lớn nhất trong hai hàm"
+        },
+        {
+          "label": "D",
+          "content": "Độ phức tạp của tổng hai hàm là trung bình cộng của độ phức tạp từng hàm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Nếu f1(x) có độ phức tạp là O(g1(x)) và f2(x) có độ phức tạp là O(g2(x)) thì độ phức tạp của (f1(x) + f2(x)) là O(Max(g1, g2)).\" Điều này thể hiện nguyên tắc tổng là lấy độ phức tạp lớn nhất trong hai hàm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "91c2fbf3-d206-4225-945f-ffe8f963c907",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:39:08.793468Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

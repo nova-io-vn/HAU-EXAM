@@ -1,0 +1,136 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n72 Hình 2.5: Mức độ linh hoạt và rõ ràng xét trên phƣơng tiện và tình huống truyền thông Nguồn: McShane S.L. (2005), Organizational Behavior, p.333 Thông qua mô hính này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. Ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương....thí nên sử dụng kênh truyền thông có tình rõ ràng cao như báo cáo, bản ghi nhớ, thư từ. Nếu\n\nkênh truyền thông nào cho phù hợp. Các câu hỏi thường đặt ra: Nên nói trực tiếp hay viết thư? Nói qua điện thoại hay gửi báo cáo? Câu trả lời là tuỳ theo tình huống truyền thông và thông tin mình muốn truyền đi có đặc điểm như thế nào?Thông thường chúng ta sẽ phân tích thông tin dựa trên các yếu tố: - Tình thường lệ của thông tin. - Tình mơ hồ của thông tin - Tính phong phú của phương tiện truyền"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d527d457cd77d8eef5e7b756063dcd18a9672449d2375fd4793470c79141980c",
+  "passages": [
+    {
+      "id": 14,
+      "page": 72
+    },
+    {
+      "id": 13,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:05:18.052500+00:00",
+  "jobId": "f6c7794d-b9e5-4b2a-bc87-2b9ce3290bed",
+  "result": [
+    {
+      "question": "Khi cần truyền đạt các quy định làm việc hoặc thông báo về hệ thống tính lương mới cho toàn bộ nhân viên, hình thức truyền thông nào được coi là tối ưu nhất dựa trên mô hình của McShane?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cuộc họp giao ban trực tiếp"
+        },
+        {
+          "label": "B",
+          "content": "Báo cáo hoặc bản ghi nhớ bằng văn bản"
+        },
+        {
+          "label": "C",
+          "content": "Trò chuyện nhanh qua ứng dụng nhắn tin"
+        },
+        {
+          "label": "D",
+          "content": "Thảo luận nhóm không chính thức"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Theo mô hình của McShane, đối với các tình huống rõ ràng, mang tính thường lệ và cần độ chính xác cao như quy định hay hệ thống lương, các kênh truyền thông có tính rõ ràng cao như báo cáo hoặc bản ghi nhớ là lựa chọn phù hợp nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn kênh truyền thông dựa trên các yếu tố nào sau đây theo lý thuyết truyền thông tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sở thích cá nhân và thời gian rảnh của người gửi"
+        },
+        {
+          "label": "B",
+          "content": "Tính thường lệ, tính mơ hồ của thông tin và tính phong phú của phương tiện"
+        },
+        {
+          "label": "C",
+          "content": "Khoảng cách địa lý và chi phí viễn thông"
+        },
+        {
+          "label": "D",
+          "content": "Mức độ thân thiết giữa người gửi và người nhận"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Để quyết định kênh truyền thông phù hợp, người làm truyền thông thường phân tích thông tin dựa trên ba yếu tố chính: tính thường lệ của thông tin, tính mơ hồ của thông tin và tính phong phú của phương tiện truyền thông.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong trường hợp thông tin cần truyền tải mang tính chất phức tạp và mơ hồ, tại sao người quản lý thường ưu tiên việc nói trực tiếp thay vì gửi báo cáo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để lưu trữ văn bản dễ dàng hơn"
+        },
+        {
+          "label": "B",
+          "content": "Vì nói trực tiếp giúp giảm bớt trách nhiệm của người quản lý"
+        },
+        {
+          "label": "C",
+          "content": "Vì các phương tiện trực tiếp có tính phong phú cao, giúp giải quyết sự mơ hồ tốt hơn"
+        },
+        {
+          "label": "D",
+          "content": "Vì báo cáo không đủ tính trang trọng trong môi trường doanh nghiệp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Đối với thông tin mơ hồ, người gửi cần kênh truyền thông có tính phong phú cao (như giao tiếp trực tiếp) để có thể tương tác, phản hồi tức thì và làm rõ các điểm chưa hiểu, điều mà các kênh như báo cáo hay văn bản khó thực hiện được.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f6c7794d-b9e5-4b2a-bc87-2b9ce3290bed",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 324835,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:05:20.051571Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nhàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập"
+  },
+  "contextTokens": 256,
+  "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 21,
+      "page": 102
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:48:47.464595+00:00",
+  "jobId": "843f5c1c-a2f0-4e76-8b3a-445d99999d35",
+  "result": [
+    {
+      "question": "Đặc điểm cơ bản nhất của chiến lược marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thiết kế sản phẩm riêng biệt cho từng nhóm khách hàng nhỏ."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng một chiến lược marketing duy nhất cho toàn bộ thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Áp dụng các mức giá khác nhau cho từng phân khúc thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào một đoạn thị trường duy nhất có tiềm năng nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing không phân biệt là việc doanh nghiệp xây dựng một chiến lược marketing chung với các biện pháp giống nhau (sản phẩm, giá, quảng cáo, khuyến mại) trên toàn bộ thị trường để khai thác những đặc điểm chung nhất của khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục tiêu chính của doanh nghiệp khi áp dụng phương thức marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đáp ứng nhu cầu chuyên biệt của khách hàng cao cấp."
+        },
+        {
+          "label": "B",
+          "content": "Tối đa hóa sự khác biệt giữa các đoạn thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Khai thác những đặc điểm chung, đồng nhất của thị trường để thu hút số đông khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu chi phí sản xuất bằng cách cắt giảm các hoạt động quảng cáo."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Theo tài liệu, chiến lược marketing không phân biệt nhằm khai thác những đặc điểm chung, đồng nhất của thị trường nhằm thu hút số đông khách hàng thay vì phân hóa khách hàng theo các nhóm nhỏ.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi doanh nghiệp thực hiện 'Marketing phân biệt' khác biệt như thế nào so với 'Marketing không phân biệt'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có sự khác biệt, cả hai đều sử dụng chung một chiến lược."
+        },
+        {
+          "label": "B",
+          "content": "Marketing phân biệt chỉ tập trung vào một sản phẩm duy nhất cho mọi người."
+        },
+        {
+          "label": "C",
+          "content": "Marketing phân biệt sử dụng các chiến lược marketing-mix khác nhau cho từng đoạn thị trường riêng biệt."
+        },
+        {
+          "label": "D",
+          "content": "Marketing phân biệt loại bỏ hoàn toàn các hoạt động quảng cáo."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Trong khi marketing không phân biệt áp dụng một chiến lược chung, marketing phân biệt (theo hình 3.2 trong tài liệu) áp dụng các marketing-mix khác nhau (Marketing-mix 1, 2, 3) cho các đoạn thị trường khác nhau (Đoạn 1, 2, 3).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "843f5c1c-a2f0-4e76-8b3a-445d99999d35",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:48:52.645261Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,120 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:15.788027+00:00",
+  "jobId": "925ea4ab-9855-4871-930e-12ba415a5da9",
+  "result": [
+    {
+      "question": "Độ cong của đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tốc độ thay đổi hướng của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là độ dài của véc tơ tiếp tuyến tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là góc tạo bởi tiếp tuyến và pháp tuyến tại điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Là độ dài cung từ điểm gốc đến điểm đó trên đường cong."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng đo tốc độ thay đổi hướng của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó, thể hiện mức độ 'bẻ cong' của đường cong tại điểm đó."
+    },
+    {
+      "question": "Công thức tính độ cong C(M) của đường cong phẳng cho bởi phương trình tham số x = x(t), y = y(t) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x'(t) y''(t) - y'(t) x''(t)| / (x'(t)^2 + y'(t)^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |y''(t)| / (1 + y'(t)^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = (x'(t)^2 + y'(t)^2)^(3/2) / |x'(t) y''(t) - y'(t) x''(t)|"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |x''(t) + y''(t)| / (x'(t) + y'(t))"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường cong tham số được tính bằng công thức C(M) = |x'(t) y''(t) - y'(t) x''(t)| chia cho (x'(t)^2 + y'(t)^2) mũ 3/2, biểu diễn sự thay đổi hướng của tiếp tuyến theo tham số t."
+    },
+    {
+      "question": "Đường cong nào sau đây có độ cong tại điểm bất kỳ được tính bằng công thức C(M) = 1 / (2a √(1 - cos t)) với a > 0?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đường Cycloid với phương trình tham số x = a(t - sin t), y = a(1 - cos t)"
+        },
+        {
+          "label": "B",
+          "content": "Đường parabol y = x^2"
+        },
+        {
+          "label": "C",
+          "content": "Đường tròn bán kính a"
+        },
+        {
+          "label": "D",
+          "content": "Đường elip x^2/a^2 + y^2/b^2 = 1"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường Cycloid được tính theo công thức C(M) = 1 / (2a √(1 - cos t)) tại điểm bất kỳ, trong đó a là bán kính bánh xe tạo ra đường cong này."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "925ea4ab-9855-4871-930e-12ba415a5da9",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 149998,
+    "contextCharacters": 149998,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 149998
+      }
+    ],
+    "createdAt": "2026-12-28T17:31:51.540549Z"
+  },
+  "errorCode": null
+}

@@ -1,0 +1,20 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 8,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Bài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\n(GDP – Gross Domestic Product). · Sản phẩm quốc gia ròng (NNP – Net National Prodcut) · Sản phẩm quốc nội ròng (NDP – Net Domestic Product). ▪ Nhóm chỉ tiêu thu nhập gồm 3 chỉ tiêu: · Thu nhập quốc gia (NI – National Income)",
+  "contextSha256": "b86e19af4a43135e66264568351499864a86f3606b173a218685d0085fe72afc",
+  "contextTokens": 201,
+  "status": "PREPARED"
+}

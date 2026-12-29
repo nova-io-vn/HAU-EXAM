@@ -1,0 +1,130 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ndữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\ntại giao diện người sử dụng (humanface). Đa phương tiện tăng cường sự tối giản và cải thiện sự lưu trữ thông tin và khi nó được xây dựng đúng cách, đa phương tiện cũng có thể hoàn toàn là công cụ giải trí cũng như là một tiện ích cho người sử dụng. Ứng dụng đa phương tiện điển hình phải có các đặc điểm có nhiều phương tiện thể hiện, dùng kĩ thuật số, tương tác với người dùng, tích hợp nhiều loại dữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác"
+  },
+  "contextTokens": 247,
+  "contextSha256": "1ea5baca2e3396ca00ab33f461a107a28e68e133e3d7e729439ce4a7553cb41b",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 14,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:46:27.348006+00:00",
+  "jobId": "d1b2ce63-e877-4e88-830c-5177d0ac1e60",
+  "result": [
+    {
+      "question": "Đa phương tiện trong đào tạo có vai trò gì quan trọng nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường sự tối giản và cải thiện lưu trữ thông tin."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ dùng để giải trí cho học sinh."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn giáo viên trong giảng dạy."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ áp dụng trong các trường đại học lớn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Đa phương tiện trong đào tạo giúp tăng cường sự tối giản và cải thiện lưu trữ thông tin, đồng thời hỗ trợ tương tác và truyền đạt kiến thức hiệu quả hơn. Nó không chỉ là công cụ giải trí mà còn là tiện ích hỗ trợ người học."
+    },
+    {
+      "question": "Nhóm ứng dụng chính của đa phương tiện không bao gồm lĩnh vực nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đào tạo."
+        },
+        {
+          "label": "B",
+          "content": "Kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Gia đình."
+        },
+        {
+          "label": "D",
+          "content": "Nông nghiệp."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng đa phương tiện chính bao gồm đào tạo, kinh doanh, gia đình và các địa điểm công cộng. Nông nghiệp không phải là nhóm ứng dụng chính được đề cập trong tài liệu."
+    },
+    {
+      "question": "Đặc điểm nào sau đây KHÔNG phải là đặc điểm của ứng dụng đa phương tiện điển hình?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có nhiều phương tiện thể hiện."
+        },
+        {
+          "label": "B",
+          "content": "Dùng kỹ thuật số."
+        },
+        {
+          "label": "C",
+          "content": "Không tương tác với người dùng."
+        },
+        {
+          "label": "D",
+          "content": "Tích hợp nhiều loại dữ liệu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng đa phương tiện điển hình phải tương tác với người dùng để tăng hiệu quả sử dụng. Việc không tương tác là điểm trái ngược với đặc điểm của đa phương tiện."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d1b2ce63-e877-4e88-830c-5177d0ac1e60",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:46:47.138004Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

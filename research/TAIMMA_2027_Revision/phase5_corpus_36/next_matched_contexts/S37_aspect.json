@@ -1,0 +1,20 @@
+{
+  "source": 37,
+  "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 22,
+      "page": 14
+    },
+    {
+      "id": 9,
+      "page": 12
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "tính hỗ trợ thiết kế (CAD) là giảm nhỏ thời gian cho mỗi bước lặp và giảm nhỏ tổng số bước lặp yêu cầu, từ đó làm ngắn đi thời gian tung sản phẩm ra thị trường. 1.2.2 Các vấn đề mới trong Chu trình thiết kế VLSI Trong phần trên, chúng ta mô tả một chu trình thiết kế hệ thống VLSI đơn giản và cơ bản nhất. Tuy nhiên, xu hướng công nghệ là một quá trình phát triển không ngừng. Trong thực tế, có rất nhiều vấn đề mới trong công nghiệp sản xuất chíp điện tử\n\nnên trong một số trường hợp kết quả của thiết kế vật lý có thể được thiết kế tự động hoàn PTIT",
+  "contextSha256": "56ec6acbcad06935f6ef8c1f5cddeba855a197c29999ebd6e87cd084e6e56284",
+  "contextTokens": 150,
+  "status": "PREPARED"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:44:31.343837+00:00",
+  "jobId": "c2aacb7e-0f71-432d-85c5-70ffa7ae5996",
+  "result": [
+    {
+      "question": "Dữ liệu (data) được định nghĩa là gì trong ngữ cảnh của hệ thống thông tin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là những kết luận được rút ra từ việc phân tích các con số."
+        },
+        {
+          "label": "B",
+          "content": "Là các sự kiện, con số hoặc ký hiệu thô chưa được xử lý."
+        },
+        {
+          "label": "C",
+          "content": "Là các quy trình giúp doanh nghiệp đưa ra quyết định."
+        },
+        {
+          "label": "D",
+          "content": "Là kết quả cuối cùng sau khi thông tin đã được áp dụng vào thực tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu là các sự kiện thô, chưa có ý nghĩa cụ thể nếu chưa qua xử lý hoặc sắp xếp. Thông tin mới là dữ liệu đã được xử lý để mang lại ý nghĩa cho người sử dụng.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào dưới đây phân biệt rõ nhất giữa 'Thông tin' và 'Dữ liệu'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu mang tính trừu tượng, còn thông tin mang tính cụ thể."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu có giá trị cao hơn thông tin trong quản lý."
+        },
+        {
+          "label": "C",
+          "content": "Thông tin là dữ liệu đã được xử lý, có cấu trúc và ý nghĩa đối với người nhận."
+        },
+        {
+          "label": "D",
+          "content": "Thông tin chỉ bao gồm các văn bản, còn dữ liệu chỉ bao gồm các con số."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu là nguyên liệu đầu vào, thông tin là sản phẩm đầu ra sau khi dữ liệu được xử lý, phân tích hoặc tổ chức để hỗ trợ việc ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ thống thông tin quản lý (MIS) đóng vai trò gì chính trong tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc lưu trữ dữ liệu thô của công ty."
+        },
+        {
+          "label": "B",
+          "content": "Thay thế hoàn toàn con người trong việc ra các quyết định chiến lược."
+        },
+        {
+          "label": "C",
+          "content": "Cung cấp thông tin có ý nghĩa để hỗ trợ các nhà quản lý trong việc lập kế hoạch, kiểm soát và ra quyết định."
+        },
+        {
+          "label": "D",
+          "content": "Là phần mềm chỉ dùng để tính toán lương và quản lý nhân sự."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Hệ thống thông tin quản lý (MIS) là hệ thống kết hợp giữa con người, quy trình và công nghệ để thu thập, xử lý dữ liệu thành thông tin hữu ích phục vụ mục đích quản lý tổ chức.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c2aacb7e-0f71-432d-85c5-70ffa7ae5996",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:47:41.506927Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

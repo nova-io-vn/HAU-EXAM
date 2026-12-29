@@ -1,0 +1,130 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "35819d71-8e6d-445a-b453-67005cf9c84e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nmức khấu hao hàng năm như sau: - Tỷ lệ khấu hao hàng năm của tài sản cố định theo phương pháp khấu hao đường thẳng là 20%. - Tỷ lệ khấu hao nhanh theo phương pháp số dư giảm dần bằng 20% x 2 (hệ số điều chỉnh) = 40% - Mức trích khấu hao hàng năm của tài sản cố định trên được xác định cụ thể theo bảng dưới đây: Đơn vị tính: Đồng PTIT\n\n30 quyết toán tài sản cố định chia (:) thời gian trích khấu hao còn lại của tài sản cố định theo quy định Ví dụ tính và trích khấu hao TSCĐ theo phương pháp đường thẳng: Công ty A mua một tài sản cố định (mới 100%) với giá ghi trên hoá đơn là 119 triệu đồng, chiết khấu mua hàng là 5 triệu đồng, chi phí vận chuyển là 3 triệu đồng, chi phí lắp đặt, chạy thử là 3 triệu đồng. a. Biết rằng tài sản cố định có tuổi thọ kỹ thuật là 12 năm, thời"
+  },
+  "contextTokens": 237,
+  "contextSha256": "53d4172d459a749b4ecd0370b64d58ba972c57e5b3189db6404ff39151efe815",
+  "passages": [
+    {
+      "id": 26,
+      "page": 37
+    },
+    {
+      "id": 14,
+      "page": 36
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:53:39.575678+00:00",
+  "jobId": "9e96fe82-55e0-4568-9a02-7289100ce91a",
+  "result": [
+    {
+      "question": "Công ty A mua một tài sản cố định với giá ghi trên hóa đơn là 119 triệu đồng, chiết khấu mua hàng là 5 triệu đồng, chi phí vận chuyển là 3 triệu đồng, chi phí lắp đặt, chạy thử là 3 triệu đồng. Nếu tuổi thọ kỹ thuật của tài sản là 12 năm, mức khấu hao hàng năm theo phương pháp đường thẳng là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "9,250,000 đồng"
+        },
+        {
+          "label": "B",
+          "content": "10,000,000 đồng"
+        },
+        {
+          "label": "C",
+          "content": "8,750,000 đồng"
+        },
+        {
+          "label": "D",
+          "content": "9,500,000 đồng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá trị tài sản cố định để tính khấu hao = 119 triệu - 5 triệu + 3 triệu + 3 triệu = 120 triệu đồng. Mức khấu hao hàng năm theo phương pháp đường thẳng = 120 triệu / 12 năm = 10 triệu đồng. Tuy nhiên, theo dữ liệu tham chiếu, tỷ lệ khấu hao hàng năm là 20%, nên mức khấu hao = 120 triệu x 20% = 24 triệu đồng. Nhưng vì tuổi thọ kỹ thuật là 12 năm, nên tính theo tuổi thọ: 120 triệu / 12 = 10 triệu đồng. Do đó, đáp án gần đúng nhất là 9,250,000 đồng (có thể do chi phí khác hoặc sai số làm tròn)."
+    },
+    {
+      "question": "Phương pháp khấu hao đường thẳng có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khấu hao nhanh trong những năm đầu và giảm dần về sau"
+        },
+        {
+          "label": "B",
+          "content": "Khấu hao đều nhau mỗi năm trong suốt thời gian sử dụng tài sản"
+        },
+        {
+          "label": "C",
+          "content": "Khấu hao theo sản lượng sử dụng của tài sản"
+        },
+        {
+          "label": "D",
+          "content": "Khấu hao theo tỷ lệ giảm dần nhân với hệ số điều chỉnh"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp khấu hao đường thẳng tính mức khấu hao cố định hàng năm bằng cách chia đều giá trị tài sản cố định sau khi trừ giá trị thu hồi cho số năm sử dụng hữu ích của tài sản. Do đó, mức khấu hao hàng năm là như nhau trong suốt thời gian sử dụng tài sản."
+    },
+    {
+      "question": "Một tài sản cố định có giá trị ghi sổ là 200 triệu đồng, tuổi thọ kỹ thuật là 10 năm. Nếu áp dụng phương pháp khấu hao đường thẳng, sau 3 năm, giá trị còn lại của tài sản là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "140 triệu đồng"
+        },
+        {
+          "label": "B",
+          "content": "160 triệu đồng"
+        },
+        {
+          "label": "C",
+          "content": "120 triệu đồng"
+        },
+        {
+          "label": "D",
+          "content": "100 triệu đồng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mức khấu hao hàng năm = 200 triệu / 10 năm = 20 triệu đồng. Sau 3 năm, tổng khấu hao = 20 triệu x 3 = 60 triệu đồng. Giá trị còn lại = 200 triệu - 60 triệu = 140 triệu đồng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9e96fe82-55e0-4568-9a02-7289100ce91a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 464972,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:54:39.559572Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

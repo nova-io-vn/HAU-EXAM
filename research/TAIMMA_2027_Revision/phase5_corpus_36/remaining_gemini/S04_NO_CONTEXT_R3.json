@@ -1,0 +1,121 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:59:27.808921+00:00",
+  "jobId": "82ea51e5-b4f0-4ed4-b129-169e005828da",
+  "result": [
+    {
+      "question": "Thành phần nào sau đây được coi là cốt lõi của đa phương tiện, giúp truyền tải thông tin một cách trực quan và sinh động nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Âm thanh"
+        },
+        {
+          "label": "C",
+          "content": "Hình ảnh"
+        },
+        {
+          "label": "D",
+          "content": "Phim (Video)"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Video kết hợp cả hình ảnh động và âm thanh, cho phép truyền tải lượng thông tin lớn và sống động nhất, vì vậy nó thường được coi là thành phần cốt lõi và mạnh mẽ nhất trong đa phương tiện.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lĩnh vực giáo dục, ứng dụng nào của đa phương tiện mang lại hiệu quả tương tác cao nhất cho người học?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sách giáo khoa điện tử dạng PDF"
+        },
+        {
+          "label": "B",
+          "content": "Phần mềm mô phỏng và trò chơi học tập"
+        },
+        {
+          "label": "C",
+          "content": "Nghe bài giảng qua radio"
+        },
+        {
+          "label": "D",
+          "content": "Xem hình ảnh tĩnh trên slide"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Phần mềm mô phỏng và trò chơi học tập cho phép người dùng tương tác, thử nghiệm và phản hồi trực tiếp, tạo ra trải nghiệm học tập chủ động và hiệu quả hơn so với các phương tiện tĩnh.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào phân biệt 'Đa phương tiện' (Multimedia) với các phương tiện truyền thông truyền thống?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng chỉ truyền tải văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Tính tương tác và sự kết hợp của nhiều dạng dữ liệu"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ sử dụng hình ảnh chất lượng cao"
+        },
+        {
+          "label": "D",
+          "content": "Không cần thiết bị điện tử để trình diễn"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Đa phương tiện định nghĩa bởi việc kết hợp nhiều dạng dữ liệu (văn bản, âm thanh, hình ảnh, video) và quan trọng nhất là tính tương tác, cho phép người dùng điều khiển luồng thông tin.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "82ea51e5-b4f0-4ed4-b129-169e005828da",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:59:27.916614Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

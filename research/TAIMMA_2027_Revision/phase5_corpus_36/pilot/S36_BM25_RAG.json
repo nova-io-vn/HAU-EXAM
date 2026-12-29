@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "BM25_RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "status": "COMPLETED",
+  "jobId": "d6b430e1-fa76-4f38-8fd0-b2675c08a8d7",
+  "trace": {
+    "jobId": "d6b430e1-fa76-4f38-8fd0-b2675c08a8d7",
+    "contextMode": "BM25_RAG",
+    "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 145,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 373626,
+    "contextCharacters": 4778,
+    "retrievedChunks": [
+      {
+        "index": 75,
+        "score": 15.149243,
+        "characters": 2307
+      },
+      {
+        "index": 73,
+        "score": 11.210696,
+        "characters": 2405
+      }
+    ],
+    "createdAt": "2026-12-28T17:21:51.541575Z"
+  },
+  "questions": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First-In-First-Out (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Last-In-First-Out (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Priority-Based"
+        },
+        {
+          "label": "D",
+          "content": "Random Access"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO, nghĩa là phần tử được đưa vào cuối cùng sẽ được lấy ra trước tiên. Điều này giống như chồng đĩa, đĩa đặt lên trên cùng sẽ được lấy ra trước."
+    },
+    {
+      "question": "Hàng đợi (queue) tuân theo nguyên tắc nào trong việc xử lý phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Last-In-First-Out (LIFO)"
+        },
+        {
+          "label": "B",
+          "content": "First-In-First-Out (FIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Random Access"
+        },
+        {
+          "label": "D",
+          "content": "Priority-Based"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO, tức là phần tử được đưa vào trước sẽ được lấy ra trước, giống như hàng đợi mua vé hoặc xếp hàng chờ."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa ngăn xếp và hàng đợi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp sử dụng FIFO, hàng đợi sử dụng LIFO"
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp sử dụng LIFO, hàng đợi sử dụng FIFO"
+        },
+        {
+          "label": "C",
+          "content": "Cả hai đều sử dụng FIFO"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều sử dụng LIFO"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (phần tử vào sau ra trước), trong khi hàng đợi hoạt động theo nguyên tắc FIFO (phần tử vào trước ra trước). Đây là điểm khác biệt cơ bản giữa hai cấu trúc dữ liệu này."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

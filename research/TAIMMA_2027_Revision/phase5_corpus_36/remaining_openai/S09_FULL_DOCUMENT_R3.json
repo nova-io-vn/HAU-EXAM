@@ -1,0 +1,122 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:46:13.788280+00:00",
+  "jobId": "783ac742-6184-4b9d-9239-56a438a942cc",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn (Big O) được sử dụng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp không gian của thuật toán"
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian tối đa của thuật toán theo kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Số lượng phép toán tối thiểu cần thực hiện"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng phép toán trung bình cần thực hiện"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ký hiệu O lớn dùng để biểu diễn độ phức tạp thời gian tối đa của thuật toán, tức là số phép toán sơ cấp lớn nhất mà thuật toán có thể thực hiện theo kích thước đầu vào. Đây là cách ước lượng mức độ tăng trưởng của thời gian chạy khi kích thước dữ liệu tăng lên."
+    },
+    {
+      "question": "Cho hàm f(x) = 3x^3 + 5x^2 + 2x + 7. Theo ký hiệu O lớn, độ phức tạp thời gian của hàm này được biểu diễn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(x^2)"
+        },
+        {
+          "label": "B",
+          "content": "O(x^3)"
+        },
+        {
+          "label": "C",
+          "content": "O(x)"
+        },
+        {
+          "label": "D",
+          "content": "O(1)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo quy tắc xác định độ phức tạp thuật toán, hàm đa thức được biểu diễn theo bậc cao nhất của biến x. Trong hàm f(x), bậc cao nhất là 3 nên độ phức tạp được biểu diễn là O(x^3). Các hạng tử bậc thấp hơn và hằng số được bỏ qua trong ký hiệu O lớn."
+    },
+    {
+      "question": "Trong một đoạn mã có hai vòng lặp lồng nhau, mỗi vòng lặp chạy từ 1 đến n, mỗi vòng lặp thực hiện các phép toán có độ phức tạp O(1). Độ phức tạp thời gian của đoạn mã này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n^2)"
+        },
+        {
+          "label": "C",
+          "content": "O(log n)"
+        },
+        {
+          "label": "D",
+          "content": "O(1)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi có hai vòng lặp lồng nhau, mỗi vòng chạy n lần và mỗi bước thực hiện các phép toán O(1), tổng số phép toán là n * n = n^2. Do đó, độ phức tạp thời gian của đoạn mã là O(n^2)."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "783ac742-6184-4b9d-9239-56a438a942cc",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 287566,
+    "contextCharacters": 287566,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 287566
+      }
+    ],
+    "createdAt": "2026-12-28T20:47:13.762669Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

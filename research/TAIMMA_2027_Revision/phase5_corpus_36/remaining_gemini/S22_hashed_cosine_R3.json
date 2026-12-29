@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu\n\ntự sang dạng số từ Camera truyền hình, máy phát hình, kênh truyền đến máy thu hình. Tuy nhiên, việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM). Việc số hóa tín hiệu truyền hình bao gồm:  Số hóa tín hiệu video  Số hóa tín hiệu Audio. 2.1.4 Bộ nhớ ảnh số Bộ nhớ ảnh số trong khâu xử lý tín hiệu số, cho phép tạo được nhiều hiệu ứng đặc biệt. Nếu số"
+  },
+  "contextTokens": 256,
+  "contextSha256": "da461e26c3bb81a7fea8c4250760a73912d599bc6fca049d9f7edb56879a7049",
+  "passages": [
+    {
+      "id": 16,
+      "page": 56
+    },
+    {
+      "id": 2,
+      "page": 54
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:05:45.073140+00:00",
+  "jobId": "23df496f-9448-4854-b245-cf7ddca03b1d",
+  "result": [
+    {
+      "question": "Theo định lý lấy mẫu, tần số lấy mẫu của tín hiệu chói (Y) trong quá trình số hóa tín hiệu video thành phần phải thỏa mãn điều kiện nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "f_sY < f_maxY"
+        },
+        {
+          "label": "B",
+          "content": "f_sY >= 2 * f_maxY"
+        },
+        {
+          "label": "C",
+          "content": "f_sY = f_maxY"
+        },
+        {
+          "label": "D",
+          "content": "f_sY <= 1/2 * f_maxY"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Dựa trên định lý lấy mẫu (Nyquist-Shannon), để khôi phục chính xác tín hiệu từ các mẫu rời rạc, tần số lấy mẫu phải ít nhất gấp hai lần tần số cực đại của tín hiệu gốc (f_s >= 2f_max).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi số hóa tín hiệu video thành phần, việc lựa chọn tần số lấy mẫu chịu ảnh hưởng bởi yếu tố nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sóng mang phụ của tín hiệu video"
+        },
+        {
+          "label": "B",
+          "content": "Không chịu ảnh hưởng của sóng mang phụ"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ phụ thuộc vào độ phân giải màn hình"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ phụ thuộc vào tốc độ ghi của bộ nhớ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Trong tài liệu học liệu, đối với tín hiệu video thành phần (Component Video Signal), việc chọn tần số lấy mẫu không bị ràng buộc bởi sóng mang phụ như đối với tín hiệu video tổng hợp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc số hóa tín hiệu truyền hình hiện nay vẫn thường giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giảm chất lượng hình ảnh"
+        },
+        {
+          "label": "B",
+          "content": "Do công nghệ số chưa phát triển hoàn thiện"
+        },
+        {
+          "label": "C",
+          "content": "Vì các thiết bị truyền dẫn và hạ tầng vẫn dựa trên các tiêu chuẩn truyền thống"
+        },
+        {
+          "label": "D",
+          "content": "Để không cần sử dụng bộ nhớ ảnh số"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Việc số hóa hệ thống truyền hình được thiết kế để tương thích và kế thừa các nguyên tắc từ các hệ thống tương tự hiện hữu (như NTSC, PAL, SECAM) giúp quá trình chuyển đổi và tương tác giữa các thiết bị trở nên khả thi trong thực tế.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "23df496f-9448-4854-b245-cf7ddca03b1d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:05:48.228566Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

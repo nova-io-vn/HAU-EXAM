@@ -1,0 +1,136 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nVolume test: Volume test thực hiện kiểm thử phần mềm khi kích thước dữ liệu phần mềm lớn để kiểm tra hiệu năng của phần mềm. Thông thường, khi phát triển phần mềm và test chức năng, ta chỉ dùng một lượng dữ liệu nhỏ. Tuy nhiên, khi sử dụng phần mềm trong thực tế, dữ liệu sẽ được thêm dần và trở lên lớn hơn rất nhiều. Hiệu năng của phần mềm thường bị giảm trong tình huống này, đặc biệt là với các chức năng xuất báo cáo hay khi các file dữ liệu và bảng chính được\n\n44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem"
+  },
+  "contextTokens": 248,
+  "contextSha256": "c6475fbd2511de3a8b4d94c0704d1d117a1987ad66a259cc7c66f80515e432b4",
+  "passages": [
+    {
+      "id": 2,
+      "page": 42
+    },
+    {
+      "id": 13,
+      "page": 44
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:42:43.564517+00:00",
+  "jobId": "746da3d8-896d-4d95-a7ad-92d72d7edcbb",
+  "result": [
+    {
+      "question": "Theo định nghĩa của IEEE (1990), mục đích chính của việc tổ chức một cuộc họp rà soát sản phẩm công việc là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để thực hiện kiểm thử tự động nhằm tìm ra lỗi kỹ thuật trong mã nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Để lấy ý kiến phê bình và phê chuẩn từ các bên liên quan đối với sản phẩm công việc."
+        },
+        {
+          "label": "C",
+          "content": "Để cắt giảm nhân sự không cần thiết trong dự án phát triển phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Để huấn luyện kỹ năng lập trình cho các thành viên mới trong nhóm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo tài liệu, định nghĩa của IEEE về quá trình rà soát nhấn mạnh vào việc đưa sản phẩm công việc ra cho các cá nhân, giám đốc, người dùng, khách hàng để lấy ý kiến phê bình và phê chuẩn.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao cần phải thực hiện 'Volume test' (kiểm thử khối lượng) đối với phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để kiểm tra xem phần mềm có bị lỗi khi người dùng nhập dữ liệu sai định dạng hay không."
+        },
+        {
+          "label": "B",
+          "content": "Để đánh giá hiệu năng của phần mềm khi kích thước dữ liệu thực tế tăng lên rất lớn so với dữ liệu thử nghiệm ban đầu."
+        },
+        {
+          "label": "C",
+          "content": "Để đảm bảo giao diện phần mềm hiển thị đúng trên các kích thước màn hình khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Để kiểm tra tính bảo mật của cơ sở dữ liệu khi có nhiều người truy cập cùng lúc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Volume test được thực hiện để kiểm tra hiệu năng khi dữ liệu lớn, vì trong thực tế dữ liệu sẽ tăng dần và có thể làm giảm hiệu năng hệ thống, đặc biệt là ở các chức năng xuất báo cáo.",
+      "language": "VI"
+    },
+    {
+      "question": "Thành phần nào sau đây thường có nguy cơ bị giảm hiệu năng rõ rệt nhất khi kích thước dữ liệu trong hệ thống trở nên lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chức năng xuất báo cáo và các truy vấn liên quan đến các file dữ liệu, bảng chính."
+        },
+        {
+          "label": "B",
+          "content": "Giao diện đăng nhập và các quy tắc xác thực người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Chức năng thay đổi ngôn ngữ trên giao diện người dùng."
+        },
+        {
+          "label": "D",
+          "content": "Các thông báo lỗi hiển thị khi người dùng thực hiện thao tác sai."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Dữ liệu lớn làm giảm hiệu năng, đặc biệt là các chức năng xuất báo cáo hay khi làm việc với các bảng chính và file dữ liệu có khối lượng thông tin khổng lồ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "746da3d8-896d-4d95-a7ad-92d72d7edcbb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 319082,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:42:45.911052Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

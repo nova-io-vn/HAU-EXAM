@@ -1,0 +1,130 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nxử phù hợp với các chuẩn mực đạo đức đó. Mặt khác, dựa vào dƣ luận xã hội, họ tự điều chỉnh hành vi và điều chỉnh ngay cả những chuẩn mực đạo đức cá nhân khi nhận thấy nó sai lệch với chuẩn mực xã hội. Giá trị đạo đức trong trƣờng hợp này đƣợc xác định phụ thuộc vào sự nhạy cảm, sự cầu thị của chủ thể trong việc tu dƣỡng, rèn luyện đạo đức cho phù hợp với tƣ tƣởng,"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c5b21fdcd72c5a9382824b592dd2b3534acd4155e7f5c750aecdfdc8c33a8132",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 18,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:43:22.760371+00:00",
+  "jobId": "b95c5c65-d7ae-4a27-bee7-6578da069d1f",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức kinh doanh có vai trò gì trong việc điều chỉnh hành vi của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp doanh nghiệp tăng lợi nhuận bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Định hướng hành vi phù hợp với các giá trị xã hội và trách nhiệm xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn các rủi ro kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Tạo điều kiện để doanh nghiệp tránh các quy định pháp luật."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức kinh doanh giúp doanh nghiệp \"điều chỉnh hành vi phù hợp với các giá trị xã hội và trách nhiệm xã hội\". Điều này thể hiện rõ vai trò định hướng hành vi nhằm xây dựng môi trường kinh doanh lành mạnh và bền vững."
+    },
+    {
+      "question": "Nguyên tắc nào sau đây là một trong các chuẩn mực đạo đức kinh doanh cơ bản?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tối đa hóa lợi nhuận mà không quan tâm đến khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Minh bạch và trung thực trong các giao dịch kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Bỏ qua trách nhiệm xã hội để giảm chi phí."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng mọi thủ đoạn để cạnh tranh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Một trong các nguyên tắc đạo đức kinh doanh là \"minh bạch và trung thực trong các giao dịch kinh doanh\". Đây là chuẩn mực quan trọng giúp xây dựng niềm tin và duy trì mối quan hệ bền vững với các đối tượng hữu quan."
+    },
+    {
+      "question": "Tại sao doanh nghiệp cần xây dựng và tuân thủ chuẩn mực đạo đức kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tránh bị phạt hành chính."
+        },
+        {
+          "label": "B",
+          "content": "Để nâng cao uy tín và trách nhiệm xã hội, góp phần phát triển bền vững."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng doanh thu nhanh chóng mà không cần quan tâm đến khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm chi phí sản xuất bằng cách bỏ qua các quy định."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Doanh nghiệp cần \"nâng cao uy tín và trách nhiệm xã hội, góp phần phát triển bền vững\" thông qua việc xây dựng và tuân thủ chuẩn mực đạo đức kinh doanh. Điều này giúp doanh nghiệp phát triển ổn định và được xã hội công nhận."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b95c5c65-d7ae-4a27-bee7-6578da069d1f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:43:25.508641Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

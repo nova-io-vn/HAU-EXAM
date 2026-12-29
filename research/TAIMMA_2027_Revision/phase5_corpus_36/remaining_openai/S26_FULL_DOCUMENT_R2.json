@@ -1,0 +1,122 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:21:12.579774+00:00",
+  "jobId": "37d89144-41a5-4519-9218-f85b4a4e2436",
+  "result": [
+    {
+      "question": "Bộ bán cộng (Half Adder) khác bộ cộng đầy đủ (Full Adder) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có 2 đầu vào, bộ cộng đầy đủ có 3 đầu vào."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng có 3 đầu vào, bộ cộng đầy đủ có 2 đầu vào."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng có 1 đầu ra, bộ cộng đầy đủ có 2 đầu ra."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng có thể thực hiện phép trừ, bộ cộng đầy đủ không thể."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ bán cộng chỉ có 2 đầu vào (hai bit cần cộng) và 2 đầu ra (tổng và nhớ), trong khi bộ cộng đầy đủ có thêm đầu vào nhớ (Carry In) nên có 3 đầu vào và 2 đầu ra. Bộ cộng đầy đủ có thể cộng hai bit cùng với bit nhớ từ cột thấp hơn, còn bộ bán cộng thì không."
+    },
+    {
+      "question": "Trong bộ cộng song song 4 bit, vai trò của các bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ cộng hai bit đầu tiên của hai số nhị phân."
+        },
+        {
+          "label": "B",
+          "content": "Cộng từng cặp bit tương ứng của hai số và xử lý bit nhớ từ cột thấp hơn."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ thực hiện phép cộng trên bit nhớ."
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện phép trừ giữa hai số nhị phân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song 4 bit được cấu tạo từ 4 bộ cộng đầy đủ, mỗi bộ cộng đầy đủ thực hiện phép cộng hai bit tương ứng cùng với bit nhớ từ cột thấp hơn. Điều này cho phép cộng hai số 4 bit cùng lúc, xử lý chính xác bit nhớ giữa các cột."
+    },
+    {
+      "question": "Khi thiết kế bộ cộng song song 4 bit, tại sao cần sử dụng bộ cộng đầy đủ thay vì bộ bán cộng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì bộ cộng đầy đủ có thể xử lý bit nhớ vào từ cột thấp hơn, bộ bán cộng không thể."
+        },
+        {
+          "label": "B",
+          "content": "Vì bộ cộng đầy đủ có ít linh kiện hơn bộ bán cộng."
+        },
+        {
+          "label": "C",
+          "content": "Vì bộ cộng đầy đủ chỉ có một đầu ra."
+        },
+        {
+          "label": "D",
+          "content": "Vì bộ cộng đầy đủ có thể thực hiện phép trừ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng đầy đủ có thêm đầu vào nhớ (Carry In) cho phép nó xử lý bit nhớ từ cột thấp hơn, điều này rất cần thiết khi cộng nhiều bit trong bộ cộng song song. Bộ bán cộng không có đầu vào nhớ nên chỉ dùng được cho cột thấp nhất."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "37d89144-41a5-4519-9218-f85b4a4e2436",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 286380,
+    "contextCharacters": 286380,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 286380
+      }
+    ],
+    "createdAt": "2026-12-28T20:21:32.862208Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

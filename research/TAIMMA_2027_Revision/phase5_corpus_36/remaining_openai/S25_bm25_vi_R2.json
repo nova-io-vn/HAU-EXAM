@@ -1,0 +1,130 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R  (2-3) Như vậy khi có hồi tiếp âm hệ số khuếch đại của mạch nhỏ hơn K0 và chỉ phụ thuộc vào linh kiện ngoài. Nếu chọn R1 bằng Rht thì Ur = -UV mạch có tính chất đảo\n\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105"
+  },
+  "contextTokens": 256,
+  "contextSha256": "6568013e089f00761f2226bf1577c41ae54fd6dedd69f5bf50b7b4c1aebd6201",
+  "passages": [
+    {
+      "id": 7,
+      "page": 48
+    },
+    {
+      "id": 5,
+      "page": 47
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:19:31.475207+00:00",
+  "jobId": "fc60dcbe-78ca-4038-8775-abdd51a97e94",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm phụ thuộc chủ yếu vào yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các linh kiện bên trong transistor"
+        },
+        {
+          "label": "B",
+          "content": "Linh kiện ngoài như điện trở hồi tiếp"
+        },
+        {
+          "label": "C",
+          "content": "Điện áp nguồn cung cấp"
+        },
+        {
+          "label": "D",
+          "content": "Tần số tín hiệu đầu vào"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi có hồi tiếp âm, hệ số khuếch đại của mạch nhỏ hơn hệ số khuếch đại không hồi tiếp (K0) và chỉ phụ thuộc vào linh kiện ngoài, đặc biệt là các điện trở hồi tiếp như R1 và Rht."
+    },
+    {
+      "question": "Trong mạch khuếch đại đảo có hồi tiếp âm, nếu chọn điện trở R1 bằng Rht thì mạch có đặc tính gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mạch không có hồi tiếp"
+        },
+        {
+          "label": "B",
+          "content": "Mạch có tính chất khuếch đại đồng pha"
+        },
+        {
+          "label": "C",
+          "content": "Mạch có tính chất đảo (pha ngược)"
+        },
+        {
+          "label": "D",
+          "content": "Mạch bị mất ổn định"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi R1 bằng Rht thì điện áp hồi tiếp Ur = -UV, tức là mạch có tính chất đảo pha (pha ngược), đặc trưng cho mạch khuếch đại đảo."
+    },
+    {
+      "question": "Ý nghĩa của hệ số nén đồng pha (Kdp) trong đánh giá bộ khuếch đại dùng hồi tiếp âm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đo độ ổn định của mạch khuếch đại"
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá mức độ gần với mạch khuếch đại lý tưởng"
+        },
+        {
+          "label": "C",
+          "content": "Xác định công suất đầu ra của mạch"
+        },
+        {
+          "label": "D",
+          "content": "Đo tần số cắt của mạch"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ số nén đồng pha Kdp = K0 / G, giá trị càng lớn thì bộ khuếch đại thực tế càng gần với bộ khuếch đại lý tưởng, giúp đánh giá chất lượng mạch khuếch đại."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fc60dcbe-78ca-4038-8775-abdd51a97e94",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:20:42.202082Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu\n\ntự sang dạng số từ Camera truyền hình, máy phát hình, kênh truyền đến máy thu hình. Tuy nhiên, việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM). Việc số hóa tín hiệu truyền hình bao gồm:  Số hóa tín hiệu video  Số hóa tín hiệu Audio. 2.1.4 Bộ nhớ ảnh số Bộ nhớ ảnh số trong khâu xử lý tín hiệu số, cho phép tạo được nhiều hiệu ứng đặc biệt. Nếu số"
+  },
+  "contextTokens": 256,
+  "contextSha256": "da461e26c3bb81a7fea8c4250760a73912d599bc6fca049d9f7edb56879a7049",
+  "passages": [
+    {
+      "id": 16,
+      "page": 56
+    },
+    {
+      "id": 2,
+      "page": 54
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:31:46.978312+00:00",
+  "jobId": "346709af-876f-4c8f-96b5-4a9b6bba458d",
+  "result": [
+    {
+      "question": "Khi thực hiện lấy mẫu tín hiệu video thành phần, yếu tố quan trọng nhất cần tuân thủ để đảm bảo tín hiệu có thể khôi phục chính xác là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phải chọn tần số lấy mẫu là bội số của sóng mang phụ."
+        },
+        {
+          "label": "B",
+          "content": "Phải tuân thủ định lý lấy mẫu Shannon."
+        },
+        {
+          "label": "C",
+          "content": "Tần số lấy mẫu phải luôn bằng tần số của tín hiệu tương tự."
+        },
+        {
+          "label": "D",
+          "content": "Không cần quan tâm đến tần số lấy mẫu vì video số không chịu ảnh hưởng của các định lý."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo tài liệu, khi lấy mẫu tín hiệu video thành phần, dù không chịu ảnh hưởng của sóng mang phụ, việc chọn tần số lấy mẫu bắt buộc phải tuân thủ định lý lấy mẫu (fsaY ≥ 2fmaxY) để đảm bảo dữ liệu không bị sai lệch trong quá trình số hóa.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong việc số hóa tín hiệu video thành phần, mối quan hệ giữa tần số lấy mẫu tín hiệu chói (fsaY) và tần số cực đại của tín hiệu chói (fmaxY) được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "fsaY phải nhỏ hơn fmaxY."
+        },
+        {
+          "label": "B",
+          "content": "fsaY phải bằng đúng fmaxY."
+        },
+        {
+          "label": "C",
+          "content": "fsaY ≥ 2fmaxY."
+        },
+        {
+          "label": "D",
+          "content": "fsaY luôn là hằng số cố định, không phụ thuộc vào fmaxY."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Tài liệu quy định rõ ràng về định lý lấy mẫu cho tín hiệu chói là fsaY ≥ 2fmaxY, đảm bảo tốc độ lấy mẫu đủ nhanh để tái tạo lại tín hiệu ban đầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao phương pháp số hóa tín hiệu tổng hợp ít được sử dụng trong thực tế so với video thành phần?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì tín hiệu tổng hợp có chất lượng cao hơn hẳn video thành phần."
+        },
+        {
+          "label": "B",
+          "content": "Vì tín hiệu tổng hợp quá dễ để số hóa."
+        },
+        {
+          "label": "C",
+          "content": "Vì tín hiệu video số thu được từ phương pháp này vẫn mang đầy đủ các khuyết điểm của video tương tự."
+        },
+        {
+          "label": "D",
+          "content": "Vì thiết bị số hóa tín hiệu tổng hợp đắt tiền hơn nhiều so với tín hiệu thành phần."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo tài liệu, do tín hiệu video số tạo ra từ tín hiệu tổng hợp vẫn giữ lại các khuyết điểm của video tương tự, nên phương pháp này không được ưu tiên sử dụng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "346709af-876f-4c8f-96b5-4a9b6bba458d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:31:49.923087Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

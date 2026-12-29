@@ -1,0 +1,136 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchi tiêu bằng tất cả các loại tiền, tuy nhiên sẽ phải mất phí chuyển đổi ngoại tệ. Không phải mất phí hoặc mất một khoản phí rất nhỏ khi rút tiền Đó là sự khác biệt rất lớn giữa thẻ tín dụng và thẻ ghi nợ, thẻ tín dụng sẽ phải mất phí cao do tiền chủ thẻ sử dụng chính là tiền đi vay của ngân hàng, còn đối với thẻ ghi nợ, chủ thẻ sẽ chi tiêu bằng chính số dư trên tài khoản tiền gửi của mình. Số dư trong tài khoản được hưởng lãi suất\n\n2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép chủ sở hữu thẻ chi tiêu trực tiếp trên tài khoản tiền gửi của mình tại ngân hàng phát hành thẻ. Với loại thẻ này, chủ thẻ có thể chi trả tiền hàng hoá, dịch vụ dựa trên số dư tài khoản tiền gửi của mình tại ngân hàng phát hành thẻ. Thẻ thanh toán không có hạn mức tín dụng vì nó phụ thuộc vào số dư hiện hữu trên tài khoản của chủ thẻ. Số tiền chủ thẻ chi tiêu sẽ được khấu"
+  },
+  "contextTokens": 250,
+  "contextSha256": "9d57d6f7b6039227a80464576074f96b1bc089af49e45677a8cb5d56cf5934f0",
+  "passages": [
+    {
+      "id": 32,
+      "page": 32
+    },
+    {
+      "id": 25,
+      "page": 31
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:15:11.108175+00:00",
+  "jobId": "d166869b-c618-4b48-b474-d4c19856a2e7",
+  "result": [
+    {
+      "question": "Nguồn tiền được sử dụng để chi tiêu khi chủ thẻ sử dụng thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiền vay từ ngân hàng phát hành thẻ."
+        },
+        {
+          "label": "B",
+          "content": "Số dư hiện có trong tài khoản tiền gửi của chủ thẻ tại ngân hàng."
+        },
+        {
+          "label": "C",
+          "content": "Hạn mức tín dụng được ngân hàng cấp trước mỗi tháng."
+        },
+        {
+          "label": "D",
+          "content": "Tiền từ các khoản đầu tư tài chính của chủ thẻ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo khái niệm, thẻ ghi nợ cho phép chủ sở hữu chi tiêu trực tiếp trên tài khoản tiền gửi của mình tại ngân hàng, phụ thuộc vào số dư hiện hữu trên tài khoản đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc rút tiền mặt bằng thẻ tín dụng thường phải chịu mức phí cao hơn so với thẻ ghi nợ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì thẻ tín dụng có tính năng bảo mật cao hơn."
+        },
+        {
+          "label": "B",
+          "content": "Vì thẻ tín dụng yêu cầu chủ thẻ phải có tài sản thế chấp."
+        },
+        {
+          "label": "C",
+          "content": "Vì số tiền chủ thẻ sử dụng thực chất là tiền đi vay từ ngân hàng."
+        },
+        {
+          "label": "D",
+          "content": "Vì thẻ tín dụng không được hưởng lãi suất trên số dư."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Điểm khác biệt lớn giữa hai loại thẻ là khi dùng thẻ tín dụng, chủ thẻ đang chi tiêu bằng số tiền vay từ ngân hàng, do đó phí rút tiền mặt sẽ cao hơn so với thẻ ghi nợ (sử dụng tiền sẵn có của chủ thẻ).",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây là sự khác biệt cơ bản nhất khi phân biệt thẻ tín dụng và thẻ ghi nợ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng chi tiêu bằng các loại ngoại tệ khác nhau."
+        },
+        {
+          "label": "B",
+          "content": "Số dư trong tài khoản ghi nợ được hưởng lãi suất, trong khi thẻ tín dụng dựa trên tiền vay."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ ghi nợ luôn yêu cầu phí thường niên cao hơn thẻ tín dụng."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng không thể thực hiện giao dịch online."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ ghi nợ gắn liền với tài khoản tiền gửi (được hưởng lãi suất) và chi tiêu từ số dư thực tế, trong khi thẻ tín dụng là công cụ tiêu dùng dựa trên hạn mức vay từ ngân hàng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d166869b-c618-4b48-b474-d4c19856a2e7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 258283,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:18:24.057647Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:15:57.573167+00:00",
+  "jobId": "a17a1056-0970-42e3-8964-87cae53df945",
+  "result": [
+    {
+      "question": "Tại sao tần số lấy mẫu phải thỏa mãn điều kiện \\( f_{sa} \\geq 2 f_{max} \\) trong quá trình số hóa tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo tín hiệu số không bị chồng phổ (aliasing) và giữ nguyên đặc tính tín hiệu gốc."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm tốc độ bit của tín hiệu số xuống mức thấp nhất có thể."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng độ phân giải màu của tín hiệu video số."
+        },
+        {
+          "label": "D",
+          "content": "Để đồng bộ tần số lấy mẫu với tần số sóng mang phụ màu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định lý lấy mẫu Nyquist, tần số lấy mẫu phải lớn hơn hoặc bằng hai lần tần số cao nhất của tín hiệu gốc để tránh hiện tượng chồng phổ (aliasing), gây méo tín hiệu khi khôi phục. Nếu tần số lấy mẫu thấp hơn, các thành phần giả sẽ xuất hiện trong phổ tín hiệu số, làm giảm chất lượng hình ảnh."
+    },
+    {
+      "question": "Trong số hóa tín hiệu video thành phần theo chuẩn 4:2:2, tần số lấy mẫu của tín hiệu chói (Y) và tín hiệu màu (R-Y, B-Y) thường được chọn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số lấy mẫu của Y là 13,5 MHz, còn R-Y và B-Y là 6,75 MHz."
+        },
+        {
+          "label": "B",
+          "content": "Tần số lấy mẫu của Y, R-Y và B-Y đều bằng 4 lần tần số sóng mang phụ."
+        },
+        {
+          "label": "C",
+          "content": "Tần số lấy mẫu của Y là 6,75 MHz, còn R-Y và B-Y là 13,5 MHz."
+        },
+        {
+          "label": "D",
+          "content": "Tần số lấy mẫu của Y, R-Y và B-Y đều bằng 8 lần tần số sóng mang phụ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn 4:2:2 CCIR-601 quy định tần số lấy mẫu của tín hiệu chói Y là 13,5 MHz, còn hai tín hiệu hiệu số màu R-Y và B-Y được lấy mẫu ở tần số 6,75 MHz. Việc lấy mẫu với tần số thấp hơn ở tín hiệu màu dựa trên đặc điểm cảm thụ của mắt người với màu sắc kém nhạy hơn so với độ sáng."
+    },
+    {
+      "question": "Việc chọn tần số lấy mẫu không phù hợp với tần số sóng mang phụ trong số hóa tín hiệu video tổng hợp sẽ gây ra hiện tượng gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Méo điều chế chéo (intermodulation distortion) làm giảm chất lượng hình ảnh."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ bit và băng thông truyền dẫn."
+        },
+        {
+          "label": "C",
+          "content": "Tăng độ phân giải màu của ảnh số."
+        },
+        {
+          "label": "D",
+          "content": "Giảm hiện tượng chồng phổ (aliasing) trong tín hiệu số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nếu tần số lấy mẫu không phải là bội số của tần số sóng mang phụ, các thành phần tín hiệu phụ do liên hợp giữa tần số lấy mẫu và sóng mang phụ sẽ xuất hiện trong phổ tín hiệu số, gây ra méo điều chế chéo (intermodulation distortion). Hiện tượng này làm giảm chất lượng hình ảnh khi khôi phục tín hiệu video."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a17a1056-0970-42e3-8964-87cae53df945",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 372352,
+    "contextCharacters": 372352,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 372352
+      }
+    ],
+    "createdAt": "2026-12-28T20:17:10.404523Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

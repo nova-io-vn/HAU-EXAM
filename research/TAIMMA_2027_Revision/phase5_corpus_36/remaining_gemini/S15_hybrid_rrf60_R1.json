@@ -1,0 +1,136 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ncậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một nhóm ngƣời cùng nhau tham gia với một mục đích cụ thể. Họ đƣợc định hƣớng bởi những chính sách chung của cộng đồng và đƣợc sự trợ giúp từ việc truy cập vào Internet nhằm thực hiện những hoạt động giao tiếp ảo. Theo những nghĩa nhất định thì cộng đồng trực tuyến không khác biết quá nhiều so với những gì chúng ta thấy trong môi trƣờng vậtlý. The Merriam-Webster Dictionary định nghĩa cộng đồng là những cá nhân có sự đồng nhất\n\nChương 1. Nền tảng của marketing qua phương tiện truyền thông xã hội 45 Mọi cộng đồng, dù tồn tại trực tuyến hay trong môi trƣờng vật lý, đều chia sẻ những đặc trƣng quan trọng. Những ngƣời tham gia cộng đồng trải nghiệm những cảm xúc của thành viên, cảm giác đƣợc gần gũi với những ngƣời khác và trong hầu hết trƣờng hợp là những cái mối quan tâm chung trong hoạt động của cộng đồng. Cộng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "81c7014d999443d7bb8ad4856c1357d72237d18fad30ff4b134c3d2896cca101",
+  "passages": [
+    {
+      "id": 18,
+      "page": 46
+    },
+    {
+      "id": 30,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:26:47.457950+00:00",
+  "jobId": "043a3a55-10ed-4639-b646-92dfbc08a459",
+  "result": [
+    {
+      "question": "Theo tài liệu đã cung cấp, yếu tố nào sau đây là đặc điểm chung của các thành viên trong một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn có sự gặp mặt trực tiếp ngoài đời thực."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng cùng một loại thiết bị phần cứng."
+        },
+        {
+          "label": "C",
+          "content": "Có những mối quan tâm chung trong hoạt động của cộng đồng."
+        },
+        {
+          "label": "D",
+          "content": "Không cần tuân theo bất kỳ chính sách nào."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tài liệu nêu rõ những người tham gia cộng đồng, dù trực tuyến hay vật lý, đều trải nghiệm cảm giác gần gũi và chia sẻ những mối quan tâm chung trong hoạt động của cộng đồng.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì giúp các thành viên trong cộng đồng trực tuyến thực hiện các hoạt động giao tiếp ảo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự hỗ trợ từ việc truy cập vào Internet."
+        },
+        {
+          "label": "B",
+          "content": "Các quy định của chính quyền địa phương."
+        },
+        {
+          "label": "C",
+          "content": "Việc di chuyển đến môi trường vật lý thường xuyên."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng các phương tiện truyền thông truyền thống."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Cộng đồng trực tuyến dựa trên việc truy cập Internet để thực hiện các hoạt động giao tiếp ảo và kết nối các thành viên lại với nhau.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo văn bản, cộng đồng trực tuyến được định hướng bởi yếu tố nào để duy trì hoạt động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các chính sách chung của cộng đồng."
+        },
+        {
+          "label": "B",
+          "content": "Sở thích cá nhân không bị ràng buộc."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng thành viên phải là vô hạn."
+        },
+        {
+          "label": "D",
+          "content": "Sự quản lý trực tiếp từ các tổ chức vật lý."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tài liệu khẳng định cộng đồng trực tuyến được định hướng bởi những chính sách chung của cộng đồng để quản lý và dẫn dắt các hoạt động của nhóm.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "043a3a55-10ed-4639-b646-92dfbc08a459",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 291594,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:26:49.832322Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

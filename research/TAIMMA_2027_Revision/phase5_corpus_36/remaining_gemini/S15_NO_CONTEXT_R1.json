@@ -1,0 +1,121 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:28:06.470169+00:00",
+  "jobId": "815402cf-e042-4162-b7fd-982f8978fb68",
+  "result": [
+    {
+      "question": "Yếu tố nào sau đây được coi là đặc điểm nhận biết cơ bản nhất của một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự tồn tại của các thiết bị phần cứng hiện đại."
+        },
+        {
+          "label": "B",
+          "content": "Sự tương tác thường xuyên giữa các thành viên dựa trên lợi ích hoặc mục tiêu chung."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng thành viên phải đạt trên một triệu người."
+        },
+        {
+          "label": "D",
+          "content": "Việc sử dụng cùng một loại ngôn ngữ lập trình."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Cộng đồng trực tuyến được hình thành dựa trên sự kết nối và tương tác giữa các cá nhân có cùng sở thích, mục tiêu hoặc nhu cầu, không phụ thuộc vào quy mô hay công nghệ phần cứng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong một cộng đồng trực tuyến, vai trò của 'không gian ảo' (virtual space) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là nơi lưu trữ vật lý các máy chủ của cộng đồng."
+        },
+        {
+          "label": "B",
+          "content": "Là công cụ để quản trị viên theo dõi vị trí thực của thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Là nền tảng (diễn đàn, nhóm mạng xã hội, ứng dụng) nơi các thành viên gặp gỡ và trao đổi."
+        },
+        {
+          "label": "D",
+          "content": "Là quy định bắt buộc về việc thành viên phải trả phí để tham gia."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Không gian ảo trong cộng đồng trực tuyến chính là nền tảng kỹ thuật số giúp phá bỏ khoảng cách địa lý, cho phép các thành viên giao tiếp và duy trì mối quan hệ.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây giúp duy trì sự gắn kết trong một cộng đồng trực tuyến lâu dài?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mọi thành viên đều ẩn danh hoàn toàn."
+        },
+        {
+          "label": "B",
+          "content": "Sự tồn tại của các quy tắc ứng xử và tinh thần chia sẻ thông tin hữu ích."
+        },
+        {
+          "label": "C",
+          "content": "Yêu cầu thành viên phải cung cấp thông tin cá nhân chi tiết."
+        },
+        {
+          "label": "D",
+          "content": "Cộng đồng chỉ cho phép thảo luận về một chủ đề duy nhất và không thay đổi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Sự gắn kết trong cộng đồng trực tuyến được củng cố bởi văn hóa cộng đồng, quy tắc ứng xử rõ ràng và giá trị mà các thành viên nhận được từ việc chia sẻ kiến thức, kinh nghiệm với nhau.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "815402cf-e042-4162-b7fd-982f8978fb68",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:28:06.522496Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 28,
+  "sourceSha256": "edb3875179fe9f692846c4ec10154c619d290ba5f2cc470ff35eada8e255f065",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 11,
+      "page": 67
+    },
+    {
+      "id": 6,
+      "page": 65
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "67 CHƯƠNG 4. CÁC MÔ HÌNH AN TOÀN Một khái niệm quan trọng trong thiết kế và phân tích an toàn của hệ thống là mô hình an toàn do các mô hình này tích hợp chính sách an toàn hay các mục tiêu cần phải được thực thi và đảm bảo trong hệ thống. Nói cách khác, các yêu cầu an toàn đối với mô hình thể hiện một cách tường minh trong chính sách an toàn. Mô hình là biểu diễn dạng ký hiệu (symbolic representation) của các chính sách và ánh xạ mong muốn của người đề\n\ntiền đề cơ bản cho việc triển khai thành công và an toàn việc kiểm tra và xác thực người dùng. Với cách tiếp cận khác nhau, hai hệ điều hành này có cách cơ chế an toàn với mức độ phức tạp khác nhau cũng như là các điểm yếu cố hữu. Hiện thời cả hai hệ điều hành đều hỗ trợ cơ chế bảo vệ các file dựa trên mô-đun tính toán tin cậy như khởi động có bảo vệ hay bảo mật dữ liệu. Để cải thiện các cơ chế bảo vệ nhằm nâng cao độ tin",
+  "contextSha256": "29ca21b277fb80910063e82e2d178f748333155cd958c296794c9b12e364afab",
+  "contextTokens": 241,
+  "status": "PREPARED"
+}

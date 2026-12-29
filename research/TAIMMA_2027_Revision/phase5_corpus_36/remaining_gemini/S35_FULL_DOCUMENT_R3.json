@@ -1,0 +1,128 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:40:15.475643+00:00",
+  "jobId": "5b8693a6-9079-43f9-957f-f56c1145d85c",
+  "result": [
+    {
+      "question": "Dựa trên kỳ hạn của vốn lưu chuyển trên thị trường tài chính, thị trường tài chính được phân chia thành những loại hình cơ bản nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường tiền tệ và thị trường vốn."
+        },
+        {
+          "label": "B",
+          "content": "Thị trường sơ cấp và thị trường thứ cấp."
+        },
+        {
+          "label": "C",
+          "content": "Thị trường tập trung và thị trường phi tập trung."
+        },
+        {
+          "label": "D",
+          "content": "Thị trường nội địa và thị trường quốc tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Theo chương 2 của giáo trình, dựa trên tiêu chí kỳ hạn của vốn lưu chuyển, thị trường tài chính được phân thành: Thị trường tiền tệ (vốn ngắn hạn, từ 1 năm trở xuống) và Thị trường vốn (vốn dài hạn, trên 1 năm).",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây là đặc trưng của các công cụ tài chính lưu thông trên thị trường tiền tệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kỳ hạn dài, độ rủi ro cao và mức sinh lời lớn."
+        },
+        {
+          "label": "B",
+          "content": "Kỳ hạn ngắn, tính thanh khoản cao và độ rủi ro thấp."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ bao gồm cổ phiếu và các loại chứng khoán vốn."
+        },
+        {
+          "label": "D",
+          "content": "Không có khả năng chuyển nhượng trước hạn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Các công cụ lưu thông trên thị trường tiền tệ (như tín phiếu kho bạc, chứng chỉ tiền gửi, thương phiếu) có đặc điểm là thời hạn đáo hạn ngắn (từ 1 năm trở xuống), tính thanh khoản cao và độ rủi ro thấp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao thị trường vốn được coi là thị trường cung ứng vốn đầu tư dài hạn cho nền kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó chỉ giao dịch các công cụ phái sinh."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó là nơi chỉ dành riêng cho các ngân hàng thương mại giao dịch."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó mua bán các chứng khoán nợ dài hạn và chứng khoán vốn, giúp doanh nghiệp đầu tư vào sản xuất kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó có lãi suất thấp hơn so với thị trường tiền tệ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Thị trường vốn mua bán các chứng khoán nợ dài hạn và chứng khoán vốn. Do thời hạn các công cụ này dài, nhà phát hành có thể sử dụng vốn thu được để đầu tư vào sản xuất kinh doanh, giúp phát triển nền kinh tế.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5b8693a6-9079-43f9-957f-f56c1145d85c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 609967,
+    "contextCharacters": 609967,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 609967
+      }
+    ],
+    "createdAt": "2026-12-29T10:40:17.900009Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:04:39.629983+00:00",
+  "jobId": "f6a24aa6-2136-46c8-ab2d-1b9b2194800a",
+  "result": [
+    {
+      "question": "Phân tích định lượng trong kinh doanh chủ yếu dựa vào công cụ nào để đưa ra quyết định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kinh nghiệm cá nhân và trực giác của nhà quản lý"
+        },
+        {
+          "label": "B",
+          "content": "Các mô hình toán học, thống kê và dữ liệu số"
+        },
+        {
+          "label": "C",
+          "content": "Ý kiến từ khảo sát khách hàng không có cấu trúc"
+        },
+        {
+          "label": "D",
+          "content": "Phân tích định tính từ các chuyên gia tư vấn"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Phân tích định lượng là quá trình sử dụng các phương pháp toán học và thống kê để phân tích dữ liệu, từ đó giúp nhà quản lý đưa ra quyết định khách quan và khoa học thay vì chỉ dựa vào cảm tính.",
+      "language": "VI"
+    },
+    {
+      "question": "Lợi ích lớn nhất của việc áp dụng phân tích định lượng trong quản trị chuỗi cung ứng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường mối quan hệ cá nhân với nhà cung cấp"
+        },
+        {
+          "label": "B",
+          "content": "Giảm thiểu thời gian làm việc của nhân viên văn phòng"
+        },
+        {
+          "label": "C",
+          "content": "Tối ưu hóa mức tồn kho và dự báo nhu cầu chính xác hơn"
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các rủi ro từ thị trường bên ngoài"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Phân tích định lượng giúp doanh nghiệp dự báo nhu cầu dựa trên dữ liệu lịch sử và tính toán mức tồn kho tối ưu, từ đó giảm chi phí lưu kho và đảm bảo hàng hóa luôn sẵn sàng cho khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bối cảnh ra quyết định kinh doanh, hạn chế nào của phân tích định lượng cần được lưu ý?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn luôn cho ra kết quả sai lệch nếu sử dụng máy tính"
+        },
+        {
+          "label": "B",
+          "content": "Không thể xử lý dữ liệu lớn trong thời gian ngắn"
+        },
+        {
+          "label": "C",
+          "content": "Khó phản ánh được các yếu tố phi định lượng như tâm lý khách hàng hay văn hóa tổ chức"
+        },
+        {
+          "label": "D",
+          "content": "Chi phí thực hiện quá rẻ nên không được coi trọng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Mặc dù rất mạnh mẽ về số liệu, phân tích định lượng thường gặp khó khăn trong việc đo lường các yếu tố định tính (như cảm xúc khách hàng, đạo đức kinh doanh, văn hóa), nên cần kết hợp với phân tích định tính để đạt hiệu quả cao nhất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f6a24aa6-2136-46c8-ab2d-1b9b2194800a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:04:39.796583Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

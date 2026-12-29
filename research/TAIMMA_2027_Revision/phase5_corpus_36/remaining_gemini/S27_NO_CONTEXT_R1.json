@@ -1,0 +1,121 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:02:05.721041+00:00",
+  "jobId": "fd8f7e23-797a-4aa5-bd77-3ec118c8a235",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức trong kinh doanh đóng vai trò gì đối với sự phát triển bền vững của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc tối đa hóa lợi nhuận trong ngắn hạn."
+        },
+        {
+          "label": "B",
+          "content": "Tạo dựng niềm tin với khách hàng, đối tác và nâng cao uy tín thương hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Giúp doanh nghiệp cắt giảm chi phí sản xuất một cách tối đa."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn các quy định pháp luật trong quản trị doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh giúp doanh nghiệp xây dựng văn hóa lành mạnh, tạo dựng niềm tin với các bên liên quan, từ đó tạo ra lợi thế cạnh tranh lâu dài và sự phát triển bền vững thay vì chỉ chạy theo lợi nhuận ngắn hạn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi một doanh nghiệp đứng trước lựa chọn giữa lợi nhuận cao nhưng gây hại cho môi trường và lợi nhuận thấp nhưng thân thiện với môi trường, hành động nào thể hiện đúng đạo đức kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ưu tiên lợi nhuận cao để trả cổ tức cho cổ đông."
+        },
+        {
+          "label": "B",
+          "content": "Tạm dừng hoạt động kinh doanh để tránh rủi ro pháp lý."
+        },
+        {
+          "label": "C",
+          "content": "Chọn giải pháp cân bằng hoặc hướng tới phát triển bền vững dù tốn kém hơn trong ngắn hạn."
+        },
+        {
+          "label": "D",
+          "content": "Tiếp tục gây hại môi trường nhưng chi tiền để làm từ thiện nhằm bù đắp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Trách nhiệm xã hội và đạo đức kinh doanh đòi hỏi doanh nghiệp phải cân nhắc đến tác động của hoạt động sản xuất đối với cộng đồng và môi trường, ưu tiên sự phát triển hài hòa thay vì lợi ích kinh tế đơn thuần.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc tuân thủ các chuẩn mực đạo đức kinh doanh có ảnh hưởng như thế nào đến đội ngũ nhân viên trong doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khiến nhân viên cảm thấy áp lực vì phải tuân thủ quá nhiều quy tắc."
+        },
+        {
+          "label": "B",
+          "content": "Làm giảm năng suất làm việc do phải chú trọng vào các quy trình đạo đức."
+        },
+        {
+          "label": "C",
+          "content": "Gia tăng sự gắn kết, tinh thần trách nhiệm và lòng tự hào của nhân viên đối với tổ chức."
+        },
+        {
+          "label": "D",
+          "content": "Không có ảnh hưởng đáng kể đến thái độ làm việc của nhân viên."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Một môi trường kinh doanh có đạo đức giúp nhân viên cảm thấy được tôn trọng, yên tâm cống hiến và tăng sự tự hào khi làm việc trong một tổ chức liêm chính, từ đó thúc đẩy lòng trung thành và năng suất lao động.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fd8f7e23-797a-4aa5-bd77-3ec118c8a235",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:02:05.809683Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

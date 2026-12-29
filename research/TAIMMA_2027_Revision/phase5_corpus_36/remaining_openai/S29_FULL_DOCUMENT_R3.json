@@ -1,0 +1,122 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:16:51.188009+00:00",
+  "jobId": "d533491e-84d3-4ff5-8c38-420e1a325d34",
+  "result": [
+    {
+      "question": "Lập lịch theo chu kỳ trong hệ điều hành thời gian thực có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ được thực thi ngẫu nhiên không theo chu kỳ cố định."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ được thức dậy và thực thi theo chu kỳ thời gian định trước."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ chỉ được thực thi khi có ngắt phần cứng kích hoạt."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ không bao giờ bị chặn và luôn chạy liên tục."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lập lịch theo chu kỳ là phương pháp trong đó các tác vụ được thức dậy và thực thi theo một khoảng thời gian định trước, ví dụ như cứ mỗi 4 giây lại gọi một tác vụ. Điều này giúp đảm bảo các tác vụ chu kỳ được thực thi đúng thời hạn."
+    },
+    {
+      "question": "Trong hệ điều hành thời gian thực, khi một tác vụ có mức ưu tiên cao hơn trở nên sẵn sàng, hệ thống sẽ thực hiện hành động nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ ưu tiên thấp hơn tiếp tục chạy cho đến khi hoàn thành."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ ưu tiên cao hơn phải chờ tác vụ ưu tiên thấp hơn kết thúc."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ ưu tiên cao hơn chiếm quyền thực thi và tác vụ ưu tiên thấp hơn bị tạm dừng."
+        },
+        {
+          "label": "D",
+          "content": "Hệ điều hành sẽ chạy cả hai tác vụ đồng thời trên cùng một CPU."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ điều hành thời gian thực có cơ chế chiếm quyền (preemption), cho phép tác vụ có mức ưu tiên cao hơn chiếm quyền thực thi CPU ngay lập tức, tạm dừng tác vụ ưu tiên thấp hơn để đảm bảo đáp ứng thời gian thực."
+    },
+    {
+      "question": "Khi sử dụng hàm vTaskDelayUntil() trong lập lịch theo chu kỳ, tác vụ sẽ được thực hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ sẽ bị chặn trong một khoảng thời gian tương đối tính từ thời điểm gọi hàm."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ sẽ bị chặn đến một thời điểm cụ thể được xác định trước trong chu kỳ."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ sẽ chạy liên tục không bị chặn."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ sẽ bị chặn cho đến khi nhận được tín hiệu ngắt từ phần cứng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàm vTaskDelayUntil() tạo ra một khoảng trễ để tác vụ bị chặn đến một thời điểm xác định trong chu kỳ, giúp lập lịch chính xác các tác vụ chu kỳ, khác với vTaskDelay() tạo trễ tương đối từ thời điểm gọi hàm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d533491e-84d3-4ff5-8c38-420e1a325d34",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 400014,
+    "contextCharacters": 400014,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 400014
+      }
+    ],
+    "createdAt": "2026-12-28T21:17:27.215236Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

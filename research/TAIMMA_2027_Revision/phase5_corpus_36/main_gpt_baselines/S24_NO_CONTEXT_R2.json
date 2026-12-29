@@ -1,0 +1,113 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "replicate": 2,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:14.046071+00:00",
+  "jobId": "87ba7c9c-5f92-4e6b-8fff-2e5503d7d29b",
+  "result": [
+    {
+      "question": "Độ cong của một đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tỉ số giữa chiều dài cung và bán kính vòng tròn ngoại tiếp tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là độ lớn của đạo hàm bậc hai của phương trình tham số tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là độ lớn của đạo hàm của góc tiếp tuyến theo chiều dài cung tại điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Là khoảng cách từ điểm đó đến tâm đường tròn nội tiếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng được định nghĩa là đạo hàm của góc tiếp tuyến theo chiều dài cung tại điểm đó, thể hiện mức độ thay đổi hướng của tiếp tuyến."
+    },
+    {
+      "question": "Đường cong có độ cong bằng 0 tại mọi điểm là loại đường nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đường tròn."
+        },
+        {
+          "label": "B",
+          "content": "Đường thẳng."
+        },
+        {
+          "label": "C",
+          "content": "Đường elip."
+        },
+        {
+          "label": "D",
+          "content": "Đường parabol."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Đường thẳng có độ cong bằng 0 tại mọi điểm vì hướng tiếp tuyến không thay đổi khi di chuyển trên đường thẳng."
+    },
+    {
+      "question": "Công thức tính độ cong κ của đường cong phẳng cho phương trình tham số (x(t), y(t)) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "κ = |x'(t)y''(t) - y'(t)x''(t)| / (x'(t)^2 + y'(t)^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "κ = (x'(t)^2 + y'(t)^2) / |x''(t)y'(t) - y''(t)x'(t)|"
+        },
+        {
+          "label": "C",
+          "content": "κ = (x''(t) + y''(t)) / (x'(t) + y'(t))"
+        },
+        {
+          "label": "D",
+          "content": "κ = |x''(t)y''(t) - x'(t)y'(t)| / (x'(t)^2 + y'(t)^2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công thức tính độ cong của đường cong phẳng tham số được cho bởi κ = |x'(t)y''(t) - y'(t)x''(t)| chia cho (x'(t)^2 + y'(t)^2) mũ 3/2, thể hiện sự thay đổi hướng của tiếp tuyến."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "87ba7c9c-5f92-4e6b-8fff-2e5503d7d29b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:30:45.528571Z"
+  },
+  "errorCode": null
+}

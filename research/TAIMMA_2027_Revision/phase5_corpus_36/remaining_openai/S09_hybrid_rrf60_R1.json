@@ -1,0 +1,130 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo độ dài dữ liệu Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit. • Với P(n) là một đa thức bậc k thì O(P(n))\n\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có"
+  },
+  "contextTokens": 256,
+  "contextSha256": "e5ae1a9c81541c3863feaf537675679592c5b05e3097392f5f1a2c697e522f1b",
+  "passages": [
+    {
+      "id": 20,
+      "page": 13
+    },
+    {
+      "id": 17,
+      "page": 12
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:00:58.979077+00:00",
+  "jobId": "8031d852-a744-4c2b-a882-c1bea56d67f4",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn (Big O) được sử dụng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp không gian của thuật toán"
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian của thuật toán theo kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Số lượng dòng mã trong thuật toán"
+        },
+        {
+          "label": "D",
+          "content": "Số lần thuật toán được gọi đệ quy"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ký hiệu O lớn dùng để biểu diễn độ phức tạp thời gian của thuật toán theo kích thước đầu vào, giúp đánh giá tốc độ tăng trưởng thời gian thực thi khi kích thước dữ liệu tăng lên."
+    },
+    {
+      "question": "Nếu một thuật toán có độ phức tạp thời gian là O(1), điều này có nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian thực hiện tăng tuyến tính theo kích thước đầu vào"
+        },
+        {
+          "label": "B",
+          "content": "Thời gian thực hiện không phụ thuộc vào kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Thời gian thực hiện tăng theo logarit kích thước đầu vào"
+        },
+        {
+          "label": "D",
+          "content": "Thời gian thực hiện tăng theo bình phương kích thước đầu vào"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ phức tạp O(1) là độ phức tạp hằng số, nghĩa là thời gian thực hiện thuật toán không thay đổi dù kích thước dữ liệu đầu vào tăng hay giảm."
+    },
+    {
+      "question": "Theo nguyên tắc tổng trong phân tích độ phức tạp, nếu f1(x) có độ phức tạp O(g1(x)) và f2(x) có độ phức tạp O(g2(x)), thì độ phức tạp của f1(x) + f2(x) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(g1(x) + g2(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(min(g1(x), g2(x)))"
+        },
+        {
+          "label": "C",
+          "content": "O(max(g1(x), g2(x)))"
+        },
+        {
+          "label": "D",
+          "content": "O(g1(x) * g2(x))"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc tổng, độ phức tạp của tổng hai hàm là độ phức tạp lớn nhất trong hai hàm đó, tức là O(max(g1(x), g2(x)))."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8031d852-a744-4c2b-a882-c1bea56d67f4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:01:21.231664Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

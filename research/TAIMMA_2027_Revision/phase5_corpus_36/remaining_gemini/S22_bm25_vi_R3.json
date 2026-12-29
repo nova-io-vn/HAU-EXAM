@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu\n\ntự sang dạng số từ Camera truyền hình, máy phát hình, kênh truyền đến máy thu hình. Tuy nhiên, việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM). Việc số hóa tín hiệu truyền hình bao gồm:  Số hóa tín hiệu video  Số hóa tín hiệu Audio. 2.1.4 Bộ nhớ ảnh số Bộ nhớ ảnh số trong khâu xử lý tín hiệu số, cho phép tạo được nhiều hiệu ứng đặc biệt. Nếu số"
+  },
+  "contextTokens": 256,
+  "contextSha256": "da461e26c3bb81a7fea8c4250760a73912d599bc6fca049d9f7edb56879a7049",
+  "passages": [
+    {
+      "id": 16,
+      "page": 56
+    },
+    {
+      "id": 2,
+      "page": 54
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:06:10.992898+00:00",
+  "jobId": "997da4c9-dc6a-48fa-8389-4feadc6b070d",
+  "result": [
+    {
+      "question": "Theo định lý lấy mẫu (Nyquist), tần số lấy mẫu của tín hiệu chói (Y) trong tín hiệu video thành phần phải thỏa mãn điều kiện nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "fsaY < fmaxY"
+        },
+        {
+          "label": "B",
+          "content": "fsaY = fmaxY"
+        },
+        {
+          "label": "C",
+          "content": "fsaY ≥ 2 * fmaxY"
+        },
+        {
+          "label": "D",
+          "content": "fsaY ≤ 1/2 * fmaxY"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo lý thuyết lấy mẫu tín hiệu, để khôi phục lại tín hiệu gốc mà không bị chồng phổ, tần số lấy mẫu (fsa) phải lớn hơn hoặc bằng hai lần tần số lớn nhất của tín hiệu (2 * fmaxY).",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc chọn tần số lấy mẫu cho tín hiệu video thành phần (Component Video) lại khác biệt so với tín hiệu video tổng hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì tín hiệu thành phần không cần tuân theo định lý lấy mẫu."
+        },
+        {
+          "label": "B",
+          "content": "Vì tín hiệu thành phần không chịu ảnh hưởng trực tiếp của sóng mang phụ (subcarrier)."
+        },
+        {
+          "label": "C",
+          "content": "Vì tín hiệu thành phần có tần số lấy mẫu luôn cố định ở mọi tiêu chuẩn."
+        },
+        {
+          "label": "D",
+          "content": "Vì tín hiệu thành phần không thể chuyển đổi sang dạng số."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Trong tín hiệu video thành phần, các thành phần màu và chói tách biệt, do đó không bị ảnh hưởng bởi sóng mang phụ như trong tín hiệu video tổng hợp, cho phép lựa chọn tần số lấy mẫu dựa trực tiếp trên băng thông tín hiệu.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc số hóa hệ thống truyền hình hiện nay vẫn được thực hiện theo nguyên tắc nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hoàn toàn loại bỏ mọi liên hệ với các hệ thống truyền hình tương tự cũ."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung số hóa tín hiệu video, không số hóa tín hiệu audio."
+        },
+        {
+          "label": "C",
+          "content": "Dựa trên các tiêu chuẩn hoàn toàn mới không phụ thuộc vào NTSC, PAL, SECAM."
+        },
+        {
+          "label": "D",
+          "content": "Giữ mối quan hệ kế thừa với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM)."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo tài liệu, mặc dù tiến hành số hóa, các hệ thống truyền hình hiện đại vẫn duy trì các nguyên tắc cơ bản để giữ mối quan hệ tương thích với các hệ thống truyền hình tương tự như NTSC, PAL và SECAM.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "997da4c9-dc6a-48fa-8389-4feadc6b070d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:06:14.037594Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các\n\nrất kém. Cũng chính vì lý do này, nếu chiều dài cửa sổ phân tích mà ngắn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng rộng. Ngƣợc lại, nếu chiều dài cửa sổ phân tích lớn, thì lƣợc đồ spectrogram thu đƣợc gọi là l"
+  },
+  "contextTokens": 255,
+  "contextSha256": "3ad2dad1b44c850d834124678f6be78bc519a08ed7fd3fe96da8915622db005e",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    },
+    {
+      "id": 10,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:24:11.363555+00:00",
+  "jobId": "877e4a05-ee72-41fc-a554-82c745261fc1",
+  "result": [
+    {
+      "question": "Ảnh hưởng của chiều dài cửa sổ phân tích đến độ phân giải tần số trong lược đồ phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ càng ngắn thì độ phân giải tần số càng cao."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải tần số càng cao."
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến độ phân giải tần số."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải tần số càng thấp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chiều dài cửa sổ phân tích tăng lên, cửa sổ chứa nhiều mẫu hơn, giúp phân tích tần số chính xác hơn, do đó độ phân giải tần số cao hơn. Ngược lại, cửa sổ ngắn làm tăng độ phân giải thời gian nhưng giảm độ phân giải tần số."
+    },
+    {
+      "question": "Tại sao lược đồ spectrogram sử dụng cửa sổ phân tích ngắn (ví dụ 10ms) lại được gọi là lược đồ băng rộng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó có độ phân giải tần số cao và độ phân giải thời gian thấp."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó có độ phân giải thời gian cao và độ phân giải tần số thấp."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó không thể biểu diễn tín hiệu âm hữu thanh."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó sử dụng cửa sổ dài hơn chu kỳ dạng sóng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cửa sổ ngắn tương ứng với độ phân giải thời gian cao nhưng độ phân giải tần số thấp, nên lược đồ spectrogram được gọi là băng rộng (wideband). Điều này giúp quan sát biến đổi nhanh của tín hiệu nhưng làm mờ các đặc trưng tần số."
+    },
+    {
+      "question": "Khi chiều dài cửa sổ phân tích lớn hơn chu kỳ dạng sóng trong tín hiệu âm hữu thanh, điều gì xảy ra với lược đồ spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ biểu hiện các đặc trưng tần số rất rõ ràng."
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ biểu hiện các đặc trưng thời gian rất rõ ràng."
+        },
+        {
+          "label": "C",
+          "content": "Lược đồ không thể biểu diễn tín hiệu âm hữu thanh."
+        },
+        {
+          "label": "D",
+          "content": "Lược đồ bị méo và không thể phân tích được."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi cửa sổ phân tích dài hơn chu kỳ dạng sóng, lược đồ spectrogram có độ phân giải tần số cao, giúp biểu diễn rõ các đặc trưng tần số của tín hiệu âm hữu thanh, mặc dù độ phân giải thời gian giảm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "877e4a05-ee72-41fc-a554-82c745261fc1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:24:23.704509Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

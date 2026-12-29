@@ -1,0 +1,136 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ndữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\ntới cuộc sống của mọi người. 1.3.4 Đa phương tiện nơi công cộng Trong khách sạn, nhà ga, khu mua sắm, bảo tàng, thư viện, và các cửa hàng tạp hóa, đa phương tiện đã được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động, cung cấp thông tin và giúp đỡ cho các khách hàng. Đa phương tiện được truyền dữ liệu tới các thiết bị không dây như PDA và các thiết bị điện thoại di động, bởi tính ưu việt của nó đã làm giảm đi sự đòi hỏi của"
+  },
+  "contextTokens": 256,
+  "contextSha256": "ab54f9027f4418b8ae8666ae1b0861cda33961d40511fc9167bf526af32f5d75",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 29,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:33:51.414901+00:00",
+  "jobId": "f8e74f04-cdb6-4fba-975a-9c0f178ff026",
+  "result": [
+    {
+      "question": "Theo tài liệu đã nêu, đa phương tiện được chia thành bao nhiêu nhóm ứng dụng chính trong thực tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hai nhóm"
+        },
+        {
+          "label": "B",
+          "content": "Ba nhóm"
+        },
+        {
+          "label": "C",
+          "content": "Bốn nhóm"
+        },
+        {
+          "label": "D",
+          "content": "Năm nhóm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Tài liệu chỉ rõ rằng ứng dụng đa phương tiện có bốn nhóm ứng dụng chính: trong đào tạo, trong kinh doanh, trong gia đình và tại các địa điểm công cộng.",
+      "language": "VI"
+    },
+    {
+      "question": "Lĩnh vực nào được đánh giá là sử dụng và cần đến đa phương tiện nhiều nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lĩnh vực kinh doanh"
+        },
+        {
+          "label": "B",
+          "content": "Lĩnh vực đào tạo"
+        },
+        {
+          "label": "C",
+          "content": "Lĩnh vực gia đình"
+        },
+        {
+          "label": "D",
+          "content": "Lĩnh vực quảng cáo công cộng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Theo nội dung bài học, đào tạo được xác định là lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, với nhiều trường học đã áp dụng công nghệ này.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại các địa điểm công cộng như nhà ga, bảo tàng hay thư viện, đa phương tiện thường được triển khai dưới hình thức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ thông qua tờ rơi quảng cáo in ấn"
+        },
+        {
+          "label": "B",
+          "content": "Thông qua các thiết bị đầu cuối hoặc quầy máy tính tự động"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ được phát qua hệ thống loa phát thanh"
+        },
+        {
+          "label": "D",
+          "content": "Thông qua nhân viên hướng dẫn trực tiếp"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Tài liệu nêu rằng tại các địa điểm công cộng, đa phương tiện được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động để cung cấp thông tin và hỗ trợ khách hàng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f8e74f04-cdb6-4fba-975a-9c0f178ff026",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:33:52.093865Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

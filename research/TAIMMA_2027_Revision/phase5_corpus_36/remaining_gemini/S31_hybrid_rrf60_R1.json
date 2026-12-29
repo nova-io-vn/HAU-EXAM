@@ -1,0 +1,136 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ntốc độ trung bình. Ví dụ, tỉ lệ giữa kilômét chạy với tốc độ cần thiết trên tổng số kilômét đã vượt qua trong buổi tập. Các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn, ngược lại lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp. Vì cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những\n\nđộ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn. Người ta phân biệt lượng vận động bên trong và lượng vận động bên ngoài - Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hện bài tập. Trong điều kiện nhất định thì lượng vận động bên ngoài và lượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận"
+  },
+  "contextTokens": 239,
+  "contextSha256": "410eec87ffb0ffe14d115dd4c684dc5cff203b40386064ade4932bc4034e9546",
+  "passages": [
+    {
+      "id": 15,
+      "page": 14
+    },
+    {
+      "id": 16,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:11:32.834340+00:00",
+  "jobId": "fdb0723a-323c-42aa-be7e-c02f84b7851b",
+  "result": [
+    {
+      "question": "Mối quan hệ cơ bản giữa khối lượng vận động và cường độ vận động được mô tả như thế nào trong lý luận thể thao?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỷ lệ thuận: khối lượng tăng thì cường độ tăng."
+        },
+        {
+          "label": "B",
+          "content": "Tỷ lệ nghịch: cường độ càng cao thì khối lượng càng nhỏ và ngược lại."
+        },
+        {
+          "label": "C",
+          "content": "Không có mối liên hệ nào giữa khối lượng và cường độ."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng luôn không đổi bất kể cường độ thay đổi như thế nào."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Theo học liệu, các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau. Cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện một bài tập có cường độ tối đa, điều gì sẽ xảy ra với khối lượng vận động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động có thể đạt giá trị tối đa."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động không bị ảnh hưởng."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động rất nhỏ, chỉ có thể kéo dài trong vài giây hoặc ít hơn."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động tăng lên để bù đắp cho cường độ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Lượng vận động có cường độ tối đa chỉ có thể kéo dài một số giây hoặc ít hơn, do đó khối lượng vận động trong trường hợp này rất thấp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khái niệm 'Lượng vận động bên trong' trong huấn luyện thể thao được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng số kilômét đã vượt qua trong buổi tập."
+        },
+        {
+          "label": "B",
+          "content": "Là thời gian thực hiện bài tập."
+        },
+        {
+          "label": "C",
+          "content": "Là mức độ biến đổi sinh lý, sinh hóa trong cơ thể khi thực hiện bài tập."
+        },
+        {
+          "label": "D",
+          "content": "Là cường độ tối đa đạt được trong bài tập."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Lượng vận động bên trong được xác định là mức độ biến đổi sinh lý, sinh hóa bên trong cơ thể người tập khi chịu tác động của bài tập.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fdb0723a-323c-42aa-be7e-c02f84b7851b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:11:33.454063Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

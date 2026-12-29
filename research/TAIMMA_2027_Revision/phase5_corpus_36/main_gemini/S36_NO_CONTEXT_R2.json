@@ -1,0 +1,119 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "c9989121-d05c-4d3f-a4a4-fe5599845112",
+  "result": [
+    {
+      "question": "Trong cấu trúc dữ liệu ngăn xếp (Stack), nguyên tắc LIFO (Last In, First Out) có nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử nào vào trước sẽ được lấy ra trước."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử nào vào sau cùng sẽ được lấy ra đầu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Các phần tử được lấy ra theo thứ tự ngẫu nhiên."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử có giá trị lớn nhất luôn được lấy ra trước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "LIFO là viết tắt của 'Last In, First Out', nghĩa là phần tử được thêm vào ngăn xếp sau cùng sẽ là phần tử đầu tiên được lấy ra khỏi ngăn xếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Cấu trúc dữ liệu nào dưới đây hoạt động dựa trên nguyên tắc FIFO (First In, First Out)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp (Stack)"
+        },
+        {
+          "label": "B",
+          "content": "Hàng đợi (Queue)"
+        },
+        {
+          "label": "C",
+          "content": "Cây nhị phân (Binary Tree)"
+        },
+        {
+          "label": "D",
+          "content": "Bảng băm (Hash Table)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) là cấu trúc dữ liệu tuân thủ nguyên tắc FIFO, trong đó phần tử đi vào hàng đợi trước sẽ được xử lý hoặc lấy ra trước, tương tự như quy tắc xếp hàng ngoài đời thực.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện các thao tác trên một hàng đợi (Queue) trống theo thứ tự: Thêm(1), Thêm(2), Lấy ra(), Thêm(3). Kết quả cuối cùng phần tử nào sẽ nằm ở đầu hàng đợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1"
+        },
+        {
+          "label": "B",
+          "content": "2"
+        },
+        {
+          "label": "C",
+          "content": "3"
+        },
+        {
+          "label": "D",
+          "content": "Hàng đợi rỗng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Quá trình: Thêm(1) -> [1]; Thêm(2) -> [1, 2]; Lấy ra() -> [2] (số 1 bị loại bỏ); Thêm(3) -> [2, 3]. Vậy phần tử ở đầu hàng đợi là 2.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c9989121-d05c-4d3f-a4a4-fe5599845112",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:11:45.260519Z"
+  },
+  "errorCode": null
+}

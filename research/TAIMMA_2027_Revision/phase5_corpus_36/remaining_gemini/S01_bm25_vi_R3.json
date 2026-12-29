@@ -1,0 +1,136 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nrất kém. Cũng chính vì lý do này, nếu chiều dài cửa sổ phân tích mà ngắn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng rộng. Ngƣợc lại, nếu chiều dài cửa sổ phân tích lớn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng hẹp. Lƣợc đồ spectrogram băng hẹp có độ phân giải theo tần số cao nhƣng theo thời gian thì nhỏ. Minh họa phía dƣới hình 2.5 là kết quả của việc sử dụng cửa sổ phân tích có độ dài 401 mẫu, tƣơng ứng với 40ms, bằng khoảng\n\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d8438e007dfdecd584018d9039b8aaae8b557f69775b7c5bd2adf3b0543af999",
+  "passages": [
+    {
+      "id": 10,
+      "page": 50
+    },
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:53:12.969432+00:00",
+  "jobId": "9234c2c3-86ea-401f-8bdc-1ebc3d0283ef",
+  "result": [
+    {
+      "question": "Trong phân tích tín hiệu tiếng nói, khi chiều dài cửa sổ phân tích ngắn, lược đồ spectrogram thu được có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ spectrogram băng rộng"
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ spectrogram băng hẹp"
+        },
+        {
+          "label": "C",
+          "content": "Độ phân giải theo tần số rất cao"
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải theo thời gian rất thấp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo tài liệu, nếu chiều dài cửa sổ phân tích ngắn thì lược đồ spectrogram thu được gọi là lược đồ spectrogram băng rộng.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây mô tả chính xác lược đồ spectrogram băng hẹp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có độ phân giải theo thời gian cao nhưng tần số thấp"
+        },
+        {
+          "label": "B",
+          "content": "Có độ phân giải theo tần số cao nhưng theo thời gian thì nhỏ"
+        },
+        {
+          "label": "C",
+          "content": "Được tạo ra bởi cửa sổ phân tích có độ dài ngắn"
+        },
+        {
+          "label": "D",
+          "content": "Có độ phân giải thấp trên cả hai miền thời gian và tần số"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Lược đồ spectrogram băng hẹp (được tạo bởi cửa sổ dài) có ưu điểm là độ phân giải theo tần số cao, tuy nhiên nhược điểm là độ phân giải theo thời gian bị hạn chế (thấp/nhỏ).",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn chiều dài cửa sổ phân tích lớn ảnh hưởng như thế nào đến kết quả thu được trên spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạo ra spectrogram băng rộng với độ phân giải thời gian cao"
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra spectrogram băng hẹp với độ phân giải thời gian cao"
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra spectrogram băng hẹp với độ phân giải tần số cao"
+        },
+        {
+          "label": "D",
+          "content": "Tạo ra spectrogram băng rộng với độ phân giải tần số cao"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Chiều dài cửa sổ lớn tương ứng với lược đồ spectrogram băng hẹp, đặc trưng bởi độ phân giải tần số cao nhờ khả năng tích lũy tín hiệu trên khoảng thời gian dài hơn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9234c2c3-86ea-401f-8bdc-1ebc3d0283ef",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:53:14.911813Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

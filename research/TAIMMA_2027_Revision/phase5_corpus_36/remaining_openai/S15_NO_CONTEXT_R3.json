@@ -1,0 +1,115 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:55:32.934355+00:00",
+  "jobId": "2f246b6f-b7db-4be2-a1b6-fec824ddc37d",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây không phải là đặc điểm nhận biết của cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thành viên có thể tương tác và chia sẻ thông tin qua mạng Internet."
+        },
+        {
+          "label": "B",
+          "content": "Thành viên gặp gỡ trực tiếp hàng ngày tại một địa điểm cố định."
+        },
+        {
+          "label": "C",
+          "content": "Có sự gắn kết dựa trên sở thích hoặc mục tiêu chung."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng các nền tảng kỹ thuật số để giao tiếp và trao đổi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến đặc trưng bởi việc tương tác qua mạng Internet, không yêu cầu gặp gỡ trực tiếp hàng ngày tại một địa điểm cố định như cộng đồng truyền thống."
+    },
+    {
+      "question": "Yếu tố nào giúp cộng đồng trực tuyến duy trì sự gắn kết giữa các thành viên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự đa dạng về địa lý của thành viên."
+        },
+        {
+          "label": "B",
+          "content": "Sự tương tác thường xuyên và chia sẻ giá trị chung."
+        },
+        {
+          "label": "C",
+          "content": "Việc không có quy tắc hay quy định nào."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có một người điều hành và kiểm soát mọi hoạt động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sự tương tác thường xuyên và chia sẻ các giá trị hoặc mục tiêu chung là yếu tố quan trọng giúp cộng đồng trực tuyến duy trì sự gắn kết và phát triển bền vững."
+    },
+    {
+      "question": "Trong cộng đồng trực tuyến, vai trò của các thành viên thường được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có một người duy nhất quyết định mọi hoạt động."
+        },
+        {
+          "label": "B",
+          "content": "Các thành viên đều có thể đóng góp ý kiến và tham gia hoạt động."
+        },
+        {
+          "label": "C",
+          "content": "Thành viên không được phép trao đổi thông tin với nhau."
+        },
+        {
+          "label": "D",
+          "content": "Thành viên chỉ là người theo dõi, không tham gia tương tác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong cộng đồng trực tuyến, các thành viên thường có vai trò tích cực, có thể đóng góp ý kiến, chia sẻ thông tin và tham gia các hoạt động chung, tạo nên sự đa dạng và phong phú cho cộng đồng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2f246b6f-b7db-4be2-a1b6-fec824ddc37d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:55:43.578782Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

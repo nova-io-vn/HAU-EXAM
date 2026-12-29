@@ -1,0 +1,122 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:24:15.822330+00:00",
+  "jobId": "70c4c937-1253-44ef-a2f2-7ea5506575f2",
+  "result": [
+    {
+      "question": "Phát biểu nào sau đây đúng nhất khi phân biệt giữa dữ liệu và thông tin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu là các sự kiện được tổ chức có ý nghĩa, còn thông tin là các sự kiện thô chưa qua xử lý."
+        },
+        {
+          "label": "B",
+          "content": "Thông tin là dữ liệu được tổ chức hoặc sắp xếp theo cách có nghĩa, còn dữ liệu là các sự kiện thô chưa qua xử lý."
+        },
+        {
+          "label": "C",
+          "content": "Dữ liệu và thông tin là hai khái niệm đồng nghĩa, có thể dùng thay thế cho nhau."
+        },
+        {
+          "label": "D",
+          "content": "Thông tin là các số liệu thô, còn dữ liệu là các số liệu đã được xử lý và có ý nghĩa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Dữ liệu là các sự kiện hoặc các quan sát thô về các hiện tượng vật lý hoặc giao dịch kinh doanh. Khi các dữ liệu này được tổ chức hoặc sắp xếp theo một cách có nghĩa thì chúng trở thành thông tin, mang lại giá trị sử dụng hơn cho người quản lý."
+    },
+    {
+      "question": "Hệ thống thông tin quản lý (MIS) được hiểu là gì trong tổ chức doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là hệ thống chỉ bao gồm phần cứng và phần mềm để xử lý dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Là hệ thống tích hợp các yếu tố con người, thủ tục, cơ sở dữ liệu và thiết bị để cung cấp thông tin hữu ích cho các nhà quản lý."
+        },
+        {
+          "label": "C",
+          "content": "Là hệ thống chỉ dùng để lưu trữ dữ liệu thô trong tổ chức."
+        },
+        {
+          "label": "D",
+          "content": "Là hệ thống chỉ phục vụ cho các hoạt động tác nghiệp của tổ chức."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ thống thông tin quản lý (MIS) là hệ thống tích hợp các yếu tố con người, các thủ tục, các cơ sở dữ liệu và các thiết bị được sử dụng để cung cấp những thông tin có ích cho các nhà quản lý và ra quyết định trong tổ chức."
+    },
+    {
+      "question": "Chức năng nào sau đây KHÔNG phải là chức năng cơ bản của hệ thống thông tin quản lý?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp các báo cáo định kỳ, báo cáo theo yêu cầu, báo cáo ngoại lệ và báo cáo siêu liên kết."
+        },
+        {
+          "label": "B",
+          "content": "Tự động hóa các hoạt động sản xuất và vận hành máy móc trong nhà máy."
+        },
+        {
+          "label": "C",
+          "content": "Cung cấp các báo cáo có khuôn mẫu cố định và thống nhất cho các nhà quản lý."
+        },
+        {
+          "label": "D",
+          "content": "Cung cấp các báo cáo ở dạng sao cứng hoặc sao mềm phục vụ nhu cầu xử lý tiếp theo."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ thống thông tin quản lý tập trung vào việc cung cấp thông tin và báo cáo hỗ trợ quản lý và ra quyết định. Việc tự động hóa các hoạt động sản xuất và vận hành máy móc thuộc về hệ thống thông tin sản xuất hoặc hệ thống tự động hóa, không phải chức năng cơ bản của hệ thống thông tin quản lý."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "70c4c937-1253-44ef-a2f2-7ea5506575f2",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 403043,
+    "contextCharacters": 403043,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 403043
+      }
+    ],
+    "createdAt": "2026-12-28T19:25:13.493483Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 15,
+      "page": 46
+    },
+    {
+      "id": 13,
+      "page": 45
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "45 - Lắng nghe để giải quyết các mâu thuẫn, xung đột Trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đánh giá một cách chính xác. Nếu có sự sai lệch thì thiệt hại về lợi ích nhiều khi không lường trước được. Trong giao tiếp nội bộ cũng như giao tiếp với bên ngoài, lắng nghe mang lại rất nhiều lợi ích cho doanh nghiệp. Trong giao tiếp nội bộ: - Một thông tin từ cấp trên xuống cấp dưới, các quyết định, mệnh lệnh, chỉ thị đều phải được thu nhận\n\nnăng hết sức quan trọng trong giao tiếp, đặc biệt là trong giao tiếp kinh doanh, gắn liền với lợi ích của chủ thể. Lắng nghe là quá trình tập trung chú ý để giải mã sóng âm thanh thành ngữ nghĩa. Thông thường người ta lắng nghe vì một số mục đích như: - Lắng nghe để thoả mãn nhu cầu thu thập thông tin - Lắng nghe để hiểu người khác một cách tốt hơn - Lắng nghe nhắm thoả mãn nhu cầu của đối tượng - Lắng nghe nhằm tạo ra mối quan hệ tốt đẹp với",
+  "contextSha256": "19c71f5100d3a78878a638f45ccd0a1bc58962937109bded9a54f01c5bee1dba",
+  "contextTokens": 248,
+  "status": "PREPARED"
+}

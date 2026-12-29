@@ -1,0 +1,122 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:12:09.673971+00:00",
+  "jobId": "2dee36da-6e1e-4717-ba48-c1f687fb3c68",
+  "result": [
+    {
+      "question": "Bộ bán cộng (Half Adder) thực hiện chức năng nào trong mạch cộng số nhị phân?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cộng hai bit và tạo ra tổng và bit nhớ"
+        },
+        {
+          "label": "B",
+          "content": "Cộng ba bit và tạo ra tổng và bit nhớ"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ cộng hai bit mà không tạo ra bit nhớ"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tạo ra bit nhớ mà không tính tổng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ bán cộng có hai đầu vào là hai bit cần cộng và hai đầu ra là tổng (Sum) và bit nhớ (Carry). Nó không xử lý bit nhớ vào từ phép cộng trước đó, khác với bộ cộng đầy đủ."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa bộ cộng đầy đủ (Full Adder) và bộ bán cộng (Half Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng đầy đủ có thêm đầu vào bit nhớ từ phép cộng trước"
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng đầy đủ chỉ cộng hai bit mà không có bit nhớ"
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ không có đầu ra tổng"
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng đầy đủ chỉ dùng cho số 1 bit"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng đầy đủ có ba đầu vào: hai bit cần cộng và một bit nhớ từ phép cộng trước đó, cho phép cộng các số nhị phân nhiều bit theo kiểu cộng có nhớ. Bộ bán cộng chỉ có hai đầu vào và không xử lý bit nhớ vào."
+    },
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng như thế nào từ các bộ cộng đầy đủ 1 bit?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nối các bộ cộng đầy đủ 1 bit nối tiếp với bit nhớ ra của bộ trước làm bit nhớ vào của bộ sau"
+        },
+        {
+          "label": "B",
+          "content": "Nối các bộ cộng đầy đủ 1 bit song song với cùng một bit nhớ vào"
+        },
+        {
+          "label": "C",
+          "content": "Dùng một bộ cộng đầy đủ 1 bit cho toàn bộ 4 bit"
+        },
+        {
+          "label": "D",
+          "content": "Nối các bộ bán cộng 1 bit nối tiếp với nhau"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song 4 bit gồm 4 bộ cộng đầy đủ 1 bit được nối nối tiếp, trong đó bit nhớ ra của bộ cộng thấp hơn được nối làm bit nhớ vào của bộ cộng kế tiếp, cho phép cộng hai số 4 bit với việc truyền bit nhớ qua các tầng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2dee36da-6e1e-4717-ba48-c1f687fb3c68",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 286380,
+    "contextCharacters": 286380,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 286380
+      }
+    ],
+    "createdAt": "2026-12-28T21:12:11.521088Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

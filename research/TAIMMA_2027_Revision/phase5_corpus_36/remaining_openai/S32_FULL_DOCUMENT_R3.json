@@ -1,0 +1,122 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:21:49.769528+00:00",
+  "jobId": "ea94f092-ad3f-4e46-9ad4-f541179bb3d0",
+  "result": [
+    {
+      "question": "Trách nhiệm bảo vệ ở lớp máy chủ trong bảo mật ứng dụng web bao gồm những nội dung nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác thực người dùng, quản lý phiên làm việc, mã hóa dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ trong hệ thống."
+        },
+        {
+          "label": "C",
+          "content": "Kiểm tra dữ liệu đầu vào, giảm thiểu giao diện có thể bị tấn công, phòng vệ theo chiều sâu."
+        },
+        {
+          "label": "D",
+          "content": "Phân tích mối đe dọa, thiết kế kiến trúc bảo mật, kiểm thử bảo mật."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật máy chủ (Host) có trách nhiệm đảm bảo an toàn cho các thành phần nền tảng trong hệ thống, bao gồm bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ trong hệ thống (theo mục 1.2.2). Các phương án khác thuộc về lớp ứng dụng hoặc các giai đoạn phát triển phần mềm."
+    },
+    {
+      "question": "Trong bảo mật ứng dụng web, trách nhiệm bảo vệ ở lớp ứng dụng bao gồm những biện pháp nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ dữ liệu nhạy cảm, kiểm soát truy nhập, quản lý phiên làm việc, mã hóa dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Cấu hình tường lửa, bảo mật hệ điều hành, giám sát mạng."
+        },
+        {
+          "label": "C",
+          "content": "Cài đặt phần mềm máy chủ, cập nhật bản vá, phân quyền hệ điều hành."
+        },
+        {
+          "label": "D",
+          "content": "Phân tích mối đe dọa, lập trình an toàn, kiểm thử bảo mật."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật ứng dụng có trách nhiệm đảm bảo an toàn cho người dùng và dữ liệu, bao gồm xác thực, trao quyền người dùng, quản lý phiên làm việc, mã hóa dữ liệu, kiểm tra dữ liệu đầu vào và quản lý các ngoại lệ (theo mục 1.2.2). Các phương án khác thuộc về lớp mạng hoặc giai đoạn phát triển."
+    },
+    {
+      "question": "Phương pháp phòng vệ theo chiều sâu (Defense in depth) trong bảo mật ứng dụng web có ý nghĩa gì đối với lớp máy chủ và lớp ứng dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung bảo vệ lớp ứng dụng để giảm thiểu rủi ro."
+        },
+        {
+          "label": "B",
+          "content": "Bảo vệ nhiều lớp, trong đó lớp máy chủ bảo vệ nền tảng, lớp ứng dụng bảo vệ dữ liệu và người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ cần bảo vệ lớp mạng vì đây là lớp ngoài cùng."
+        },
+        {
+          "label": "D",
+          "content": "Bảo vệ lớp máy chủ bằng cách tắt hết các dịch vụ không cần thiết."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phòng vệ theo chiều sâu là phương pháp bảo mật hiệu quả cho ứng dụng web, trong đó lớp bảo mật mạng bảo vệ vòng ngoài, lớp bảo mật máy chủ bảo vệ nền tảng, và lớp bảo mật ứng dụng bảo vệ dữ liệu và người dùng (theo mục 1.2.1). Việc bảo vệ đồng thời nhiều lớp giúp tăng cường an toàn tổng thể."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ea94f092-ad3f-4e46-9ad4-f541179bb3d0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 303003,
+    "contextCharacters": 303003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 303003
+      }
+    ],
+    "createdAt": "2026-12-28T21:22:13.612638Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

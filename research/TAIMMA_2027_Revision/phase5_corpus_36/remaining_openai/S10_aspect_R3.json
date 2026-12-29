@@ -1,0 +1,130 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhội. Tuy nhiên, bất bình đẳng xã hội và kinh tế đã tạo ra một tình huống mà đa số trẻ em trên thế giới không được thực hiện quyền cơ bản này. Đối với các"
+  },
+  "contextTokens": 151,
+  "contextSha256": "3acac0861143d22cbd43acb03193f8ca5cf3260c76634d15750f2f10ba3e8390",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 15,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:47:41.852476+00:00",
+  "jobId": "77a7ff72-7f5b-43fe-989f-a59b41ef0bdc",
+  "result": [
+    {
+      "question": "Mối liên hệ trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu tư vào công nghệ thông tin truyền thông không ảnh hưởng đến năng suất kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Có đủ bằng chứng cho thấy đầu tư vào công nghệ thông tin truyền thông làm tăng năng suất kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào công nghệ thông tin truyền thông chỉ làm giảm chi phí mà không ảnh hưởng đến năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào công nghệ thông tin truyền thông chỉ có tác động đến các doanh nghiệp lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Có đủ bằng chứng cho thấy sự kết nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế, nghĩa là đầu tư này giúp tăng năng suất tổng thể."
+    },
+    {
+      "question": "Việc sử dụng công nghệ thông tin truyền thông trong các doanh nghiệp vừa và nhỏ giúp cải tiến thực tiễn kinh doanh bằng cách nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng chi phí giao dịch và làm chậm thông tin liên lạc."
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ quản lý hàng tồn kho và cung cấp truy cập đến các thị trường toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Giảm khả năng tiếp cận thị trường và tăng chi phí vận hành."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ giúp các doanh nghiệp lớn phát triển mà không ảnh hưởng đến doanh nghiệp vừa và nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Công nghệ thông tin truyền thông giúp các doanh nghiệp vừa và nhỏ giảm chi phí giao dịch, cải thiện thông tin liên lạc, hỗ trợ quản lý hàng tồn kho và mở rộng truy cập đến thị trường toàn cầu, từ đó tăng năng suất."
+    },
+    {
+      "question": "Một trong những thách thức xã hội liên quan đến việc ứng dụng công nghệ thông tin truyền thông là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tất cả trẻ em trên thế giới đều có quyền tiếp cận công nghệ thông tin truyền thông."
+        },
+        {
+          "label": "B",
+          "content": "Bất bình đẳng xã hội và kinh tế khiến đa số trẻ em không được thực hiện quyền cơ bản tiếp cận công nghệ thông tin truyền thông."
+        },
+        {
+          "label": "C",
+          "content": "Công nghệ thông tin truyền thông không ảnh hưởng đến bất bình đẳng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Việc sử dụng công nghệ thông tin truyền thông đã giải quyết hoàn toàn các vấn đề bất bình đẳng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Bất bình đẳng xã hội và kinh tế tạo ra tình huống đa số trẻ em trên thế giới không được thực hiện quyền cơ bản tiếp cận công nghệ thông tin truyền thông, gây ra thách thức trong việc ứng dụng công nghệ này rộng rãi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "77a7ff72-7f5b-43fe-989f-a59b41ef0bdc",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:48:15.108452Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

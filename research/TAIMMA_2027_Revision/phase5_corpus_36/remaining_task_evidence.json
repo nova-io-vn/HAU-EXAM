@@ -1,0 +1,536 @@
+[
+  {
+    "source": 1,
+    "proposedChapter": "Tiền xử lý tín hiệu tiếng nói",
+    "keyword": "cửa sổ",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 50,
+        "occurrences": 8,
+        "excerpt": "we chase\" hai lược đồ spectrogram được xây dựng với các hàm cửa sổ có độ dài khác nhau. lược đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tương ứng v"
+      },
+      {
+        "physicalPage": 42,
+        "occurrences": 7,
+        "excerpt": "nh phần khác không của khung tín hiệu thu được sau phép lấy cửa sổ. nói cách khác, tổng được thực hiện với mọi giá trị của m trong vùng xác định (support) của hàm cửa sổ. 2.2.3 hàm"
+      },
+      {
+        "physicalPage": 43,
+        "occurrences": 6,
+        "excerpt": "h tín hiệu tiếng nói 41 tùy theo mục đích nghiên cứu mà hàm cửa sổ phân tích có các hình dạng khác nhau. hình dạng đơn giản nhất là cửa sổ hình chữ nhật. tuy nhiên, để đạt được hiệ"
+      },
+      {
+        "physicalPage": 117,
+        "occurrences": 5,
+        "excerpt": "ệu trong phân tích lpc cho nhận dạng tiếng nói 5.5.2.3. lấy cửa sổ tín hiệu bước tiếp theo trong quá trình xử lý phân tích lpc là việc lấy cửa sổ của các khung tín hiệu riêng rẽ nh"
+      }
+    ]
+  },
+  {
+    "source": 2,
+    "proposedChapter": "Các thành phần phần cứng của hệ thống nhúng",
+    "keyword": "bộ nhớ",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 150,
+        "occurrences": 18,
+        "excerpt": "iển công nghệ nhúng. hiểu rõ về kiến trúc bộ xử lý, tổ chức bộ nhớ, bộ đăng ký và ghi nhớ là rất cần thiết cho sự phát triển dựa trên ngôn ngữ assembly. nếu bạn thành thạo một kiến"
+      },
+      {
+        "physicalPage": 94,
+        "occurrences": 17,
+        "excerpt": "xây dựng các hệ thống nhúng 94 2. bộ nhớ đệm cache chứa mảng lệnh và số liệu được sử dụng trong thời gian gần nhất, được điều khiển bằng phần cứng và chươ"
+      },
+      {
+        "physicalPage": 222,
+        "occurrences": 16,
+        "excerpt": "u cho mỗi khối. hàm calloc (n, kích thước của khối) phân bổ bộ nhớ liên tục cho n số khối với kích thước số byte của mỗi khối và trả về một con trỏ kiểu ‘pointer_type’ trỏ đến byte"
+      },
+      {
+        "physicalPage": 246,
+        "occurrences": 16,
+        "excerpt": " khi có thiết kế công nghệ năng lượng thấp, cho phép taọ ra bộ nhớ không mất nội dung (non-volatile memories), tức là dữ liệu không bị mất đi ngay cả khi nguồn nuôi được thay thế b"
+      }
+    ]
+  },
+  {
+    "source": 4,
+    "proposedChapter": "Tổng quan về đa phương tiện",
+    "keyword": "đa phương tiện",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 8,
+        "occurrences": 16,
+        "excerpt": "ăn bản một cách phi tuyến, nhanh chóng và trực quan - [7]  đa phương tiện siêu liên kết (hypermedia) khi người thiết kế cung cấp một hệ thống được liên kết xuyên suốt giữa các thà"
+      },
+      {
+        "physicalPage": 11,
+        "occurrences": 15,
+        "excerpt": "eb (www) được ước tính là hơn 1 tỉ trang. 1.3. ứng dụng của đa phương tiện đa phương tiện phù hợp với bất cứ khi nào một người sử dụng kết nối với bất cứ loại thông tin điện tử tại"
+      },
+      {
+        "physicalPage": 34,
+        "occurrences": 12,
+        "excerpt": "34 một lập trình viên đa phương tiện hoặc kỹ sư phần mềm tích hợp tất cả các yếu tố đa phương tiện của một dự án thành một tổng thể liền mạch "
+      },
+      {
+        "physicalPage": 29,
+        "occurrences": 10,
+        "excerpt": "n đổi, và tương tác phân chia.  vai trò trong các sản phẩm đa phương tiện  phim tài liệu được thực hiện cho trẻ em về nghiên cứu khoa học, thiên nhiên và môi trường có nhiều hữu "
+      }
+    ]
+  },
+  {
+    "source": 5,
+    "proposedChapter": "Dữ liệu và thống kê",
+    "keyword": "định lượng",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 18,
+        "occurrences": 16,
+        "excerpt": "g là công cụ trong việc ngày càng tăng sự sử dụng phân tích định lượng. để giải quyết vấn đề, người quản lý phải xem xét cả các yếu tố định tính và định lượng. ví dụ, chúng ta có t"
+      },
+      {
+        "physicalPage": 17,
+        "occurrences": 9,
+        "excerpt": "16 | p a g e hình 1.2.2d 1.3. vai trò của phân tích định lượng trong kinh doanh con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng n"
+      },
+      {
+        "physicalPage": 132,
+        "occurrences": 3,
+        "excerpt": " giảng viên. hai phương pháp tiếp cận phổ biến để dự báo là định lượng và định tính dự báo. các phương pháp dự báo định tính đặc biệt quan trọng khi dữ liệu lịch sử không có. các p"
+      },
+      {
+        "physicalPage": 9,
+        "occurrences": 2,
+        "excerpt": "g kê hỗ trợ quá trình ra quyết định bằng cách củng cố cơ sở định lượng hóa từ đó có thể đưa ra một quyết định dựa trên các thông tin tốt. thông tin định lượng do đó cho phép người "
+      }
+    ]
+  },
+  {
+    "source": 6,
+    "proposedChapter": "Truyền thông nội bộ",
+    "keyword": "kênh truyền thông",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 72,
+        "occurrences": 3,
+        "excerpt": "này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm"
+      },
+      {
+        "physicalPage": 50,
+        "occurrences": 2,
+        "excerpt": "h công. không thể có văn hóa tổ chức lành mạnh khi không có kênh truyền thông đối nội tốt. truyền thông nội bộ đóng vai trò cực kì quan trọng trong toàn bộ hoạt động của tổ chức; n"
+      },
+      {
+        "physicalPage": 59,
+        "occurrences": 1,
+        "excerpt": "ai trò của nhóm trung tâm truyền thông nội bộ - duy trì các kênh truyền thông nội bộ; - xây dựng và phát triển nội dung truyền thông; - xác định thông điệp và công chúng mục tiêu t"
+      },
+      {
+        "physicalPage": 61,
+        "occurrences": 1,
+        "excerpt": "huyển đến người nhận có chủ ý trước thông qua một hay nhiều kênh truyền thông. (3). người nhận thông điệp sẽ giải mã thông điệp. lý tưởng nhất là ý nghĩa giải mã thông điệp đúng vớ"
+      }
+    ]
+  },
+  {
+    "source": 9,
+    "proposedChapter": "Thuật toán và một số vấn đề liên quan",
+    "keyword": "độ phức tạp",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 14,
+        "occurrences": 18,
+        "excerpt": " dụng nguyễn duy phương 11 ví dụ 1.8. đoạn code dưới đây có độ phức tạp tuyến tính o(n). for (i=1; i<=0; i +=c ) { <tập các chỉ thị có độ phức tạp o(1)>; } for (i=n; i>0; i = i - c"
+      },
+      {
+        "physicalPage": 11,
+        "occurrences": 9,
+        "excerpt": "của một thuật toán thì ta nói giải thuật đó có cấp g(x) hay độ phức tạp thuật toán f(x) là o(g(x)). ghi chú. các hằng số c, n0 thỏa mãn điều kiện trên là không duy nhất. nếu có đồn"
+      },
+      {
+        "physicalPage": 13,
+        "occurrences": 9,
+        "excerpt": "là một số qui tắc xác định o(g(x)): • nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • một thuật toán có độ phứ"
+      },
+      {
+        "physicalPage": 12,
+        "occurrences": 8,
+        "excerpt": "ề thuật toán và ứng dụng nguyễn duy phương 9 tổng quát. nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là o(g1(x)), o(g2(x)),.., o(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ."
+      }
+    ]
+  },
+  {
+    "source": 10,
+    "proposedChapter": "Ứng dụng công nghệ thông tin",
+    "keyword": "năng suất",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 59,
+        "occurrences": 2,
+        "excerpt": "ực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại "
+      },
+      {
+        "physicalPage": 20,
+        "occurrences": 1,
+        "excerpt": " triển, phát triển và thực hiện chiến lược hợp khuôn khổ và năng suất làm việc cho thanh niên chỉ tiêu 17: hợp tác với các công ty dược phẩm, cung cấp giá cả phải chăng, thiết yếu "
+      },
+      {
+        "physicalPage": 51,
+        "occurrences": 1,
+        "excerpt": "vừa và nhỏ sử dụng công nghệ thông tin truyền thông để tăng năng suất nhằm loại bỏ khó khăn và tạo ra một môi trường thuận lợi thông qua việc đăng ký đơn giản và các yêu cầu pháp l"
+      },
+      {
+        "physicalPage": 52,
+        "occurrences": 1,
+        "excerpt": " các máy dệt địa phương và các thương nhân, qua đó nâng cao năng suất, thu nhập của họ và chất lượng cuộc sống. sáng kiến này đại diện cho cách tiếp cận trực tiếp của công nghệ thô"
+      }
+    ]
+  },
+  {
+    "source": 13,
+    "proposedChapter": "Kho dữ liệu",
+    "keyword": "olap",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 93,
+        "occurrences": 7,
+        "excerpt": " kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (olap) - olap quan hệ (relational olap) hay còn gọi là rolap o dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộn"
+      },
+      {
+        "physicalPage": 94,
+        "occurrences": 7,
+        "excerpt": "lập chỉ mục nhanh để tính toán trước khi tổng hợp dữ liệu - olap lai (hybrid olap) hay còn gọi là holap o người dùng sử dụng rolap và molap một cách linh hoạt (thường truy vấn mức "
+      },
+      {
+        "physicalPage": 82,
+        "occurrences": 5,
+        "excerpt": " tổ chức nào đó. - đặc điểm phân biệt phân tích trực tuyến (olap) và xử lý trực tuyến (oltp) chính là sự khác nhau cơ bản của kho dữ liệu và cơ sở dữ liệu truyền thống, được thể hi"
+      },
+      {
+        "physicalPage": 98,
+        "occurrences": 4,
+        "excerpt": "ượng của b > lực lượng của a - tính toán khối dữ liệu theo molap nhanh hơn rolap - hạn chế của molap là chỉ tính toán tốt chỉ với một số lượng chiều ít - nếu số chiều lớn, sử dụng "
+      }
+    ]
+  },
+  {
+    "source": 15,
+    "proposedChapter": "Marketing qua phương tiện truyền thông xã hội",
+    "keyword": "cộng đồng",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 53,
+        "occurrences": 12,
+        "excerpt": " wom thành “word of mouse”. với sự truy cập dễ dàng vào các cộng đồng nhờ phương tiện truyền thông xã hội, những ảnh hưởng sâu sắc có thể diễn ra và với sức mạnh hơn đến quyết định"
+      },
+      {
+        "physicalPage": 46,
+        "occurrences": 11,
+        "excerpt": "ồn: http://mashable.com/2009/07/15/social-media-users/ 1.4. cộng đồng số 1.4.1. cộng đồng trực tuyến nhờ có sự phát triển của cơ sở hạ tầng, các kênh, thiết bị và các phần mềm xã h"
+      },
+      {
+        "physicalPage": 48,
+        "occurrences": 11,
+        "excerpt": "ng của marketing qua phương tiện truyền thông xã hội 45 mọi cộng đồng, dù tồn tại trực tuyến hay trong môi trường vật lý, đều chia sẻ những đặc trưng quan trọng. những người tham g"
+      },
+      {
+        "physicalPage": 51,
+        "occurrences": 11,
+        "excerpt": "ing qua phương tiện truyền thông xã hội 48 đặc biệt khi một cộng đồng mạnh và trở nên cuốn hút, đó là khi nó có thể cung cấp nhiều tài sản xã hội cho những người tham gia. các cộng"
+      }
+    ]
+  },
+  {
+    "source": 16,
+    "proposedChapter": "Marketing công nghiệp",
+    "keyword": "thị trường công nghiệp",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 111,
+        "occurrences": 8,
+        "excerpt": "rình này và chỉ ra nó có thể được áp dụng như thế nào trong thị trường công nghiệp? 6. tại sao người ta tin rằng kho tàng kiến thức marketing có rất ít khái niệm về phân khúc thị t"
+      },
+      {
+        "physicalPage": 138,
+        "occurrences": 7,
+        "excerpt": "hà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trường công nghiệp. ở thị trường tiêu dùng, một kênh có độ dài này có thể được coi là ngắn. khi người trung gian đượ"
+      },
+      {
+        "physicalPage": 7,
+        "occurrences": 6,
+        "excerpt": ".......................... 137 4.3.1. chiến lược kênh trong thị trường công nghiệp ................................................... 137 a. khái niệm ............................"
+      },
+      {
+        "physicalPage": 113,
+        "occurrences": 6,
+        "excerpt": "113 chương 4: hoạt động marketing hỗn hợp trong thị trường công nghiệp giới thiệu chương  nội dung chương 4 4.1. sản phẩm trong marketing công nghiệp 4.1.1. chính sách"
+      }
+    ]
+  },
+  {
+    "source": 17,
+    "proposedChapter": "Lịch sử Đảng",
+    "keyword": "cương lĩnh",
+    "evidenceCandidates": [
+      {
+        "paragraph": 86,
+        "excerpt": "lần đầu tiên cách mạng việt nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội."
+      },
+      {
+        "paragraph": 108,
+        "excerpt": "khẳng định đường lối cách mạng đúng đắn trong cương lĩnh chính trị đầu tiên của đảng; đồng thời khắc phục triệt để hạn chế của luận cương chính trị (10/1930)."
+      }
+    ]
+  },
+  {
+    "source": 21,
+    "proposedChapter": "Các hoạt động rà soát",
+    "keyword": "rà soát",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 30,
+        "occurrences": 14,
+        "excerpt": "u cầu từ bên trong hoặc từ phòng ban khác trong một tổ chức rà soát hợp đồng là một thành phần của sqa được nghĩ ra để hướng dẫn xem xét lại những bản dự thảo của những tài liệu đề"
+      },
+      {
+        "physicalPage": 44,
+        "occurrences": 8,
+        "excerpt": "44 chương 3: các hoạt động rà soát 3.1 mục tiêu của rà soát 3.1.1 định nghĩa định nghĩa của ieee (1990), quá trình rà soát là: “một quá trình hoặc "
+      },
+      {
+        "physicalPage": 52,
+        "occurrences": 5,
+        "excerpt": "g của hệ thống và các biện pháp an ninh. những mục tiêu của rà soát lại bản dự thảo đề xuất được tổng kết trong bảng sau: những mục tiêu của việc rà soát bản dự thảo đề xuất 9 mục "
+      },
+      {
+        "physicalPage": 54,
+        "occurrences": 5,
+        "excerpt": "54 danh mục rà soát thiết kế mã dự án: phiên bản sản phẩm: người rà soát: kích thước sản phẩm: công sức thực hiện rà soát (giờ công)"
+      }
+    ]
+  },
+  {
+    "source": 22,
+    "proposedChapter": "Số hóa tín hiệu truyền hình",
+    "keyword": "lấy mẫu",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 56,
+        "occurrences": 16,
+        "excerpt": "ptit 50 trong trường hợp lấy mẫu tín hiệu video màu tổng hợp, phải chú ý đến tần số sóng mang phụ sc: nếu chọn sa không có quan hệ trực tiếp vớ"
+      },
+      {
+        "physicalPage": 67,
+        "occurrences": 11,
+        "excerpt": " phí cho toàn bộ hệ thống do vậy tăng lên nhiều lần. tần số lấy mẫu thích hợp nằm trong khoảng từ 12 mhz  14 mhz.  số hoá tín hiệu video tổng hợp có tốc độ bit thấp so với phương"
+      },
+      {
+        "physicalPage": 55,
+        "occurrences": 10,
+        "excerpt": " màu, nên có thể khử được nhiễu qua lại (nhiễu của tín hiệu lấy mẫu với các hài của tải tần màu). vì những nguyên nhân trên cho nên cách biến đổi số các tín hiệu thành phần (của tí"
+      },
+      {
+        "physicalPage": 57,
+        "occurrences": 10,
+        "excerpt": "ho cả 2 tiêu chuẩn: 625 50 và 525 60. 2.2.3 chọn cấu trúc lấy mẫu do đặc thù của tín hiệu hình ảnh có sự tương quan về thời gian và không gian, vấn đề đặt ra lúc này là lựa chọn "
+      }
+    ]
+  },
+  {
+    "source": 26,
+    "proposedChapter": "Mạch logic tổ hợp",
+    "keyword": "bộ cộng",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 76,
+        "occurrences": 9,
+        "excerpt": "67 nếu ci = 0 thì fa trở thành ha. 2.6.1.3. bộ cộng song song 4 bit. giả sử, có hai số nhị phân 4 bit a và b. trong đó: 3 2 1 0 a a .a .a .a  3 2 1 0 b b .b .b .b "
+      },
+      {
+        "physicalPage": 7,
+        "occurrences": 1,
+        "excerpt": "..................................................67 2.6.3. bộ cộng, trừ theo bù 1 và bù 2. ........................................................................................"
+      },
+      {
+        "physicalPage": 28,
+        "occurrences": 1,
+        "excerpt": "ng dụng trong kỹ thuật số. chúng là phần tử chính hợp thành bộ cộng, trừ, so sánh hai số nhị phân v.v... 1.4.4 tính đa chức năng của cổng nand, nor. theo tính chất của các cổng log"
+      },
+      {
+        "physicalPage": 73,
+        "occurrences": 1,
+        "excerpt": "m vững nguyên tắc cộng đầy đủ 1 bit, trên cơ sở đó xây dựng bộ cộng song song n bit. cụ thể trong phần này sẽ giới thiệu phương pháp xây dựng mạch cộng song song 4 bit từ mạch cộng"
+      }
+    ]
+  },
+  {
+    "source": 27,
+    "proposedChapter": "Văn hóa doanh nghiệp",
+    "keyword": "chuẩn mực",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 8,
+        "occurrences": 12,
+        "excerpt": "chương 1- một số vấn đề chung về đạo đức kinh doanh 2 chuẩn mực đạo đức xã hội, biến nó thành thước đo đánh giá, điều chình hành vi của mỗi cá nhân nhằm đạt tới một sự phù hợ"
+      },
+      {
+        "physicalPage": 51,
+        "occurrences": 5,
+        "excerpt": ": - các thông tin công khai phải tuân thủ các nguyên tắc và chuẩn mực chung được xã hội thừa nhận. mỗi một nghề nghiệp thường có một chuẩn mực đạo đức riêng biệt. mỗi một công ty l"
+      },
+      {
+        "physicalPage": 7,
+        "occurrences": 4,
+        "excerpt": "đạo đức được định nghĩa là tập hợp các nguyên tắc, quy tắc, chuẩn mực xã hội nhằm điều chỉnh, đánh giá hành vi của con người đối với bản thân và trong quan hệ với người khác, với x"
+      },
+      {
+        "physicalPage": 9,
+        "occurrences": 4,
+        "excerpt": " nào, khu vực nào và trong hoàn cảnh lịch sử nào thì một số chuẩn mực đạo đức và quy tắc đạo đức vẫn được giữ nguyê, ví dụ như: độ lượng, khoan dung, chính trực khiêm tốn, dũng cảm"
+      }
+    ]
+  },
+  {
+    "source": 28,
+    "proposedChapter": "Mô hình an toàn hệ điều hành",
+    "keyword": "kiểm soát truy cập",
+    "evidenceCandidates": []
+  },
+  {
+    "source": 29,
+    "proposedChapter": "Hệ điều hành thời gian thực",
+    "keyword": "lập lịch",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 71,
+        "occurrences": 8,
+        "excerpt": " tác vụ đó. để có thể chạy đa nhiệm, hệ thống cần có cơ chế lập lịch để cho các tác vụ có thể chia sẻ tài nguyên của cpu. trong khi một tác vụ đang chạy, tác vụ khác sẽ xếp hàng ch"
+      },
+      {
+        "physicalPage": 73,
+        "occurrences": 6,
+        "excerpt": "73 lập lịch theo chu kỳ: nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng "
+      },
+      {
+        "physicalPage": 108,
+        "occurrences": 3,
+        "excerpt": "g, do sự phức tạp của việc phân hoạch kết hợp và các vấn đề lập lịch, chỉ những trường hợp vấn đề nhỏ của vấn đề kết hợp có thể được giải quyết trong thời gian chạy có thể chấp nhậ"
+      },
+      {
+        "physicalPage": 67,
+        "occurrences": 2,
+        "excerpt": "rễ ngắt có thể đoán được và thường càng nhỏ càng tốt. • trễ lập lịch (scheduler latency): đây là thời gian bắt đầu từ khi tác vụ có khả năng chạy đến khi tác vụ thực sự chạy. một h"
+      }
+    ]
+  },
+  {
+    "source": 30,
+    "proposedChapter": "Giao tiếp nhóm",
+    "keyword": "lắng nghe",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 46,
+        "occurrences": 12,
+        "excerpt": "45 - lắng nghe để giải quyết các mâu thuẫn, xung đột trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đ"
+      },
+      {
+        "physicalPage": 48,
+        "occurrences": 12,
+        "excerpt": "ng nhau, mới có thể hoàn chỉnh quá trình giao tiếp cũng như lắng nghe. sơ đồ sau đây mô tả quá trình hồi đáp thông điệp trong giao tiếp: phát triển giao tiếp không phải là một thời"
+      },
+      {
+        "physicalPage": 45,
+        "occurrences": 10,
+        "excerpt": "hải cùng chèo để đưa con thuyền về đến đích!”. 2.2. kỹ năng lắng nghe 2.2.1. lợi ích của lắng nghe trong kinh doanh lắng nghe là một kỹ năng hết sức quan trọng trong giao tiếp, đặc"
+      },
+      {
+        "physicalPage": 49,
+        "occurrences": 10,
+        "excerpt": " hãy dành thời gian để bình tĩnh lại trước khi bạn tiếp tục lắng nghe. một người nghe đang mất tập trung hay giận dữ thì không thể lắng nghe hoặc hiểu một cách thấu đáo. 7. đặt câu"
+      }
+    ]
+  },
+  {
+    "source": 31,
+    "proposedChapter": "Lý luận giáo dục thể chất",
+    "keyword": "vận động",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 14,
+        "occurrences": 22,
+        "excerpt": "14 trong thực tế, người ta thường đánh giá tổng khối lượng vận động theo các thông số riêng lẻ bên ngoài tuỳ theo đặc điểm bài tập. ví dụ, khối lượng là tổng số công và vđv sinh r"
+      },
+      {
+        "physicalPage": 13,
+        "occurrences": 19,
+        "excerpt": " dẫn đến phản ứng cơ thể cũng khác nhau hoặc cùng một lượng vận động trạng thái sức khoẻ khác nhau cũng khác nhau. 3. điều kiện bên ngoài như thời tiết, địa điểm, điều kiện vệ sinh"
+      },
+      {
+        "physicalPage": 26,
+        "occurrences": 10,
+        "excerpt": "nhanh của động tác cũng như tác dụng thời gian của phản ứng vận động. những hình thức biểu hiện sức nhanh: - thời gian tiềm tàng của phản ứng vận động - tốc độ động tác đơn (với lư"
+      },
+      {
+        "physicalPage": 27,
+        "occurrences": 10,
+        "excerpt": "ải tác động chuyên môn để phát triển sức nhanh của phản ứng vận động. bởi vì sức nhanh phản ứng đã đựơc phát triển nhờ tập luyện các bài tập tốc độ. thông thường người ta sử dụng t"
+      }
+    ]
+  },
+  {
+    "source": 32,
+    "proposedChapter": "Bảo mật khi phát triển ứng dụng web",
+    "keyword": "kiểm tra dữ liệu",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 28,
+        "occurrences": 5,
+        "excerpt": "và thủ công. các cơ chế bảo vệ cần không chỉ thực hiện việc kiểm tra dữ liệu đầu vào, mà còn cần phải tự động phát hiện, ghi log, đáp trả và thậm chí có khả năng ngăn chặn các nỗ l"
+      },
+      {
+        "physicalPage": 24,
+        "occurrences": 1,
+        "excerpt": " - xác thực, trao quyền cho người dùng - quản lý cấu hình - kiểm tra dữ liệu đầu vào - quản lý phiên làm việc - mã hóa dữ liệu - quản lý các ngoại lệ - ghi và quản lý logs. 1.3. cá"
+      },
+      {
+        "physicalPage": 29,
+        "occurrences": 1,
+        "excerpt": "28 các khâu cần thực hiện trong kiểm tra dữ liệu đầu vào, bao gồm: kiểm tra kích thước, định dạng và trong một số trường hợp kiểm tra cả nội dung và sự "
+      },
+      {
+        "physicalPage": 58,
+        "occurrences": 1,
+        "excerpt": "m cơ bản trong vấn đề đảm bảo an ninh của các website. việc kiểm tra dữ liệu bằng javascript bên trình duyệt, hay máy khách chỉ có thể giúp giảm tải cho máy chủ, không đảm bảo dữ l"
+      }
+    ]
+  },
+  {
+    "source": 34,
+    "proposedChapter": "Tổng quan về thanh toán điện tử",
+    "keyword": "phân loại",
+    "evidenceCandidates": [
+      {
+        "physicalPage": 30,
+        "occurrences": 3,
+        "excerpt": "ng 49,66 % lên thành 5,86 tỷ đô la mỹ (nguồn (1) đã dẫn). ü phân loại thẻ tín dụng - phân loại theo hạn mức tùy vào từng loại ngân hàng sẽ cấp những hạn mức khác nhau cho khách hàn"
+      },
+      {
+        "physicalPage": 32,
+        "occurrences": 3,
+        "excerpt": "một khoản tín dụng ngắn hạn mà ngân hàng cấp cho chủ thẻ. ü phân loại thẻ ghi nợ phân loại theo phương thức khấu trừ tài khoản - thẻ ghi nợ trực tuyến (online): là loại thẻ mà giá "
+      },
+      {
+        "physicalPage": 37,
+        "occurrences": 3,
+        "excerpt": "oán thẻ là một trong những rủi ro thường gặp, có nhiều kiểu phân loại, nếu phân chia theo loại hình rủi ro thì sẽ có: rủi ro tín dụng, rủi ro kỹ thuật, rủi ro đạo đức. nếu phân loạ"
+      },
+      {
+        "physicalPage": 40,
+        "occurrences": 3,
+        "excerpt": "ng, nhưng tài khoản ví điện tử không có đặc điểm này. 2.2.3 phân loại ví điện tử 2.2.3.1 phân loại theo đối tượng sử dụng ü ví điện tử cá nhân mỗi ví điện tử cá nhân gắn liền duy n"
+      }
+    ]
+  }
+]

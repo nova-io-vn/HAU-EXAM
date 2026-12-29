@@ -1,0 +1,20 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 11,
+      "page": 12
+    },
+    {
+      "id": 9,
+      "page": 12
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "thông tin quản lý trong tổ chức. 7. Nhận định được xu hướng phát triển của hệ thống thông tin quản lý. 1.1. Giới thiệu chung về hệ thống thông tin 1.1.1. Thông tin và dữ liệu Dữ liệu (Data) là những sự kiện hoặc các quan sát về các hiện tượng vật lý hoặc các giao dịch kinh doanh. Cụ thể hơn, dữ liệu là những phản ánh khách quan về thuộc tính (đặc điểm) của các thực thể như người địa điểm hoặc các sự kiện. Dữ liệu có thể ở dạng số hoặc văn bản và bản\n\n2 CHƯƠNG 1: TỔNG QUAN VỀ HỆ THỐNG THÔNG TIN QUẢN LÝ Mục đích của chương: Sau khi học xong chương này, người học cần đạt được những yêu cầu sau đây: 1. Có hiểu biết cơ bản về các khái niệm: thông tin, dữ liệu, hệ thống thông tin quản lý, các bộ phận cấu thành hệ thống thông tin nói chung và hệ thống thông tin quản lý nói riêng. 2. Có kiến thức về các mức quản lý trong một tổ chức và nhu cầu thông tin",
+  "contextSha256": "1071a6d834721b7abcba72e5812575680fc9e52519d1ed576f05c95a716d2fed",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:05:52.872787+00:00",
+  "jobId": "fb82283a-35d5-4906-8d78-20b43eae5c8c",
+  "result": [
+    {
+      "question": "Theo tài liệu, bước đầu tiên trong quá trình liệt kê và sàng lọc các ý tưởng kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Liệt kê các ý tưởng kinh doanh theo mức độ quan tâm và sắp xếp thứ tự ưu tiên."
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá các ý tưởng kinh doanh bằng phương pháp cho điểm từ 0 đến 6."
+        },
+        {
+          "label": "C",
+          "content": "Lựa chọn ý tưởng kinh doanh có điểm số cao nhất để triển khai."
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện kế hoạch kinh doanh chi tiết cho từng ý tưởng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bước đầu tiên trong quá trình liệt kê và sàng lọc ý tưởng kinh doanh là liệt kê các ý tưởng theo mức độ quan tâm và sắp xếp thứ tự ưu tiên. Các bước tiếp theo mới là đánh giá và lựa chọn ý tưởng phù hợp."
+    },
+    {
+      "question": "Tiêu chí nào sau đây KHÔNG phải là tiêu chí để đánh giá các ý tưởng kinh doanh trong bảng đánh giá và lựa chọn ý tưởng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính hấp dẫn và giá trị với khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Khả năng thâm nhập thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng nhân viên trong công ty."
+        },
+        {
+          "label": "D",
+          "content": "Khả năng hiểu biết về ngành và kỹ năng của nhà khởi nghiệp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Số lượng nhân viên trong công ty không phải là tiêu chí đánh giá ý tưởng kinh doanh. Các tiêu chí quan trọng bao gồm tính hấp dẫn với khách hàng, khả năng thâm nhập thị trường, hiểu biết ngành và kỹ năng của nhà khởi nghiệp."
+    },
+    {
+      "question": "Theo tài liệu, sau khi đánh giá các ý tưởng kinh doanh, tiêu chuẩn loại bỏ các ý tưởng không phù hợp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ các ý tưởng có tổng số điểm nhỏ hơn 28 và không đạt điểm 4 ở từng tiêu chí."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ các ý tưởng có tổng số điểm lớn hơn 28 và đạt điểm 6 ở từng tiêu chí."
+        },
+        {
+          "label": "C",
+          "content": "Chọn tất cả các ý tưởng có điểm trung bình trên 20."
+        },
+        {
+          "label": "D",
+          "content": "Chọn ý tưởng có điểm thấp nhất để phát triển nhằm cải tiến."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tiêu chuẩn loại bỏ các ý tưởng không phù hợp là loại bỏ những ý tưởng có tổng số điểm nhỏ hơn 28 và không đạt điểm 4 ở từng tiêu chí. Đây là cách để sàng lọc những ý tưởng không đủ điều kiện để triển khai."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fb82283a-35d5-4906-8d78-20b43eae5c8c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239910,
+    "contextCharacters": 239910,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239910
+      }
+    ],
+    "createdAt": "2026-12-28T19:06:05.960704Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

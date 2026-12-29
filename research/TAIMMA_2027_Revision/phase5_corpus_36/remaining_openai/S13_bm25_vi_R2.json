@@ -1,0 +1,130 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4ba3e75b-625f-4980-b8cb-e396cff34cc0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\nquản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu trữ và quản lý kho dữ liệu o Bao gồm sự tối ƣu hóa các công việc nền tảng của cơ sở dữ liệu cũng nhƣ các công cụ phụ trợ bổ sung và các dịch vụ o Có khả năng mở rộng lớn hơn - OLAP đa chiều (Multidimensional OLAP) hay còn gọi là MOLAP PTIT"
+  },
+  "contextTokens": 216,
+  "contextSha256": "d44ead641006f16d5bfa7193933a987dff666444ae78c1f8be7bdd86504fe785",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 12,
+      "page": 93
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:02:28.162683+00:00",
+  "jobId": "b6fe5264-dab2-4053-a1b1-aa4bcee008f2",
+  "result": [
+    {
+      "question": "Mô hình kho dữ liệu nào sau đây được gọi là kho dữ liệu ảo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kho dữ liệu độc lập, lưu trữ dữ liệu tổng hợp từ nhiều nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Kho dữ liệu phụ thuộc, dựa trên các kho dữ liệu chủ đề."
+        },
+        {
+          "label": "C",
+          "content": "Kho dữ liệu ảo bao gồm tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Kho dữ liệu đa chiều, lưu trữ dữ liệu theo dạng khối."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Kho dữ liệu ảo bao gồm một tập hợp các khung nhìn (views) của cơ sở dữ liệu tác nghiệp, không lưu trữ dữ liệu vật lý mà chỉ tổng hợp dữ liệu từ các nguồn hiện có."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa OLAP quan hệ (ROLAP) và OLAP đa chiều (MOLAP) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ROLAP sử dụng hệ quản trị cơ sở dữ liệu quan hệ, còn MOLAP lưu trữ dữ liệu theo dạng đa chiều."
+        },
+        {
+          "label": "B",
+          "content": "ROLAP chỉ dùng cho kho dữ liệu ảo, còn MOLAP dùng cho kho dữ liệu độc lập."
+        },
+        {
+          "label": "C",
+          "content": "ROLAP không hỗ trợ tối ưu hóa truy vấn, còn MOLAP có khả năng mở rộng lớn hơn."
+        },
+        {
+          "label": "D",
+          "content": "ROLAP lưu trữ dữ liệu dưới dạng khối, còn MOLAP lưu trữ dữ liệu trong bảng quan hệ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "ROLAP dựa trên hệ quản trị cơ sở dữ liệu quan hệ để lưu trữ và quản lý dữ liệu, trong khi MOLAP lưu trữ dữ liệu theo cấu trúc đa chiều giúp truy vấn nhanh hơn."
+    },
+    {
+      "question": "Vai trò chính của OLAP trong kho dữ liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lưu trữ dữ liệu thô từ các hệ thống tác nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ phân tích dữ liệu và truy vấn đa chiều để ra quyết định."
+        },
+        {
+          "label": "C",
+          "content": "Tối ưu hóa việc nhập dữ liệu vào kho dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Quản lý bảo mật và phân quyền truy cập dữ liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "OLAP cung cấp khả năng phân tích dữ liệu đa chiều, giúp người dùng thực hiện các truy vấn phức tạp và hỗ trợ ra quyết định hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b6fe5264-dab2-4053-a1b1-aa4bcee008f2",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 241887,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:03:52.597836Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

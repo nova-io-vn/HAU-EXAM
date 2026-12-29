@@ -1,0 +1,57 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nDo yêu cầu nghiêm ngặt về thời gian trong các hệ điệu thời gian thực, bộ lập lịch phải đảm bảo các tác vụ phải đáp ứng về thời hạn. Do đó, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU. Trên thực tế, bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:"
+  },
+  "contextTokens": 232,
+  "contextSha256": "6989471dacfbb1504120975000de6eb2446542a380f4d6ae62d97fd1acc4b5f5",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 6,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "FAILED",
+  "submittedAt": "2026-12-29T10:23:41.168541+00:00",
+  "jobId": "539a48fc-b589-45e0-880d-c53d11381fa7",
+  "result": null,
+  "generationTrace": {
+    "jobId": "539a48fc-b589-45e0-880d-c53d11381fa7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:23:43.033930Z"
+  },
+  "errorCode": "INVALID_AI_OUTPUT",
+  "actualModel": "gemini-3.1-flash-lite"
+}

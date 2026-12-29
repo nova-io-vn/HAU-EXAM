@@ -1,0 +1,115 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:37:48.057429+00:00",
+  "jobId": "1d0ab14c-50bc-4dc6-aea3-256e18cae7b8",
+  "result": [
+    {
+      "question": "Trách nhiệm bảo vệ ở lớp máy chủ bao gồm những nhiệm vụ chính nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quản lý truy cập, kiểm soát tài nguyên và bảo vệ dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Thiết kế giao diện người dùng và tối ưu hóa trải nghiệm."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích yêu cầu và lập kế hoạch phát triển phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Quản lý mạng và cấu hình phần cứng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp máy chủ chịu trách nhiệm quản lý truy cập người dùng, kiểm soát tài nguyên hệ thống và bảo vệ dữ liệu khỏi các truy cập trái phép, đảm bảo an toàn và ổn định cho hệ thống."
+    },
+    {
+      "question": "Trong lớp ứng dụng, biện pháp bảo vệ nào là quan trọng nhất để ngăn chặn tấn công từ bên ngoài?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng tường lửa phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Xác thực và phân quyền người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Cập nhật phần mềm hệ điều hành."
+        },
+        {
+          "label": "D",
+          "content": "Sao lưu dữ liệu định kỳ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Xác thực và phân quyền người dùng giúp đảm bảo chỉ những người dùng hợp lệ mới có thể truy cập và thực hiện các chức năng trong ứng dụng, từ đó ngăn chặn các tấn công từ bên ngoài."
+    },
+    {
+      "question": "Tại sao việc phân tách trách nhiệm bảo vệ giữa lớp máy chủ và lớp ứng dụng lại quan trọng trong kiến trúc hệ thống?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp giảm chi phí phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Tăng hiệu suất xử lý dữ liệu."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường an ninh bằng cách phân chia các chức năng bảo vệ."
+        },
+        {
+          "label": "D",
+          "content": "Đơn giản hóa giao diện người dùng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tách trách nhiệm bảo vệ giữa các lớp giúp tăng cường an ninh tổng thể của hệ thống bằng cách đảm bảo mỗi lớp chịu trách nhiệm bảo vệ các khía cạnh riêng biệt, giảm thiểu rủi ro khi một lớp bị tấn công."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1d0ab14c-50bc-4dc6-aea3-256e18cae7b8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:38:42.188718Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

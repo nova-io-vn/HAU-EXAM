@@ -43,6 +43,7 @@ public class AiJobConsumer {
         }
 
         try {
+            processor.claim(parsed.jobId(), parsed.correlationId());
             processor.process(parsed.eventId(), parsed.jobId(), parsed.correlationId());
             channel.basicAck(deliveryTag, false);
         } catch (ProviderException exception) {

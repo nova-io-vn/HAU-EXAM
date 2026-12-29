@@ -1,0 +1,16 @@
+{
+  "stage": "OPENAI_BLOCK_FINISHED",
+  "providerOrder": [
+    "GEMINI",
+    "OPENAI"
+  ],
+  "updatedAt": "2026-12-28T21:26:26.387900+00:00",
+  "cells": 693,
+  "expectedCells": 693,
+  "statuses": {
+    "COMPLETED": 691,
+    "FAILED": 2
+  },
+  "returnedQuestions": 2073,
+  "reconciled": false
+}

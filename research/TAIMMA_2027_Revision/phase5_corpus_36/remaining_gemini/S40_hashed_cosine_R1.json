@@ -1,0 +1,136 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập trung Marketing – mix Đoạn thị trƣờng 1 Đoạn thị trƣờng 2 Đoạn thị trƣờng 3 PTIT\n\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣ"
+  },
+  "contextTokens": 256,
+  "contextSha256": "5fa4622d020d687cb1051efaa894321e71e667813b3eb41bbc778d97d2b6f138",
+  "passages": [
+    {
+      "id": 21,
+      "page": 102
+    },
+    {
+      "id": 10,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:29:37.126574+00:00",
+  "jobId": "f4845a92-257f-4ace-9cd8-86892bf8948c",
+  "result": [
+    {
+      "question": "Đặc điểm cơ bản nhất của chiến lược marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp chỉ tập trung vào một đoạn thị trường duy nhất với một marketing-mix."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp áp dụng một chiến lược marketing chung cho toàn bộ thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp thiết kế các chương trình marketing-mix khác nhau cho từng đoạn thị trường mục tiêu."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp bỏ qua sự khác biệt của các đoạn thị trường và tập trung vào sản phẩm đồng nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing phân biệt (Differentiated Marketing) đòi hỏi doanh nghiệp phải phân chia thị trường thành các đoạn và xây dựng các chiến lược marketing-mix riêng biệt cho từng đoạn nhằm đáp ứng nhu cầu cụ thể của khách hàng trong đoạn đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh giữa marketing không phân biệt và marketing phân biệt, nhận định nào sau đây là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing không phân biệt giúp doanh nghiệp phục vụ tốt nhất từng nhóm khách hàng nhỏ."
+        },
+        {
+          "label": "B",
+          "content": "Marketing phân biệt yêu cầu doanh nghiệp phải đầu tư nguồn lực lớn hơn vì phải quản lý nhiều chiến lược khác nhau."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai phương thức đều sử dụng chung một chiến lược marketing-mix cho mọi đối tượng khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Marketing không phân biệt luôn mang lại lợi thế cạnh tranh cao hơn trong thị trường đa dạng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing phân biệt có ưu điểm là đáp ứng tốt nhu cầu từng đoạn thị trường, nhưng nhược điểm là chi phí vận hành và quản lý cao hơn do phải thực hiện nhiều chiến lược marketing-mix song song so với marketing không phân biệt.",
+      "language": "VI"
+    },
+    {
+      "question": "Một doanh nghiệp thực hiện chiến lược marketing phân biệt sẽ làm gì với các đoạn thị trường khác nhau?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp cùng một sản phẩm với cùng một mức giá trên mọi đoạn thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Thiết kế các sản phẩm, giá cả và hoạt động quảng cáo khác biệt cho từng đoạn thị trường mục tiêu."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào một đoạn thị trường duy nhất và bỏ qua các đoạn còn lại."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng một hình thức quảng cáo duy nhất cho tất cả các phân khúc khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Đúng với tên gọi, marketing phân biệt hướng đến việc tạo ra sự khác biệt trong marketing-mix (sản phẩm, giá, phân phối, xúc tiến) để phù hợp với đặc thù của từng đoạn thị trường đã chọn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f4845a92-257f-4ace-9cd8-86892bf8948c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:29:42.665983Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

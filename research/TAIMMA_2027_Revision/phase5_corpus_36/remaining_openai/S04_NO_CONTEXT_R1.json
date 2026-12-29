@@ -1,0 +1,115 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:50:01.222215+00:00",
+  "jobId": "80396351-eea3-401f-8c00-ba5c67ae9122",
+  "result": [
+    {
+      "question": "Thành phần nào sau đây KHÔNG phải là thành phần cơ bản của đa phương tiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Âm thanh"
+        },
+        {
+          "label": "C",
+          "content": "Bảng tính"
+        },
+        {
+          "label": "D",
+          "content": "Hình ảnh"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Bảng tính không phải là thành phần cơ bản của đa phương tiện mà là một ứng dụng xử lý dữ liệu. Các thành phần cơ bản của đa phương tiện bao gồm văn bản, âm thanh, hình ảnh và video."
+    },
+    {
+      "question": "Ứng dụng nào sau đây thường sử dụng đa phương tiện để tăng hiệu quả truyền tải thông tin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần mềm soạn thảo văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Trình chiếu PowerPoint"
+        },
+        {
+          "label": "C",
+          "content": "Phần mềm quản lý cơ sở dữ liệu"
+        },
+        {
+          "label": "D",
+          "content": "Trình duyệt web thuần văn bản"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trình chiếu PowerPoint sử dụng đa phương tiện như hình ảnh, âm thanh, video để làm cho bài thuyết trình sinh động và hiệu quả hơn."
+    },
+    {
+      "question": "Để tạo ra một sản phẩm đa phương tiện chất lượng, yếu tố nào sau đây là quan trọng nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chất lượng nội dung và sự kết hợp hài hòa giữa các thành phần đa phương tiện"
+        },
+        {
+          "label": "B",
+          "content": "Số lượng thành phần đa phương tiện càng nhiều càng tốt"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào hình ảnh đẹp"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng nhiều hiệu ứng âm thanh phức tạp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chất lượng nội dung và sự kết hợp hài hòa giữa các thành phần đa phương tiện giúp sản phẩm truyền đạt thông tin hiệu quả, tránh gây rối mắt hoặc làm người xem mất tập trung."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "80396351-eea3-401f-8c00-ba5c67ae9122",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:50:01.119791Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

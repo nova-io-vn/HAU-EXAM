@@ -1,0 +1,121 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:28:57.272046+00:00",
+  "jobId": "5a1e75a8-f6aa-4fc4-a6e7-ff4de299ac3c",
+  "result": [
+    {
+      "question": "Trong kênh phân phối trực tiếp (không có trung gian), đặc điểm nào sau đây là chính xác nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất tiếp cận khách hàng qua nhiều cấp đại lý."
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất trực tiếp bán hàng và kiểm soát toàn bộ quá trình giao dịch với khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí phân phối thường cao hơn do phải qua nhiều khâu trung gian."
+        },
+        {
+          "label": "D",
+          "content": "Sản phẩm được phân phối rộng rãi trên quy mô thị trường lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh phân phối trực tiếp là kênh mà nhà sản xuất bán hàng trực tiếp cho người tiêu dùng cuối cùng mà không thông qua bất kỳ khâu trung gian nào, giúp doanh nghiệp kiểm soát tốt thông tin và hình ảnh thương hiệu.",
+      "language": "VI"
+    },
+    {
+      "question": "Lợi ích chính của việc sử dụng các trung gian trong kênh phân phối là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ hoàn toàn chi phí marketing."
+        },
+        {
+          "label": "B",
+          "content": "Giúp nhà sản xuất tiếp cận thị trường nhanh chóng và giảm bớt gánh nặng quản lý giao dịch nhỏ lẻ."
+        },
+        {
+          "label": "C",
+          "content": "Đảm bảo giá thành sản phẩm luôn ở mức thấp nhất cho người tiêu dùng."
+        },
+        {
+          "label": "D",
+          "content": "Giúp nhà sản xuất kiểm soát tuyệt đối hành vi của khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Trung gian phân phối giúp tối ưu hóa quá trình lưu thông hàng hóa, tận dụng chuyên môn hóa của các bên trung gian để mở rộng quy mô phân phối mà nhà sản xuất không cần trực tiếp vận hành.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nào doanh nghiệp nên ưu tiên lựa chọn kênh phân phối trực tiếp thay vì kênh có trung gian?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi sản phẩm là hàng tiêu dùng nhanh với số lượng khách hàng cực lớn."
+        },
+        {
+          "label": "B",
+          "content": "Khi doanh nghiệp muốn mở rộng thị trường ra toàn quốc trong thời gian ngắn."
+        },
+        {
+          "label": "C",
+          "content": "Khi sản phẩm có giá trị cao, mang tính đặc thù hoặc cần sự tư vấn kỹ thuật chuyên sâu trực tiếp từ nhà sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Khi doanh nghiệp thiếu vốn và nguồn lực để quản lý hệ thống phân phối."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh trực tiếp thường được áp dụng cho các sản phẩm đòi hỏi sự tương tác cao, dịch vụ sau bán hàng chuyên biệt hoặc khi doanh nghiệp muốn duy trì sự kết nối chặt chẽ với khách hàng mục tiêu.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5a1e75a8-f6aa-4fc4-a6e7-ff4de299ac3c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:28:57.323251Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

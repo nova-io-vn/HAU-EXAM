@@ -1,0 +1,130 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nhàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập"
+  },
+  "contextTokens": 256,
+  "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 21,
+      "page": 102
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:50:59.980499+00:00",
+  "jobId": "583f61c1-002b-4505-9149-dc92f8adcc33",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt được hiểu như thế nào trong chiến lược marketing của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp xây dựng một chiến lược marketing chung áp dụng cho toàn bộ thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp xây dựng các chiến lược marketing khác nhau cho từng đoạn thị trường riêng biệt."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp không sử dụng bất kỳ chiến lược marketing nào mà chỉ dựa vào sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp tập trung vào một nhóm khách hàng duy nhất với một chiến lược duy nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt là khi doanh nghiệp xây dựng và thực hiện các chiến lược marketing khác nhau cho từng đoạn thị trường riêng biệt nhằm khai thác đặc điểm riêng của từng nhóm khách hàng, khác với marketing không phân biệt là áp dụng một chiến lược chung cho toàn bộ thị trường."
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa phương thức marketing không phân biệt và marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing không phân biệt tập trung vào nhiều đoạn thị trường, còn marketing phân biệt chỉ tập trung một đoạn."
+        },
+        {
+          "label": "B",
+          "content": "Marketing không phân biệt sử dụng một chiến lược chung cho toàn bộ thị trường, còn marketing phân biệt sử dụng nhiều chiến lược khác nhau cho từng đoạn thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Marketing không phân biệt chỉ dùng quảng cáo, còn marketing phân biệt chỉ dùng khuyến mại."
+        },
+        {
+          "label": "D",
+          "content": "Marketing không phân biệt không quan tâm đến giá cả, còn marketing phân biệt chỉ quan tâm đến giá cả."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Marketing không phân biệt là xây dựng một chiến lược marketing chung áp dụng cho toàn bộ thị trường với các hoạt động giống nhau, trong khi marketing phân biệt là xây dựng nhiều chiến lược marketing khác nhau cho từng đoạn thị trường nhằm khai thác đặc điểm riêng của từng nhóm khách hàng."
+    },
+    {
+      "question": "Trong phương thức marketing phân biệt, doanh nghiệp thường thực hiện những hoạt động nào để phù hợp với từng đoạn thị trường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng cùng một mức giá và hình thức quảng cáo cho tất cả các đoạn thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Phát triển các sản phẩm khác nhau, áp dụng các mức giá, quảng cáo và khuyến mại riêng biệt cho từng đoạn thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Không thực hiện bất kỳ hoạt động marketing nào mà chỉ tập trung vào sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào một hình thức khuyến mại duy nhất cho toàn bộ thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt yêu cầu doanh nghiệp phát triển các sản phẩm và chiến lược marketing riêng biệt cho từng đoạn thị trường, bao gồm mức giá, quảng cáo và khuyến mại khác nhau nhằm đáp ứng nhu cầu và đặc điểm riêng của từng nhóm khách hàng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "583f61c1-002b-4505-9149-dc92f8adcc33",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:51:04.962916Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:16:33.118470+00:00",
+  "jobId": "e254b167-e15c-47b6-97b5-2d411e4a76cb",
+  "result": [
+    {
+      "question": "Theo tài liệu, đâu là đặc điểm cơ bản nhất của đạo đức khi so sánh với pháp luật trong việc điều chỉnh hành vi của chủ thể kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo đức được ghi chép thành văn bản pháp quy để bắt buộc thực hiện."
+        },
+        {
+          "label": "B",
+          "content": "Sự điều chỉnh hành vi của đạo đức mang tính cưỡng bức và trừng phạt của nhà nước."
+        },
+        {
+          "label": "C",
+          "content": "Sự điều chỉnh hành vi của đạo đức mang tính tự nguyện, dựa trên sức mạnh của lương tâm và dư luận xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Phạm vi điều chỉnh của đạo đức hẹp hơn so với phạm vi điều chỉnh của pháp luật."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tài liệu chương 1 khẳng định đạo đức khác với pháp luật ở chỗ sự điều chỉnh của đạo đức không có tính cưỡng bức mà mang tính tự nguyện, thông qua sức mạnh của lương tâm, dư luận xã hội và truyền thống, đồng thời phạm vi điều chỉnh của đạo đức rộng hơn pháp luật.",
+      "language": "VI"
+    },
+    {
+      "question": "Tính trung thực trong kinh doanh, theo tài liệu, không bao gồm hành vi nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp thông tin chính xác, tuyệt đối và không dối trá trong giao tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Giữ lời hứa và hoàn thành các cam kết trong kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Không làm hàng giả, hàng kém chất lượng và không trốn thuế."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng mọi thủ đoạn để đạt được lợi nhuận tối đa cho doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tài liệu nhấn mạnh tính trung thực đòi hỏi không dùng các thủ đoạn gian dối, xảo trá để kiếm lời. Việc sử dụng mọi thủ đoạn để đạt lợi nhuận là vi phạm chuẩn mực đạo đức kinh doanh về tính trung thực.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây phản ánh đúng vai trò của đạo đức kinh doanh đối với nhân viên trong doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo đức kinh doanh giúp tăng cường sự cam kết, tận tâm và lòng trung thành của nhân viên với doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Đạo đức kinh doanh làm giảm năng suất lao động do phải tuân thủ quá nhiều quy định."
+        },
+        {
+          "label": "C",
+          "content": "Đạo đức kinh doanh chỉ quan trọng đối với nhà lãnh đạo, không liên quan đến nhân viên cấp dưới."
+        },
+        {
+          "label": "D",
+          "content": "Đạo đức kinh doanh là rào cản khiến nhân viên không thể linh hoạt trong công việc."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tài liệu chương 1 khẳng định đạo đức kinh doanh góp phần tạo ra sự cam kết và tận tâm của nhân viên; khi nhân viên cảm thấy môi trường đạo đức tốt, họ sẽ tận tâm và hài lòng với công việc hơn, dẫn đến sự trung thành với tổ chức.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e254b167-e15c-47b6-97b5-2d411e4a76cb",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 533478,
+    "contextCharacters": 533478,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 533478
+      }
+    ],
+    "createdAt": "2026-12-29T10:16:36.515080Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:12:12.067972+00:00",
+  "jobId": "369a3d7a-02a4-4f48-96b0-525726e43d96",
+  "result": [
+    {
+      "question": "Trong giáo dục thể chất, đâu là định nghĩa đúng nhất về 'khối lượng vận động'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là mức độ căng thẳng của các chức năng cơ thể khi thực hiện bài tập."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng thể các bài tập về mặt thời gian, số lần lặp lại và quãng đường thực hiện."
+        },
+        {
+          "label": "C",
+          "content": "Là tốc độ thực hiện các động tác trong một đơn vị thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Là nhịp tim tối đa mà người tập đạt được sau khi tập luyện."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Khối lượng vận động phản ánh quy mô của bài tập thông qua các thông số định lượng như: thời gian, số lần lặp lại, quãng đường, tổng khối lượng tạ, v.v., trong khi cường độ vận động phản ánh mức độ nặng nhẹ (tốc độ, nhịp tim).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi muốn tăng 'cường độ vận động' của một buổi tập chạy bộ, người tập nên thực hiện hành động nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng quãng đường chạy từ 3km lên 5km."
+        },
+        {
+          "label": "B",
+          "content": "Tăng thời gian nghỉ giữa các hiệp chạy."
+        },
+        {
+          "label": "C",
+          "content": "Tăng tốc độ chạy để nhịp tim tăng cao hơn so với bình thường."
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện thêm nhiều bài tập bổ trợ khác sau khi chạy xong."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Cường độ vận động liên quan đến mức độ nỗ lực của cơ thể, thường được đo bằng tốc độ, nhịp tim hoặc sức nặng. Việc tăng tốc độ chạy trực tiếp làm tăng cường độ của buổi tập.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa khối lượng vận động và cường độ vận động trong xây dựng kế hoạch tập luyện thường được khuyến cáo như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nên tăng cả hai cùng lúc ở mức tối đa ngay từ buổi đầu tiên."
+        },
+        {
+          "label": "B",
+          "content": "Nên giảm khối lượng vận động khi muốn tăng cường độ vận động để tránh quá tải."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng và cường độ không có liên quan đến nhau trong tập luyện."
+        },
+        {
+          "label": "D",
+          "content": "Luôn giữ cường độ ở mức cao nhất và chỉ thay đổi khối lượng vận động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Để đảm bảo an toàn và hiệu quả, khi tăng cường độ (mức độ nặng), người tập thường phải giảm khối lượng vận động (tổng thời gian hoặc số lần tập) để cơ thể có thể thích nghi và tránh hiện tượng quá tải.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "369a3d7a-02a4-4f48-96b0-525726e43d96",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:12:12.051099Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

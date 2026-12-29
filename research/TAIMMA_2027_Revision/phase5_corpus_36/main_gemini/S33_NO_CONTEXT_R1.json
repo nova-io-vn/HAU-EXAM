@@ -1,0 +1,119 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "e3cc0fdf-d505-412c-8e89-5a674dc564f9",
+  "result": [
+    {
+      "question": "Loại thang đo nào cho phép sắp xếp các đối tượng theo một trật tự nhất định, nhưng khoảng cách giữa các giá trị không thể đo lường được một cách chính xác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo thứ bậc (ordinal scale) cung cấp thông tin về thứ tự ưu tiên hoặc xếp hạng, nhưng không xác định được khoảng cách cụ thể hay đơn vị đo đồng nhất giữa các thứ bậc.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nghiên cứu về nhiệt độ (theo độ C), loại thang đo nào được sử dụng vì điểm '0' không biểu thị sự vắng mặt hoàn toàn của nhiệt năng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo khoảng (interval scale) có các khoảng cách bằng nhau giữa các đơn vị đo, nhưng điểm số 0 mang tính quy ước (không phải điểm 0 tuyệt đối), ví dụ như nhiệt độ độ C.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào phân biệt thang đo tỷ lệ so với thang đo khoảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng sắp xếp thứ tự."
+        },
+        {
+          "label": "B",
+          "content": "Các khoảng cách giữa các giá trị bằng nhau."
+        },
+        {
+          "label": "C",
+          "content": "Sự tồn tại của điểm '0' tuyệt đối."
+        },
+        {
+          "label": "D",
+          "content": "Khả năng phân loại đối tượng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ (ratio scale) có đầy đủ các tính chất của các thang đo trước đó và có thêm điểm '0' tuyệt đối, cho phép thực hiện các phép tính nhân, chia và xác định tỷ lệ giữa các giá trị.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e3cc0fdf-d505-412c-8e89-5a674dc564f9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:01:12.346538Z"
+  },
+  "errorCode": null
+}

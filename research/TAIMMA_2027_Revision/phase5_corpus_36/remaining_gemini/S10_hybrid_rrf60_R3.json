@@ -1,0 +1,136 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhơn, công nghệ thông tin truyền thông có thể cung cấp cho các trường học nguồn lực, nâng cao chất lượng dạy và học, và nâng cao hiệu quả hành chính và giảng dạy (xem Bảng 6). Bảng 6: Cơ hội và lợi ích thu được từ việc ứng dụng công nghệ thông tin truyền thông trong giáo dục Cơ hội Lợi ích Cơ hội tiếp cận tài liệu học tập chất lượng cao, không phân biệt vị trí Tài liệu học tập ở bất cứ đâu và có thể truy cập bất cứ lúc nào Kết nối người học"
+  },
+  "contextTokens": 231,
+  "contextSha256": "8d22b4f0f5f25ab410c8ec5605fabb26d5d31ca5d6af6f099b2133956f5ef375",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 17,
+      "page": 60
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:22:52.130517+00:00",
+  "jobId": "637bbe32-38fc-4d25-8562-cf4d6a4e116f",
+  "result": [
+    {
+      "question": "Dựa trên các bằng chứng thực tế, mối liên hệ giữa đầu tư vào công nghệ thông tin truyền thông (ICT) và năng suất kinh tế được khẳng định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có bằng chứng rõ ràng về mối quan hệ giữa đầu tư ICT và năng suất."
+        },
+        {
+          "label": "B",
+          "content": "Có bằng chứng cho thấy sự kết nối trực tiếp giữa đầu tư vào ICT và năng suất kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào ICT chỉ ảnh hưởng đến năng suất của các tập đoàn lớn, không ảnh hưởng đến kinh tế chung."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào ICT làm giảm năng suất do chi phí vận hành quá cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Học liệu nêu rõ có đủ bằng chứng cho thấy sự kết nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc các doanh nghiệp vừa và nhỏ ứng dụng công nghệ thông tin truyền thông giúp cải thiện năng suất thông qua cơ chế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng quy mô nhân sự hành chính để kiểm soát chặt chẽ hơn."
+        },
+        {
+          "label": "B",
+          "content": "Giảm chi phí giao dịch, hỗ trợ quản lý hàng tồn kho và tiếp cận thị trường toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung hoàn toàn vào việc quảng cáo sản phẩm trên các nền tảng mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn lực lượng lao động con người bằng hệ thống tự động hóa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Ứng dụng ICT giúp doanh nghiệp vừa và nhỏ cải tiến thực tiễn kinh doanh, cụ thể là giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ quản lý hàng tồn kho và mở rộng khả năng tiếp cận thị trường toàn cầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lĩnh vực giáo dục, việc ứng dụng công nghệ thông tin truyền thông mang lại lợi ích gì về mặt tiếp cận tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giới hạn tài liệu chỉ trong phạm vi các trường đại học lớn."
+        },
+        {
+          "label": "B",
+          "content": "Giúp người học có thể truy cập tài liệu chất lượng cao ở bất cứ đâu và bất cứ lúc nào."
+        },
+        {
+          "label": "C",
+          "content": "Yêu cầu người học phải đến tận nơi để tiếp cận nguồn học liệu số."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc quản lý dữ liệu hành chính của giáo viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Theo bảng lợi ích trong giáo dục, việc ứng dụng ICT tạo cơ hội tiếp cận tài liệu học tập chất lượng cao không phân biệt vị trí, cho phép người học truy cập tài liệu ở mọi lúc mọi nơi.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "637bbe32-38fc-4d25-8562-cf4d6a4e116f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:22:53.126014Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

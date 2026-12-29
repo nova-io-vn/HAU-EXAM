@@ -1,0 +1,128 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:32:38.377603+00:00",
+  "jobId": "2c1e44e7-62a3-452f-ad51-37f1e7837500",
+  "result": [
+    {
+      "question": "Trong quá trình số hóa tín hiệu video, việc lựa chọn tần số lấy mẫu (fs) không thỏa mãn định lý Nyquist (fs < 2fmax) sẽ dẫn đến hiện tượng gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tín hiệu video sau khi khôi phục sẽ bị tăng độ phân giải."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện hiện tượng chồng phổ (aliasing) gây ra các thành phần giả và méo hình ảnh."
+        },
+        {
+          "label": "C",
+          "content": "Tốc độ dòng bit của tín hiệu số sẽ giảm xuống đáng kể."
+        },
+        {
+          "label": "D",
+          "content": "Độ tương phản của hình ảnh được cải thiện rõ rệt."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo định lý Nyquist, để khôi phục tín hiệu mà không bị méo, tần số lấy mẫu phải ít nhất gấp hai lần tần số cao nhất của tín hiệu gốc. Nếu fs < 2fmax, các thành phần tần số vượt quá giới hạn sẽ bị gập lại vào dải tần thấp, gây ra hiện tượng chồng phổ (aliasing), tạo ra các thành phần giả làm méo hình ảnh.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao trong số hóa tín hiệu video màu tổng hợp (Composite Video), người ta thường ưu tiên chọn tần số lấy mẫu là bội số của tần số sóng mang phụ (fsc)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để làm tăng tốc độ bit truyền tải nhằm đạt chất lượng cao nhất."
+        },
+        {
+          "label": "B",
+          "content": "Để đơn giản hóa mạch lọc thông thấp đầu vào."
+        },
+        {
+          "label": "C",
+          "content": "Để tránh gây ra méo điều chế chéo (intermodulation) giữa tần số lấy mẫu và sóng mang phụ."
+        },
+        {
+          "label": "D",
+          "content": "Để tương thích hoàn toàn với các chuẩn quét của truyền hình đen trắng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Khi lấy mẫu tín hiệu video tổng hợp, nếu tần số lấy mẫu không có quan hệ trực tiếp với tần số sóng mang phụ (fsc), sự liên hợp giữa fs và fsc sẽ tạo ra các thành phần tín hiệu phụ (phách), gây ra méo điều chế chéo nghiêm trọng. Chọn fs là bội số của fsc giúp giảm thiểu nhiễu này.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong tiêu chuẩn video số thành phần 4:2:2 (CCIR 601), ý nghĩa của các con số 4:2:2 là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỉ lệ giữa số điểm ảnh của tín hiệu chói Y và hai tín hiệu màu CB, CR trong một khối dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Tỉ lệ về tần số lấy mẫu của tín hiệu chói Y và hai tín hiệu hiệu màu CB, CR so với tần số chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng bit dùng để lượng tử hóa từng thành phần tín hiệu Y, CB, CR."
+        },
+        {
+          "label": "D",
+          "content": "Tỉ lệ giữa độ phân giải chiều ngang và chiều dọc của hình ảnh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Trong cấu trúc lấy mẫu 4:2:2, con số đầu tiên (4) đại diện cho tần số lấy mẫu của thành phần chói Y (13.5 MHz), hai con số tiếp theo (2:2) đại diện cho tần số lấy mẫu của hai tín hiệu hiệu màu CB và CR (thường là 6.75 MHz). Đây là tỉ lệ giữa các tần số lấy mẫu dùng để đánh giá độ phân giải màu so với độ phân giải chói.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2c1e44e7-62a3-452f-ad51-37f1e7837500",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 372352,
+    "contextCharacters": 372352,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 372352
+      }
+    ],
+    "createdAt": "2026-12-29T07:32:41.333296Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

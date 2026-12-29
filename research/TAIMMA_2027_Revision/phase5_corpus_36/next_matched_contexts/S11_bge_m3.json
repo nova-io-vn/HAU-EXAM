@@ -1,0 +1,20 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 17,
+      "page": 37
+    },
+    {
+      "id": 21,
+      "page": 38
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "hay dịch vụ của giáo viên, bác sĩ và nghệ sĩ... Hàng hóa có hai thuộc tính: giá trị sử dụng và giá trị. a) Giá trị sử dụng của hàng hóa Giá trị sử dụng của hàng hóa là công dụng của hàng hóa thoả mãn nhu cầu nào đó của con người. Bất cứ hàng hóa nào cũng có một hay một số công dụng nhất định. Chính công dụng đó (tính có ích đó) làm cho hàng hóa có giá trị sử dụng. Ví dụ, công dụng của gạo là để ăn, vậy giá trị sử dụng\n\nGiá trị sử dụng của hàng hóa là vật mang giá trị trao đổi. b) Giá trị của hàng hóa Muốn hiểu được giá trị của hàng hoá phải đi từ giá trị trao đổi. Giá trị trao đổi trước hết là một quan hệ về số lượng, là tỷ lệ theo đó một giá trị sử dụng loại này được trao đổi với những giá trị sử dụng loại khác. Thí dụ: 1m vải = 5 kg thóc. Tức là 1 mét vải có giá trị trao đổi bằng 5 kg thóc. Vấn đề là, tại sao vải và",
+  "contextSha256": "8c78a1e6c68e1c4a50b4e75fe5cf5ec4d1eddd523bc7036f29b6cca4f0d8ea26",
+  "contextTokens": 244,
+  "status": "PREPARED"
+}

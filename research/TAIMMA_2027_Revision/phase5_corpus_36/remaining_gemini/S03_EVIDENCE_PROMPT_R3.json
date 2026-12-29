@@ -1,0 +1,136 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây chúng ta sẽ nghiên cứu những đặc trƣng cơ bản của dao động và sóng. A. DAO ĐỘNG 1. 1. DAO ĐỘNG CƠ 1. 1. 1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ\n\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - V"
+  },
+  "contextTokens": 256,
+  "contextSha256": "e42d1ffe678eb3d403c39882d5062a2aabe46135e595fe7e2bd3dcc25f0cabd6",
+  "passages": [
+    {
+      "id": 3,
+      "page": 13
+    },
+    {
+      "id": 7,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:59:02.407705+00:00",
+  "jobId": "4739ddb9-aba4-4690-98b2-92b0dd4fc3ba",
+  "result": [
+    {
+      "question": "Trong dao động điều hòa, mối liên hệ giữa chu kỳ (T) và tần số góc (ω) được xác định bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "T = 2π / ω"
+        },
+        {
+          "label": "B",
+          "content": "T = ω / 2π"
+        },
+        {
+          "label": "C",
+          "content": "T = 2πω"
+        },
+        {
+          "label": "D",
+          "content": "T = 1 / ω"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Theo tài liệu đã cho, công thức xác định chu kỳ là 'T = 2π / ω'. Công thức này cho thấy chu kỳ tỉ lệ nghịch với tần số góc của dao động điều hòa.",
+      "language": "VI"
+    },
+    {
+      "question": "Đại lượng nào sau đây được định nghĩa là nghịch đảo của chu kỳ (T) trong dao động điều hòa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Biên độ"
+        },
+        {
+          "label": "B",
+          "content": "Tần số (ν)"
+        },
+        {
+          "label": "C",
+          "content": "Pha ban đầu"
+        },
+        {
+          "label": "D",
+          "content": "Tần số góc (ω)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Dựa trên học liệu: 'Tần số của dao động: ν = 1/T'. Điều này chứng tỏ tần số là giá trị nghịch đảo của chu kỳ dao động.",
+      "language": "VI"
+    },
+    {
+      "question": "Xét một dao động điều hòa có pha của dao động được biểu diễn bằng biểu thức nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ωt + φ"
+        },
+        {
+          "label": "B",
+          "content": "φ"
+        },
+        {
+          "label": "C",
+          "content": "ωt"
+        },
+        {
+          "label": "D",
+          "content": "2π/T"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Học liệu nêu rõ: 'Pha của dao động: ωt + φ'. Trong đó ωt + φ là giá trị xác định trạng thái của dao động tại thời điểm t, còn φ là pha ban đầu.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4739ddb9-aba4-4690-98b2-92b0dd4fc3ba",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:59:04.723295Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

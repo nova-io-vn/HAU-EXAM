@@ -1,0 +1,130 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu\n\nlợi nhuận cao và có tiềm năng tăng trƣởng. 1.2.4.2. Các bước đánh giá và lựa chọn ý tưởng kinh doanh Bảng 1.4.giúp các nhà khởi sự kinh doanh đánh giá và lựa chọn ý tƣởng kinh doanh thích hợp. Các bƣớc cần tiến hành bao gồm: PTIT"
+  },
+  "contextTokens": 244,
+  "contextSha256": "ecdbd915e71838bdf332ce19902bde4637748a564590bad6afb308fbd2862be0",
+  "passages": [
+    {
+      "id": 17,
+      "page": 40
+    },
+    {
+      "id": 16,
+      "page": 39
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:00:55.711437+00:00",
+  "jobId": "549d7be7-dd23-41ec-874f-6775e29d23c8",
+  "result": [
+    {
+      "question": "Bước đầu tiên trong quá trình liệt kê ý tưởng kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh giá các ý tưởng kinh doanh theo tiêu chí lợi nhuận."
+        },
+        {
+          "label": "B",
+          "content": "Liệt kê các ý tưởng kinh doanh theo mức độ quan tâm và sắp xếp ưu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Lựa chọn ý tưởng kinh doanh có tiềm năng tăng trưởng cao nhất."
+        },
+        {
+          "label": "D",
+          "content": "Phân tích thị trường và đối thủ cạnh tranh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Bước đầu tiên là liệt kê các ý tưởng kinh doanh theo mức độ bạn quan tâm và sắp xếp chúng theo thứ tự ưu tiên, đặt ý tưởng quan tâm nhất lên đầu. Đây là cơ sở để tiếp tục đánh giá và lựa chọn."
+    },
+    {
+      "question": "Phương pháp đánh giá ý tưởng kinh doanh thường sử dụng thang điểm nào để cho điểm các tiêu chí?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang điểm từ 0 đến 6."
+        },
+        {
+          "label": "B",
+          "content": "Thang điểm từ 1 đến 10."
+        },
+        {
+          "label": "C",
+          "content": "Thang điểm từ 0 đến 5."
+        },
+        {
+          "label": "D",
+          "content": "Thang điểm từ 1 đến 7."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Người khởi sự kinh doanh có thể đánh giá các ý tưởng bằng phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí được nêu, giúp định lượng mức độ phù hợp của ý tưởng."
+    },
+    {
+      "question": "Tiêu chí nào sau đây thường được ưu tiên khi đánh giá và lựa chọn ý tưởng kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lợi nhuận cao và có tiềm năng tăng trưởng."
+        },
+        {
+          "label": "B",
+          "content": "Ý tưởng mới lạ nhưng chưa có thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí đầu tư thấp nhất có thể."
+        },
+        {
+          "label": "D",
+          "content": "Ý tưởng được nhiều người biết đến."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lợi nhuận cao và tiềm năng tăng trưởng là tiêu chí quan trọng giúp nhà khởi sự lựa chọn ý tưởng kinh doanh phù hợp và có khả năng phát triển bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "549d7be7-dd23-41ec-874f-6775e29d23c8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239910,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:01:31.422568Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

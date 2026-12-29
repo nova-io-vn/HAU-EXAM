@@ -1,0 +1,130 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 2. Thị trường tài chính 45 2.2 CẤU TRÚC THỊ TRƯỜNG TÀI CHÍNH 2.2.1 Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính Thị trường tài chính được phân thành hai loại thị trường cơ bản sau: 2.2.1.1 Thị trường tiền tệ (Money market) Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống). Những người đi vay/phát hành trên thị trường này là những người đang thiếu hụt tạm thời về tiền tệ để\n\ntrường vốn (Capital market) Thị trường vốn là thị trường mua bán các chứng khoán nợ dài hạn – long-term debt securities (có thời hạn đáo hạn trên một năm) và các chứng khoán vốn (equity securities). Do các chứng khoán mua bán trên thị trường vốn có thời hạn dài nên các nhà phát hành có thể sử dụng vốn thu được để đầu tư vào sản xuất kinh doanh. Vì vậy thị trường vốn được coi là thị trường cung ứng vốn"
+  },
+  "contextTokens": 256,
+  "contextSha256": "55274da8b8405771e71f0ec1a2a3ad6480cce574b4eaa0fe22bf48eaa2a4f265",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 23,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:41:23.061566+00:00",
+  "jobId": "c31c2e81-f228-4c84-834c-0191d7194af8",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa trên loại chứng khoán được giao dịch."
+        },
+        {
+          "label": "B",
+          "content": "Dựa trên thời hạn đáo hạn của vốn lưu chuyển."
+        },
+        {
+          "label": "C",
+          "content": "Dựa trên quy mô vốn giao dịch."
+        },
+        {
+          "label": "D",
+          "content": "Dựa trên địa điểm giao dịch."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên thời hạn đáo hạn của các chứng khoán nợ hoặc vốn được giao dịch, cụ thể là ngắn hạn (dưới một năm) và dài hạn (trên một năm)."
+    },
+    {
+      "question": "Thị trường tiền tệ có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giao dịch các chứng khoán vốn có thời hạn dài."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ giao dịch các chứng khoán nợ dài hạn."
+        },
+        {
+          "label": "C",
+          "content": "Giao dịch các chứng khoán nợ ngắn hạn với thời hạn đáo hạn từ một năm trở xuống."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ giao dịch các chứng khoán vốn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn, có thời hạn đáo hạn từ một năm trở xuống, phục vụ nhu cầu vốn lưu động ngắn hạn của các tổ chức và cá nhân."
+    },
+    {
+      "question": "Tại sao thị trường vốn được coi là thị trường cung ứng vốn cho sản xuất kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì giao dịch chủ yếu là các chứng khoán nợ ngắn hạn."
+        },
+        {
+          "label": "B",
+          "content": "Vì các chứng khoán trên thị trường vốn có thời hạn dài, giúp nhà phát hành sử dụng vốn để đầu tư sản xuất kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Vì thị trường vốn chỉ dành cho các nhà đầu tư cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Vì thị trường vốn không liên quan đến vốn lưu chuyển."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường vốn giao dịch các chứng khoán nợ dài hạn và chứng khoán vốn, có thời hạn dài, giúp các nhà phát hành huy động vốn ổn định để đầu tư vào sản xuất kinh doanh lâu dài."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c31c2e81-f228-4c84-834c-0191d7194af8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 609967,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:42:30.556718Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

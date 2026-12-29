@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R "
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bef602358c5d63674b063e6ba2ca46f721cbb168d6adbd62862da01fbc00e6f",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 7,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:48:28.328646+00:00",
+  "jobId": "63568e9f-f17d-4121-9329-0a6d4bb369e7",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ KĐTT lý tưởng, công thức xác định hệ số khuếch đại điện áp (K) được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = R1 / Rht"
+        },
+        {
+          "label": "B",
+          "content": "K = -Rht / R1"
+        },
+        {
+          "label": "C",
+          "content": "K = Rht / R1"
+        },
+        {
+          "label": "D",
+          "content": "K = -(R1 + Rht) / R1"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo nguyên lý mạch khuếch đại đảo với bộ KĐTT lý tưởng, dòng điện tại nút đảo bằng 0 (I1 + Iht = 0), dẫn đến tỉ số điện áp ra trên điện áp vào là K = Ura/Uvao = -Rht/R1.",
+      "language": "VI"
+    },
+    {
+      "question": "Giá trị của hệ số nén đồng pha (G) trong bộ KĐTT thực tế cho biết điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ KĐTT càng gần lý tưởng khi G càng nhỏ."
+        },
+        {
+          "label": "B",
+          "content": "Bộ KĐTT càng gần lý tưởng khi G càng lớn."
+        },
+        {
+          "label": "C",
+          "content": "G không ảnh hưởng đến tính chất lý tưởng của bộ KĐTT."
+        },
+        {
+          "label": "D",
+          "content": "G luôn là một hằng số cố định bằng 1."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Hệ số nén đồng pha được định nghĩa là G = K/Kdp. Giá trị G càng lớn chứng tỏ hệ số khuếch đại đồng pha (Kdp) càng tiến về 0, giúp bộ KĐTT thực tế càng gần với bộ KĐTT lý tưởng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thiết kế một mạch khuếch đại đảo, nếu chọn Rht = 100kΩ và R1 = 10kΩ, hệ số khuếch đại của mạch sẽ là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "10"
+        },
+        {
+          "label": "B",
+          "content": "100"
+        },
+        {
+          "label": "C",
+          "content": "-10"
+        },
+        {
+          "label": "D",
+          "content": "-0.1"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Áp dụng công thức K = -Rht / R1. Với Rht = 100kΩ và R1 = 10kΩ, ta có K = -100/10 = -10.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "63568e9f-f17d-4121-9329-0a6d4bb369e7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:48:29.546578Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nđầu ra: S0 (Subtract Output) kết quả phép trừ ở cột thứ i. B0 (Borrow Out) là đầu ra “mượn”. Bảng 2-19 là bảng trạng thái của bộ trừ đầy đủ. PTIT"
+  },
+  "contextTokens": 202,
+  "contextSha256": "7cfc18cf759eef2aa7e69d8b6b7d5639da6889f185f576537e7649f25aafe13f",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 14,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:21:13.267455+00:00",
+  "jobId": "632c00ff-82d2-4a1f-add1-bcf2d2f996a5",
+  "result": [
+    {
+      "question": "Bộ cộng bán cộng khác bộ cộng đầy đủ ở điểm nào trong việc xử lý tín hiệu carry (bit nhớ)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng bán cộng không xử lý tín hiệu carry vào, trong khi bộ cộng đầy đủ xử lý cả carry vào và carry ra."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng bán cộng xử lý cả carry vào và carry ra, còn bộ cộng đầy đủ chỉ xử lý carry ra."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng bán cộng chỉ xử lý carry vào, còn bộ cộng đầy đủ không xử lý tín hiệu carry."
+        },
+        {
+          "label": "D",
+          "content": "Cả hai bộ cộng đều không xử lý tín hiệu carry."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng bán cộng chỉ thực hiện phép cộng hai bit mà không có tín hiệu carry vào, do đó không thể xử lý carry từ bit thấp hơn. Bộ cộng đầy đủ bổ sung thêm tín hiệu carry vào, cho phép thực hiện phép cộng nhiều bit liên tiếp chính xác hơn."
+    },
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng như thế nào dựa trên bộ cộng nhị phân 1 bit?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kết nối 4 bộ cộng đầy đủ 1 bit theo chuỗi, tín hiệu carry ra của bit thấp nối vào carry vào của bit cao hơn."
+        },
+        {
+          "label": "B",
+          "content": "Kết nối 4 bộ cộng bán cộng 1 bit song song mà không có tín hiệu carry."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng một bộ cộng đầy đủ 4 bit duy nhất mà không cần kết nối các bộ cộng 1 bit."
+        },
+        {
+          "label": "D",
+          "content": "Kết nối 4 bộ cộng bán cộng 1 bit theo chuỗi, tín hiệu carry ra của bit thấp nối vào carry vào của bit cao hơn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song 4 bit được tạo thành bằng cách nối 4 bộ cộng đầy đủ 1 bit theo chuỗi, trong đó tín hiệu carry ra của bit thấp được nối vào tín hiệu carry vào của bit cao hơn, cho phép thực hiện phép cộng hai số 4 bit đồng thời."
+    },
+    {
+      "question": "Nhược điểm chính của bộ cộng song song 4 bit là gì khi thực hiện phép cộng hai số A = 1111 và B = 1001?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian trễ do tín hiệu carry phải truyền lần lượt qua từng bộ cộng 1 bit."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện phép cộng với các số có giá trị lớn hơn 4 bit."
+        },
+        {
+          "label": "C",
+          "content": "Kết quả phép cộng luôn sai khi có bit nhớ."
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng không thể xử lý các số nhị phân có bit 1 liên tiếp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nhược điểm của bộ cộng song song là tín hiệu carry phải truyền tuần tự qua từng bộ cộng 1 bit, gây ra thời gian trễ tăng theo số bit, làm giảm tốc độ xử lý khi số bit tăng lên."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "632c00ff-82d2-4a1f-add1-bcf2d2f996a5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:22:43.198155Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

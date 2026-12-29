@@ -1,0 +1,126 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "status": "COMPLETED",
+  "jobId": "d05fc853-50ea-4f58-a6af-1212c7888df8",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng được xác định bởi phương trình y = f(x). Công thức tính độ cong C(M) của đường cong tại điểm M là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |y''| / (1 + (y')^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = y'' / (1 + (y')^2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |y'| / (1 + (y'')^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |y''| / (1 + (y')^2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo bài giảng Giải tích II, đối với đường cong cho bởi phương trình y = f(x), độ cong tại một điểm được tính theo công thức C(M) = |y''| / (1 + (y')^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong phẳng cho dưới dạng tham số x = x(t), y = y(t). Công thức tính độ cong C(M) của đường cong là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x'y' - x''y''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |x'y'' - x''y'| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |x'y'' - x''y'| / (x'^2 + y'^2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |x''y' - x'y''| / (x'^2 + y'^2)^(1/2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Đối với đường cong tham số, độ cong được xác định bởi định thức của ma trận đạo hàm trên cơ sở định nghĩa độ thay đổi của vectơ tiếp tuyến, công thức đúng là C(M) = |x'y'' - x''y'| / (x'^2 + y'^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Độ cong của đường cong cho trong toạ độ cực r = r(φ) tại một điểm M được tính bằng công thức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |r^2 + 2r'^2 - rr''| / (r^2 + r'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |r^2 - 2r'^2 - rr''| / (r^2 + r'^2)^(1/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |r^2 + r'^2| / (r^2 + 2r'^2 - rr'')^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |r^2 + 2r'^2 + rr''| / (r^2 + r'^2)^(3/2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo tài liệu bài giảng, độ cong của đường cong cho dưới dạng toạ độ cực r = r(φ) là C(M) = |r^2 + 2r'^2 - rr''| / (r^2 + r'^2)^(3/2).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d05fc853-50ea-4f58-a6af-1212c7888df8",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 149998,
+    "contextCharacters": 149998,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 149998
+      }
+    ],
+    "createdAt": "2026-12-28T17:57:05.493537Z"
+  },
+  "errorCode": null
+}

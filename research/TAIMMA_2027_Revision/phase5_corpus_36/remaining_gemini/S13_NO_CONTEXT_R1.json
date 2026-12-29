@@ -1,0 +1,121 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:20:21.681780+00:00",
+  "jobId": "3985bc8b-35be-44e6-8bbe-afa430824498",
+  "result": [
+    {
+      "question": "Mô hình kho dữ liệu nào sau đây được thiết kế chủ yếu để tối ưu hóa việc truy vấn và phân tích dữ liệu theo các chiều (dimensions) khác nhau?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mô hình cơ sở dữ liệu quan hệ (RDBMS)"
+        },
+        {
+          "label": "B",
+          "content": "Mô hình đa chiều (Multidimensional model - Star/Snowflake schema)"
+        },
+        {
+          "label": "C",
+          "content": "Mô hình dữ liệu phẳng (Flat file)"
+        },
+        {
+          "label": "D",
+          "content": "Mô hình hướng đối tượng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Mô hình đa chiều, bao gồm sơ đồ hình sao (Star schema) và sơ đồ hình bông tuyết (Snowflake schema), là kiến trúc tiêu chuẩn trong kho dữ liệu giúp tổ chức dữ liệu thành các bảng sự kiện (fact) và bảng chiều (dimension), cho phép thực hiện các thao tác phân tích dữ liệu hiệu quả.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò chính của OLAP (Online Analytical Processing) trong hệ thống kho dữ liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cập nhật dữ liệu giao dịch theo thời gian thực (Real-time transaction)"
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ các truy vấn phức tạp, tổng hợp và phân tích dữ liệu đa chiều"
+        },
+        {
+          "label": "C",
+          "content": "Lưu trữ dữ liệu thô từ các nguồn bên ngoài trước khi làm sạch"
+        },
+        {
+          "label": "D",
+          "content": "Tự động hóa việc nhập liệu từ người dùng cuối"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "OLAP được thiết kế đặc biệt để hỗ trợ các nhà phân tích và quản lý thực hiện các truy vấn phân tích phức tạp, các thao tác tổng hợp dữ liệu (như drill-down, roll-up, slice, dice) trên các khối dữ liệu đa chiều.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong mô hình kho dữ liệu, thao tác nào sau đây thường được thực hiện thông qua công cụ OLAP để thay đổi mức độ chi tiết của dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Drill-down và Roll-up"
+        },
+        {
+          "label": "B",
+          "content": "Insert và Update"
+        },
+        {
+          "label": "C",
+          "content": "Delete và Commit"
+        },
+        {
+          "label": "D",
+          "content": "Select và Join"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Drill-down (đi sâu vào chi tiết) và Roll-up (tổng hợp dữ liệu lên mức cao hơn) là hai thao tác đặc trưng của OLAP giúp người dùng linh hoạt xem dữ liệu ở các cấp độ chi tiết khác nhau trong cấu trúc phân cấp (hierarchy).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3985bc8b-35be-44e6-8bbe-afa430824498",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:20:21.718040Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

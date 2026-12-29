@@ -1,0 +1,128 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:48:46.209436+00:00",
+  "jobId": "688b52ed-c448-4fd7-b881-e95609095cc7",
+  "result": [
+    {
+      "question": "Dựa trên nội dung tài liệu, mối liên hệ giữa việc đầu tư vào công nghệ thông tin truyền thông (CNTT&TT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có sự liên kết trực tiếp, các quốc gia có mức độ phát triển kinh tế cao thường có tỷ lệ thâm nhập CNTT&TT cao."
+        },
+        {
+          "label": "B",
+          "content": "CNTT&TT chỉ mang lại lợi ích cho các nước phát triển, không có tác động đến năng suất của các nước đang phát triển."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào CNTT&TT làm giảm năng suất kinh tế do chi phí vận hành quá cao."
+        },
+        {
+          "label": "D",
+          "content": "Không có bằng chứng nào cho thấy mối liên hệ giữa đầu tư CNTT&TT và tăng trưởng kinh tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu khẳng định có đủ bằng chứng cho thấy mối liên kết trực tiếp giữa đầu tư vào CNTT&TT và năng suất kinh tế, đồng thời chỉ ra các nước có kinh tế phát triển mạnh thường đi kèm với tỷ lệ thâm nhập công nghệ cao.",
+      "language": "VI"
+    },
+    {
+      "question": "Các doanh nghiệp vừa và nhỏ (SME) có thể nâng cao hiệu quả hoạt động kinh doanh thông qua ứng dụng CNTT&TT bằng cách nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc thay thế toàn bộ nhân viên bằng máy tính để cắt giảm chi phí."
+        },
+        {
+          "label": "B",
+          "content": "Nâng cao hiệu quả nội bộ, giảm chi phí truyền thông, khám phá thị trường mới và cải thiện quản lý hàng tồn kho."
+        },
+        {
+          "label": "C",
+          "content": "Ngừng giao tiếp với khách hàng bên ngoài để tập trung hoàn toàn vào quy trình sản xuất nội bộ."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng CNTT&TT để tăng giá bán sản phẩm nhằm tối đa hóa lợi nhuận trong thời gian ngắn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nêu rõ các doanh nghiệp nhỏ sử dụng CNTT&TT để nâng cao hiệu quả hoạt động bằng cách giảm chi phí truyền thông, khám phá thị trường mới, phát triển cơ sở khách hàng và tối ưu hóa quản lý hàng tồn kho để tăng lợi nhuận.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, đâu là yếu tố quan trọng mà chính phủ cần thực hiện để hỗ trợ doanh nghiệp vừa và nhỏ ứng dụng CNTT&TT hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Yêu cầu các doanh nghiệp phải tự chi trả hoàn toàn cho cơ sở hạ tầng viễn thông quốc gia."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung hỗ trợ các tập đoàn lớn, không can thiệp vào hoạt động của doanh nghiệp nhỏ."
+        },
+        {
+          "label": "C",
+          "content": "Tạo môi trường thuận lợi thông qua thủ tục đăng ký đơn giản, giảm bớt yêu cầu pháp lý và cung cấp kỹ năng kinh doanh/tài chính."
+        },
+        {
+          "label": "D",
+          "content": "Bắt buộc mọi doanh nghiệp phải sử dụng cùng một loại công nghệ do chính phủ chỉ định."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nhấn mạnh rằng ngoài hạ tầng viễn thông, chính phủ cần tạo môi trường thuận lợi bằng cách đơn giản hóa các thủ tục hành chính, pháp lý và hỗ trợ đào tạo kỹ năng kinh doanh, tài chính để doanh nghiệp tăng năng suất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "688b52ed-c448-4fd7-b881-e95609095cc7",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 210003,
+    "contextCharacters": 210003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 210003
+      }
+    ],
+    "createdAt": "2026-12-29T05:48:47.028886Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

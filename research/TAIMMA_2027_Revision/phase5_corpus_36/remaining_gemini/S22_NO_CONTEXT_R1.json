@@ -1,0 +1,121 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:43:34.483180+00:00",
+  "jobId": "9f5a9736-e882-48cc-9f19-7c405b4255ea",
+  "result": [
+    {
+      "question": "Trong quá trình số hóa tín hiệu video, vai trò chính của tần số lấy mẫu (sampling frequency) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quyết định độ phân giải màu sắc của mỗi điểm ảnh."
+        },
+        {
+          "label": "B",
+          "content": "Chuyển đổi tín hiệu tương tự liên tục theo thời gian thành các giá trị rời rạc."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường độ sáng cho khung hình video."
+        },
+        {
+          "label": "D",
+          "content": "Giảm dung lượng tệp tin video sau khi nén."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Tần số lấy mẫu xác định tần suất ghi lại giá trị biên độ của tín hiệu tương tự để chuyển đổi chúng thành các giá trị rời rạc, cho phép máy tính xử lý và lưu trữ tín hiệu video.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo định lý lấy mẫu Nyquist, tần số lấy mẫu phải thỏa mãn điều kiện nào để có thể khôi phục tín hiệu video chính xác mà không bị hiện tượng chồng phổ (aliasing)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phải nhỏ hơn tần số cao nhất của tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Phải bằng đúng tần số cao nhất của tín hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Phải lớn hơn ít nhất hai lần tần số cao nhất của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Không cần thiết phải tuân theo bất kỳ điều kiện nào."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Định lý Nyquist-Shannon chỉ ra rằng để tránh mất mát thông tin và hiện tượng chồng phổ (aliasing), tần số lấy mẫu phải lớn hơn ít nhất hai lần tần số tối đa có trong tín hiệu gốc.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì sẽ xảy ra nếu tần số lấy mẫu được chọn quá thấp so với yêu cầu kỹ thuật của tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tín hiệu video sẽ trở nên quá nét."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện hiện tượng chồng phổ (aliasing) gây biến dạng hình ảnh."
+        },
+        {
+          "label": "C",
+          "content": "Dung lượng lưu trữ video sẽ tăng lên đáng kể."
+        },
+        {
+          "label": "D",
+          "content": "Tốc độ khung hình (frame rate) của video sẽ tự động tăng lên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Khi tần số lấy mẫu không đủ (vi phạm định lý Nyquist), các tần số cao trong tín hiệu gốc sẽ bị nhầm lẫn với các tần số thấp, tạo ra các chi tiết giả hoặc hiện tượng gợn sóng (aliasing) làm biến dạng hình ảnh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9f5a9736-e882-48cc-9f19-7c405b4255ea",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:43:34.532316Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

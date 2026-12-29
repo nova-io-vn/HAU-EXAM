@@ -1,0 +1,130 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nDo yêu cầu nghiêm ngặt về thời gian trong các hệ điệu thời gian thực, bộ lập lịch phải đảm bảo các tác vụ phải đáp ứng về thời hạn. Do đó, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU. Trên thực tế, bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:"
+  },
+  "contextTokens": 232,
+  "contextSha256": "6989471dacfbb1504120975000de6eb2446542a380f4d6ae62d97fd1acc4b5f5",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 6,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:58:14.906296+00:00",
+  "jobId": "388271df-d449-47d8-91e4-2946ff194a13",
+  "result": [
+    {
+      "question": "Lập lịch theo chu kỳ trong hệ điều hành nhúng được thực hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ thức dậy theo chu kỳ, thực thi công việc rồi quay lại trạng thái ngủ."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ luôn chạy liên tục mà không có trạng thái ngủ."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ chỉ được kích hoạt khi có sự kiện bên ngoài."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ được lập lịch ngẫu nhiên không theo chu kỳ cố định."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, 'Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ.' Điều này cho thấy lập lịch theo chu kỳ là việc tác vụ thức dậy định kỳ, làm việc rồi ngủ lại."
+    },
+    {
+      "question": "Trong hệ điều hành thời gian thực, tại sao bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo chỉ có tác vụ ưu tiên cao nhất chiếm dụng CPU và đáp ứng thời hạn nghiêm ngặt."
+        },
+        {
+          "label": "B",
+          "content": "Để tất cả các tác vụ đều có thời gian chạy bằng nhau."
+        },
+        {
+          "label": "C",
+          "content": "Để giảm thiểu số lượng tác vụ đang chạy cùng lúc."
+        },
+        {
+          "label": "D",
+          "content": "Để cho phép tác vụ ưu tiên thấp chạy trước tác vụ ưu tiên cao."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu rõ: 'Do yêu cầu nghiêm ngặt về thời gian trong các hệ điều hành thời gian thực, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU.'"
+    },
+    {
+      "question": "Bộ lập lịch trong hệ điều hành thời gian thực được xem như một hệ thống máy trạng thái. Ý nghĩa của điều này là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ lập lịch quản lý các trạng thái khác nhau của tác vụ như chạy, ngủ, chờ đợi."
+        },
+        {
+          "label": "B",
+          "content": "Bộ lập lịch chỉ chạy một trạng thái duy nhất cho tất cả tác vụ."
+        },
+        {
+          "label": "C",
+          "content": "Bộ lập lịch không quan tâm đến trạng thái của tác vụ."
+        },
+        {
+          "label": "D",
+          "content": "Bộ lập lịch chỉ hoạt động khi hệ thống khởi động lại."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, 'bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:' cho thấy bộ lập lịch quản lý trạng thái của tác vụ để điều phối hoạt động."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "388271df-d449-47d8-91e4-2946ff194a13",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:58:16.745892Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nthần. Pháp luật chỉ làm rõ những mẫu số chung nhỏ nhất của các hành vi hợp lẽ phải, hành vi đạo lý đúng đắn tồn tại bên trên luật. 1.1.2. Đạo đức kinh doanh 1.1.2.1. Khái niệm Đạo đức kinh doanh đƣợc định nghĩa là ―tập hợp các giá trị của một tổ chức kinh doanh đƣợc sử dụng để đánh giá hành vi của tất cả thành viên trong tổ chức là chấp nhận đƣợc và phù hợp hay"
+  },
+  "contextTokens": 256,
+  "contextSha256": "b93eb0f25c08f27398bb7336bdfb83933a504695ccc6f21545ad4d79e627cdda",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 27,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:15:54.430967+00:00",
+  "jobId": "7d551320-932f-4af7-9de2-efe9732d9362",
+  "result": [
+    {
+      "question": "Theo quan điểm đạo đức kinh doanh, mối quan hệ giữa pháp luật và đạo đức được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Pháp luật và đạo đức là hai khái niệm hoàn toàn tách biệt và không liên quan đến nhau."
+        },
+        {
+          "label": "B",
+          "content": "Pháp luật chỉ là những quy định tối thiểu, trong khi hành vi đạo đức thường tồn tại ở chuẩn mực cao hơn luật."
+        },
+        {
+          "label": "C",
+          "content": "Đạo đức kinh doanh thay thế hoàn toàn cho các quy định của pháp luật trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Pháp luật luôn bao hàm tất cả các chuẩn mực đạo đức cần thiết trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Pháp luật thường được coi là 'mẫu số chung nhỏ nhất' của các hành vi hợp lẽ phải. Các hành vi đạo đức đúng đắn thường đòi hỏi những tiêu chuẩn cao hơn và nằm trên khung khổ của luật pháp quy định.",
+      "language": "VI"
+    },
+    {
+      "question": "Khái niệm 'Đạo đức kinh doanh' được hiểu chính xác nhất là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là việc doanh nghiệp tuân thủ nghiêm ngặt mọi quy định của cơ quan nhà nước."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng hợp các giá trị được tổ chức sử dụng để đánh giá tính phù hợp của hành vi các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Là chiến lược marketing nhằm tạo dựng hình ảnh tốt đẹp trong mắt khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Là việc tối đa hóa lợi nhuận cho cổ đông bằng mọi giá trong phạm vi cho phép của luật pháp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh là tập hợp các giá trị của một tổ chức kinh doanh, dùng làm thước đo để đánh giá hành vi của tất cả thành viên trong tổ chức đó là chấp nhận được hay không.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò của đạo đức trong các hoạt động chức năng của doanh nghiệp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ áp dụng trong bộ phận nhân sự để quản lý hành vi nhân viên."
+        },
+        {
+          "label": "B",
+          "content": "Đạo đức kinh doanh chỉ cần thiết trong các công ty đa quốc gia lớn."
+        },
+        {
+          "label": "C",
+          "content": "Đạo đức kinh doanh là nền tảng để xây dựng mối quan hệ bền vững với các đối tượng hữu quan."
+        },
+        {
+          "label": "D",
+          "content": "Đạo đức không có vai trò cụ thể vì mục tiêu duy nhất của doanh nghiệp là lợi nhuận tài chính."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh đóng vai trò thiết yếu trong mọi hoạt động chức năng và là kim chỉ nam trong mối quan hệ với các đối tượng hữu quan (khách hàng, nhân viên, đối tác), giúp doanh nghiệp phát triển bền vững và uy tín.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7d551320-932f-4af7-9de2-efe9732d9362",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:15:57.456200Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

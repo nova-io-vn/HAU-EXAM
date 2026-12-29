@@ -1,0 +1,20 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 16,
+      "page": 8
+    },
+    {
+      "id": 36,
+      "page": 10
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 1- Một số vấn đề chung về đạo đức kinh doanh 2 chuẩn mực đạo đức xã hội, biến nó thành thƣớc đo đánh giá, điều chình hành vi của mỗi cá nhân nhằm đạt tới một sự phù hợp giữa hành vi cá nhân với lợi ích xã hội. Trong quá trình hoạt động sinh sống, mỗi cá nhân không chỉ mƣu cầu lợi ích vật chất, lợi ích tinh thần, mà còn mƣu cầu sự tiến bộ của bản thân và đều muốn đƣợc dƣ luận xã hội ca ngợi, biểu đƣơng. Do đó, những tƣ tƣởng\n\nvà khi học chứng kiến sự lớn mạnh của các công ty Á Đông truyền thống. 1.1.2.2. Các nguyên tắc và chuẩn mực của đạo đức kinh doanh.  Tính trung thực: Tính trung thực là cốt lõi của các vấn đề đạo đức và đƣợc thể hiện ở nhiều khía cạnh. Trong lời nói/giao tiếp: giao tiếp có đạo đức bao gồm trao đổi những thông tin liên quan, chính xác tuyệt đối và không dối trá",
+  "contextSha256": "cba79fb8b4ada03953684682d5445b63b264abd75ce3f69ca0f8a0eed341f941",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

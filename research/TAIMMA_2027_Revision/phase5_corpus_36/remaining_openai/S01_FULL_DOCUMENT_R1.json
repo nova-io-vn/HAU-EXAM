@@ -1,0 +1,122 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:24:11.461862+00:00",
+  "jobId": "9ddf6b8f-218b-4733-985a-45727b52bfe4",
+  "result": [
+    {
+      "question": "Ảnh hưởng của chiều dài cửa sổ phân tích đến độ phân giải thời gian và tần số trong lược đồ phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ càng ngắn thì độ phân giải thời gian càng cao và độ phân giải tần số càng thấp."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải thời gian càng cao và độ phân giải tần số càng thấp."
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến độ phân giải thời gian và tần số."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải thời gian và tần số đều tăng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chiều dài cửa sổ phân tích ngắn, lược đồ phổ có độ phân giải thời gian cao, giúp phân biệt rõ các biến đổi nhanh theo thời gian, nhưng độ phân giải tần số thấp. Ngược lại, cửa sổ dài cho độ phân giải tần số cao nhưng độ phân giải thời gian thấp."
+    },
+    {
+      "question": "Trong lược đồ phổ tiếng nói, khi sử dụng cửa sổ phân tích dài khoảng 40ms, đặc điểm nào sau đây đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ phổ có độ phân giải tần số cao nhưng không nhạy với sự thay đổi nhanh về thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ phổ có độ phân giải thời gian cao và nhạy với sự thay đổi nhanh về thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Lược đồ phổ có độ phân giải tần số thấp và độ phân giải thời gian thấp."
+        },
+        {
+          "label": "D",
+          "content": "Lược đồ phổ không thể biểu diễn được các đặc trưng tần số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cửa sổ phân tích dài giúp tăng độ phân giải tần số, cho phép phân tích chi tiết phổ tín hiệu tiếng nói, nhưng làm giảm độ nhạy với các biến đổi nhanh theo thời gian, nên lược đồ phổ không thể hiện rõ các thay đổi thời gian nhỏ."
+    },
+    {
+      "question": "Tại sao trong phân tích tín hiệu tiếng nói, người ta thường chọn chiều dài cửa sổ phân tích trong khoảng 10-30ms?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì tín hiệu tiếng nói được coi là bán tĩnh trong khoảng thời gian ngắn này, giúp phân tích ngắn hạn có ý nghĩa."
+        },
+        {
+          "label": "B",
+          "content": "Vì cửa sổ dài hơn 30ms sẽ làm mất hoàn toàn thông tin tần số."
+        },
+        {
+          "label": "C",
+          "content": "Vì cửa sổ ngắn hơn 10ms không thể lấy mẫu tín hiệu tiếng nói đúng chuẩn."
+        },
+        {
+          "label": "D",
+          "content": "Vì cửa sổ trong khoảng này cho phép phân tích pha tín hiệu chính xác nhất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tín hiệu tiếng nói có đặc tính bán tĩnh, nghĩa là các tham số tín hiệu gần như không đổi trong khoảng thời gian rất ngắn (10-30ms). Do đó, chọn cửa sổ phân tích trong khoảng này giúp phân tích ngắn hạn có ý nghĩa và hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9ddf6b8f-218b-4733-985a-45727b52bfe4",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 256475,
+    "contextCharacters": 256475,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 256475
+      }
+    ],
+    "createdAt": "2026-12-28T18:24:34.555589Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

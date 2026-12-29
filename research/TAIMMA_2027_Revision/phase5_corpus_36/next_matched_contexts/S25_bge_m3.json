@@ -1,0 +1,20 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 7,
+      "page": 48
+    },
+    {
+      "id": 8,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R  (2-3) Như vậy khi có hồi tiếp âm hệ số khuếch đại của mạch nhỏ hơn K0 và chỉ phụ thuộc vào linh kiện ngoài. Nếu chọn R1 bằng Rht thì Ur = -UV mạch có tính chất đảo\n\nngoài. Nếu chọn R1 bằng Rht thì Ur = -UV mạch có tính chất đảo điện áp. Trở kháng vào của mạch: 1 1 1 ( ) / V V V V d U U Z R I U U R     . 2.2.2. Mạch khuếch đại không đảo Coi bộ khuếch đại thuật toán là lý tưởng ta có: 1 1 r V N ht U",
+  "contextSha256": "80c83dc69ef4cf4e6a5932c1f77dbe2b55db608b25546cb27fd65148b43f8256",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

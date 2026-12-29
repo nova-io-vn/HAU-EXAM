@@ -1,0 +1,115 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:53:39.968743+00:00",
+  "jobId": "e9ac9014-71f7-4815-8da5-4d626783a1ee",
+  "result": [
+    {
+      "question": "Phương pháp khấu hao đường thẳng tính khấu hao như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khấu hao dựa trên số lượng sản phẩm sản xuất được."
+        },
+        {
+          "label": "B",
+          "content": "Khấu hao đều theo thời gian sử dụng của tài sản."
+        },
+        {
+          "label": "C",
+          "content": "Khấu hao tăng dần theo từng năm sử dụng."
+        },
+        {
+          "label": "D",
+          "content": "Khấu hao giảm dần theo từng năm sử dụng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp đường thẳng tính khấu hao đều theo thời gian sử dụng, nghĩa là mỗi năm tài sản cố định sẽ bị khấu hao một khoản bằng nhau."
+    },
+    {
+      "question": "Công thức tính khấu hao hàng năm theo phương pháp đường thẳng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khấu hao hàng năm = (Nguyên giá - Giá trị thu hồi) / Thời gian sử dụng."
+        },
+        {
+          "label": "B",
+          "content": "Khấu hao hàng năm = Nguyên giá x Tỷ lệ khấu hao."
+        },
+        {
+          "label": "C",
+          "content": "Khấu hao hàng năm = Nguyên giá / Số lượng sản phẩm dự kiến."
+        },
+        {
+          "label": "D",
+          "content": "Khấu hao hàng năm = Giá trị thu hồi / Thời gian sử dụng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp đường thẳng tính khấu hao hàng năm bằng cách lấy nguyên giá trừ đi giá trị thu hồi rồi chia cho thời gian sử dụng dự kiến của tài sản."
+    },
+    {
+      "question": "Nếu một tài sản cố định có nguyên giá 100 triệu đồng, giá trị thu hồi 10 triệu đồng, thời gian sử dụng 9 năm, thì khấu hao hàng năm theo phương pháp đường thẳng là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "10 triệu đồng."
+        },
+        {
+          "label": "B",
+          "content": "9 triệu đồng."
+        },
+        {
+          "label": "C",
+          "content": "12 triệu đồng."
+        },
+        {
+          "label": "D",
+          "content": "11 triệu đồng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khấu hao hàng năm = (100 triệu - 10 triệu) / 9 = 90 triệu / 9 = 10 triệu đồng. Tuy nhiên, đáp án đúng là 10 triệu đồng, nên đáp án A mới chính xác. Vì vậy đáp án đúng là A."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e9ac9014-71f7-4815-8da5-4d626783a1ee",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:54:50.043376Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

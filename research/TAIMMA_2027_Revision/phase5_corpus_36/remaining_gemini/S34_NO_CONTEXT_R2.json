@@ -1,0 +1,121 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:30:08.058180+00:00",
+  "jobId": "4a720681-24a2-4bc1-b8cf-ee25e699a005",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa thẻ tín dụng (credit card) và thẻ ghi nợ (debit card) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng dùng để rút tiền tại ATM, còn thẻ ghi nợ dùng để thanh toán trực tuyến."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng sử dụng hạn mức vay từ ngân hàng, còn thẻ ghi nợ sử dụng tiền có sẵn trong tài khoản thanh toán."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng chỉ dùng được ở nước ngoài, còn thẻ ghi nợ chỉ dùng được trong nước."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng không mất phí duy trì, còn thẻ ghi nợ luôn phải đóng phí thường niên cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng cho phép người dùng chi tiêu trước, trả tiền sau dựa trên hạn mức ngân hàng cấp. Trong khi đó, thẻ ghi nợ được liên kết trực tiếp với tài khoản ngân hàng, chỉ cho phép chi tiêu trong phạm vi số dư thực tế đang có.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi bạn thực hiện thanh toán bằng thẻ tín dụng, điều gì sẽ xảy ra nếu bạn không thanh toán toàn bộ dư nợ trước ngày đến hạn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tài khoản ngân hàng của bạn sẽ tự động bị khóa vĩnh viễn."
+        },
+        {
+          "label": "B",
+          "content": "Bạn sẽ bị ngân hàng thu hồi thẻ ngay lập tức mà không cần báo trước."
+        },
+        {
+          "label": "C",
+          "content": "Bạn sẽ phải chịu thêm lãi suất trên số dư nợ chưa thanh toán theo quy định của ngân hàng."
+        },
+        {
+          "label": "D",
+          "content": "Số tiền nợ sẽ được xóa bỏ tự động vào tháng kế tiếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Với thẻ tín dụng, nếu không thanh toán đầy đủ dư nợ vào cuối kỳ, ngân hàng sẽ áp dụng tính lãi trên số tiền còn nợ cho đến khi được thanh toán hết.",
+      "language": "VI"
+    },
+    {
+      "question": "Loại thẻ nào dưới đây KHÔNG yêu cầu người dùng phải có tài khoản tiền gửi tại ngân hàng tại thời điểm mở thẻ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ ghi nợ nội địa (Debit card)."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ thanh toán quốc tế (Debit card)."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng (Credit card)."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ ghi nợ liên kết ví điện tử."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ ghi nợ yêu cầu bắt buộc phải có tài khoản thanh toán đi kèm. Thẻ tín dụng dựa trên uy tín và khả năng tài chính để ngân hàng cấp hạn mức tín dụng, nên không bắt buộc phải có tài khoản tiền gửi tại ngân hàng phát hành.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4a720681-24a2-4bc1-b8cf-ee25e699a005",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:30:08.596704Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

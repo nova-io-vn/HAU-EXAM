@@ -1,0 +1,130 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến tính thuần nhất 2.4.1. Định nghĩa hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính được gọi là thuần nhất khi tất cả các hệ số tự do bằng 0, nghĩa là hệ có dạng 11 1 12 2 1n n 21 1 22 2 2n n m1 1 m2 2 mn n a x\n\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                "
+  },
+  "contextTokens": 256,
+  "contextSha256": "ad2e8f2537f2309f2081979d04142b3316da3c737608faae7ee59eec2b398e0e",
+  "passages": [
+    {
+      "id": 11,
+      "page": 50
+    },
+    {
+      "id": 12,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:53:32.486034+00:00",
+  "jobId": "625d9a0b-c148-4e3a-a40b-6486c975f906",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có bao nhiêu nghiệm hiển nhiên luôn tồn tại?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ nghiệm không"
+        },
+        {
+          "label": "B",
+          "content": "Nghiệm duy nhất không phải nghiệm không"
+        },
+        {
+          "label": "C",
+          "content": "Vô số nghiệm không bao gồm nghiệm không"
+        },
+        {
+          "label": "D",
+          "content": "Không có nghiệm nào"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất luôn có nghiệm không (tất cả các ẩn bằng 0) vì khi thế tất cả các ẩn bằng 0 vào hệ, các phương trình đều thỏa mãn."
+    },
+    {
+      "question": "Cho ma trận vuông cấp 3 là A, biết rank(A) = 2. Điều nào sau đây đúng về hệ phương trình thuần nhất Ax = 0?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ chỉ có nghiệm không duy nhất"
+        },
+        {
+          "label": "B",
+          "content": "Hệ có vô số nghiệm khác nghiệm không"
+        },
+        {
+          "label": "C",
+          "content": "Hệ vô nghiệm"
+        },
+        {
+          "label": "D",
+          "content": "Hệ có nghiệm duy nhất khác nghiệm không"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Vì rank(A) = 2 < 3 (cấp của ma trận vuông), nên det(A) = 0, hệ thuần nhất có vô số nghiệm, bao gồm nghiệm không và các nghiệm khác."
+    },
+    {
+      "question": "Điều kiện cần và đủ để hệ phương trình tuyến tính thuần nhất có nghiệm khác nghiệm không là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ma trận hệ có hạng bằng số ẩn"
+        },
+        {
+          "label": "B",
+          "content": "Ma trận hệ có hạng nhỏ hơn số ẩn"
+        },
+        {
+          "label": "C",
+          "content": "Ma trận hệ có hạng bằng số phương trình"
+        },
+        {
+          "label": "D",
+          "content": "Ma trận hệ có hạng lớn hơn số ẩn"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ thuần nhất có nghiệm khác nghiệm không khi và chỉ khi hạng của ma trận hệ nhỏ hơn số ẩn, tức là hệ có bậc tự do để tạo ra nghiệm phi tầm thường."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "625d9a0b-c148-4e3a-a40b-6486c975f906",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:54:05.864660Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

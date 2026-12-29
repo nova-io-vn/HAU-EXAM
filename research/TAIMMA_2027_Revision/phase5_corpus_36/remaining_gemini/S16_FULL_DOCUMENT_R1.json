@@ -1,0 +1,128 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:29:10.107559+00:00",
+  "jobId": "f7249a1c-d9ac-4afa-8c7a-6d68ca4d02bf",
+  "result": [
+    {
+      "question": "Trong thị trường công nghiệp, hình thức nào sau đây được coi là kênh phân phối trực tiếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất bán hàng thông qua các đại diện độc lập để tiếp cận khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất sử dụng lực lượng bán hàng của công ty để tiếp xúc và giao hàng trực tiếp cho khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất bán sản phẩm cho các nhà phân phối công nghiệp để họ bán lại cho người dùng cuối."
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất sử dụng các đại lý trung gian để lưu kho và phân phối sản phẩm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh phân phối trực tiếp trong marketing công nghiệp là hình thức nhà sản xuất thực hiện toàn bộ hoạt động bán hàng và phân phối mà không thông qua bất kỳ trung gian độc lập nào. Việc sử dụng lực lượng bán hàng của chính công ty là biểu hiện điển hình của kênh này.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các nhà sản xuất công nghiệp thường ưu tiên sử dụng kênh phân phối ngắn hoặc trực tiếp hơn so với thị trường tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì các trung gian thương mại không muốn kinh doanh hàng công nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Vì sản phẩm công nghiệp có giá trị thấp nên không cần qua trung gian."
+        },
+        {
+          "label": "C",
+          "content": "Vì khách hàng công nghiệp đòi hỏi sự hỗ trợ kỹ thuật, dịch vụ sau bán hàng chuyên sâu và giao hàng chính xác, điều mà trung gian khó đáp ứng trọn vẹn."
+        },
+        {
+          "label": "D",
+          "content": "Vì luật pháp quy định các mặt hàng công nghiệp phải được bán trực tiếp từ nhà máy."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Sản phẩm công nghiệp thường phức tạp về kỹ thuật, cần sự tư vấn, lắp đặt và hỗ trợ dịch vụ liên tục từ chính nhà sản xuất. Do đó, kênh trực tiếp giúp nhà sản xuất kiểm soát tốt hơn chất lượng dịch vụ và đảm bảo sự hài lòng của khách hàng tổ chức.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây phân biệt 'Nhà phân phối công nghiệp' với 'Đại diện nhà sản xuất' (MR)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà phân phối công nghiệp sở hữu hàng hóa và thực hiện chức năng kho bãi, còn MR thường chỉ là người bán hàng độc lập dựa trên hoa hồng."
+        },
+        {
+          "label": "B",
+          "content": "Nhà phân phối công nghiệp không sở hữu hàng hóa, còn MR sở hữu toàn bộ hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai đều không bao giờ lưu kho sản phẩm của nhà sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Đại diện nhà sản xuất luôn là một bộ phận trực thuộc trong cơ cấu tổ chức của nhà sản xuất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Nhà phân phối công nghiệp đóng vai trò trung gian có sở hữu hàng hóa và thực hiện lưu kho, giống như bán buôn. Ngược lại, Đại diện nhà sản xuất (MR) là những người bán hàng độc lập, họ không sở hữu hàng hóa mà nhận hoa hồng dựa trên doanh số bán được thay cho nhà sản xuất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f7249a1c-d9ac-4afa-8c7a-6d68ca4d02bf",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 517235,
+    "contextCharacters": 517235,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 517235
+      }
+    ],
+    "createdAt": "2026-12-29T04:29:14.198172Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:00:44.197630+00:00",
+  "jobId": "74360968-e1b2-43de-b8be-7e86a13e880d",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (Yd hay DI) được xác định như thế nào trong hệ thống tài khoản quốc gia SNA?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng thu nhập quốc dân trừ đi khấu hao."
+        },
+        {
+          "label": "B",
+          "content": "Là thu nhập cá nhân sau khi đã trừ đi các khoản thuế cá nhân và các khoản phí phải nộp cho Chính phủ."
+        },
+        {
+          "label": "C",
+          "content": "Là tổng sản phẩm quốc nội trừ đi thuế gián thu."
+        },
+        {
+          "label": "D",
+          "content": "Là tổng thu nhập quốc gia trừ đi lợi nhuận không chia của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Theo bài giảng, thu nhập khả dụng (Yd hoặc DI) là phần thu nhập mà các cá nhân trong xã hội có toàn quyền sử dụng cho mục đích tiêu dùng hoặc tiết kiệm sau khi đã thực hiện đầy đủ các nghĩa vụ tài chính bắt buộc như đóng thuế thu nhập cá nhân, phí và lệ phí đối với Chính phủ (Yd = PI - Thuế cá nhân).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong hệ thống các chỉ tiêu thu nhập, Thu nhập cá nhân (PI) khác với Thu nhập quốc dân (NI) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "PI bao gồm cả chi chuyển nhượng của Chính phủ, trong khi NI không bao gồm."
+        },
+        {
+          "label": "B",
+          "content": "PI trừ đi thuế gián thu để ra NI."
+        },
+        {
+          "label": "C",
+          "content": "NI bao gồm lợi nhuận không chia, còn PI thì không."
+        },
+        {
+          "label": "D",
+          "content": "Cả A và C đều đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập cá nhân (PI) được tính từ Thu nhập quốc dân (NI) bằng cách trừ đi các phần thu nhập không được phân phối cho cá nhân (như lợi nhuận không chia, thuế thu nhập doanh nghiệp...) và cộng thêm các khoản chi chuyển nhượng (Tr) mà cá nhân nhận được từ Chính phủ. Do đó, PI bao gồm chi chuyển nhượng và loại trừ phần lợi nhuận không chia.",
+      "language": "VI"
+    },
+    {
+      "question": "Để so sánh mức sống và trình độ phát triển kinh tế giữa các quốc gia, tại sao chỉ tiêu 'Ngang bằng sức mua' (PPP) lại được sử dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì PPP giúp loại bỏ hoàn toàn ảnh hưởng của tốc độ tăng trưởng kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Vì PPP giúp đánh giá chính xác hơn mức thu nhập và mức sống bằng cách tính đến sự khác biệt về giá cả hàng hóa, dịch vụ giữa các quốc gia."
+        },
+        {
+          "label": "C",
+          "content": "Vì PPP chỉ tập trung vào việc tính toán GDP danh nghĩa theo giá hiện hành."
+        },
+        {
+          "label": "D",
+          "content": "Vì PPP giúp chuyển đổi mọi đồng tiền về đơn vị vàng để so sánh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Chỉ tiêu Ngang bằng sức mua (PPP) được sử dụng vì nếu chỉ dựa vào thu nhập bình quân đầu người theo tỷ giá hối đoái thông thường thì chưa đủ, do mức giá hàng hóa, dịch vụ ở mỗi quốc gia là khác nhau. PPP giúp điều chỉnh thu nhập để phản ánh đúng hơn khả năng mua thực tế của người dân tại mỗi quốc gia đó.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "74360968-e1b2-43de-b8be-7e86a13e880d",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 349134,
+    "contextCharacters": 349134,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 349134
+      }
+    ],
+    "createdAt": "2026-12-29T10:00:46.215935Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

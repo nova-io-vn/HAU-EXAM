@@ -1,0 +1,20 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 7,
+      "page": 14
+    },
+    {
+      "id": 3,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Pha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - Vận tốc của dao động:   0 0 0 v ' sin x A t       - Gia tốc của dao động:   2 0 0 0 v'\n\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây",
+  "contextSha256": "13634fc0fd919f4ff8b94964593c03276aee4811db228e28185e91876bd8c905",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

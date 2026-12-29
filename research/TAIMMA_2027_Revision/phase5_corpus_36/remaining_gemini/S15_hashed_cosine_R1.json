@@ -1,0 +1,136 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nphần trong cuộc sống hàng ngày của chúng ta. Một lĩnh vực phổ biến và quen thuộc nhất của phƣơng tiện truyền thông xã hội chính là cộng đồng xã hội- nơi mà sự tham gia một cách tập thể xây dựng và duy trì một trang cộng đồng. Định nghĩa chính xác thế nào là một cộng đồng trực tuyến và đâu không phải là một cộng đồng đó là một nhiệm vụ khó khăn với các nhà nghiên cứu. Có nhiều cách tiếp cậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một\n\nChương 1. Nền tảng của marketing qua phương tiện truyền thông xã hội 45 Mọi cộng đồng, dù tồn tại trực tuyến hay trong môi trƣờng vật lý, đều chia sẻ những đặc trƣng quan trọng. Những ngƣời tham gia cộng đồng trải nghiệm những cảm xúc của thành viên, cảm giác đƣợc gần gũi với những ngƣời khác và trong hầu hết trƣờng hợp là những cái mối quan tâm chung trong hoạt động của cộng đồng. Cộng đồng giúp cho các thành viên có thể thỏa mãn nhu cầu kết nối, thu hút nguồn lực"
+  },
+  "contextTokens": 256,
+  "contextSha256": "ce4b94f4c763890708601d68b74aa5707ea7500baa943a6e87b3b7fff09564a2",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 30,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:27:25.671415+00:00",
+  "jobId": "3f888c37-0f00-480e-a687-be16f1a0b745",
+  "result": [
+    {
+      "question": "Theo tài liệu, đặc điểm nào sau đây là yếu tố quan trọng mà các thành viên thường trải nghiệm trong một cộng đồng (trực tuyến hoặc vật lý)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cảm giác tách biệt hoàn toàn với các thành viên khác."
+        },
+        {
+          "label": "B",
+          "content": "Cảm xúc của thành viên và cảm giác gần gũi với những người khác."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào việc thu lợi nhuận tài chính cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Sự quản lý nghiêm ngặt và phân cấp thứ bậc rõ ràng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Dựa trên nội dung học liệu, mọi cộng đồng đều chia sẻ những đặc trưng như cảm xúc của thành viên, cảm giác được gần gũi với người khác và mối quan tâm chung.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc xác định chính xác thế nào là một cộng đồng trực tuyến được mô tả như thế nào trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là một nhiệm vụ đơn giản và đã có sự thống nhất chung giữa các nhà nghiên cứu."
+        },
+        {
+          "label": "B",
+          "content": "Là một nhiệm vụ không cần thiết vì cộng đồng trực tuyến rất dễ nhận biết."
+        },
+        {
+          "label": "C",
+          "content": "Là một nhiệm vụ khó khăn đối với các nhà nghiên cứu vì có nhiều cách tiếp cận tồn tại."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ phụ thuộc vào số lượng người tham gia trên một trang web."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tài liệu khẳng định rằng định nghĩa chính xác về cộng đồng trực tuyến là một nhiệm vụ khó khăn đối với các nhà nghiên cứu do có nhiều cách tiếp cận khác nhau.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục đích chính của việc tham gia cộng đồng đối với các thành viên, theo nội dung được cung cấp, là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để thực hiện các giao dịch thương mại bắt buộc."
+        },
+        {
+          "label": "B",
+          "content": "Để thỏa mãn nhu cầu kết nối và thu hút nguồn lực."
+        },
+        {
+          "label": "C",
+          "content": "Để thay thế hoàn toàn các tương tác trong môi trường vật lý."
+        },
+        {
+          "label": "D",
+          "content": "Để xây dựng các trang web truyền thông xã hội."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Học liệu chỉ rõ rằng cộng đồng giúp các thành viên thỏa mãn nhu cầu kết nối và thu hút nguồn lực thông qua các hoạt động chung.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3f888c37-0f00-480e-a687-be16f1a0b745",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 291594,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:27:27.942307Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

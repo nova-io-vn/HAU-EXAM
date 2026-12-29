@@ -1,0 +1,122 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:01:48.906944+00:00",
+  "jobId": "b2f7a5b1-dbf1-48ab-9fcb-00c4b76658ba",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân (PI) khác thu nhập khả dụng (DI) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "PI là thu nhập mà cá nhân nhận được sau khi đã trừ thuế cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "DI là thu nhập mà cá nhân nhận được trước khi trừ thuế cá nhân."
+        },
+        {
+          "label": "C",
+          "content": "PI là phần thu nhập cá nhân nhận được sau khi trừ các khoản trích nộp và lợi nhuận không chia, cộng thêm các khoản chi chuyển nhượng từ chính phủ; DI là thu nhập còn lại sau khi trừ thuế cá nhân từ PI."
+        },
+        {
+          "label": "D",
+          "content": "DI là tổng thu nhập của cá nhân, bao gồm cả thu nhập từ doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập cá nhân (PI) là phần thu nhập cá nhân nhận được sau khi đã trừ các khoản trích nộp và lợi nhuận không chia, cộng thêm các khoản chi chuyển nhượng từ chính phủ. Thu nhập khả dụng (DI hay Yd) là phần thu nhập còn lại mà cá nhân có thể sử dụng sau khi đã trừ thuế cá nhân từ PI."
+    },
+    {
+      "question": "Thu nhập khả dụng (DI) được tính như thế nào trong hệ thống tài khoản quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "DI = PI + Thuế cá nhân"
+        },
+        {
+          "label": "B",
+          "content": "DI = PI - Thuế cá nhân"
+        },
+        {
+          "label": "C",
+          "content": "DI = Tổng thu nhập quốc gia - Thuế gián thu"
+        },
+        {
+          "label": "D",
+          "content": "DI = Tổng sản phẩm quốc nội (GDP) - Thuế thu nhập cá nhân"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng (DI) là phần thu nhập mà cá nhân có thể sử dụng sau khi đã trừ các khoản thuế cá nhân từ thu nhập cá nhân (PI). Công thức tính là DI = PI - Thuế cá nhân."
+    },
+    {
+      "question": "Chỉ tiêu nào sau đây giúp đánh giá chính xác hơn mức độ giàu nghèo và mức thu nhập của các quốc gia khi so sánh quốc tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP danh nghĩa"
+        },
+        {
+          "label": "B",
+          "content": "GDP thực tế"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ số giá tiêu dùng (CPI)"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ số sức mua tương đương (PPP)"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Chỉ số sức mua tương đương (PPP) giúp đánh giá chính xác hơn mức độ giàu nghèo và mức thu nhập của các quốc gia khi so sánh quốc tế vì nó điều chỉnh sự khác biệt về mức giá giữa các quốc gia, phản ánh khả năng mua hàng hóa và dịch vụ thực tế của đồng tiền."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b2f7a5b1-dbf1-48ab-9fcb-00c4b76658ba",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 349134,
+    "contextCharacters": 349134,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 349134
+      }
+    ],
+    "createdAt": "2026-12-28T21:02:56.606747Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,59 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n72 Hình 2.5: Mức độ linh hoạt và rõ ràng xét trên phƣơng tiện và tình huống truyền thông Nguồn: McShane S.L. (2005), Organizational Behavior, p.333 Thông qua mô hính này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. Ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương....thí nên sử dụng kênh truyền thông có tình rõ ràng cao như báo cáo, bản ghi nhớ, thư từ. Nếu\n\nrằng ông chủ tịch và giám đốc điều hành của các tổ chức thương mại thường đánh giá thấp truyền thông nội bộ và họ thường không tập trung. Ông đề nghị một vài khoảnh khắc trong những cuộc họp không chính thức, không chính thức, kể cả trong thang máy và sau của taxi, để mang lại một vài ảnh hưởng. 2.2.3. Lựa chọn các phương tiện truyền thông nội bộ Đôi khi trong truyền thông, chúng ta gặp khó khăn trong việc"
+  },
+  "contextTokens": 256,
+  "contextSha256": "2b724717892cba8a8de04cb633387421563de2d1cb5453f773de90ac0639268f",
+  "passages": [
+    {
+      "id": 14,
+      "page": 72
+    },
+    {
+      "id": 12,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "attempt": 2,
+  "originalJobId": "1f589d0f-e855-4dc1-9253-d4e55e059d31",
+  "status": "FAILED",
+  "submittedAt": "2026-12-29T07:11:48.242411+00:00",
+  "jobId": "274eea24-d244-443d-9da6-f95edc7ced31",
+  "result": null,
+  "generationTrace": {
+    "jobId": "274eea24-d244-443d-9da6-f95edc7ced31",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 324835,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:11:50.203128Z"
+  },
+  "errorCode": "INVALID_AI_OUTPUT",
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nxử phù hợp với các chuẩn mực đạo đức đó. Mặt khác, dựa vào dƣ luận xã hội, họ tự điều chỉnh hành vi và điều chỉnh ngay cả những chuẩn mực đạo đức cá nhân khi nhận thấy nó sai lệch với chuẩn mực xã hội. Giá trị đạo đức trong trƣờng hợp này đƣợc xác định phụ thuộc vào sự nhạy cảm, sự cầu thị của chủ thể trong việc tu dƣỡng, rèn luyện đạo đức cho phù hợp với tƣ tƣởng,"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c5b21fdcd72c5a9382824b592dd2b3534acd4155e7f5c750aecdfdc8c33a8132",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 18,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:16:45.885909+00:00",
+  "jobId": "b8523706-d73f-413e-a170-ebbec87886f5",
+  "result": [
+    {
+      "question": "Trong bối cảnh đạo đức kinh doanh, vai trò của 'dư luận xã hội' đối với hành vi của cá nhân là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dư luận xã hội hoàn toàn thay thế các văn bản pháp luật trong doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Giúp cá nhân tự điều chỉnh hành vi và điều chỉnh các chuẩn mực đạo đức cá nhân cho phù hợp với chuẩn mực xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Dư luận xã hội chỉ có tác dụng gây áp lực chứ không ảnh hưởng đến nhận thức đạo đức."
+        },
+        {
+          "label": "D",
+          "content": "Cá nhân không cần quan tâm đến dư luận xã hội nếu họ đã tuân thủ đúng nội quy công ty."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Theo tài liệu, dư luận xã hội đóng vai trò như một cơ chế phản hồi giúp chủ thể nhận ra sự sai lệch trong chuẩn mực đạo đức cá nhân, từ đó họ tự điều chỉnh hành vi và rèn luyện đạo đức để phù hợp hơn với tư tưởng và chuẩn mực chung của xã hội.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc xác định giá trị đạo đức của một chủ thể trong kinh doanh phụ thuộc vào yếu tố nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ phụ thuộc vào lợi nhuận mà doanh nghiệp đạt được."
+        },
+        {
+          "label": "B",
+          "content": "Sự nhạy cảm và sự cầu thị của chủ thể trong việc tu dưỡng, rèn luyện đạo đức."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa vào các quy định cứng nhắc trong văn bản đạo đức của công ty."
+        },
+        {
+          "label": "D",
+          "content": "Phụ thuộc hoàn toàn vào ý kiến của đối thủ cạnh tranh trên thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Dựa trên nội dung học liệu, giá trị đạo đức không phải là yếu tố bất biến mà phụ thuộc vào sự nhạy cảm, sự cầu thị của chủ thể trong quá trình tu dưỡng và rèn luyện để phù hợp với các chuẩn mực chung.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc xây dựng đạo đức kinh doanh lại bao gồm cả việc phân tích hành vi trong các hoạt động chức năng và mối quan hệ với các đối tượng hữu quan?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tối đa hóa lợi nhuận trong ngắn hạn bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Vì đạo đức kinh doanh cần được cụ thể hóa trong thực tiễn vận hành và tương tác với các bên liên quan để đảm bảo tính nhất quán."
+        },
+        {
+          "label": "C",
+          "content": "Vì pháp luật yêu cầu các doanh nghiệp phải báo cáo chi tiết về đạo đức kinh doanh hàng năm."
+        },
+        {
+          "label": "D",
+          "content": "Để kiểm soát chặt chẽ đời sống cá nhân của nhân viên ngoài giờ làm việc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Xây dựng đạo đức kinh doanh không chỉ nằm ở lý thuyết mà phải được áp dụng vào các hoạt động thực tế và cách ứng xử với các đối tượng hữu quan (khách hàng, nhân viên, đối tác) để tạo dựng niềm tin và sự phát triển bền vững.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b8523706-d73f-413e-a170-ebbec87886f5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:16:48.911881Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

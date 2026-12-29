@@ -1,0 +1,130 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nquả do có nhiều ngƣời tiêu dùng có nhu cầu khác biệt đã không chấp nhận mua sản phẩm đại trà này. Mức độ cạnh tranh trên thị trƣờng trở nên gay gắt khi các doanh nghiệp đều phát triển các chiến lƣợc không phân biệt nhằm vào số đông khách hàng trên thị trƣờng mà bỏ qua những đoạn có quy mô nhỏ. Doanh nghiệp cũng dễ gặp rủi do khi hoàn cảnh thị trƣờng thay đổi. "
+  },
+  "contextTokens": 256,
+  "contextSha256": "448ec941f3cf9146c36667923bd2470de563c3070836198157a962ff717aa027",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 12,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:05:36.639077+00:00",
+  "jobId": "1b03c763-a87a-472a-b431-6c9b2ffe0857",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp xây dựng chiến lược marketing chung cho toàn bộ thị trường với các biện pháp giống nhau."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp chia thị trường thành các phân khúc khác nhau và áp dụng các chiến lược marketing riêng biệt cho từng phân khúc."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp không quan tâm đến nhu cầu khách hàng và chỉ tập trung vào sản phẩm duy nhất."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp chỉ tập trung vào một nhóm khách hàng nhỏ và bỏ qua các nhóm khác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt là khi doanh nghiệp nhận biết sự khác biệt giữa các nhóm khách hàng và xây dựng các chiến lược marketing riêng biệt cho từng phân khúc nhằm đáp ứng nhu cầu đa dạng của thị trường."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa phương thức marketing phân biệt và không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing phân biệt tập trung vào một sản phẩm duy nhất cho toàn bộ thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Marketing không phân biệt áp dụng chiến lược chung cho toàn bộ thị trường, còn marketing phân biệt áp dụng chiến lược riêng cho từng phân khúc."
+        },
+        {
+          "label": "C",
+          "content": "Marketing phân biệt không quan tâm đến nhu cầu khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Marketing không phân biệt chỉ tập trung vào nhóm khách hàng nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Marketing không phân biệt là chiến lược chung cho toàn bộ thị trường với các biện pháp giống nhau, trong khi marketing phân biệt là áp dụng các chiến lược khác nhau cho từng phân khúc khách hàng nhằm đáp ứng nhu cầu đa dạng."
+    },
+    {
+      "question": "Một trong những rủi ro của phương thức marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dễ dàng đáp ứng nhu cầu đa dạng của khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Mức độ cạnh tranh thấp do ít doanh nghiệp áp dụng."
+        },
+        {
+          "label": "C",
+          "content": "Dễ gặp rủi ro khi hoàn cảnh thị trường thay đổi do không tập trung vào các phân khúc nhỏ."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí marketing rất cao do phải cá nhân hóa từng khách hàng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing không phân biệt dễ gặp rủi ro khi thị trường thay đổi vì doanh nghiệp chỉ tập trung vào chiến lược chung, bỏ qua các phân khúc nhỏ có thể có nhu cầu khác biệt và tiềm năng phát triển."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1b03c763-a87a-472a-b431-6c9b2ffe0857",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:05:42.126497Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

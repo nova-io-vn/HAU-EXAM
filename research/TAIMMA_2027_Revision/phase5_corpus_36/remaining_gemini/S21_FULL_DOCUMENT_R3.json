@@ -1,0 +1,128 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:02:48.888978+00:00",
+  "jobId": "bb300a13-83e9-4d28-bfc8-719a0566190c",
+  "result": [
+    {
+      "question": "Theo IEEE (1990), hoạt động 'rà soát' (review) trong phát triển phần mềm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là quá trình sửa lỗi code của lập trình viên thông qua việc kiểm tra từng dòng lệnh."
+        },
+        {
+          "label": "B",
+          "content": "Là một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc được đưa ra tới các bên liên quan để lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Là giai đoạn kiểm thử phần mềm tự động bằng công cụ để đảm bảo sản phẩm không có lỗi."
+        },
+        {
+          "label": "D",
+          "content": "Là quá trình lấy ý kiến từ khách hàng về giao diện của phần mềm sau khi đã hoàn thành."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo tài liệu bài giảng, định nghĩa của IEEE (1990) nhấn mạnh rà soát là một quá trình hoặc cuộc họp về sản phẩm công việc, hướng tới các đối tượng liên quan (dự án, quản lý, khách hàng...) để lấy ý kiến phản hồi và phê chuẩn.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục đích trực tiếp quan trọng nhất của hoạt động rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ghi lại những lỗi đã sửa để làm tư liệu cho dự án sau."
+        },
+        {
+          "label": "B",
+          "content": "Tạo cơ hội cho các thành viên trong nhóm gặp mặt không chính thức."
+        },
+        {
+          "label": "C",
+          "content": "Phát hiện lỗi phân tích và thiết kế, xác định rủi ro và phê chuẩn sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Giảm bớt thời gian phải kiểm thử phần mềm ở giai đoạn sau."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Các mục đích trực tiếp của rà soát tập trung vào việc đảm bảo chất lượng sản phẩm qua việc phát hiện lỗi thiết kế/phân tích, nhận diện rủi ro và phê chuẩn sản phẩm công việc. Các mục đích khác như trao đổi kiến thức là mục đích gián tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao rà soát phần mềm được xem là một hoạt động thiết yếu trong dự án?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó giúp lập trình viên viết code nhanh hơn mà không cần tài liệu."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó là cách duy nhất để kiểm tra tính năng của phần mềm trên máy tính."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó giúp xác định sự sai lệch so với các mẫu, thủ tục và quy ước trước khi sản phẩm được triển khai sâu hơn."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó giúp loại bỏ hoàn toàn trách nhiệm của khách hàng trong việc thẩm định sản phẩm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát giúp phát hiện các sai lệch so với tiêu chuẩn, quy ước và kế hoạch sớm (trong các pha phân tích, thiết kế), từ đó ngăn chặn việc truyền tải lỗi sang các giai đoạn sau, giúp tiết kiệm chi phí sửa chữa.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bb300a13-83e9-4d28-bfc8-719a0566190c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 319082,
+    "contextCharacters": 319082,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 319082
+      }
+    ],
+    "createdAt": "2026-12-29T10:02:51.051329Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

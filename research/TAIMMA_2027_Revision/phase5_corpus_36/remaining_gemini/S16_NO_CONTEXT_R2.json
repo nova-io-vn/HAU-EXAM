@@ -1,0 +1,121 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:03:16.045259+00:00",
+  "jobId": "2c6ab4b4-f2ef-46c2-8aa6-4713cdb860de",
+  "result": [
+    {
+      "question": "Trong kênh phân phối trực tiếp (không có trung gian), đặc điểm nào sau đây là chính xác nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất bán sản phẩm trực tiếp cho người tiêu dùng cuối cùng."
+        },
+        {
+          "label": "B",
+          "content": "Sản phẩm phải qua nhiều đại lý trước khi đến tay người mua."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí phân phối thường cao do phải thuê nhiều nhân viên trung gian."
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất hoàn toàn không nắm bắt được thông tin phản hồi từ khách hàng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh phân phối trực tiếp là hình thức nhà sản xuất giao dịch trực tiếp với khách hàng mà không thông qua bất kỳ đơn vị trung gian nào (như bán lẻ, bán buôn), giúp kiểm soát tốt mối quan hệ với khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Ưu điểm lớn nhất của việc sử dụng các trung gian thương mại trong kênh phân phối gián tiếp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất có toàn quyền kiểm soát giá bán lẻ trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ hoàn toàn chi phí vận chuyển và kho bãi."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường khả năng bao phủ thị trường và tiếp cận khách hàng ở quy mô lớn."
+        },
+        {
+          "label": "D",
+          "content": "Giảm bớt áp lực về quảng cáo và xúc tiến bán hàng cho nhà sản xuất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Sử dụng trung gian giúp nhà sản xuất tận dụng được mạng lưới, kinh nghiệm và nguồn lực của đối tác để đưa hàng hóa đến nhiều địa điểm khác nhau một cách nhanh chóng và hiệu quả hơn so với tự phân phối.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi doanh nghiệp quyết định chuyển đổi từ kênh phân phối gián tiếp sang kênh phân phối trực tiếp, thách thức lớn nhất họ thường gặp phải là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường sự phụ thuộc vào các đại lý bán lẻ."
+        },
+        {
+          "label": "B",
+          "content": "Phải đầu tư lớn vào hệ thống kho bãi, nhân sự và quy trình chăm sóc khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Sản phẩm sẽ bị giảm chất lượng do không qua trung gian kiểm định."
+        },
+        {
+          "label": "D",
+          "content": "Khách hàng sẽ ít tin tưởng hơn vào sản phẩm của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Khi tự mình đảm nhận công việc phân phối (trực tiếp), doanh nghiệp phải gánh vác toàn bộ các hoạt động logistics, bán hàng và chăm sóc khách hàng vốn trước đây đã được các trung gian thực hiện, điều này đòi hỏi nguồn lực rất lớn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2c6ab4b4-f2ef-46c2-8aa6-4713cdb860de",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:03:16.084130Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

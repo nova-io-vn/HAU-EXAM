@@ -1,0 +1,134 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 76 void search(); //tìm kiếm node trên DSLKĐ void update(); //sửa đổi thông tin của node trên DSLKĐ void reverse(); //đ"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "79d7a3104fbd320c9ae4f75371796a5e644a78c7eab66f2ced817eb2edc00858",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 16,
+      "page": 79
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "7880ca1d-8068-4415-889b-ba44365aca57",
+  "result": [
+    {
+      "question": "Trong cấu trúc dữ liệu ngăn xếp (Stack), nguyên tắc hoạt động nào sau đây được áp dụng để quản lý việc thêm và lấy phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out - Vào trước ra trước)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out - Vào sau ra trước)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last In, Last Out - Vào sau ra sau)"
+        },
+        {
+          "label": "D",
+          "content": "Random Access (Truy cập ngẫu nhiên)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) là một kiểu dữ liệu trừu tượng hoạt động theo nguyên tắc LIFO (Last In, First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Cấu trúc dữ liệu hàng đợi (Queue) tuân theo nguyên tắc hoạt động nào để đảm bảo tính thứ tự khi xử lý dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "FILO (First In, Last Out)"
+        },
+        {
+          "label": "C",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "D",
+          "content": "FIFO (First In, First Out) kết hợp với truy cập ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) là cấu trúc dữ liệu hoạt động theo nguyên tắc FIFO (First In, First Out). Phần tử nào được thêm vào hàng đợi trước thì sẽ được lấy ra trước, tương tự như việc xếp hàng trong thực tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu bạn thực hiện lần lượt các thao tác Push(1), Push(2), Push(3) vào một ngăn xếp rỗng, sau đó thực hiện lệnh Pop(), phần tử nào sẽ bị lấy ra khỏi ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1"
+        },
+        {
+          "label": "B",
+          "content": "2"
+        },
+        {
+          "label": "C",
+          "content": "3"
+        },
+        {
+          "label": "D",
+          "content": "Cả 1, 2 và 3"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Do ngăn xếp hoạt động theo nguyên tắc LIFO, phần tử được Push vào sau cùng (là 3) sẽ nằm ở đỉnh ngăn xếp và là phần tử đầu tiên bị lấy ra khi thực hiện lệnh Pop().",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7880ca1d-8068-4415-889b-ba44365aca57",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:23:28.364913Z"
+  },
+  "errorCode": null
+}

@@ -1,0 +1,128 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:02:27.603269+00:00",
+  "jobId": "5277350b-6181-4653-8c69-17c8b1de75f6",
+  "result": [
+    {
+      "question": "Theo tài liệu, đâu là một trong những nguyên tắc cốt lõi của đạo đức kinh doanh liên quan đến tính trung thực?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn luôn tối đa hóa lợi nhuận bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Nhất quán trong suy nghĩ, lời nói và việc làm (liêm chính)."
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên che giấu thông tin quan trọng để bảo vệ doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tuân thủ pháp luật khi có sự kiểm tra của nhà nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Theo chương 1, phần 1.1.2.2 về các nguyên tắc đạo đức kinh doanh, 'Tính trung thực' bao gồm sự nhất quán trong suy nghĩ, lời nói và việc làm, hay còn gọi là liêm chính. Đây là yếu tố cốt lõi giúp thiết lập niềm tin trong kinh doanh.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò nào sau đây được xác định là một trong những vai trò quan trọng của đạo đức kinh doanh đối với doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thay thế hoàn toàn vai trò quản lý của nhà nước."
+        },
+        {
+          "label": "B",
+          "content": "Giúp doanh nghiệp cắt giảm chi phí sản xuất xuống mức thấp nhất."
+        },
+        {
+          "label": "C",
+          "content": "Góp phần tạo ra lợi nhuận và làm hài lòng khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Giúp doanh nghiệp né tránh các nghĩa vụ trách nhiệm xã hội."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Theo mục 1.4 của Chương 1, đạo đức kinh doanh góp phần điều chỉnh hành vi, nâng cao chất lượng doanh nghiệp, tăng sự tận tâm của nhân viên, làm hài lòng khách hàng và góp phần tạo ra lợi nhuận bền vững cho doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là điểm khác biệt chính giữa trách nhiệm xã hội và đạo đức kinh doanh theo tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo đức kinh doanh quan tâm đến hậu quả, còn trách nhiệm xã hội quan tâm đến nguyên tắc chỉ đạo."
+        },
+        {
+          "label": "B",
+          "content": "Trách nhiệm xã hội là cam kết với xã hội, còn đạo đức kinh doanh là các quy định chỉ đạo hành vi trong giới kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Không có sự khác biệt nào giữa hai khái niệm này."
+        },
+        {
+          "label": "D",
+          "content": "Trách nhiệm xã hội xuất phát từ bên trong, đạo đức kinh doanh xuất phát từ bên ngoài."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tài liệu (mục 1.3) chỉ rõ: Trách nhiệm xã hội là cam kết với xã hội, quan tâm đến hậu quả của quyết định; trong khi đạo đức kinh doanh bao gồm các nguyên tắc và tiêu chuẩn chỉ đạo hành vi, xuất phát từ bên trong tổ chức.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5277350b-6181-4653-8c69-17c8b1de75f6",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 533478,
+    "contextCharacters": 533478,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 533478
+      }
+    ],
+    "createdAt": "2026-12-29T08:02:30.610318Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

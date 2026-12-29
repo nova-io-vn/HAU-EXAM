@@ -1,0 +1,121 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:05:06.636846+00:00",
+  "jobId": "2d2e791a-63da-4d1c-8827-2bb7f96eb6d7",
+  "result": [
+    {
+      "question": "Trong quá trình số hóa tín hiệu video, mục đích chính của việc chọn tần số lấy mẫu (sampling frequency) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tăng dung lượng lưu trữ của tệp tin video."
+        },
+        {
+          "label": "B",
+          "content": "Để đảm bảo tín hiệu gốc có thể được khôi phục chính xác mà không bị hiện tượng chồng phổ (aliasing)."
+        },
+        {
+          "label": "C",
+          "content": "Để làm tăng độ phân giải màu sắc của hình ảnh."
+        },
+        {
+          "label": "D",
+          "content": "Để loại bỏ hoàn toàn các tạp âm kỹ thuật số trong quá trình truyền dẫn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo định lý lấy mẫu Nyquist-Shannon, tần số lấy mẫu phải lớn hơn ít nhất hai lần tần số cao nhất của tín hiệu để tránh hiện tượng chồng phổ (aliasing), giúp khôi phục tín hiệu gốc một cách chính xác.",
+      "language": "VI"
+    },
+    {
+      "question": "Hiện tượng 'Aliasing' trong số hóa video thường xảy ra khi nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi tần số lấy mẫu cao hơn nhiều so với tần số Nyquist."
+        },
+        {
+          "label": "B",
+          "content": "Khi bit-depth của tín hiệu quá thấp."
+        },
+        {
+          "label": "C",
+          "content": "Khi tần số lấy mẫu thấp hơn hai lần tần số cao nhất của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Khi tín hiệu video được nén bằng chuẩn H.264."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Hiện tượng Aliasing (chồng phổ) xảy ra khi tốc độ lấy mẫu không đủ nhanh để nắm bắt các biến đổi của tín hiệu, dẫn đến các tần số cao bị biến đổi sai lệch thành các tần số thấp hơn, gây nhiễu hình ảnh.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì sẽ xảy ra nếu tần số lấy mẫu trong hệ thống video cao hơn mức cần thiết một cách đáng kể?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chất lượng hình ảnh sẽ bị suy giảm nghiêm trọng."
+        },
+        {
+          "label": "B",
+          "content": "Băng thông truyền tải và dung lượng lưu trữ sẽ tăng lên không cần thiết."
+        },
+        {
+          "label": "C",
+          "content": "Hiện tượng răng cưa (aliasing) sẽ xuất hiện rõ rệt hơn."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu sẽ không thể được truyền tải qua các thiết bị mạng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Việc lấy mẫu quá mức (oversampling) dù đảm bảo chất lượng nhưng sẽ tạo ra khối lượng dữ liệu dư thừa, làm tăng yêu cầu về băng thông và bộ nhớ lưu trữ mà không mang lại lợi ích cải thiện đáng kể về cảm nhận hình ảnh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2d2e791a-63da-4d1c-8827-2bb7f96eb6d7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:05:06.728881Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

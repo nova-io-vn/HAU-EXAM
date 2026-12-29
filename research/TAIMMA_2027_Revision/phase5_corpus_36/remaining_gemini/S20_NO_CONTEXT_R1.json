@@ -1,0 +1,121 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:41:01.382019+00:00",
+  "jobId": "36ee53aa-9425-48ae-96c7-f2ee645553b8",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (disposable income) được xác định bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập trừ đi các khoản tiết kiệm."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc."
+        },
+        {
+          "label": "C",
+          "content": "Tổng thu nhập cộng với các khoản trợ cấp từ chính phủ."
+        },
+        {
+          "label": "D",
+          "content": "Tổng thu nhập trừ đi chi phí tiêu dùng hàng ngày."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng là phần thu nhập còn lại của hộ gia đình sau khi đã thực hiện nghĩa vụ đóng thuế thu nhập và các khoản đóng góp bảo hiểm bắt buộc, đây là số tiền thực tế họ có thể dùng để tiêu dùng hoặc tiết kiệm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh mức sống giữa các quốc gia, chỉ tiêu nào sau đây thường được sử dụng để loại bỏ ảnh hưởng của sự khác biệt về sức mua của đồng tiền?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP danh nghĩa theo tỷ giá hối đoái thị trường."
+        },
+        {
+          "label": "B",
+          "content": "GDP bình quân đầu người tính theo sức mua tương đương (PPP)."
+        },
+        {
+          "label": "C",
+          "content": "Tổng thu nhập quốc gia (GNI) chưa điều chỉnh lạm phát."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ số giá tiêu dùng (CPI) của từng quốc gia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "GDP bình quân đầu người theo sức mua tương đương (PPP) giúp điều chỉnh sự khác biệt về mức giá cả giữa các nước, từ đó phản ánh chính xác hơn khả năng tiêu dùng và mức sống thực tế của người dân so với tỷ giá hối đoái thông thường.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong nền kinh tế, sự khác biệt giữa 'Thu nhập cá nhân' (Personal Income) và 'Thu nhập khả dụng' (Disposable Personal Income) chủ yếu nằm ở đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các khoản chuyển nhượng từ chính phủ."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập từ tài sản và đầu tư."
+        },
+        {
+          "label": "C",
+          "content": "Các khoản thuế thu nhập cá nhân phải nộp cho chính phủ."
+        },
+        {
+          "label": "D",
+          "content": "Các khoản lãi vay mà cá nhân phải trả."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập cá nhân là tổng thu nhập mà các cá nhân nhận được từ mọi nguồn. Để chuyển từ thu nhập cá nhân sang thu nhập khả dụng, ta phải trừ đi các khoản thuế trực thu (thuế thu nhập cá nhân) và các khoản nộp bắt buộc khác mà cá nhân phải trả cho nhà nước.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "36ee53aa-9425-48ae-96c7-f2ee645553b8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:41:01.405365Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

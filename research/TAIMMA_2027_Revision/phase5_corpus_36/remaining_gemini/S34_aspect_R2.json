@@ -1,0 +1,136 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng với kỳ hạn phụ thuộc vào thời hạn hiệu lực của thẻ. - Thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền - Thẻ tín dụng mất phí cao khi rút tiền mặt - Chủ thẻ có thể thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư trong hóa đơn tuy nhiên, phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo. 2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép\n\ndụng nội địa không nhiều ngân hàng cung cấp, và mức phí thường niên cũng như một số mức phí khác rẻ hơn, điều kiện tạo lập thẻ cũng không đòi hỏi cao như đối với thẻ tín dụng quốc tế. Ví dụ: Thẻ tín dụng nội địa Sacombank family, hoặc thẻ tín dụng nội địa của ACB là ACB Express. + Thẻ tín dụng quốc tế Đây là loại thẻ có thể thanh toán trong và ngoài nước, đưa đến sự thuận tiện cho khách hàng đặc biệt khi mua sắm hoặc đi du lịch ở nước ngoài. Khách"
+  },
+  "contextTokens": 253,
+  "contextSha256": "c1336ed994477bb6129fd0ce1b65c4092d329a5c947f4803dbcc5008e3ffdcdb",
+  "passages": [
+    {
+      "id": 24,
+      "page": 31
+    },
+    {
+      "id": 15,
+      "page": 30
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:29:42.306828+00:00",
+  "jobId": "eb492bb3-3623-438a-82b9-62f85e8465b4",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa thẻ tín dụng và thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng cho phép chi tiêu bằng tiền của ngân hàng, trong khi thẻ ghi nợ sử dụng tiền có sẵn trong tài khoản."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ ghi nợ có thể thanh toán quốc tế còn thẻ tín dụng thì không."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng không mất phí rút tiền mặt còn thẻ ghi nợ thì mất phí cao."
+        },
+        {
+          "label": "D",
+          "content": "Chủ thẻ ghi nợ phải chịu lãi suất khi số dư trong tài khoản không đủ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng (credit card) cấp hạn mức cho phép khách hàng chi tiêu trước trả sau, thực chất là khoản vay từ ngân hàng. Thẻ ghi nợ (debit card) yêu cầu phải có tiền sẵn trong tài khoản thanh toán mới có thể thực hiện giao dịch.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi chủ thẻ tín dụng không thanh toán toàn bộ số dư phát sinh trong hóa đơn hàng tháng, điều gì sẽ xảy ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khoản nợ còn lại sẽ được xóa bỏ hoàn toàn."
+        },
+        {
+          "label": "B",
+          "content": "Ngân hàng sẽ tự động đóng thẻ ngay lập tức."
+        },
+        {
+          "label": "C",
+          "content": "Phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo."
+        },
+        {
+          "label": "D",
+          "content": "Chủ thẻ sẽ nhận được quà tặng từ ngân hàng vì đã sử dụng một phần dư nợ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo quy định, chủ thẻ tín dụng có thể trả một phần số dư, tuy nhiên phần số dư chưa thanh toán sẽ bị tính lãi suất và cộng dồn vào dư nợ kỳ sau.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây là nhược điểm của việc rút tiền mặt bằng thẻ tín dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng không hỗ trợ chức năng rút tiền mặt tại ATM."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng bị mất phí cao khi rút tiền mặt."
+        },
+        {
+          "label": "C",
+          "content": "Rút tiền mặt bằng thẻ tín dụng sẽ được hưởng lãi suất ưu đãi 0%."
+        },
+        {
+          "label": "D",
+          "content": "Tiền mặt rút ra từ thẻ tín dụng không được tính vào hạn mức chi tiêu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Khác với thẻ ghi nợ dùng tiền của chính mình, việc rút tiền mặt bằng thẻ tín dụng được xem như một khoản vay khẩn cấp và thường chịu mức phí rất cao.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "eb492bb3-3623-438a-82b9-62f85e8465b4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 258283,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:29:44.063547Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

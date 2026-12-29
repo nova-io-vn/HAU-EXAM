@@ -1,0 +1,20 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 31,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "chung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđức xã hội. Hành vi đạo đức kinh doanh đồng nhất với hành vi đạo đức xã hội. Đạo đức xả hội chính là đạo đức kinh doanh Việc phát triển và ứng dụng những kỹ thuật và phƣơng tiện sản xuất mới đã tạo tiền đề thuận lợi cho việc phát triển sản xuất lớn, công nghiệp, phức tạp, mang tính chuyên môn hóa và xã hội cao. Phƣơng thức sản xuất đã làm thay đổi về bản chất mối quan hệ con ngƣời trong kinh doanh. Mỗi con ng",
+  "contextSha256": "a34b85d471348d2d045e574618ec851ce9a4df27c2744cc2a280bd0065e1c30d",
+  "contextTokens": 255,
+  "status": "PREPARED"
+}

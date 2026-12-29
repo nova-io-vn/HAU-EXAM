@@ -1,0 +1,122 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:32:09.053512+00:00",
+  "jobId": "7dc3d058-7c18-4bd5-bdf7-5a0b71a05ad1",
+  "result": [
+    {
+      "question": "Trách nhiệm bảo vệ ở lớp máy chủ trong bảo mật ứng dụng web bao gồm những nội dung nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ trong hệ thống."
+        },
+        {
+          "label": "B",
+          "content": "Kiểm tra dữ liệu đầu vào, quản lý phiên làm việc và mã hóa dữ liệu."
+        },
+        {
+          "label": "C",
+          "content": "Xác thực người dùng, trao quyền và ghi log hoạt động."
+        },
+        {
+          "label": "D",
+          "content": "Giám sát mạng, tường lửa và phát hiện xâm nhập."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật máy chủ có nhiệm vụ đảm bảo an toàn cho các thành phần nền tảng trong hệ thống, bao gồm bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ trong hệ thống, như đã trình bày trong phần 1.2.2 của tài liệu."
+    },
+    {
+      "question": "Trong bảo mật ứng dụng web, trách nhiệm bảo vệ ở lớp ứng dụng bao gồm các biện pháp nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác thực, trao quyền người dùng, quản lý phiên làm việc, kiểm tra dữ liệu đầu vào, mã hóa dữ liệu và quản lý các ngoại lệ."
+        },
+        {
+          "label": "B",
+          "content": "Cấu hình máy chủ web, cập nhật phần mềm và giám sát mạng."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng tường lửa, VPN và các thiết bị mạng an toàn."
+        },
+        {
+          "label": "D",
+          "content": "Phân tích lưu lượng mạng và phát hiện các cuộc tấn công."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật ứng dụng chịu trách nhiệm đảm bảo an toàn cho người dùng và dữ liệu, bao gồm các biện pháp như xác thực, trao quyền, quản lý phiên làm việc, kiểm tra dữ liệu đầu vào, mã hóa dữ liệu và quản lý các ngoại lệ, như đã nêu trong phần 1.2.2 của tài liệu."
+    },
+    {
+      "question": "Tại sao cần áp dụng nguyên tắc phòng vệ nhiều lớp (Defense in depth) trong bảo mật ứng dụng web, đặc biệt ở lớp máy chủ và lớp ứng dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo rằng nếu một lớp bảo mật bị vượt qua thì các lớp khác vẫn có thể bảo vệ hệ thống."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm chi phí vận hành hệ thống bảo mật."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng tốc độ xử lý của máy chủ và ứng dụng."
+        },
+        {
+          "label": "D",
+          "content": "Để đơn giản hóa việc quản lý hệ thống mạng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc phòng vệ nhiều lớp theo chiều sâu nhằm đảm bảo an toàn tối đa cho ứng dụng web bằng cách sử dụng nhiều lớp bảo mật khác nhau (mạng, máy chủ, ứng dụng). Nếu một lớp bị tấn công thành công, các lớp còn lại vẫn có thể bảo vệ hệ thống, như đã trình bày trong phần 1.2.1 và 1.2.2."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7dc3d058-7c18-4bd5-bdf7-5a0b71a05ad1",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 303003,
+    "contextCharacters": 303003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 303003
+      }
+    ],
+    "createdAt": "2026-12-28T20:33:16.834386Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

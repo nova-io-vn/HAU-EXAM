@@ -1,0 +1,130 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\n21 lý (Rules), các khâu tính toán (Calculation) và dữ liệu nghiệp vụ (BLL Data). Lớp truy nhập dữ liệu gồm các giao diện lập trình cho dữ liệu (Data API) và các thủ tục lƣu trữ (Stored Procedures) có trách nhiệm truy vấn và xử lý dữ liệu từ kho dữ liệu (Data). Hình 1.9. Kiến trúc lô gic 3 lớp của ứng dụng web Hình 1.10. Các dạng kiến trúc ứng dụng web Hình 1.10 biểu diễn các dạng kiến tr"
+  },
+  "contextTokens": 256,
+  "contextSha256": "fc81ea0b20920471b021141d9af48d03cdeda7b0e277f9fdc720184c681dce43",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 1,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:32:09.163792+00:00",
+  "jobId": "3a29f9d4-f499-4749-84e2-882fa4d176be",
+  "result": [
+    {
+      "question": "Lớp bảo mật máy chủ trong kiến trúc ứng dụng web có trách nhiệm chính là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ hạ tầng mạng và ngăn chặn các tấn công từ bên ngoài."
+        },
+        {
+          "label": "B",
+          "content": "Kiểm soát quyền truy cập và bảo vệ dữ liệu nghiệp vụ trong ứng dụng."
+        },
+        {
+          "label": "C",
+          "content": "Bảo vệ nền tảng máy chủ và đảm bảo an toàn cho hệ điều hành và các dịch vụ."
+        },
+        {
+          "label": "D",
+          "content": "Quản lý giao diện lập trình dữ liệu và thủ tục lưu trữ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật máy chủ tập trung vào việc bảo vệ nền tảng máy chủ, bao gồm hệ điều hành và các dịch vụ chạy trên máy chủ, nhằm ngăn chặn các truy cập trái phép và các mối đe dọa từ bên trong hoặc bên ngoài. Đây là lớp nằm giữa lớp bảo mật mạng (vòng ngoài) và lớp bảo mật ứng dụng (kiểm soát quyền truy cập dữ liệu)."
+    },
+    {
+      "question": "Trong lớp bảo mật ứng dụng, phương pháp nào được sử dụng chủ yếu để bảo vệ dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng tường lửa để ngăn chặn truy cập trái phép."
+        },
+        {
+          "label": "B",
+          "content": "Kiểm soát quyền truy cập thông qua xác thực và phân quyền người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Cài đặt phần mềm diệt virus trên máy chủ."
+        },
+        {
+          "label": "D",
+          "content": "Mã hóa toàn bộ dữ liệu truyền qua mạng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật ứng dụng tập trung vào việc kiểm soát quyền truy cập dữ liệu thông qua các cơ chế xác thực và phân quyền người dùng, nhằm đảm bảo chỉ những người dùng hợp lệ mới có thể truy cập và thao tác với dữ liệu nghiệp vụ."
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa lớp bảo mật mạng và lớp bảo mật máy chủ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lớp bảo mật mạng bảo vệ dữ liệu nghiệp vụ, còn lớp bảo mật máy chủ bảo vệ giao diện lập trình."
+        },
+        {
+          "label": "B",
+          "content": "Lớp bảo mật mạng thực hiện bảo vệ vòng ngoài, còn lớp bảo mật máy chủ bảo vệ nền tảng bên trong."
+        },
+        {
+          "label": "C",
+          "content": "Lớp bảo mật máy chủ chỉ kiểm soát người dùng, còn lớp bảo mật mạng kiểm soát dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Lớp bảo mật máy chủ và lớp bảo mật mạng có chức năng giống nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lớp bảo mật mạng chịu trách nhiệm bảo vệ hạ tầng mạng ở vòng ngoài, ngăn chặn các tấn công từ bên ngoài, trong khi lớp bảo mật máy chủ tập trung bảo vệ nền tảng máy chủ bên trong, bao gồm hệ điều hành và các dịch vụ, nhằm đảm bảo an toàn cho môi trường vận hành ứng dụng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3a29f9d4-f499-4749-84e2-882fa4d176be",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 303003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:33:37.320982Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 6,
+      "page": 14
+    },
+    {
+      "id": 11,
+      "page": 15
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 1: Dao động - sóng 12 Nghiệm của phƣơng trình (1-1) có dạng:       t A x 0 0 cos (1-2) Đó là phƣơng trình của dao động điều hoà của con lắc lò xo, ta cũng sẽ tìm đƣợc phƣơng trình giống nhƣ vậy cho con lắc đơn. * Các đại lượng đặc trưng của dao động điều hòa - Biên độ của dao động: max 0 x A  - Ly độ của dao động: x - Pha của dao động:      t 0 - Pha ban đầu\n\nChương 1: Dao động - sóng 13 * Phương trình dao động cơ tắt dần Phƣơng trình dao động tắt dần khác với dao động điều hoà ở chỗ có thêm lực cản của môi trƣờng. Theo định luật II Newton tra có a m v r x k F F C     ",
+  "contextSha256": "560de2412fbc3f65624caf91c7d87734034f2ea2dcc875360a3b7bca7b06bb0d",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

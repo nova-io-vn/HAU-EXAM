@@ -1,0 +1,127 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 21,
+      "page": 17
+    },
+    {
+      "id": 16,
+      "page": 16
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu\n\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có",
+  "contextSha256": "63352d64e35bc8d9a27cf784928e2648b66c437aef762d21f869edabca682b49",
+  "contextTokens": 130,
+  "status": "COMPLETED",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu\n\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có"
+  },
+  "jobId": "268944d0-e668-4e93-8ca3-fc198799ca98",
+  "result": [
+    {
+      "question": "Thang đo nào sau đây có điểm không tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có điểm không tuyệt đối (điểm gốc) nên có thể so sánh tỷ lệ giữa các trị số đo. Điều này khác với thang đo khoảng không có điểm không tuyệt đối."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thang đo thứ bậc và thang đo định danh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc có thể sắp xếp các biểu hiện theo thứ tự, còn thang đo định danh thì không"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh có điểm không tuyệt đối, còn thang đo thứ bậc không có"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc đo lường khoảng cách chính xác giữa các biểu hiện, còn thang đo định danh không đo được"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo định danh có thể so sánh tỷ lệ giữa các trị số đo, còn thang đo thứ bậc không thể"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc là loại thang đo định danh nhưng có thể sắp xếp các biểu hiện theo thứ tự (ví dụ: xếp hạng), trong khi thang đo định danh chỉ phân loại mà không có thứ tự."
+    },
+    {
+      "question": "Trong các thang đo sau, thang đo nào không thể đo lường khoảng cách chính xác giữa các biểu hiện tiêu thức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo định danh"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh chỉ dùng để phân loại các biểu hiện mà không đo được khoảng cách hay thứ tự giữa chúng, do đó không thể đo lường khoảng cách chính xác."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "268944d0-e668-4e93-8ca3-fc198799ca98",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:35:36.325601Z"
+  },
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

@@ -1,0 +1,134 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có\n\n5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "d7dd631103d77dba183776715ad2a5b0fbbbef5eeb5f2d7452f714f16fb4384a",
+  "contextTokens": 130,
+  "passages": [
+    {
+      "id": 16,
+      "page": 16
+    },
+    {
+      "id": 21,
+      "page": 17
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "25f1b28b-8f46-48b9-a90b-45cd12bfb8b0",
+  "result": [
+    {
+      "question": "Đặc điểm nào dưới đây là điểm khác biệt cốt lõi giúp phân biệt thang đo tỷ lệ so với thang đo khoảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có các khoảng cách bằng nhau giữa các đơn vị đo."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ có điểm không (0) tuyệt đối."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo tỷ lệ chỉ dùng để định danh các đối tượng."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ không thể thực hiện các phép tính nhân chia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ được coi là thang đo khoảng có thêm điểm không (0) tuyệt đối. Điểm không này cho phép chúng ta so sánh tỷ lệ giữa các giá trị (ví dụ: gấp đôi, gấp ba), điều mà thang đo khoảng không thể thực hiện chính xác.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá mức độ hài lòng về 'Làm việc nhóm' bằng thang đo Likert (từ 1 đến 5), loại thang đo này được xếp vào nhóm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo khoảng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo Likert (1-5) phản ánh mức độ tăng dần hoặc giảm dần của một tiêu chí, cho phép sắp xếp thứ tự nhưng không xác định chính xác khoảng cách giữa các mức độ là bằng nhau, do đó nó là thang đo thứ bậc.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng về mối quan hệ giữa các loại thang đo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc không bao gồm các đặc tính của thang đo định danh."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ không thể coi là một dạng của thang đo khoảng."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có sự sắp xếp thứ tự."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo định danh cho phép tính toán giá trị trung bình cộng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo thứ bậc kế thừa đặc tính phân loại của thang đo định danh (phân biệt các nhóm) và bổ sung thêm đặc tính thứ tự (xếp hạng cao thấp), do đó khẳng định C là chính xác.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "25f1b28b-8f46-48b9-a90b-45cd12bfb8b0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:01:29.319386Z"
+  },
+  "errorCode": null
+}

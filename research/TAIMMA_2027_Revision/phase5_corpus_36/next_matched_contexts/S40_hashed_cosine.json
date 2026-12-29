@@ -1,0 +1,20 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 21,
+      "page": 102
+    },
+    {
+      "id": 10,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "hàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập trung Marketing – mix Đoạn thị trƣờng 1 Đoạn thị trƣờng 2 Đoạn thị trƣờng 3 PTIT\n\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣ",
+  "contextSha256": "5fa4622d020d687cb1051efaa894321e71e667813b3eb41bbc778d97d2b6f138",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

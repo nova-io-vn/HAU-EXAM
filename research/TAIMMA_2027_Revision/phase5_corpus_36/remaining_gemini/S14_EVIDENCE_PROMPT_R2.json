@@ -1,0 +1,136 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "35819d71-8e6d-445a-b453-67005cf9c84e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nmức khấu hao hàng năm như sau: - Tỷ lệ khấu hao hàng năm của tài sản cố định theo phương pháp khấu hao đường thẳng là 20%. - Tỷ lệ khấu hao nhanh theo phương pháp số dư giảm dần bằng 20% x 2 (hệ số điều chỉnh) = 40% - Mức trích khấu hao hàng năm của tài sản cố định trên được xác định cụ thể theo bảng dưới đây: Đơn vị tính: Đồng PTIT\n\ntài sản cố định T1 : Thời gian trích khấu hao của tài sản cố định xác định theo quy định tại Phụ lục 1 ban hành kèm theo Thông tư số 203/2009/TT-BTC. PTIT"
+  },
+  "contextTokens": 160,
+  "contextSha256": "99d48c4e71270168f12ea1621d36d15abd9bf1d406d5f84595937466ac5704f8",
+  "passages": [
+    {
+      "id": 26,
+      "page": 37
+    },
+    {
+      "id": 20,
+      "page": 36
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:59:16.506014+00:00",
+  "jobId": "2b0102b5-1491-48f1-9e4a-25c59f4f97e0",
+  "result": [
+    {
+      "question": "Theo phương pháp khấu hao đường thẳng, nếu một tài sản cố định có tỷ lệ khấu hao hàng năm là 20%, thì thời gian sử dụng hữu ích của tài sản đó là bao nhiêu năm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "4 năm"
+        },
+        {
+          "label": "B",
+          "content": "5 năm"
+        },
+        {
+          "label": "C",
+          "content": "8 năm"
+        },
+        {
+          "label": "D",
+          "content": "10 năm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Trong phương pháp khấu hao đường thẳng, thời gian sử dụng được tính bằng 100% chia cho tỷ lệ khấu hao hàng năm. Với tỷ lệ 20%, thời gian là 100%/20% = 5 năm. Học liệu quy định: \"Tỷ lệ khấu hao hàng năm của tài sản cố định theo phương pháp khấu hao đường thẳng là 20%.\"",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một doanh nghiệp áp dụng phương pháp khấu hao nhanh theo số dư giảm dần cho một tài sản cố định, với hệ số điều chỉnh là 2, thì tỷ lệ khấu hao nhanh hàng năm sẽ là bao nhiêu, biết rằng tỷ lệ khấu hao đường thẳng của tài sản đó là 20%?",
+      "options": [
+        {
+          "label": "A",
+          "content": "20%"
+        },
+        {
+          "label": "B",
+          "content": "30%"
+        },
+        {
+          "label": "C",
+          "content": "40%"
+        },
+        {
+          "label": "D",
+          "content": "50%"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo quy định, tỷ lệ khấu hao nhanh bằng tỷ lệ khấu hao đường thẳng nhân với hệ số điều chỉnh. Cụ thể: 20% x 2 = 40%. Học liệu nêu rõ: \"Tỷ lệ khấu hao nhanh theo phương pháp số dư giảm dần bằng 20% x 2 (hệ số điều chỉnh) = 40%.\"",
+      "language": "VI"
+    },
+    {
+      "question": "Việc xác định thời gian trích khấu hao của tài sản cố định tại doanh nghiệp phải tuân thủ theo căn cứ pháp lý nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Theo thỏa thuận của kế toán trưởng và giám đốc"
+        },
+        {
+          "label": "B",
+          "content": "Theo quyết định của cơ quan thuế địa phương"
+        },
+        {
+          "label": "C",
+          "content": "Theo quy định tại Phụ lục 1 ban hành kèm theo Thông tư số 203/2009/TT-BTC"
+        },
+        {
+          "label": "D",
+          "content": "Theo chu kỳ kinh doanh của từng loại sản phẩm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Thời gian trích khấu hao cần dựa trên các quy định pháp luật cụ thể để đảm bảo tính thống nhất. Học liệu ghi nhận: \"Thời gian trích khấu hao của tài sản cố định xác định theo quy định tại Phụ lục 1 ban hành kèm theo Thông tư số 203/2009/TT-BTC.\"",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2b0102b5-1491-48f1-9e4a-25c59f4f97e0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 464972,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:59:19.725996Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 15,
+      "page": 29
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Đảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\n5. Cử một Ban Trung ương lâm thời...”24. Hội nghị thảo luận, tán thành ý kiến chỉ đạo của Nguyễn Ái Quốc, thông qua các văn kiện quan trọng do lãnh tụ Nguyễn Ái Quốc soạn thảo: Chánh cương vắn tắt của Đảng, Sách lược vắn tắt của Đảng, Chương trình tóm tắt của Đảng, Điều lệ vắn tắt của Đảng Cộng sản Việt Nam. Hội nghị xác định rõ tôn chỉ mục đích của Đảng: “",
+  "contextSha256": "7464c341e8d73439b623cb8c62924bcab2ce534570e3984b9eb650b25cb232d2",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

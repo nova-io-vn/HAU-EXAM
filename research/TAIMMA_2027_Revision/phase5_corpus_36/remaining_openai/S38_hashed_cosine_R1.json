@@ -1,0 +1,130 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n40 CHƢƠNG 3: KẾ HOẠCH HÓA NGUỒN NHÂN LỰC 3.1. Khái quát kế hoạch hoá nguồn nhân lực 3.1.1. Khái niệm Kế hoạch hoá nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực để đáp ứng các nhu cầu đó trong tƣơng lai. Thực chất của kế hoạch hoá nhân lực là quá trình nghiên cứu, xác định nhu cầu nguồn nhân lực, đƣa ra các chính sách và thực hiện các chƣơng trình hoạt động\n\nkế hoạch nguồn nhân lực sẽ cho thấy tất cả các bộ phận ăn khớp với nhau nhƣ thế nào. Xác định nguồn nhân lực có phù hợp với chiến lƣợc không. Và đặc biệt, nguồn nhân lực có đảm bảo đƣợc lợi thế cạnh tranh không. Thứ năm, kế hoạch hoá nguồn nhân lực là cơ sở cho các hoạt động biên chế, đào tạo và phát triển nguồn nhân lực. 3.1.3"
+  },
+  "contextTokens": 256,
+  "contextSha256": "0345988db660980e091fe008b0c5e681e15f6f602b0d0254c0fdae54c394f355",
+  "passages": [
+    {
+      "id": 1,
+      "page": 48
+    },
+    {
+      "id": 10,
+      "page": 49
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:33:13.392433+00:00",
+  "jobId": "5b572bb7-db19-4bfe-aa45-6b7809bb594e",
+  "result": [
+    {
+      "question": "Kế hoạch hóa nguồn nhân lực là gì trong tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình tuyển dụng nhân viên mới cho tổ chức."
+        },
+        {
+          "label": "B",
+          "content": "Quá trình đánh giá và xác định nhu cầu nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình đào tạo và phát triển kỹ năng cho nhân viên hiện tại."
+        },
+        {
+          "label": "D",
+          "content": "Quá trình đánh giá hiệu quả làm việc của nhân viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kế hoạch hóa nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực để đáp ứng các nhu cầu đó trong tương lai, không chỉ đơn thuần là tuyển dụng hay đào tạo."
+    },
+    {
+      "question": "Mục đích chính của kế hoạch hóa nguồn nhân lực là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đảm bảo nguồn nhân lực phù hợp với chiến lược và tạo lợi thế cạnh tranh cho tổ chức."
+        },
+        {
+          "label": "B",
+          "content": "Tăng số lượng nhân viên trong tổ chức một cách nhanh chóng."
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí đào tạo nhân viên."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường kiểm soát hành chính trong tổ chức."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Kế hoạch hóa nguồn nhân lực giúp xác định nguồn nhân lực có phù hợp với chiến lược tổ chức và đảm bảo tổ chức có lợi thế cạnh tranh trên thị trường."
+    },
+    {
+      "question": "Kế hoạch hóa nguồn nhân lực là cơ sở cho các hoạt động nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Biên chế, đào tạo và phát triển nguồn nhân lực."
+        },
+        {
+          "label": "B",
+          "content": "Tuyển dụng và sa thải nhân viên."
+        },
+        {
+          "label": "C",
+          "content": "Đánh giá hiệu quả công việc và khen thưởng."
+        },
+        {
+          "label": "D",
+          "content": "Quản lý tài chính và ngân sách nhân sự."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Kế hoạch hóa nguồn nhân lực là cơ sở để tổ chức thực hiện các hoạt động biên chế, đào tạo và phát triển nguồn nhân lực nhằm đáp ứng nhu cầu nhân lực trong tương lai."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5b572bb7-db19-4bfe-aa45-6b7809bb594e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 575780,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:33:16.524231Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

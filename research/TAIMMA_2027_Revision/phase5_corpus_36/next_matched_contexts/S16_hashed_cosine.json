@@ -1,0 +1,20 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 31,
+      "page": 139
+    },
+    {
+      "id": 19,
+      "page": 138
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "nghiệp Kiểm tra kênh tiêu thụ (Channel Control) Các kênh đƣợc kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ Thƣờng đƣợc kiểm tra bởi nhà sản xuất, mặc dù một số nhà phân phối đôi khi kiểm tra thêm Độ dài kênh Thƣờng dài, qua nhiều cấp của các trung gian độc lập Thƣờng ngắn và trực tiếp nếu không dùng trung gian, ngay cả có ngƣời trung gian. Trung gian, môi giới Dùng các dạng nhƣ: bán thƣơng mại lẻ, ngƣời giao hàng, môi giới đại lý… Có hai dạng thƣờng dùng nhất: nhà\n\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một k",
+  "contextSha256": "63b06975c999f94c8f328f3d338b73be34333e4d6c2b2af2453156d6fb5b69cb",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

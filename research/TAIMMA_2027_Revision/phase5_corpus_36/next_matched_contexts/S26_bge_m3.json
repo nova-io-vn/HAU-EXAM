@@ -1,0 +1,20 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 11,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "nhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nDo vậy thời gian trễ rất lớn, đặc biệt khi số bit của mỗi số hạng tăng lên đủ lớn. Để khắc phục nhược điểm đó người ta dùng bộ cộng nhớ nhanh hay bộ cộng nhớ nhìn trước (Fast carry hay Carry look Ahead). 2.6.2. Mạch hiệu. 2.6.2.1. Mạch bán hiệu (HS-Half Subtract) Mạch bán hiệu có 2 đầu vào: a0 là bit có trọng số nhỏ nhất của số A.",
+  "contextSha256": "9ecda9b104617432b6701cac098ce38465d1d7b5af0d79988cd8b23e9b8b1472",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

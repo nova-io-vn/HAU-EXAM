@@ -1,0 +1,130 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem\n\ndụng những loại kiểm thử nào. 2.3.5 Kiểm thử chấp nhận Kiểm thử chấp nhận là một cấp độ trong tiến trình kiểm thử phần mềm nhằm kiểm thử hệ thống về khả năng chấp nhận được. Mục tiêu của kiểm thử này là để đánh giá sự tuân thủ của hệ thống với các yêu cầu nghiệp vụ và thẩm định xem đã có thể chấp nhận để bàn giao chưa. Kiểm thử chấp nhận nhằm mục đích để chứng minh phần mềm thỏa mãn tất cả yêu cầu của khách hàng và khách hàng chấp"
+  },
+  "contextTokens": 256,
+  "contextSha256": "23656ae3e2a002571f6cdcf5479c1eb62d74c356ba000c236f751138402b289b",
+  "passages": [
+    {
+      "id": 13,
+      "page": 44
+    },
+    {
+      "id": 9,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:20:40.941329+00:00",
+  "jobId": "17705061-23d2-4e60-afd3-a217aab52134",
+  "result": [
+    {
+      "question": "Theo định nghĩa của IEEE (1990), rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Một quá trình kiểm thử tự động để phát hiện lỗi trong phần mềm."
+        },
+        {
+          "label": "B",
+          "content": "Một quá trình hoặc cuộc họp đưa sản phẩm công việc tới toàn thể cá nhân tham gia dự án để lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình viết tài liệu hướng dẫn sử dụng phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Một phương pháp để đánh giá hiệu suất của phần mềm trong môi trường thực tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa của IEEE (1990), rà soát là quá trình hoặc cuộc họp trong đó sản phẩm công việc được đưa tới toàn thể cá nhân tham gia dự án, giám đốc, người dùng, khách hàng và các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+    },
+    {
+      "question": "Mục tiêu chính của hoạt động rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát hiện và sửa lỗi phần mềm trước khi bàn giao."
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá và lấy ý kiến phê bình từ các bên liên quan để cải thiện sản phẩm công việc."
+        },
+        {
+          "label": "C",
+          "content": "Tối ưu hóa hiệu suất phần mềm trong môi trường vận hành."
+        },
+        {
+          "label": "D",
+          "content": "Đào tạo người dùng cuối về cách sử dụng phần mềm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu của rà soát là để thu thập ý kiến phê bình và phê chuẩn từ các bên liên quan nhằm nâng cao chất lượng sản phẩm công việc trước khi chuyển sang giai đoạn tiếp theo."
+    },
+    {
+      "question": "Phương pháp nào sau đây thường được sử dụng trong quá trình rà soát tài liệu phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kiểm thử tự động bằng công cụ phần mềm."
+        },
+        {
+          "label": "B",
+          "content": "Xem xét tài liệu bởi các thành viên dự án và các bên liên quan."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích hiệu suất hệ thống bằng phần mềm chuyên dụng."
+        },
+        {
+          "label": "D",
+          "content": "Đào tạo và hướng dẫn sử dụng phần mềm cho khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Một số phương pháp rà soát tài liệu bao gồm việc xem xét lại tài liệu bởi các thành viên dự án, giám đốc, người dùng và các bên liên quan nhằm phát hiện lỗi và cải thiện chất lượng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "17705061-23d2-4e60-afd3-a217aab52134",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 319082,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:21:51.031470Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 1,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\n21 lý (Rules), các khâu tính toán (Calculation) và dữ liệu nghiệp vụ (BLL Data). Lớp truy nhập dữ liệu gồm các giao diện lập trình cho dữ liệu (Data API) và các thủ tục lƣu trữ (Stored Procedures) có trách nhiệm truy vấn và xử lý dữ liệu từ kho dữ liệu (Data). Hình 1.9. Kiến trúc lô gic 3 lớp của ứng dụng web Hình 1.10. Các dạng kiến trúc ứng dụng web Hình 1.10 biểu diễn các dạng kiến tr",
+  "contextSha256": "fc81ea0b20920471b021141d9af48d03cdeda7b0e277f9fdc720184c681dce43",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

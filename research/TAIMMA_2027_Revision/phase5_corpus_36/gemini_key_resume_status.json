@@ -1,0 +1,94 @@
+{
+  "stage": "COMPLETE",
+  "updatedAt": "2026-12-29T10:59:17.703525+00:00",
+  "conditions": {
+    "OPENAI": {
+      "FULL_DOCUMENT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "NO_CONTEXT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "aspect": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "bge_m3": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "bm25_vi": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "hashed_cosine": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "hybrid_rrf60": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "EVIDENCE_PROMPT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      }
+    },
+    "GEMINI": {
+      "aspect": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "bge_m3": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "bm25_vi": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "FULL_DOCUMENT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "hashed_cosine": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "hybrid_rrf60": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "NO_CONTEXT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      },
+      "EVIDENCE_PROMPT": {
+        "submitted": 108,
+        "complete": 108,
+        "returned": 324
+      }
+    }
+  },
+  "missingQuestions": {
+    "OPENAI": 0,
+    "GEMINI": 0
+  }
+}

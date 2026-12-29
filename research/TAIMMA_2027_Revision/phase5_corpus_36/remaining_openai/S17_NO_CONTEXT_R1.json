@@ -1,0 +1,115 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:15:47.133876+00:00",
+  "jobId": "88cfeff9-3fb4-4051-8595-5adec1e6d6fa",
+  "result": [
+    {
+      "question": "Ý nghĩa quan trọng nhất của Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định rõ mục tiêu cách mạng giải phóng dân tộc."
+        },
+        {
+          "label": "B",
+          "content": "Đề ra kế hoạch phát triển kinh tế xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Thành lập chính quyền mới sau cách mạng."
+        },
+        {
+          "label": "D",
+          "content": "Tuyên bố độc lập và chủ quyền quốc gia."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên của Đảng xác định rõ mục tiêu cách mạng là giải phóng dân tộc khỏi ách thống trị của thực dân, tạo tiền đề cho các bước phát triển cách mạng tiếp theo."
+    },
+    {
+      "question": "Cương lĩnh chính trị đầu tiên đã thể hiện quan điểm nào về liên minh giai cấp trong cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Liên minh công-nông là nền tảng của cách mạng."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung vào giai cấp công nhân."
+        },
+        {
+          "label": "C",
+          "content": "Phát động liên minh giữa các tầng lớp trí thức."
+        },
+        {
+          "label": "D",
+          "content": "Không đề cập đến liên minh giai cấp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh nhấn mạnh vai trò của liên minh công-nông như lực lượng chủ đạo trong cuộc cách mạng giải phóng dân tộc và xây dựng xã hội mới."
+    },
+    {
+      "question": "Theo Cương lĩnh chính trị đầu tiên, nhiệm vụ cách mạng trước mắt của Đảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh đổ đế quốc và phong kiến, giành độc lập dân tộc."
+        },
+        {
+          "label": "B",
+          "content": "Xây dựng chủ nghĩa xã hội ngay lập tức."
+        },
+        {
+          "label": "C",
+          "content": "Phát triển công nghiệp nặng và nông nghiệp hiện đại."
+        },
+        {
+          "label": "D",
+          "content": "Tổ chức các phong trào văn hóa và giáo dục."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh xác định nhiệm vụ trước mắt là đánh đổ ách thống trị của đế quốc và phong kiến để giành độc lập dân tộc, tạo điều kiện cho các bước phát triển tiếp theo."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "88cfeff9-3fb4-4051-8595-5adec1e6d6fa",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:16:14.031903Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

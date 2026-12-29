@@ -1,0 +1,136 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nVolume test: Volume test thực hiện kiểm thử phần mềm khi kích thước dữ liệu phần mềm lớn để kiểm tra hiệu năng của phần mềm. Thông thường, khi phát triển phần mềm và test chức năng, ta chỉ dùng một lượng dữ liệu nhỏ. Tuy nhiên, khi sử dụng phần mềm trong thực tế, dữ liệu sẽ được thêm dần và trở lên lớn hơn rất nhiều. Hiệu năng của phần mềm thường bị giảm trong tình huống này, đặc biệt là với các chức năng xuất báo cáo hay khi các file dữ liệu và bảng chính được\n\nthủ tục và qui ước. o Để phê chuẩn sản phẩm của phân tích hoặc thiết kế. Mục đích gián tiếp: o Nơi họp mặt không chính thức để trao đổi về những kiến thức chuyên môn. o Ghi lại những lỗi phân tích và thiết kế sẽ hỗ trợ một cơ sở cho những hoạt động sửa chữa lỗi trong tương lai. 3.2 Các hình thức rà soát 3.2.1 Rà soát chính thức Rà soát thiết kế chính thức(DRs-formal Design Reviews) là rà soát duy nhất cần thiết cho việc phê duyệt sản phẩm thiết kế Rà soát thiết"
+  },
+  "contextTokens": 253,
+  "contextSha256": "cda6fbbc4c57addf3e0b76ceeda3a0d1d2eab0d514ccde34c3bcf464b1f7535e",
+  "passages": [
+    {
+      "id": 2,
+      "page": 42
+    },
+    {
+      "id": 15,
+      "page": 44
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:31:08.545932+00:00",
+  "jobId": "eecbdb1c-ba1d-4dfb-89fc-1a4aa45a9dc7",
+  "result": [
+    {
+      "question": "Mục đích chính của việc rà soát sản phẩm trong quá trình phân tích hoặc thiết kế phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để thực hiện kiểm thử hiệu năng với dữ liệu lớn."
+        },
+        {
+          "label": "B",
+          "content": "Để phê chuẩn sản phẩm của phân tích hoặc thiết kế."
+        },
+        {
+          "label": "C",
+          "content": "Để thay thế hoàn toàn cho các bước kiểm thử chức năng."
+        },
+        {
+          "label": "D",
+          "content": "Để tăng tốc độ phát triển mã nguồn phần mềm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Mục đích trực tiếp và quan trọng nhất của việc rà soát là xác nhận tính đúng đắn của các tài liệu phân tích hoặc thiết kế trước khi chuyển sang giai đoạn tiếp theo. Trích dẫn học liệu: 'Để phê chuẩn sản phẩm của phân tích hoặc thiết kế.' Điều này cho thấy rà soát là bước kiểm định cần thiết cho các tài liệu kỹ thuật.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao Volume test lại cần thiết khi phần mềm được đưa vào sử dụng thực tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì dữ liệu thực tế thường ít hơn dữ liệu dùng trong kiểm thử chức năng."
+        },
+        {
+          "label": "B",
+          "content": "Vì Volume test giúp tìm lỗi logic trong giao diện người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Vì hiệu năng của phần mềm thường bị giảm khi lượng dữ liệu lớn dần theo thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Vì Volume test giúp phê duyệt sản phẩm thiết kế chính thức."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Volume test tập trung vào việc đánh giá khả năng xử lý của hệ thống với khối lượng dữ liệu thực tế lớn. Trích dẫn học liệu: 'Hiệu năng của phần mềm thường bị giảm trong tình huống này, đặc biệt là với các chức năng xuất báo cáo hay khi các file dữ liệu và bảng chính được'. Do đó, kiểm tra hiệu năng với dữ liệu lớn là bước thiết yếu.",
+      "language": "VI"
+    },
+    {
+      "question": "Ngoài mục đích trực tiếp, hoạt động rà soát còn mang lại giá trị gián tiếp nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là nơi họp mặt không chính thức để trao đổi kiến thức chuyên môn."
+        },
+        {
+          "label": "B",
+          "content": "Là công cụ duy nhất để thay đổi yêu cầu dự án."
+        },
+        {
+          "label": "C",
+          "content": "Là quy trình bắt buộc để tăng số lượng lỗi phát hiện trong code."
+        },
+        {
+          "label": "D",
+          "content": "Là kỹ thuật chính để thực hiện kiểm thử Volume."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Bên cạnh các mục tiêu chính thức, rà soát còn đóng vai trò như một môi trường để chia sẻ kiến thức giữa các thành viên. Trích dẫn học liệu: 'Mục đích gián tiếp: o Nơi họp mặt không chính thức để trao đổi về những kiến thức chuyên môn.' Điều này minh chứng cho giá trị gắn kết và học hỏi của quy trình rà soát.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "eecbdb1c-ba1d-4dfb-89fc-1a4aa45a9dc7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 319082,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:31:10.711414Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

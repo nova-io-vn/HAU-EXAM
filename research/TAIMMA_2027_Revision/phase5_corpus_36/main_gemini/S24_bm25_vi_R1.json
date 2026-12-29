@@ -1,0 +1,134 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)\n\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 7 • Đường cong Cycloid này vềsau xuất hiện trong bài toán \"Brachistochrone\" sau. Cho hai điểm A và B sao cho điểm A cao hơn điểm B. Hãy tìm đường cong nối A với B sao cho khi ta thảmột viên bi từA, viên bi chạy theo đường cong đó (d"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "d7dda23b6c70090d3c1a76f91cdedfc6ce32e31b1223ca05a586b551991a22b7",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    },
+    {
+      "id": 1,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "608b39fc-c2e2-4e7e-9f23-fc868ffd26ec",
+  "result": [
+    {
+      "question": "Cho đường cong có phương trình y = f(x). Công thức nào sau đây được dùng để tính độ cong K(M) của đường cong tại điểm M?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K(M) = |y'| / (1 + y''^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "K(M) = |y''| / (1 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "K(M) = y'' / (1 + y'^2)^(1/2)"
+        },
+        {
+          "label": "D",
+          "content": "K(M) = |y''| / (1 + y'^2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo công thức tính độ cong của đường cong phẳng cho dưới dạng y = f(x), độ cong tại một điểm được xác định bởi công thức K(M) = |y''| / (1 + (y')^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong cho bởi phương trình tham số {x = x(t), y = y(t)}. Công thức tính độ cong K(M) tại điểm M là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "K(M) = (x'y' - x''y'') / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "K(M) = |x'y'' + y'x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "K(M) = |x'y'' - y'x''| / (x'^2 + y'^2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Đối với đường cong tham số, độ cong được tính bằng công thức sử dụng định thức của đạo hàm bậc nhất và bậc hai: K(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2).",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bài toán Brachistochrone, đường cong nào được nhắc đến là đường cong có tính chất đặc biệt khi thả một viên bi lăn từ điểm cao xuống điểm thấp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đường tròn"
+        },
+        {
+          "label": "B",
+          "content": "Đường thẳng"
+        },
+        {
+          "label": "C",
+          "content": "Đường Cycloid"
+        },
+        {
+          "label": "D",
+          "content": "Đường Parabol"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Theo tài liệu tham khảo, đường cong Cycloid xuất hiện trong bài toán Brachistochrone, mô tả đường đi ngắn nhất về thời gian cho vật rơi từ điểm A đến điểm B thấp hơn.",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "608b39fc-c2e2-4e7e-9f23-fc868ffd26ec",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:56:43.428001Z"
+  },
+  "errorCode": null
+}

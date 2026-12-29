@@ -1,0 +1,130 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "originalJobId": "789b47f2-4f00-4c22-b862-c083017fa90c",
+  "attempt": 3,
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:49:35.149425+00:00",
+  "jobId": "82900a12-0188-474f-83a6-109da6d7fb4c",
+  "result": [
+    {
+      "question": "Trong thống kê, thang đo nào được dùng để đánh số các biểu hiện cùng loại mà giữa các con số đó không có quan hệ hơn, kém?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo thứ bậc"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo định danh (hay thang đo đặt tên) dùng để định danh, phân loại các đối tượng. Trong thang đo này, các con số chỉ mang tính chất nhãn dán, không mang ý nghĩa về giá trị hay thứ tự, ví dụ: đánh số 1 cho nam và 2 cho nữ.",
+      "language": "VI"
+    },
+    {
+      "question": "Loại thang đo nào có các khoảng cách đều nhau, cho phép thực hiện các phép tính cộng, trừ và tính được số bình quân, phương sai?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo khoảng là thang đo thứ bậc có các khoảng cách đều nhau. Với thang đo này, việc cộng trừ các con số có ý nghĩa và có thể tính được các đặc trưng chung như số bình quân, phương sai.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào phân biệt thang đo tỷ lệ với thang đo khoảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có khoảng cách giữa các giá trị đều nhau."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ có điểm không (0) tuyệt đối."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo tỷ lệ không thể thực hiện phép nhân, chia."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ chỉ dùng để sắp xếp thứ bậc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có thêm một điểm không (0) tuyệt đối. Điểm 0 này cho phép so sánh tỷ lệ giữa các trị số đo và thực hiện được tất cả các phép tính toán học (cộng, trừ, nhân, chia).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "82900a12-0188-474f-83a6-109da6d7fb4c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 364510,
+    "contextCharacters": 364510,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 364510
+      }
+    ],
+    "createdAt": "2026-12-29T10:49:36.929256Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

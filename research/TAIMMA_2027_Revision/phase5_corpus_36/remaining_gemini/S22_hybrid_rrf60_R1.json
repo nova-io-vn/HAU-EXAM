@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđoạn đầu tiên của quá trình biến đổi tín hiệu tương tự sang tín hiệu số là lấy mẫu (có nghĩa là rời rạc tín hiệu tương tự theo thời gian). Do đó tần số lấy mẫu là một trong những thông số cơ bản của hệ thống kỹ thuật số. Có nhiều yếu tố quyết định việc lựa chọn tần số lấy mẫu. Tần số lấy mẫu cần được xác định sao cho hình ảnh nhận được có chất lượng cao nhất, tín hiệu truyền đi với tốc độ bit nhỏ nhất, độ rộng băng tần nhỏ nhất và\n\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu"
+  },
+  "contextTokens": 249,
+  "contextSha256": "883ef1eb481490b9cf204488b9709ad60045cda2d5fc772e1f1a465961a74729",
+  "passages": [
+    {
+      "id": 9,
+      "page": 55
+    },
+    {
+      "id": 16,
+      "page": 56
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:43:49.837149+00:00",
+  "jobId": "d31edec9-3ea6-41e3-a9be-e97be44ceee1",
+  "result": [
+    {
+      "question": "Theo nguyên lý lấy mẫu, tần số lấy mẫu của tín hiệu chói (Y) trong hệ thống video thành phần phải thỏa mãn điều kiện nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "f_saY < 2 * f_maxY"
+        },
+        {
+          "label": "B",
+          "content": "f_saY >= 2 * f_maxY"
+        },
+        {
+          "label": "C",
+          "content": "f_saY = f_maxY"
+        },
+        {
+          "label": "D",
+          "content": "f_saY <= f_maxY / 2"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Dựa trên định lý lấy mẫu (Nyquist), để đảm bảo tín hiệu số hóa có thể khôi phục lại được tín hiệu tương tự mà không bị méo dạng, tần số lấy mẫu (f_saY) phải lớn hơn hoặc bằng hai lần tần số cực đại của tín hiệu gốc (f_maxY).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong việc lựa chọn tần số lấy mẫu cho hệ thống kỹ thuật số, yếu tố nào sau đây là mục tiêu cần đạt được?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng tối đa tốc độ bit để cải thiện độ phân giải"
+        },
+        {
+          "label": "B",
+          "content": "Tăng tối đa độ rộng băng tần để truyền tải nhanh hơn"
+        },
+        {
+          "label": "C",
+          "content": "Hình ảnh chất lượng cao nhất, tốc độ bit nhỏ nhất và băng tần tối ưu"
+        },
+        {
+          "label": "D",
+          "content": "Chọn tần số lấy mẫu thấp nhất có thể bất chấp chất lượng hình ảnh"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Việc lựa chọn tần số lấy mẫu cần cân bằng giữa chất lượng hình ảnh cao nhất, đồng thời phải đảm bảo tín hiệu truyền đi với tốc độ bit nhỏ nhất và độ rộng băng tần tiết kiệm nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc lấy mẫu tín hiệu video thành phần (Component Video) lại khác biệt so với tín hiệu video tổng hợp trong quá trình số hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì tín hiệu thành phần không cần tuân thủ định lý lấy mẫu"
+        },
+        {
+          "label": "B",
+          "content": "Vì việc chọn tần số lấy mẫu của tín hiệu thành phần không chịu ảnh hưởng của sóng mang phụ"
+        },
+        {
+          "label": "C",
+          "content": "Vì tín hiệu thành phần có tốc độ bit luôn lớn hơn tín hiệu tổng hợp"
+        },
+        {
+          "label": "D",
+          "content": "Vì tín hiệu thành phần không mang đầy đủ các khuyết điểm của video tương tự"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Tài liệu chỉ rõ rằng trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, đây là điểm khác biệt quan trọng so với các phương pháp khác.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d31edec9-3ea6-41e3-a9be-e97be44ceee1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:43:52.522797Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

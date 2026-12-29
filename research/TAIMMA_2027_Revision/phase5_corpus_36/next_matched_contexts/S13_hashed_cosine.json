@@ -1,0 +1,20 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 12,
+      "page": 93
+    },
+    {
+      "id": 11,
+      "page": 93
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu trữ và quản lý kho dữ liệu o Bao gồm sự tối ƣu hóa các công việc nền tảng của cơ sở dữ liệu cũng nhƣ các công cụ phụ trợ bổ sung và các dịch vụ o Có khả năng mở rộng lớn hơn - OLAP đa chiều (Multidimensional OLAP) hay còn gọi là MOLAP PTIT\n\nnghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu",
+  "contextSha256": "9c126b726743a9aed9fa78a9524593eb014b5cca315f6bb63dff7b7425bcf636",
+  "contextTokens": 216,
+  "status": "PREPARED"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:00:45.709261+00:00",
+  "jobId": "90ce41b9-fcba-40a6-8ceb-2656a988cfa9",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây là dấu hiệu nhận biết cơ bản nhất của một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự hiện diện của số lượng lớn người dùng không quen biết nhau."
+        },
+        {
+          "label": "B",
+          "content": "Các thành viên cùng chia sẻ sở thích, mục tiêu hoặc mối quan tâm chung."
+        },
+        {
+          "label": "C",
+          "content": "Có hệ thống máy chủ vận hành liên tục 24/7."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tồn tại thông qua việc trả phí để duy trì tài khoản."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Cộng đồng trực tuyến được hình thành dựa trên sự kết nối giữa các thành viên có chung mối quan tâm, mục tiêu hoặc sở thích, đây là cốt lõi tạo nên tính bền vững của cộng đồng.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào đóng vai trò quan trọng trong việc duy trì tương tác giữa các thành viên trong một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Công cụ tìm kiếm mạnh mẽ."
+        },
+        {
+          "label": "B",
+          "content": "Việc sử dụng các quy định khắt khe và chế tài xử phạt."
+        },
+        {
+          "label": "C",
+          "content": "Các nền tảng giao tiếp, thảo luận và trao đổi thông tin thường xuyên."
+        },
+        {
+          "label": "D",
+          "content": "Yêu cầu mọi thành viên phải công khai danh tính thật."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tương tác là 'mạch máu' của cộng đồng. Các công cụ giao tiếp giúp các thành viên chia sẻ ý kiến, hỗ trợ nhau và củng cố mối quan hệ trong không gian mạng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nói về đặc điểm của cộng đồng trực tuyến, phát biểu nào sau đây là chính xác nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cộng đồng trực tuyến chỉ tồn tại trên các trang mạng xã hội lớn."
+        },
+        {
+          "label": "B",
+          "content": "Cộng đồng trực tuyến không bị giới hạn bởi không gian địa lý và thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Các thành viên phải gặp mặt trực tiếp ít nhất một lần để duy trì cộng đồng."
+        },
+        {
+          "label": "D",
+          "content": "Cộng đồng trực tuyến luôn luôn miễn phí cho người dùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Ưu điểm lớn nhất của cộng đồng trực tuyến là khả năng xóa bỏ rào cản địa lý, cho phép những người ở cách xa nhau vẫn có thể kết nối và trao đổi thông tin bất cứ lúc nào.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "90ce41b9-fcba-40a6-8ceb-2656a988cfa9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:00:45.761676Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

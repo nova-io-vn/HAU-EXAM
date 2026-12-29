@@ -1,0 +1,130 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54"
+  },
+  "attempt": 2,
+  "originalJobId": "824c3b53-9a18-46e7-8dcd-d37011d5a825",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:10:31.596332+00:00",
+  "jobId": "fc111201-8bdf-4daf-b769-a8a845d08526",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (Yd) của hộ gia đình được xác định bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Yd = Thu nhập quốc dân (NI) - Thuế thu nhập cá nhân"
+        },
+        {
+          "label": "B",
+          "content": "Yd = Thu nhập cá nhân (PI) - Thuế cá nhân và các khoản phí, lệ phí"
+        },
+        {
+          "label": "C",
+          "content": "Yd = Thu nhập quốc gia (GNI) - Khấu hao"
+        },
+        {
+          "label": "D",
+          "content": "Yd = Sản phẩm quốc dân ròng (NNP) - Thuế gián thu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Theo bài giảng, thu nhập khả dụng (Yd hay DI) là phần thu nhập thực tế mà dân chúng có toàn quyền sử dụng cho mục đích cá nhân sau khi đã thực hiện nghĩa vụ đóng thuế cá nhân và các khoản phí, lệ phí. Công thức là Yd = PI – Thuế cá nhân.",
+      "language": "VI"
+    },
+    {
+      "question": "Chỉ tiêu nào sau đây thường được sử dụng để đánh giá và so sánh mức sống giữa các quốc gia một cách chính xác hơn về khả năng mua sắm hàng hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ tăng trưởng GDP thực tế"
+        },
+        {
+          "label": "B",
+          "content": "Tổng sản phẩm quốc nội (GDP) tính bằng đô la Mỹ"
+        },
+        {
+          "label": "C",
+          "content": "Ngang bằng sức mua (PPP - Purchasing Power Parity)"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ số giảm phát GDP (GDP deflator)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Ngang bằng sức mua (PPP) là chỉ tiêu giúp đánh giá chính xác hơn mức độ giàu nghèo và mức sống vì nó tính đến sự khác biệt về mức giá hàng hóa và dịch vụ giữa các quốc gia, thay vì chỉ đơn thuần quy đổi GDP sang một đơn vị tiền tệ chung.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao Thu nhập cá nhân (PI) thường nhỏ hơn Thu nhập quốc dân (NI)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì PI đã trừ đi lợi nhuận không chia và các khoản trích nộp ngân sách của doanh nghiệp"
+        },
+        {
+          "label": "B",
+          "content": "Vì PI bao gồm cả thuế thu nhập doanh nghiệp"
+        },
+        {
+          "label": "C",
+          "content": "Vì PI không bao gồm các khoản chi chuyển nhượng từ chính phủ"
+        },
+        {
+          "label": "D",
+          "content": "Vì PI chỉ bao gồm thu nhập từ lao động mà không bao gồm thu nhập từ tài sản"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập cá nhân (PI) là phần thu nhập các cá nhân thực tế nhận được. Vì doanh nghiệp không chia hết lợi nhuận cho cổ đông mà phải giữ lại một phần để tái đầu tư hoặc nộp ngân sách, nên PI được tính bằng cách lấy NI trừ đi các khoản này và cộng thêm các khoản chi chuyển nhượng của chính phủ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fc111201-8bdf-4daf-b769-a8a845d08526",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 349134,
+    "contextCharacters": 349134,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 349134
+      }
+    ],
+    "createdAt": "2026-12-29T07:10:33.618314Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

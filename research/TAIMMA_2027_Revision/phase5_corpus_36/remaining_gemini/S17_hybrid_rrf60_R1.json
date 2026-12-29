@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nSự ra đời của ba tổ chức cộng sản khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản. Tuy nhiên, sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, dẫn tới sự ra đời của Đảng (3/1930)."
+  },
+  "contextTokens": 108,
+  "contextSha256": "3c435b417d6443202ec122ac656121e03f3214ecd5c5ef7967b0f7fac52af0b2",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 2,
+      "paragraph": 81
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:34:21.204774+00:00",
+  "jobId": "ef009d62-5bf4-47c5-8211-95e7c0d68b56",
+  "result": [
+    {
+      "question": "Vì sao sự ra đời của Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) được đánh giá là phản ánh đúng quy luật khách quan của xã hội Việt Nam lúc bấy giờ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì Cương lĩnh khẳng định vai trò lãnh đạo duy nhất của giai cấp tư sản."
+        },
+        {
+          "label": "B",
+          "content": "Vì Cương lĩnh xác định đúng mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Vì Cương lĩnh chỉ tập trung vào việc giải quyết mâu thuẫn giữa giai cấp vô sản và tư sản."
+        },
+        {
+          "label": "D",
+          "content": "Vì Cương lĩnh lấy cách mạng ruộng đất làm mục tiêu duy nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên đã xác định con đường cách mạng Việt Nam là làm cách mạng tư sản dân quyền và cách mạng thổ địa để đi tới xã hội cộng sản, phản ánh đúng quy luật khách quan của xã hội thuộc địa nửa phong kiến.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự ra đời của ba tổ chức cộng sản trong năm 1929 tại Việt Nam khẳng định điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phong trào yêu nước đang đi theo khuynh hướng phong kiến."
+        },
+        {
+          "label": "B",
+          "content": "Sự phát triển về chất của phong trào yêu nước theo khuynh hướng vô sản."
+        },
+        {
+          "label": "C",
+          "content": "Giai cấp vô sản Việt Nam đã hoàn toàn nắm được quyền lãnh đạo cách mạng."
+        },
+        {
+          "label": "D",
+          "content": "Cách mạng Việt Nam đã kết thúc thắng lợi giai đoạn vận động cứu nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Sự xuất hiện của ba tổ chức cộng sản cho thấy khuynh hướng cách mạng vô sản đã chiếm ưu thế, khẳng định bước phát triển về chất của phong trào yêu nước Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây là nguyên nhân trực tiếp dẫn tới yêu cầu phải hợp nhất các tổ chức cộng sản thành một Đảng duy nhất vào tháng 3/1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự đàn áp khốc liệt của thực dân Pháp đối với các tổ chức yêu nước."
+        },
+        {
+          "label": "B",
+          "content": "Sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước."
+        },
+        {
+          "label": "C",
+          "content": "Sự chỉ đạo trực tiếp từ Quốc tế Cộng sản về việc giải tán các tổ chức cộng sản."
+        },
+        {
+          "label": "D",
+          "content": "Nhu cầu cần phải liên minh với các đảng phái tư sản để chống Pháp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Sự tồn tại phân tán và thiếu thống nhất của ba tổ chức cộng sản đã gây trở ngại cho phong trào cách mạng, dẫn đến yêu cầu cấp thiết phải hợp nhất thành một tổ chức duy nhất là Đảng Cộng sản Việt Nam.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ef009d62-5bf4-47c5-8211-95e7c0d68b56",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:37:31.607595Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

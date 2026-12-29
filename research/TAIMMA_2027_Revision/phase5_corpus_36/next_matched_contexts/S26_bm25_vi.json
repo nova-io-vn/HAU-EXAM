@@ -1,0 +1,20 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 8,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "nhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\n67 Nếu Ci = 0 thì FA trở thành HA. 2.6.1.3. Bộ cộng song song 4 bit. Giả sử, có hai số nhị phân 4 bit A và B. Trong đó: 3 2 1 0 A A .A .A .A  3 2 1 0 B B .B .B .B  Hình 2. 45. Bộ cộng song song 4 bit. Với A0, B",
+  "contextSha256": "460793fe7011161636d10c1f9579fa2e2a6bdd86592985482f9c74d65b26e519",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

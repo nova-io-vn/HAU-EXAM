@@ -1,0 +1,121 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:47:16.428540+00:00",
+  "jobId": "868e5737-75c2-451b-86ba-2bdd408cfcfe",
+  "result": [
+    {
+      "question": "Trong quy trình kế hoạch hóa nguồn nhân lực, bước nào đóng vai trò quan trọng nhất để xác định khoảng cách giữa cung và cầu nhân lực?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dự báo nhu cầu nhân lực trong tương lai"
+        },
+        {
+          "label": "B",
+          "content": "Phân tích nguồn nhân lực hiện tại của tổ chức"
+        },
+        {
+          "label": "C",
+          "content": "So sánh cung và cầu nhân lực"
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng các chương trình hành động và điều chỉnh"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Bước so sánh cung và cầu nhân lực là bước cốt lõi để xác định xem tổ chức đang bị dư thừa hay thiếu hụt nhân sự, từ đó làm cơ sở cho các quyết định nhân sự tiếp theo.",
+      "language": "VI"
+    },
+    {
+      "question": "Phương pháp dự báo nhu cầu nhân lực nào dựa trên ý kiến của những người quản lý trực tiếp về nhu cầu nhân sự trong tương lai của bộ phận họ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp Delphi"
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp ước lượng từ dưới lên (Bottom-up approach)"
+        },
+        {
+          "label": "C",
+          "content": "Phân tích xu hướng (Trend analysis)"
+        },
+        {
+          "label": "D",
+          "content": "Phân tích hồi quy"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Phương pháp ước lượng từ dưới lên dựa trên kinh nghiệm và thông tin của những người quản lý cấp cơ sở, những người hiểu rõ nhất khối lượng công việc và nhu cầu tại bộ phận của mình.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi dự báo thấy tình trạng cung nhân lực lớn hơn cầu nhân lực trong dài hạn, giải pháp nào sau đây là phù hợp nhất để giảm bớt số lượng nhân viên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tuyển dụng nhân sự mới"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường làm thêm giờ (overtime)"
+        },
+        {
+          "label": "C",
+          "content": "Khuyến khích nghỉ hưu sớm hoặc tinh giản biên chế"
+        },
+        {
+          "label": "D",
+          "content": "Thuê ngoài (outsourcing) các dịch vụ bổ trợ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Khi cung vượt quá cầu, doanh nghiệp cần giảm bớt nhân lực. Khuyến khích nghỉ hưu sớm hoặc tinh giản biên chế là các biện pháp chủ động để cắt giảm nhân sự một cách hợp pháp và nhân văn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "868e5737-75c2-451b-86ba-2bdd408cfcfe",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:47:16.579611Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

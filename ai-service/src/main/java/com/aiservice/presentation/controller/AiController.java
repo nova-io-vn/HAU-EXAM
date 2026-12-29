@@ -60,8 +60,9 @@ public class AiController {
 
     @GetMapping("/admin/ai/jobs")
     @org.springframework.security.access.prepost.PreAuthorize("hasRole('SYSTEM_ADMIN')")
-    public ApiResponse<?> adminJobs(@RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="20") int size) {
-        return ApiResponse.ok(jobQueries.all(page, size));
+    public ApiResponse<?> adminJobs(@RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="20") int size,
+                                    @RequestParam(defaultValue="false") boolean inProgress) {
+        return ApiResponse.ok(jobQueries.all(page, size, inProgress));
     }
 
     @PostMapping("/admin/ai/jobs/{id}/cancel")
@@ -75,6 +76,26 @@ public class AiController {
     public ResponseEntity<ApiResponse<JobView>> retry(@PathVariable UUID id,
             @RequestHeader(value = "X-Correlation-Id", required = false) UUID correlationId) {
         return accepted(JobView.from(jobs.retry(id, correlationId)));
+    }
+
+    @PostMapping("/admin/ai/jobs/{id}/pause")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('SYSTEM_ADMIN')")
+    public ApiResponse<JobView> pause(@PathVariable UUID id) {
+        return ApiResponse.ok(JobView.from(jobs.pause(id)));
+    }
+
+    @PostMapping("/admin/ai/jobs/{id}/resume")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('SYSTEM_ADMIN')")
+    public ResponseEntity<ApiResponse<JobView>> resume(@PathVariable UUID id,
+            @RequestHeader(value = "X-Correlation-Id", required = false) UUID correlationId) {
+        return accepted(JobView.from(jobs.resume(id, correlationId)));
+    }
+
+    @DeleteMapping("/admin/ai/jobs/{id}")
+    @org.springframework.security.access.prepost.PreAuthorize("hasRole('SYSTEM_ADMIN')")
+    public ApiResponse<Void> deleteJob(@PathVariable UUID id) {
+        jobs.delete(id);
+        return ApiResponse.ok(null);
     }
 
     private Object detailView(com.aiservice.application.model.AiJobViews.Detail detail) {

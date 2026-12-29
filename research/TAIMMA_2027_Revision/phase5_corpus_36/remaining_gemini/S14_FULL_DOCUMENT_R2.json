@@ -1,0 +1,128 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "35819d71-8e6d-445a-b453-67005cf9c84e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:58:51.084688+00:00",
+  "jobId": "0481daec-49b3-4766-b181-e59267e6e47a",
+  "result": [
+    {
+      "question": "Trong phương pháp khấu hao đường thẳng, công thức xác định mức trích khấu hao trung bình hàng tháng của một tài sản cố định là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mức khấu hao năm chia cho 12 tháng."
+        },
+        {
+          "label": "B",
+          "content": "Nguyên giá chia cho thời gian sử dụng ước tính."
+        },
+        {
+          "label": "C",
+          "content": "Giá trị còn lại chia cho thời gian sử dụng còn lại."
+        },
+        {
+          "label": "D",
+          "content": "Nguyên giá chia cho 12 tháng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo phương pháp khấu hao đường thẳng, doanh nghiệp trước hết xác định mức khấu hao trung bình hàng năm dựa trên nguyên giá và thời gian sử dụng, sau đó chia cho 12 để có mức khấu hao hàng tháng.",
+      "language": "VI"
+    },
+    {
+      "question": "Công ty A mua một tài sản cố định có nguyên giá 120 triệu đồng, thời gian sử dụng dự kiến là 10 năm. Mức khấu hao hàng tháng của tài sản này theo phương pháp đường thẳng là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1.200.000 đồng."
+        },
+        {
+          "label": "B",
+          "content": "1.000.000 đồng."
+        },
+        {
+          "label": "C",
+          "content": "12.000.000 đồng."
+        },
+        {
+          "label": "D",
+          "content": "10.000.000 đồng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao năm = 120.000.000 / 10 = 12.000.000 đồng/năm. Mức khấu hao tháng = 12.000.000 / 12 = 1.000.000 đồng/tháng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi một tài sản cố định được nâng cấp làm tăng thời gian sử dụng, việc tính khấu hao hàng tháng từ thời điểm đưa tài sản vào sử dụng sau nâng cấp được thực hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lấy nguyên giá ban đầu chia cho thời gian sử dụng mới."
+        },
+        {
+          "label": "B",
+          "content": "Lấy giá trị còn lại trên sổ kế toán chia cho thời gian sử dụng mới đã đánh giá lại, sau đó chia cho 12."
+        },
+        {
+          "label": "C",
+          "content": "Giữ nguyên mức khấu hao cũ cho đến khi hết thời gian sử dụng ban đầu."
+        },
+        {
+          "label": "D",
+          "content": "Lấy nguyên giá sau nâng cấp chia cho thời gian sử dụng ban đầu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo quy định, khi đánh giá lại thời gian sử dụng sau nâng cấp, kế toán lấy giá trị còn lại trên sổ kế toán chia cho thời gian sử dụng còn lại đã được xác định lại để tính mức khấu hao mới.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0481daec-49b3-4766-b181-e59267e6e47a",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 464972,
+    "contextCharacters": 464972,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 464972
+      }
+    ],
+    "createdAt": "2026-12-29T05:58:54.044630Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

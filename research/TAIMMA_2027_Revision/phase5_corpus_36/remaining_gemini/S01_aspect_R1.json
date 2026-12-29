@@ -1,0 +1,132 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:26:02.463878+00:00",
+  "jobId": "f4aa50bb-d95e-4bf0-baf1-293fd458b0ab",
+  "result": [
+    {
+      "question": "Khi chiều dài cửa sổ phân tích xấp xỉ bằng chu kỳ của dạng sóng trong tín hiệu âm hữu thanh (ví dụ: 10ms), kết quả hiển thị trên spectrogram sẽ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số cao và độ phân giải thời gian thấp."
+        },
+        {
+          "label": "B",
+          "content": "Các dải tần số (formants) được hiển thị rõ nét hơn."
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu bị làm mờ hoàn toàn trên toàn bộ trục thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải thời gian trở nên kém hơn so với cửa sổ dài."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo tài liệu, khi chiều dài cửa sổ xấp xỉ chu kỳ của dạng sóng trong các khoảng âm hữu thanh, các đặc trưng phổ như formants được hiển thị rõ nét hơn trên spectrogram.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra đối với lược đồ phổ (spectrogram) nếu chúng ta tăng chiều dài cửa sổ phân tích lên mức rất lớn so với chu kỳ tín hiệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải thời gian tăng lên đáng kể."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải tần số giảm đi."
+        },
+        {
+          "label": "C",
+          "content": "Độ phân giải thời gian giảm, làm mờ các thay đổi nhanh của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự thay đổi nào về mặt hiển thị."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc tăng chiều dài cửa sổ sẽ làm tăng độ phân giải tần số nhưng làm giảm độ phân giải thời gian, khiến các sự kiện biến đổi nhanh trong tín hiệu tiếng nói bị làm mờ.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong phân tích tín hiệu tiếng nói, tại sao việc chọn độ dài cửa sổ (ví dụ: 10ms) lại quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giảm dung lượng bộ nhớ lưu trữ tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Để đảm bảo tín hiệu là dừng trong khoảng thời gian cửa sổ đó."
+        },
+        {
+          "label": "C",
+          "content": "Để loại bỏ hoàn toàn nhiễu trắng trong tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Để chuyển đổi tín hiệu từ miền thời gian sang miền thời gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc chọn độ dài cửa sổ phù hợp giúp đảm bảo giả định tính dừng của tín hiệu tiếng nói trong khoảng thời gian ngắn đó, từ đó phân tích phổ chính xác hơn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f4aa50bb-d95e-4bf0-baf1-293fd458b0ab",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:27:34.165675Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

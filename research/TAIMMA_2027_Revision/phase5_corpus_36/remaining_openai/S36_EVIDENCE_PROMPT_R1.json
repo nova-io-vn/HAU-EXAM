@@ -1,0 +1,130 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nliên kết đơn (Single Linked List) Như ta đã biết mảng (array) là tập có thứ tự các phần tử có cùng chung một kiểu dữ liệu và được tổ chức liên tục nhau trong bộ nhớ. Ưu điểm lớn nhất của mảng là đơn giản và sử lý nhanh nhờ cơ chế tru cập phần tử trực tiếp vào các phần tử của m"
+  },
+  "contextTokens": 256,
+  "contextSha256": "525b2f42003a63eb585eac0d1f143b2a98f3d2c4a14d10cc591aa6f38c06f612",
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 8,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:30:28.442897+00:00",
+  "jobId": "2362d025-fcb5-4e99-a990-a06b76e2c683",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (LIFO) được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được thêm vào đầu tiên sẽ được lấy ra đầu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được thêm vào ngẫu nhiên sẽ được lấy ra ngẫu nhiên."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được lấy ra theo thứ tự tăng dần giá trị."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In, First Out)\" nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên. Điều này giúp ta hiểu rõ cách thức vận hành của ngăn xếp trong các phép toán."
+    },
+    {
+      "question": "Nguyên tắc hoạt động của hàng đợi (FIFO) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được thêm vào đầu tiên sẽ được lấy ra đầu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được lấy ra theo thứ tự ngẫu nhiên."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được lấy ra theo thứ tự giảm dần giá trị."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ \"Hàng đợi hoạt động theo nguyên tắc FIFO (First In, First Out)\", tức là phần tử được thêm vào đầu tiên sẽ được lấy ra đầu tiên, đảm bảo thứ tự xử lý tuần tự."
+    },
+    {
+      "question": "Trong ngăn xếp và hàng đợi, điểm khác biệt chính về cách xử lý phần tử là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp lấy phần tử đầu tiên vào, hàng đợi lấy phần tử cuối cùng vào."
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp lấy phần tử cuối cùng vào, hàng đợi lấy phần tử đầu tiên vào."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai đều lấy phần tử ngẫu nhiên."
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều lấy phần tử theo thứ tự tăng dần."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"Ngăn xếp hoạt động theo nguyên tắc LIFO\" và \"Hàng đợi hoạt động theo nguyên tắc FIFO\", nghĩa là ngăn xếp lấy phần tử cuối cùng vào ra trước, còn hàng đợi lấy phần tử đầu tiên vào ra trước, thể hiện sự khác biệt cơ bản trong cách xử lý."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2362d025-fcb5-4e99-a990-a06b76e2c683",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:30:30.436495Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

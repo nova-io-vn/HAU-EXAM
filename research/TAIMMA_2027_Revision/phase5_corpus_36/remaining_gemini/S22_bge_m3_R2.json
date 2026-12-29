@@ -1,0 +1,136 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđoạn đầu tiên của quá trình biến đổi tín hiệu tương tự sang tín hiệu số là lấy mẫu (có nghĩa là rời rạc tín hiệu tương tự theo thời gian). Do đó tần số lấy mẫu là một trong những thông số cơ bản của hệ thống kỹ thuật số. Có nhiều yếu tố quyết định việc lựa chọn tần số lấy mẫu. Tần số lấy mẫu cần được xác định sao cho hình ảnh nhận được có chất lượng cao nhất, tín hiệu truyền đi với tốc độ bit nhỏ nhất, độ rộng băng tần nhỏ nhất và\n\ncác dòng và các mành. Tần số lấy mẫu phù hợp với cấu trúc mẫu sẽ cho phép khôi phục hình ảnh tốt nhất. Do vậy, tần số lấy mẫu và cấu trúc lấy mẫu phải thích hợp theo cả ba chiều t,x,y. Có ba dạng liên kết vị trí các điểm lấy mẫu được sử dụng cho cấu trúc lấy mẫu tín hiệu video:  Cấu trúc trực giao: PTIT"
+  },
+  "contextTokens": 207,
+  "contextSha256": "282c9d9777469cfa63f3e5b1aaba93de3e4e7d6cf7dcc252ca5941634767b35a",
+  "passages": [
+    {
+      "id": 9,
+      "page": 55
+    },
+    {
+      "id": 23,
+      "page": 57
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:31:34.203990+00:00",
+  "jobId": "c9301c61-f73c-4255-8bba-ba8143c7655e",
+  "result": [
+    {
+      "question": "Trong quá trình số hóa tín hiệu video, tần số lấy mẫu đóng vai trò quan trọng như thế nào đối với các thông số truyền dẫn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp tăng tốc độ bit để cải thiện độ phân giải tối đa."
+        },
+        {
+          "label": "B",
+          "content": "Giúp đảm bảo hình ảnh chất lượng cao với tốc độ bit và băng tần nhỏ nhất."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ ảnh hưởng đến việc làm tăng độ rộng băng tần của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Không có ảnh hưởng đến chất lượng hình ảnh cuối cùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo học liệu, tần số lấy mẫu cần được lựa chọn để đạt chất lượng hình ảnh cao nhất, đồng thời tối ưu hóa tốc độ bit và độ rộng băng tần ở mức nhỏ nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn tần số lấy mẫu trong hệ thống video kỹ thuật số cần phải đảm bảo yếu tố nào về không gian và thời gian?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ cần phù hợp với chiều thời gian (t)."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ cần phù hợp với các chiều không gian (x, y)."
+        },
+        {
+          "label": "C",
+          "content": "Phải thích hợp theo cả ba chiều (t, x, y)."
+        },
+        {
+          "label": "D",
+          "content": "Tần số lấy mẫu không liên quan đến cấu trúc lấy mẫu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Học liệu khẳng định rằng tần số lấy mẫu và cấu trúc lấy mẫu phải thích hợp theo cả ba chiều t, x, y để cho phép khôi phục hình ảnh tốt nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là bước đầu tiên của quá trình biến đổi tín hiệu tương tự sang tín hiệu số trong hệ thống video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lượng tử hóa tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Mã hóa tín hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Lấy mẫu (rời rạc hóa tín hiệu theo thời gian)."
+        },
+        {
+          "label": "D",
+          "content": "Nén tín hiệu video."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Đoạn đầu tiên của quá trình biến đổi tín hiệu tương tự sang tín hiệu số chính là lấy mẫu, tức là rời rạc hóa tín hiệu tương tự theo thời gian.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c9301c61-f73c-4255-8bba-ba8143c7655e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:31:37.447793Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\ncấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và lợi nhuận. • Mặc dù tăng trưởng kinh tế không phải là một bảo đảm để giảm nghèo, nhưng nó là điều cần thiết cho duy trì xóa đói giảm nghèo về lâu dài. • Can thiệp Công nghệ thông tin truyền thông trực tiếp xoá đói giảm nghèo nhờ liên kết những người nghèo đến các thị trường và thị trường thông tin. • Can thiệp như vậy có thể dưới hình thức các chương trình của chính phủ, phi chính phủ can thiệp"
+  },
+  "contextTokens": 229,
+  "contextSha256": "26c57bf6160b42c84a05e4b3f51ed26447a452bd2596861ce9afead46f660e07",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 12,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:02:40.553060+00:00",
+  "jobId": "4bca4b27-36fe-42f7-ad4d-2b09209b11d4",
+  "result": [
+    {
+      "question": "Mối liên hệ trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông (CNTT-TT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu tư vào CNTT-TT không ảnh hưởng đến năng suất kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Có đủ bằng chứng cho thấy đầu tư vào CNTT-TT giúp tăng năng suất kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào CNTT-TT chỉ làm tăng chi phí mà không tăng năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào CNTT-TT chỉ có tác động đến các doanh nghiệp lớn, không ảnh hưởng đến năng suất chung."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Có đủ bằng chứng cho thấy sự kết nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế, giúp cải thiện hiệu quả và tăng trưởng kinh tế."
+    },
+    {
+      "question": "Việc sử dụng công nghệ thông tin truyền thông trong các doanh nghiệp vừa và nhỏ giúp cải tiến thực tiễn kinh doanh bằng cách nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng chi phí giao dịch và làm chậm quá trình quản lý hàng tồn kho."
+        },
+        {
+          "label": "B",
+          "content": "Giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ quản lý hàng tồn kho và mở rộng thị trường toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ giúp doanh nghiệp tiếp cận thị trường trong nước mà không ảnh hưởng đến năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Không có tác động rõ ràng đến hoạt động kinh doanh của doanh nghiệp vừa và nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sử dụng CNTT-TT giúp doanh nghiệp vừa và nhỏ giảm chi phí giao dịch, cải thiện thông tin liên lạc, quản lý hàng tồn kho hiệu quả và tiếp cận thị trường toàn cầu, từ đó tăng năng suất và lợi nhuận."
+    },
+    {
+      "question": "Tại sao tăng trưởng kinh tế thông qua ứng dụng CNTT-TT lại quan trọng trong việc xóa đói giảm nghèo lâu dài?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng trưởng kinh tế không liên quan đến việc xóa đói giảm nghèo."
+        },
+        {
+          "label": "B",
+          "content": "Tăng trưởng kinh tế là điều cần thiết để duy trì xóa đói giảm nghèo về lâu dài."
+        },
+        {
+          "label": "C",
+          "content": "Ứng dụng CNTT-TT chỉ giúp xóa đói giảm nghèo trong ngắn hạn mà không ảnh hưởng lâu dài."
+        },
+        {
+          "label": "D",
+          "content": "Xóa đói giảm nghèo chỉ phụ thuộc vào các chương trình phi chính phủ, không liên quan đến CNTT-TT."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mặc dù tăng trưởng kinh tế không đảm bảo giảm nghèo ngay lập tức, nhưng nó là yếu tố cần thiết để duy trì và phát triển các chương trình xóa đói giảm nghèo bền vững trong dài hạn, đặc biệt khi ứng dụng CNTT-TT giúp kết nối người nghèo với thị trường và thông tin."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4bca4b27-36fe-42f7-ad4d-2b09209b11d4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:03:21.497480Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

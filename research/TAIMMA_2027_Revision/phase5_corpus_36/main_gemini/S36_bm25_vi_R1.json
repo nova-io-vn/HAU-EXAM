@@ -1,0 +1,134 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 75 <Kiểu N> <Thành viên N>; }; Khi đó, danh sách liên kết đơn được định nghĩa như sau: struct node { Item infor"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "c2d0ddcfbb12c213e88dafb9cda8413a8e8f7fe647930e4095f7052b39186354",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 12,
+      "page": 78
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "90fb11a1-3406-4b84-baab-f17ec55a496e",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động chính của cấu trúc dữ liệu Ngăn xếp (Stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last In, Last Out)"
+        },
+        {
+          "label": "D",
+          "content": "FILO (First In, Last Out)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) là kiểu dữ liệu trừu tượng hoạt động theo nguyên tắc LIFO (Last In, First Out), nghĩa là phần tử được thêm vào sau cùng sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong cấu trúc dữ liệu Hàng đợi (Queue), phần tử nào sẽ được xử lý đầu tiên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử vừa mới được thêm vào sau cùng"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử có giá trị lớn nhất"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử đã được thêm vào trước đó sớm nhất"
+        },
+        {
+          "label": "D",
+          "content": "Phần tử nằm ở vị trí bất kỳ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) tuân thủ nguyên tắc FIFO (First In, First Out). Do đó, phần tử vào hàng đợi sớm nhất sẽ là phần tử được phục vụ hoặc lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu bạn thực hiện các thao tác sau trên một Ngăn xếp rỗng: Push(1), Push(2), Pop(), Push(3). Phần tử nào sẽ nằm trên đỉnh của ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1"
+        },
+        {
+          "label": "B",
+          "content": "2"
+        },
+        {
+          "label": "C",
+          "content": "3"
+        },
+        {
+          "label": "D",
+          "content": "Ngăn xếp rỗng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Quá trình thực hiện: Push(1) -> Stack[1]; Push(2) -> Stack[1, 2]; Pop() -> loại bỏ 2, Stack[1]; Push(3) -> Stack[1, 3]. Vậy đỉnh của ngăn xếp hiện tại là 3.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "90fb11a1-3406-4b84-baab-f17ec55a496e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:02:21.624091Z"
+  },
+  "errorCode": null
+}

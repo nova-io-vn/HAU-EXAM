@@ -1,0 +1,136 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng với kỳ hạn phụ thuộc vào thời hạn hiệu lực của thẻ. - Thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền - Thẻ tín dụng mất phí cao khi rút tiền mặt - Chủ thẻ có thể thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư trong hóa đơn tuy nhiên, phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo. 2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép\n\ndụng nội địa không nhiều ngân hàng cung cấp, và mức phí thường niên cũng như một số mức phí khác rẻ hơn, điều kiện tạo lập thẻ cũng không đòi hỏi cao như đối với thẻ tín dụng quốc tế. Ví dụ: Thẻ tín dụng nội địa Sacombank family, hoặc thẻ tín dụng nội địa của ACB là ACB Express. + Thẻ tín dụng quốc tế Đây là loại thẻ có thể thanh toán trong và ngoài nước, đưa đến sự thuận tiện cho khách hàng đặc biệt khi mua sắm hoặc đi du lịch ở nước ngoài. Khách"
+  },
+  "contextTokens": 253,
+  "contextSha256": "c1336ed994477bb6129fd0ce1b65c4092d329a5c947f4803dbcc5008e3ffdcdb",
+  "passages": [
+    {
+      "id": 24,
+      "page": 31
+    },
+    {
+      "id": 15,
+      "page": 30
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:14:45.658060+00:00",
+  "jobId": "67be42df-f8f9-445c-bf34-95787211fc65",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất về cơ chế thanh toán giữa thẻ tín dụng và thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng dùng tiền có sẵn trong tài khoản, thẻ ghi nợ dùng tiền vay ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả tiền sau, thẻ ghi nợ dùng tiền có sẵn trong tài khoản."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai loại thẻ đều sử dụng tiền vay ngân hàng với hạn mức bằng nhau."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng chỉ dùng được trong nước, thẻ ghi nợ chỉ dùng được ở nước ngoài."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng hoạt động theo cơ chế 'chi tiêu trước, trả tiền sau' dựa trên hạn mức được cấp, trong khi thẻ ghi nợ yêu cầu khách hàng phải có sẵn số dư trong tài khoản thanh toán để thực hiện giao dịch.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi sử dụng thẻ tín dụng, điều gì sẽ xảy ra nếu chủ thẻ chỉ thanh toán một phần số dư trong hóa đơn cuối tháng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần số dư còn lại sẽ được xóa bỏ tự động."
+        },
+        {
+          "label": "B",
+          "content": "Phần số dư còn lại sẽ không bị tính lãi cho đến tháng sau."
+        },
+        {
+          "label": "C",
+          "content": "Phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo."
+        },
+        {
+          "label": "D",
+          "content": "Ngân hàng sẽ ngay lập tức khóa thẻ của chủ thẻ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo nguyên tắc thẻ tín dụng, chủ thẻ có quyền trả một phần hoặc toàn bộ số dư. Tuy nhiên, nếu chỉ trả một phần, phần còn lại sẽ bị tính lãi suất và cộng dồn vào hóa đơn của tháng kế tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng khi nói về đặc điểm của thẻ tín dụng quốc tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng quốc tế không thể sử dụng để rút tiền mặt vì phí rất cao."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng quốc tế chỉ cho phép thanh toán bằng đồng nội tệ của quốc gia phát hành."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng quốc tế cho phép thanh toán cả trong và ngoài nước, rất thuận tiện khi mua sắm hoặc du lịch nước ngoài."
+        },
+        {
+          "label": "D",
+          "content": "Điều kiện mở thẻ tín dụng quốc tế đơn giản và phí thường niên thấp hơn thẻ tín dụng nội địa."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng quốc tế được thiết kế để hỗ trợ thanh toán linh hoạt trên phạm vi toàn cầu, mang lại sự thuận tiện lớn cho người dùng khi đi du lịch hoặc mua sắm quốc tế.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "67be42df-f8f9-445c-bf34-95787211fc65",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 258283,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:14:46.947517Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

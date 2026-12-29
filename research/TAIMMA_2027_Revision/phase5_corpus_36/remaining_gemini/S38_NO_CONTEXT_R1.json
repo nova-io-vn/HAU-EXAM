@@ -1,0 +1,121 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:23:23.679374+00:00",
+  "jobId": "047b8d1a-eb8c-4250-8cfd-9d6511cdfcd5",
+  "result": [
+    {
+      "question": "Trong quá trình kế hoạch hóa nguồn nhân lực, bước nào được thực hiện ngay sau khi phân tích nhu cầu nhân lực và cung nhân lực?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định mục tiêu của tổ chức"
+        },
+        {
+          "label": "B",
+          "content": "Dự báo nhu cầu nhân lực"
+        },
+        {
+          "label": "C",
+          "content": "So sánh cung và cầu để xác định khoảng cách"
+        },
+        {
+          "label": "D",
+          "content": "Đánh giá hiệu quả công tác nhân sự"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Sau khi đã dự báo được nhu cầu nhân lực và phân tích nguồn cung nhân lực hiện có, bước tiếp theo là so sánh hai yếu tố này để xác định xem tổ chức đang bị thừa hay thiếu nhân lực, từ đó đưa ra các chương trình hành động phù hợp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi kết quả dự báo cho thấy doanh nghiệp bị thiếu hụt nhân lực trong tương lai, chính sách nào sau đây là giải pháp ngắn hạn phù hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sa thải nhân viên"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường làm thêm giờ hoặc thuê nhân viên tạm thời"
+        },
+        {
+          "label": "C",
+          "content": "Chương trình đào tạo lại dài hạn"
+        },
+        {
+          "label": "D",
+          "content": "Cắt giảm chi phí tuyển dụng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Trong kế hoạch hóa nguồn nhân lực, khi thiếu hụt nhân sự tạm thời, việc tăng giờ làm hoặc sử dụng lao động tạm thời là giải pháp nhanh chóng và linh hoạt nhất để đáp ứng nhu cầu sản xuất kinh doanh mà không cần thay đổi cấu trúc nhân sự lâu dài.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây thuộc về 'Cung nhân lực bên ngoài' mà nhà quản trị cần xem xét trong kế hoạch hóa nguồn nhân lực?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỷ lệ nghỉ việc của nhân viên trong công ty"
+        },
+        {
+          "label": "B",
+          "content": "Chính sách đề bạt nội bộ của doanh nghiệp"
+        },
+        {
+          "label": "C",
+          "content": "Xu hướng biến động trên thị trường lao động và nguồn cung từ các trường đào tạo"
+        },
+        {
+          "label": "D",
+          "content": "Kỹ năng hiện tại của đội ngũ nhân viên đang làm việc"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Cung nhân lực bên ngoài bao gồm tất cả những người đang tìm kiếm việc làm trên thị trường lao động, bao gồm cả sinh viên mới tốt nghiệp, những người đang làm việc cho đối thủ cạnh tranh, và các yếu tố nhân khẩu học, kinh tế ảnh hưởng đến nguồn cung này.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "047b8d1a-eb8c-4250-8cfd-9d6511cdfcd5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:23:33.644855Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nlợi nhuận cao và có tiềm năng tăng trƣởng. 1.2.4.2. Các bước đánh giá và lựa chọn ý tưởng kinh doanh Bảng 1.4.giúp các nhà khởi sự kinh doanh đánh giá và lựa chọn ý tƣởng kinh doanh thích hợp. Các bƣớc cần tiến hành bao gồm: PTIT\n\nChương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu"
+  },
+  "contextTokens": 244,
+  "contextSha256": "b659ac000310e7fb3c7410fafe3d41d2836c66385582f9da148cf9e0253d6167",
+  "passages": [
+    {
+      "id": 16,
+      "page": 39
+    },
+    {
+      "id": 17,
+      "page": 40
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:55:14.352475+00:00",
+  "jobId": "8c861302-360b-421a-b8a3-1e3dc3d74e8c",
+  "result": [
+    {
+      "question": "Trong quy trình đánh giá và lựa chọn ý tưởng kinh doanh, bước đầu tiên cần thực hiện là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh giá các ý tưởng thông qua phương pháp cho điểm từ 0 đến 6."
+        },
+        {
+          "label": "B",
+          "content": "Liệt kê các ý tưởng kinh doanh và sắp xếp theo mức độ quan tâm."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích lợi nhuận tiềm năng của từng ý tưởng kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Lựa chọn ý tưởng có tiềm năng tăng trưởng cao nhất để triển khai ngay."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo học liệu, bước đầu tiên trong quy trình đánh giá và lựa chọn ý tưởng kinh doanh là liệt kê các ý tưởng vào cột bên trái và sắp xếp chúng theo thứ tự ưu tiên dựa trên mức độ quan tâm của người khởi sự.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện bước liệt kê ý tưởng kinh doanh, người khởi sự nên sắp xếp các ý tưởng như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sắp xếp theo thứ tự bảng chữ cái để dễ theo dõi."
+        },
+        {
+          "label": "B",
+          "content": "Sắp xếp ngẫu nhiên để tránh thiên kiến cá nhân."
+        },
+        {
+          "label": "C",
+          "content": "Sắp xếp theo mức độ quan tâm, ý tưởng quan tâm nhất đặt lên đầu."
+        },
+        {
+          "label": "D",
+          "content": "Sắp xếp theo quy mô vốn đầu tư từ thấp đến cao."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Học liệu quy định rõ tại Bước 1 là liệt kê các ý tưởng theo mức độ quan tâm và đặt ý tưởng được quan tâm nhất lên đầu danh sách.",
+      "language": "VI"
+    },
+    {
+      "question": "Phương pháp nào thường được sử dụng để đánh giá các ý tưởng kinh doanh sau khi đã được liệt kê?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp thảo luận nhóm không cấu trúc."
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí."
+        },
+        {
+          "label": "C",
+          "content": "Phương pháp phân tích SWOT tổng quát."
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp dự báo doanh thu trong 5 năm tới."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Bước 2 của quy trình đánh giá ý tưởng kinh doanh gợi ý người khởi sự sử dụng phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí đã đề ra để đánh giá tính khả thi của các ý tưởng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8c861302-360b-421a-b8a3-1e3dc3d74e8c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239910,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:55:15.866588Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

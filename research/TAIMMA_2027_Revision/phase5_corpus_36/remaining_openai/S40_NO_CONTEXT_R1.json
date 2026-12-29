@@ -1,0 +1,115 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:36:35.194985+00:00",
+  "jobId": "e7e69406-0cf7-4d88-bb1d-ce6cd0def194",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing tập trung vào một nhóm khách hàng duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Marketing với các chiến lược khác nhau cho từng phân khúc thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Marketing sử dụng cùng một chiến lược cho toàn bộ thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Marketing chỉ tập trung vào sản phẩm mà không quan tâm đến khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt là chiến lược áp dụng các chiến lược marketing khác nhau cho từng phân khúc thị trường nhằm đáp ứng nhu cầu đặc thù của từng nhóm khách hàng."
+    },
+    {
+      "question": "Ưu điểm chính của phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiết kiệm chi phí do sử dụng một chiến lược duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Tăng khả năng đáp ứng nhu cầu đa dạng của khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Dễ dàng quản lý do không cần phân biệt thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu rủi ro do tập trung vào một nhóm khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Marketing phân biệt giúp doanh nghiệp có thể tùy chỉnh sản phẩm và chiến lược cho từng phân khúc, từ đó tăng khả năng thỏa mãn nhu cầu đa dạng của khách hàng."
+    },
+    {
+      "question": "Nhược điểm của phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí marketing và quản lý cao hơn do phải áp dụng nhiều chiến lược."
+        },
+        {
+          "label": "B",
+          "content": "Khó tiếp cận khách hàng do chỉ tập trung vào một phân khúc."
+        },
+        {
+          "label": "C",
+          "content": "Không phù hợp với thị trường có nhu cầu đồng nhất."
+        },
+        {
+          "label": "D",
+          "content": "Dễ bị đối thủ cạnh tranh sao chép chiến lược."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Doanh nghiệp phải phát triển và thực hiện nhiều chiến lược marketing khác nhau cho từng phân khúc, dẫn đến chi phí cao hơn về mặt tài chính và quản lý."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e7e69406-0cf7-4d88-bb1d-ce6cd0def194",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:36:35.216487Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

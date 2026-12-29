@@ -1,0 +1,130 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có độ phức tạp là O(g(x) thì độ phức tạp của fn(x) là O(gn(x)). Trong đó: fn(x) = f(x).f(x)….f(x). //n lần f(x). gn(x) = g(x).g(x)…g(x).//n lần g(x) Chứng minh. Thật vậy theo giả thiết f(x) là O(g(x)) nên tồn tại hằng số C và k sao cho với mọi x>k thì\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d3a66aa78660d2a9667af90d30321532cf295ab581379442933033f1b70cb517",
+  "passages": [
+    {
+      "id": 17,
+      "page": 12
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:46:13.499398+00:00",
+  "jobId": "9151b04e-c053-44bf-9ab7-cff02528e0ef",
+  "result": [
+    {
+      "question": "Giả sử f1(x) có độ phức tạp O(g1(x)) và f2(x) có độ phức tạp O(g2(x)). Độ phức tạp của hàm f(x) = f1(x) + f2(x) được xác định như thế nào theo nguyên tắc cộng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(g1(x) + g2(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(max(g1(x), g2(x)))"
+        },
+        {
+          "label": "C",
+          "content": "O(min(g1(x), g2(x)))"
+        },
+        {
+          "label": "D",
+          "content": "O(g1(x) * g2(x))"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc cộng, nếu f1(x) có độ phức tạp O(g1(x)) và f2(x) có độ phức tạp O(g2(x)) thì độ phức tạp của f(x) = f1(x) + f2(x) là O(max(g1(x), g2(x))). Điều này bởi vì khi cộng hai hàm, độ phức tạp lớn nhất sẽ chi phối tổng thể."
+    },
+    {
+      "question": "Nếu hàm f(x) có độ phức tạp O(g(x)), thì theo nguyên tắc nhân, độ phức tạp của hàm fn(x) = f(x) lặp lại n lần là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n * g(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(g(x)^n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n + g(x))"
+        },
+        {
+          "label": "D",
+          "content": "O(g(x) / n)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc nhân, nếu f(x) có độ phức tạp O(g(x)) thì fn(x) = f(x) lặp lại n lần có độ phức tạp là O(g(x)^n). Điều này xuất phát từ việc nhân các độ phức tạp với nhau khi các hàm được thực hiện liên tiếp."
+    },
+    {
+      "question": "Trong việc xác định độ phức tạp thuật toán, giả thiết f(x) là O(g(x)) được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tồn tại hằng số C và k sao cho với mọi x > k, f(x) ≤ C * g(x)"
+        },
+        {
+          "label": "B",
+          "content": "f(x) luôn nhỏ hơn g(x) với mọi x"
+        },
+        {
+          "label": "C",
+          "content": "f(x) bằng g(x) với mọi x"
+        },
+        {
+          "label": "D",
+          "content": "f(x) lớn hơn g(x) với mọi x"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Định nghĩa độ phức tạp O lớn là tồn tại hằng số C và k sao cho với mọi x > k, f(x) ≤ C * g(x). Điều này giúp giới hạn tốc độ tăng trưởng của f(x) không vượt quá g(x) nhân với một hằng số."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9151b04e-c053-44bf-9ab7-cff02528e0ef",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:46:45.303094Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

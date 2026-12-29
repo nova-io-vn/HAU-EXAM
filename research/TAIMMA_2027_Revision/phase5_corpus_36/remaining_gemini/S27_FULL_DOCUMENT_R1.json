@@ -1,0 +1,128 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:58:22.358085+00:00",
+  "jobId": "999a76af-daa6-44d3-9990-34d18847be6b",
+  "result": [
+    {
+      "question": "Trong các nguyên tắc của đạo đức kinh doanh, tính 'Trung thực' được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc không nói dối trong giao tiếp với khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Nhất quán trong suy nghĩ, lời nói và việc làm, không làm hàng giả, hàng kém chất lượng và tuân thủ pháp luật."
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên tối đa lợi ích của doanh nghiệp bằng mọi thủ đoạn để đạt được mục tiêu."
+        },
+        {
+          "label": "D",
+          "content": "Giữ bí mật tuyệt đối về mọi thông tin kinh doanh để bảo vệ quyền lợi cá nhân của người quản lý."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tính trung thực trong đạo đức kinh doanh đòi hỏi sự liêm chính, nhất quán trong suy nghĩ, lời nói và hành động; không gian dối, không làm hàng giả, không quảng cáo sai sự thật và phải tuân thủ nghiêm ngặt các quy định của pháp luật.",
+      "language": "VI"
+    },
+    {
+      "question": "Đạo đức kinh doanh đóng vai trò gì đối với chất lượng và sự phát triển của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ làm tăng chi phí vận hành và giảm lợi nhuận trong ngắn hạn."
+        },
+        {
+          "label": "B",
+          "content": "Góp phần làm hài lòng khách hàng, tạo cam kết tận tâm của nhân viên và củng cố uy tín lâu dài cho doanh nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn vai trò của các quy định pháp luật trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Giúp doanh nghiệp tránh né được sự giám sát của các cơ quan công quyền."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh giúp nâng cao chất lượng doanh nghiệp thông qua việc làm hài lòng khách hàng, tăng sự cam kết của nhân viên, tạo ra lợi nhuận bền vững và xây dựng hình ảnh tích cực, giúp doanh nghiệp đạt được lợi thế cạnh tranh.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự khác biệt cơ bản giữa Đạo đức kinh doanh và Trách nhiệm xã hội của doanh nghiệp (CSR) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo đức kinh doanh liên quan đến các quyết định của cá nhân, còn CSR liên quan đến các nghĩa vụ đạo đức với xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Đạo đức kinh doanh chỉ áp dụng cho nhân viên, còn CSR chỉ áp dụng cho người quản lý."
+        },
+        {
+          "label": "C",
+          "content": "Không có sự khác biệt, hai khái niệm hoàn toàn đồng nhất."
+        },
+        {
+          "label": "D",
+          "content": "Đạo đức kinh doanh là các tiêu chuẩn bắt buộc của pháp luật, CSR là các tiêu chuẩn tự nguyện."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh là tập hợp các giá trị và nguyên tắc chỉ đạo hành vi trong kinh doanh (xuất phát từ bên trong), trong khi trách nhiệm xã hội quan tâm đến hậu quả và nghĩa vụ của doanh nghiệp đối với xã hội (xuất phát từ bên ngoài).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "999a76af-daa6-44d3-9990-34d18847be6b",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 533478,
+    "contextCharacters": 533478,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 533478
+      }
+    ],
+    "createdAt": "2026-12-29T04:58:25.201488Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,132 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:52:35.325427+00:00",
+  "jobId": "884802c1-2a7d-4331-ab45-152e1c09800d",
+  "result": [
+    {
+      "question": "Khi sử dụng cửa sổ phân tích có chiều dài ngắn (ví dụ: 10ms) trong việc xây dựng lược đồ phổ (spectrogram) của tín hiệu tiếng nói, hiện tượng nào sau đây thường xảy ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số tốt nhưng độ phân giải thời gian kém."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian tốt nhưng độ phân giải tần số kém."
+        },
+        {
+          "label": "C",
+          "content": "Cả độ phân giải thời gian và tần số đều không bị ảnh hưởng."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu bị triệt tiêu hoàn toàn trên phổ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Cửa sổ ngắn giúp theo dõi các thay đổi nhanh của tín hiệu theo thời gian (độ phân giải thời gian tốt), nhưng theo nguyên lý bất định, điều này làm giảm khả năng phân tách các thành phần tần số gần nhau (độ phân giải tần số kém).",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc chọn chiều dài cửa sổ xấp xỉ chu kỳ của dạng sóng (khoảng 10ms đối với âm hữu thanh) lại quan trọng trong phân tích spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để làm cho spectrogram trông mượt mà hơn về mặt thị giác."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm bớt dung lượng lưu trữ của tín hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Để tối ưu hóa sự cân bằng giữa độ phân giải thời gian và độ phân giải tần số, giúp làm rõ các đặc trưng của âm hữu thanh."
+        },
+        {
+          "label": "D",
+          "content": "Để loại bỏ hoàn toàn các thành phần tiếng ồn có tần số cao."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc chọn chiều dài cửa sổ phù hợp với chu kỳ cơ bản của âm hữu thanh giúp biểu diễn chính xác các cấu trúc phổ (formant) trong khi vẫn đảm bảo bắt được các thay đổi trong diễn biến âm thanh theo thời gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu tăng chiều dài cửa sổ phân tích trong lược đồ spectrogram, kết quả thu được sẽ có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số tăng lên nhưng các chi tiết thời gian bị làm mờ."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian tăng lên nhưng độ phân giải tần số bị làm mờ."
+        },
+        {
+          "label": "C",
+          "content": "Làm cho spectrogram bị nhiễu nhiều hơn ở dải tần số thấp."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự thay đổi nào về độ phân giải trên lược đồ phổ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Trong phân tích tín hiệu, tăng chiều dài cửa sổ (cửa sổ dài) giúp thu thập được nhiều mẫu hơn, dẫn đến độ phân giải tần số cao hơn, tuy nhiên lại làm giảm khả năng quan sát các sự kiện thay đổi nhanh trong miền thời gian (bị làm mờ theo thời gian).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "884802c1-2a7d-4331-ab45-152e1c09800d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:52:37.398525Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

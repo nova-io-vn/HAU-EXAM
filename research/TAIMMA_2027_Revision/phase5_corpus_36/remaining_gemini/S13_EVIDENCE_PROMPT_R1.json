@@ -1,0 +1,136 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "4ba3e75b-625f-4980-b8cb-e396cff34cc0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\nmô hình sau đây: o Mô hình thác nƣớc (Waterfall): trong đó việc phân tích cấu trúc và hệ thống đƣợc thực hiện từng bƣớc một trƣớc khi tiến hành bƣớc kế tiếp. o Mô hình xoắn ốc (Spiral): xây dựng thêm các chức năng một cách nhanh chóng, sửa đổi nhanh, thích ứng kịp thời với thiết kế và công nghệ mới. - Tiến trình thiết kế kho dữ liệu điển hình o Chọn một tiến trình kinh doanh (business process) hoặc một công"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d3e3c2b0b52bcf68acbe2e64bdf4151f0f6218b43ca8b4feca089c1dcfab0f61",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 8,
+      "page": 92
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:21:37.696450+00:00",
+  "jobId": "2ac4e659-20ea-458c-9c61-c6eda7690755",
+  "result": [
+    {
+      "question": "Theo tài liệu, kho dữ liệu ảo (Virtual Data Warehouse) được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là kho dữ liệu phụ thuộc hoàn toàn vào hệ thống quản trị cơ sở dữ liệu quan hệ."
+        },
+        {
+          "label": "B",
+          "content": "Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Là mô hình sử dụng quy trình thác nước để thiết kế hệ thống."
+        },
+        {
+          "label": "D",
+          "content": "Là kho dữ liệu độc lập với khả năng tổng hợp dữ liệu ở mọi mức độ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Tài liệu xác định kho dữ liệu ảo dựa trên cấu trúc các khung nhìn (views) từ cơ sở dữ liệu hiện có. Trích dẫn: 'Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp'. Điều này khẳng định kho dữ liệu ảo không lưu trữ dữ liệu độc lập mà truy xuất thông qua các khung nhìn của hệ thống tác nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Công nghệ ROLAP (Relational OLAP) sử dụng công cụ nào để lưu trữ dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ quản trị cơ sở dữ liệu hướng đối tượng."
+        },
+        {
+          "label": "B",
+          "content": "Các khung nhìn ảo từ hệ thống tác nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng."
+        },
+        {
+          "label": "D",
+          "content": "Mô hình xoắn ốc để tích hợp công nghệ mới."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "ROLAP được định nghĩa cụ thể về mặt hạ tầng lưu trữ trong tài liệu. Trích dẫn: 'OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng để lưu'. Điều này cho thấy ROLAP tận dụng thế mạnh của các hệ quản trị cơ sở dữ liệu quan hệ truyền thống.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nổi bật của mô hình thiết kế kho dữ liệu kiểu xoắn ốc (Spiral) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện từng bước một theo trình tự cố định."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung vào việc chọn một tiến trình kinh doanh duy nhất."
+        },
+        {
+          "label": "C",
+          "content": "Xây dựng chức năng nhanh chóng và thích ứng kịp thời với công nghệ mới."
+        },
+        {
+          "label": "D",
+          "content": "Dựa hoàn toàn vào các khung nhìn của cơ sở dữ liệu tác nghiệp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Mô hình xoắn ốc ưu tiên tính linh hoạt và tốc độ phát triển. Trích dẫn: 'Mô hình xoắn ốc (Spiral): xây dựng thêm các chức năng một cách nhanh chóng, sửa đổi nhanh, thích ứng kịp thời với thiết kế và công nghệ mới'. Sự khác biệt này đối lập với mô hình thác nước vốn yêu cầu thực hiện từng bước tuần tự.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2ac4e659-20ea-458c-9c61-c6eda7690755",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 241887,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:21:39.636498Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

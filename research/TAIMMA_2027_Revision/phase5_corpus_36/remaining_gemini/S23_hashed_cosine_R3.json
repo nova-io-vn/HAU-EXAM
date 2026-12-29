@@ -1,0 +1,136 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n2 CHƯƠNG 1: TỔNG QUAN VỀ HỆ THỐNG THÔNG TIN QUẢN LÝ Mục đích của chương: Sau khi học xong chương này, người học cần đạt được những yêu cầu sau đây: 1. Có hiểu biết cơ bản về các khái niệm: thông tin, dữ liệu, hệ thống thông tin quản lý, các bộ phận cấu thành hệ thống thông tin nói chung và hệ thống thông tin quản lý nói riêng. 2. Có kiến thức về các mức quản lý trong một tổ chức và nhu cầu thông tin hỗ trợ quá trình ra quyết định của mỗi mức.\n\nnghiệp tồn tại, phát triển bền vững và tạo được lợi thế cạnh tranh trên thị trường. Hệ thống thông tin quản lý là một công cụ đắc lực giúp các doanh nghiệp trong các nghiệp vụ, hoạt động kinh doanh, hỗ trợ việc ra quyết định của doanh nghiệp và hỗ trợ cải thiện khả năng cạnh tranh cho doanh nghiệp. Với tầm quan trọng của nó, việc trang bị những kiến thức cơ bản và toàn diện về hệ thống thông tin quản lý cho sinh viên ngành Quản trị kinh doanh trường Đại học Kinh tế -"
+  },
+  "contextTokens": 252,
+  "contextSha256": "bef36a7d99bd8c6caccd2a63f272d9c2d104f2dbee64d3db9fa6854cdc3e9c04",
+  "passages": [
+    {
+      "id": 9,
+      "page": 12
+    },
+    {
+      "id": 4,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:06:49.431053+00:00",
+  "jobId": "bf30910c-d0fa-4314-9c0b-21a39aab414b",
+  "result": [
+    {
+      "question": "Dữ liệu và thông tin khác nhau như thế nào trong bối cảnh hệ thống thông tin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu là kết quả sau khi đã xử lý, còn thông tin là các sự kiện thô chưa qua xử lý."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu là các sự kiện thô, chưa có ý nghĩa cụ thể, còn thông tin là dữ liệu đã được xử lý để trở nên có ý nghĩa."
+        },
+        {
+          "label": "C",
+          "content": "Dữ liệu và thông tin là hai khái niệm giống nhau hoàn toàn."
+        },
+        {
+          "label": "D",
+          "content": "Thông tin là dữ liệu thô, còn dữ liệu là kết quả của việc ra quyết định."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu là các dữ kiện, con số hoặc sự kiện thô chưa có ý nghĩa rõ ràng. Khi các dữ liệu này được thu thập, xử lý và sắp xếp theo một ngữ cảnh nhất định, chúng trở thành thông tin có ích cho người sử dụng.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là vai trò chính của hệ thống thông tin quản lý (MIS) đối với một doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ dùng để lưu trữ dữ liệu nhân sự của công ty."
+        },
+        {
+          "label": "B",
+          "content": "Thay thế hoàn toàn vai trò của các nhà quản lý trong việc đưa ra quyết định."
+        },
+        {
+          "label": "C",
+          "content": "Hỗ trợ các nghiệp vụ, hoạt động kinh doanh và hỗ trợ quá trình ra quyết định của doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dùng để kiểm soát chi phí sản xuất trong nhà máy."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Hệ thống thông tin quản lý (MIS) là công cụ đắc lực hỗ trợ các nghiệp vụ, hoạt động kinh doanh, giúp các nhà quản lý ra quyết định hiệu quả và cải thiện khả năng cạnh tranh của doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các cấp quản lý khác nhau trong tổ chức lại cần thông tin khác nhau?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mỗi cấp quản lý có trách nhiệm và nhu cầu hỗ trợ ra quyết định khác nhau."
+        },
+        {
+          "label": "B",
+          "content": "Vì hệ thống máy tính chỉ cung cấp được thông tin cho cấp quản lý cao nhất."
+        },
+        {
+          "label": "C",
+          "content": "Vì thông tin ở mỗi cấp quản lý được thiết kế giống hệt nhau để dễ quản lý."
+        },
+        {
+          "label": "D",
+          "content": "Vì cấp quản lý thấp không cần thông tin để thực hiện công việc."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Trong một tổ chức, mỗi mức quản lý thực hiện các vai trò khác nhau (tác nghiệp, chiến thuật, chiến lược), do đó nhu cầu về loại hình, độ chi tiết và tần suất thông tin hỗ trợ cho việc ra quyết định ở mỗi cấp là khác nhau.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bf30910c-d0fa-4314-9c0b-21a39aab414b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 403043,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:06:50.959332Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:48:20.608378+00:00",
+  "jobId": "1c633755-142e-45bd-8b41-418781195b3e",
+  "result": [
+    {
+      "question": "Việc áp dụng công nghệ thông tin (CNTT) vào quản lý doanh nghiệp giúp cải thiện năng suất kinh tế chủ yếu thông qua cơ chế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường quy mô nhân sự để xử lý dữ liệu thủ công."
+        },
+        {
+          "label": "B",
+          "content": "Tối ưu hóa quy trình làm việc và giảm thiểu lãng phí thời gian, nguồn lực."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn sự can thiệp của con người trong mọi khâu sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Tăng chi phí cố định để đẩy nhanh tiến độ sản xuất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "CNTT giúp tự động hóa các quy trình, cải thiện khả năng thu thập và phân tích dữ liệu, từ đó giúp doanh nghiệp ra quyết định nhanh chóng và giảm thiểu các thao tác thừa, trực tiếp làm tăng năng suất lao động.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là tác động tích cực của kinh tế số dựa trên nền tảng CNTT đối với thị trường lao động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gây ra sự sụt giảm tuyệt đối về số lượng việc làm trong mọi lĩnh vực."
+        },
+        {
+          "label": "B",
+          "content": "Yêu cầu người lao động chỉ cần kỹ năng chuyên môn cũ mà không cần cập nhật."
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra các mô hình kinh doanh mới và thúc đẩy nhu cầu về kỹ năng số chất lượng cao."
+        },
+        {
+          "label": "D",
+          "content": "Làm cho khoảng cách về năng suất giữa các doanh nghiệp trở nên đồng nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Công nghệ thông tin không chỉ thay thế các công việc thủ công mà còn tạo ra các ngành nghề mới, đòi hỏi người lao động phải nâng cao kỹ năng số, từ đó thúc đẩy năng suất kinh tế toàn xã hội thông qua đổi mới sáng tạo.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bối cảnh toàn cầu hóa, sự kết hợp giữa CNTT và hạ tầng logistics mang lại lợi ích gì lớn nhất cho năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm tăng chi phí vận chuyển hàng hóa quốc tế."
+        },
+        {
+          "label": "B",
+          "content": "Rút ngắn thời gian cung ứng và tối ưu hóa chuỗi giá trị toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Giảm độ phủ sóng của hàng hóa tại các thị trường xa xôi."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung hóa quyền lực quản lý tại một địa điểm duy nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Việc áp dụng CNTT (như hệ thống quản lý kho bãi, theo dõi vận đơn) giúp logistics trở nên thông minh và hiệu quả hơn, cho phép doanh nghiệp tiếp cận thị trường nhanh hơn và giảm chi phí vận hành, từ đó tăng năng suất chung.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1c633755-142e-45bd-8b41-418781195b3e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:48:20.528780Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

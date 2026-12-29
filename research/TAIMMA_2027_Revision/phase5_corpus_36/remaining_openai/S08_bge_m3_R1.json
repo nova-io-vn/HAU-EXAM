@@ -1,0 +1,130 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến tính thuần nhất 2.4.1. Định nghĩa hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính được gọi là thuần nhất khi tất cả các hệ số tự do bằng 0, nghĩa là hệ có dạng 11 1 12 2 1n n 21 1 22 2 2n n m1 1 m2 2 mn n a x\n\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                "
+  },
+  "contextTokens": 256,
+  "contextSha256": "ad2e8f2537f2309f2081979d04142b3316da3c737608faae7ee59eec2b398e0e",
+  "passages": [
+    {
+      "id": 11,
+      "page": 50
+    },
+    {
+      "id": 12,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:57:37.129882+00:00",
+  "jobId": "d2835735-6719-430d-8d4f-29eeaca5b9a6",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có dạng tổng quát như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ có tất cả các hệ số tự do bằng 0, dạng Ax = 0."
+        },
+        {
+          "label": "B",
+          "content": "Hệ có ít nhất một hệ số tự do khác 0, dạng Ax = b với b ≠ 0."
+        },
+        {
+          "label": "C",
+          "content": "Hệ có ma trận hệ số vuông và vô nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Hệ có nghiệm duy nhất x = 0."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa, hệ phương trình tuyến tính thuần nhất là hệ mà tất cả các hệ số tự do đều bằng 0, tức là hệ có dạng Ax = 0, trong đó A là ma trận hệ số và x là vector nghiệm."
+    },
+    {
+      "question": "Nếu ma trận A là ma trận vuông cấp 3 và det(A) = 0, điều gì xảy ra với nghiệm của hệ phương trình thuần nhất Ax = 0?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ chỉ có nghiệm duy nhất là nghiệm tầm thường x = 0."
+        },
+        {
+          "label": "B",
+          "content": "Hệ có vô số nghiệm khác nghiệm tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Hệ vô nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Hệ có nghiệm duy nhất x ≠ 0."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi det(A) = 0 với A là ma trận vuông cấp 3, hệ thuần nhất Ax = 0 có vô số nghiệm khác nghiệm tầm thường (x = 0). Điều này do rank(A) < 3, nên không đủ điều kiện để hệ có nghiệm duy nhất."
+    },
+    {
+      "question": "Cho hệ phương trình thuần nhất Ax = 0 với ma trận A có rank(A) = 2 và cấp của A là 3. Kết luận nào sau đây đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ có nghiệm duy nhất là nghiệm tầm thường."
+        },
+        {
+          "label": "B",
+          "content": "Hệ có vô số nghiệm, trong đó có nghiệm khác nghiệm tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Hệ vô nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Hệ có nghiệm duy nhất x = 0 và một nghiệm đặc biệt."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Vì rank(A) = 2 < 3 (cấp của ma trận), nên hệ thuần nhất Ax = 0 có vô số nghiệm, bao gồm nghiệm tầm thường và các nghiệm khác không tầm thường."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d2835735-6719-430d-8d4f-29eeaca5b9a6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:00:25.014682Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

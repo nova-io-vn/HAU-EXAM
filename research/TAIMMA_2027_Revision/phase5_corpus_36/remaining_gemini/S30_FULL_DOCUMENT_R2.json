@@ -1,0 +1,128 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:21:28.270008+00:00",
+  "jobId": "67ec4728-0dcf-4b34-bb26-ee6f45cf4c2f",
+  "result": [
+    {
+      "question": "Trong bối cảnh kinh doanh, tại sao kỹ năng lắng nghe lại đóng vai trò quan trọng trong việc giải quyết các mâu thuẫn và xung đột?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp người quản lý áp đặt ý chí của mình lên cấp dưới một cách nhanh chóng."
+        },
+        {
+          "label": "B",
+          "content": "Giúp các bên hiểu rõ vấn đề, nhu cầu của nhau và tạo không khí cởi mở để tìm tiếng nói chung."
+        },
+        {
+          "label": "C",
+          "content": "Giúp người nghe tìm ra các lỗi sai của đối phương để phản bác và giành ưu thế trong tranh luận."
+        },
+        {
+          "label": "D",
+          "content": "Giúp doanh nghiệp tiết kiệm thời gian bằng cách ngắt lời người nói khi đã nắm bắt được ý chính."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe hiệu quả không phải là để phản bác hay áp đặt, mà là để thấu hiểu quan điểm và nhu cầu của đối phương. Trong giải quyết mâu thuẫn, việc lắng nghe giúp giảm bớt sự căng thẳng, tạo không gian để các bên cùng chia sẻ và đi đến sự đồng thuận.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi xảy ra mâu thuẫn giữa các thành viên trong nhóm, việc lắng nghe hiệu quả đòi hỏi người nghe cần thực hiện điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vừa lắng nghe vừa chuẩn bị sẵn các lập luận để phản bác lại ngay khi đối phương dứt lời."
+        },
+        {
+          "label": "B",
+          "content": "Tập trung chú ý, duy trì thái độ tôn trọng và đặt câu hỏi để xác nhận lại thông tin đã hiểu."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ lắng nghe những thông tin có lợi cho quan điểm cá nhân của mình để bảo vệ chính kiến."
+        },
+        {
+          "label": "D",
+          "content": "Im lặng hoàn toàn và không phản hồi gì để tránh làm trầm trọng thêm mâu thuẫn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe hiệu quả trong giải quyết xung đột đòi hỏi sự tập trung, tôn trọng và kiểm chứng thông tin. Việc đặt câu hỏi xác nhận giúp đảm bảo người nghe đã hiểu đúng ý người nói, tránh những hiểu lầm không đáng có làm mâu thuẫn thêm trầm trọng.",
+      "language": "VI"
+    },
+    {
+      "question": "Rào cản nào sau đây thường khiến việc lắng nghe để giải quyết mâu thuẫn trong kinh doanh trở nên kém hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tâm lý muốn tìm hiểu sâu về vấn đề của đối phương."
+        },
+        {
+          "label": "B",
+          "content": "Khả năng đặt các câu hỏi mở để khuyến khích đối phương chia sẻ."
+        },
+        {
+          "label": "C",
+          "content": "Thành kiến tiêu cực hoặc tâm lý chỉ chăm chăm nghe để tìm lỗi sai nhằm phản bác đối phương."
+        },
+        {
+          "label": "D",
+          "content": "Sự kiên nhẫn dành khoảng lặng cho người nói trình bày hết bức xúc."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Thành kiến tiêu cực và tâm lý lắng nghe để phản bác (nghe một cách chủ quan) là rào cản lớn nhất. Khi người nghe đã có định kiến hoặc chỉ tập trung vào việc tìm lỗi sai của đối phương, họ sẽ không thể tiếp nhận thông tin khách quan để giải quyết mâu thuẫn một cách thấu đáo.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "67ec4728-0dcf-4b34-bb26-ee6f45cf4c2f",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 251937,
+    "contextCharacters": 251937,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 251937
+      }
+    ],
+    "createdAt": "2026-12-29T08:21:29.426738Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

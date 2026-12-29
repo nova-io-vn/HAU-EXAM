@@ -1,0 +1,115 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:41:38.678645+00:00",
+  "jobId": "8a198a3d-a561-4d92-ae2b-837c6d057aa6",
+  "result": [
+    {
+      "question": "Phân tích định lượng trong kinh doanh giúp doanh nghiệp đạt được mục tiêu nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đưa ra quyết định dựa trên dữ liệu và số liệu chính xác"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường giao tiếp nội bộ giữa các phòng ban"
+        },
+        {
+          "label": "C",
+          "content": "Phát triển kỹ năng mềm cho nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường quảng cáo trên mạng xã hội"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng giúp doanh nghiệp dựa trên các số liệu và dữ liệu cụ thể để đưa ra quyết định chính xác, giảm thiểu rủi ro và tối ưu hóa hiệu quả kinh doanh."
+    },
+    {
+      "question": "Trong quá trình phân tích định lượng, bước nào sau đây là quan trọng nhất để đảm bảo kết quả chính xác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thu thập dữ liệu chính xác và đầy đủ"
+        },
+        {
+          "label": "B",
+          "content": "Tổ chức các cuộc họp nhóm thường xuyên"
+        },
+        {
+          "label": "C",
+          "content": "Tăng ngân sách marketing"
+        },
+        {
+          "label": "D",
+          "content": "Đào tạo kỹ năng giao tiếp cho nhân viên"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu thập dữ liệu chính xác và đầy đủ là bước nền tảng trong phân tích định lượng, vì dữ liệu sai hoặc thiếu sẽ dẫn đến kết quả phân tích không chính xác và quyết định sai lầm."
+    },
+    {
+      "question": "Phân tích định lượng giúp doanh nghiệp nhận diện được điều gì trong hoạt động kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các xu hướng và mô hình trong dữ liệu kinh doanh"
+        },
+        {
+          "label": "B",
+          "content": "Mức độ hài lòng của nhân viên qua khảo sát định tính"
+        },
+        {
+          "label": "C",
+          "content": "Ý kiến của khách hàng về dịch vụ qua phỏng vấn sâu"
+        },
+        {
+          "label": "D",
+          "content": "Chiến lược truyền thông sáng tạo"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng tập trung vào việc xử lý và phân tích dữ liệu số để nhận diện các xu hướng, mô hình giúp doanh nghiệp dự báo và lập kế hoạch hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8a198a3d-a561-4d92-ae2b-837c6d057aa6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:42:31.925255Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:18:29.257013+00:00",
+  "jobId": "dc0cdb4d-517c-4fad-afc8-08f2dc41bb95",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa thẻ tín dụng (credit card) và thẻ ghi nợ (debit card) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng yêu cầu phải có tiền trong tài khoản mới được thanh toán."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước, trả tiền sau trong hạn mức được cấp."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ ghi nợ chỉ dùng được tại máy ATM, không dùng để thanh toán hóa đơn."
+        },
+        {
+          "label": "D",
+          "content": "Cả hai loại thẻ đều sử dụng tiền tiết kiệm của chủ thẻ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng hoạt động dựa trên cơ chế 'chi tiêu trước, trả tiền sau' với một hạn mức tín dụng nhất định từ ngân hàng, trong khi thẻ ghi nợ yêu cầu tài khoản phải có sẵn số dư mới có thể thực hiện giao dịch.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi sử dụng thẻ ghi nợ để thanh toán, số tiền giao dịch sẽ được trừ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Trừ trực tiếp vào hạn mức tín dụng được ngân hàng cấp."
+        },
+        {
+          "label": "B",
+          "content": "Trừ vào số tiền vay từ ngân hàng với lãi suất cao."
+        },
+        {
+          "label": "C",
+          "content": "Trừ trực tiếp vào số dư trong tài khoản thanh toán của chủ thẻ."
+        },
+        {
+          "label": "D",
+          "content": "Số tiền sẽ được cộng dồn vào hóa đơn cuối tháng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ ghi nợ (debit card) liên kết trực tiếp với tài khoản thanh toán của khách hàng, do đó mỗi khi thanh toán, tiền sẽ được trừ ngay lập tức vào số dư hiện có trong tài khoản đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây là đúng về nghĩa vụ thanh toán khi sử dụng thẻ tín dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Người dùng không cần phải trả lại số tiền đã chi tiêu cho ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Người dùng phải hoàn trả toàn bộ hoặc tối thiểu một phần dư nợ trong kỳ sao kê."
+        },
+        {
+          "label": "C",
+          "content": "Người dùng chỉ được phép trả nợ sau khi đã thanh toán đủ lãi suất định kỳ."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng tự động trừ nợ từ tiền lương của chủ thẻ mỗi tháng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Đối với thẻ tín dụng, ngân hàng sẽ gửi sao kê hàng tháng. Chủ thẻ có nghĩa vụ thanh toán ít nhất số tiền thanh toán tối thiểu trước ngày đến hạn để tránh bị phạt phí trả chậm và lãi suất quá hạn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dc0cdb4d-517c-4fad-afc8-08f2dc41bb95",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:18:29.247980Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

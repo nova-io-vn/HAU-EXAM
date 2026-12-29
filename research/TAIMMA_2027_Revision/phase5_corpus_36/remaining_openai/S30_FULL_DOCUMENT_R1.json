@@ -1,0 +1,122 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:34:47.857349+00:00",
+  "jobId": "2b8dfeab-d564-4302-b019-8f0fa3d6027e",
+  "result": [
+    {
+      "question": "Vai trò chính của kỹ năng lắng nghe trong việc giải quyết mâu thuẫn kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thu thập thông tin chính xác và hiểu rõ nguyên nhân mâu thuẫn."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ ra quyết định mà không cần tham khảo ý kiến."
+        },
+        {
+          "label": "C",
+          "content": "Giúp tránh hoàn toàn các xung đột trong kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn việc giao tiếp bằng lời nói trong doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp thu thập thông tin chính xác và hiểu rõ nguyên nhân mâu thuẫn, từ đó hỗ trợ giải quyết các xung đột hiệu quả. Việc này được nhấn mạnh trong phần lợi ích của lắng nghe trong kinh doanh, đặc biệt là trong việc giải quyết mâu thuẫn và xung đột."
+    },
+    {
+      "question": "Trong giao tiếp kinh doanh, lắng nghe hiệu quả giúp cải thiện mối quan hệ giữa các bên như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạo ra sự hiểu biết và giảm thiểu các xung đột không đáng có."
+        },
+        {
+          "label": "B",
+          "content": "Giúp các bên tránh phải trao đổi thông tin trực tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Thúc đẩy việc ra quyết định nhanh chóng mà không cần phản hồi."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các rào cản giao tiếp trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe hiệu quả giúp các bên hiểu nhau hơn, từ đó giảm thiểu các xung đột không đáng có và cải thiện mối quan hệ trong doanh nghiệp, góp phần tạo ra bầu không khí làm việc tích cực."
+    },
+    {
+      "question": "Yếu tố nào sau đây KHÔNG phải là rào cản trong quá trình lắng nghe hiệu quả trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thiếu sự quan tâm và kiên nhẫn đối với người nói."
+        },
+        {
+          "label": "B",
+          "content": "Tốc độ suy nghĩ nhanh hơn tốc độ nói của người truyền đạt."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng các câu hỏi mở để khuyến khích người nói phát triển ý tưởng."
+        },
+        {
+          "label": "D",
+          "content": "Thiếu kỹ năng quan sát các tín hiệu phi ngôn ngữ của người nói."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Sử dụng các câu hỏi mở là một kỹ năng giúp lắng nghe hiệu quả, khuyến khích người nói phát triển ý tưởng và tạo sự tương tác tích cực. Các yếu tố còn lại đều là những rào cản gây cản trở quá trình lắng nghe."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2b8dfeab-d564-4302-b019-8f0fa3d6027e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 251937,
+    "contextCharacters": 251937,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 251937
+      }
+    ],
+    "createdAt": "2026-12-28T19:34:49.023666Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

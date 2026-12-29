@@ -12,7 +12,9 @@ public final class AiJobViews {
     public record Summary(UUID jobId, String jobCode, JobType type, JobStatus status, int progress,
                           Creator creator, CatalogContext context, Integer generatedCount,
                           Instant createdAt, Instant startedAt, Instant completedAt, Instant updatedAt,
-                          Long durationSeconds, boolean possiblyStuck) { }
+                          Long durationSeconds, boolean possiblyStuck, Workload workload) { }
+    public record Workload(Integer requestedQuestions, Long documentBytes, Long inputTokensEstimate,
+                           Long outputTokensEstimate, boolean large, boolean longWaiting, boolean longRunning) { }
     public record DocumentContext(UUID id, String originalFilename, String contentType, long size, String extractedStatus) { }
     public record Detail(Summary summary, String sourceType, DocumentContext document, String description,
                          Map<String,Object> generationConfig, String provider, String model,

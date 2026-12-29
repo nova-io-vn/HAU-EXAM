@@ -1,0 +1,136 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - Vận tốc của dao động:   0 0 0 v ' sin x A t       - Gia tốc của dao động:   2 0 0 0 v'\n\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây"
+  },
+  "contextTokens": 256,
+  "contextSha256": "13634fc0fd919f4ff8b94964593c03276aee4811db228e28185e91876bd8c905",
+  "passages": [
+    {
+      "id": 7,
+      "page": 14
+    },
+    {
+      "id": 3,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:32:35.036265+00:00",
+  "jobId": "3e2b43cb-289f-4f46-83a1-9fddb8d3d6e8",
+  "result": [
+    {
+      "question": "Trong dao động điều hòa, mối liên hệ giữa tần số góc (ω), chu kỳ (T) và tần số (ν) được biểu diễn bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "T = 2πω = 1/ν"
+        },
+        {
+          "label": "B",
+          "content": "ω = 2π/T = 2πν"
+        },
+        {
+          "label": "C",
+          "content": "ν = 2πT = ω/2π"
+        },
+        {
+          "label": "D",
+          "content": "T = 2πν = 1/ω"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Theo định nghĩa trong dao động điều hòa, tần số góc ω liên hệ với chu kỳ T qua công thức ω = 2π/T và với tần số ν qua công thức ω = 2πν. Do đó, ω = 2π/T = 2πν là hệ thức đúng.",
+      "language": "VI"
+    },
+    {
+      "question": "Một vật dao động điều hòa với tần số góc ω = 10π (rad/s). Chu kỳ dao động của vật là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "0,1 s"
+        },
+        {
+          "label": "B",
+          "content": "0,2 s"
+        },
+        {
+          "label": "C",
+          "content": "0,5 s"
+        },
+        {
+          "label": "D",
+          "content": "1,0 s"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Sử dụng công thức tính chu kỳ: T = 2π/ω. Thay số ta có T = 2π / (10π) = 0,2 (s).",
+      "language": "VI"
+    },
+    {
+      "question": "Đại lượng nào sau đây cho biết giá trị của pha dao động tại thời điểm t = 0?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số góc (ω)"
+        },
+        {
+          "label": "B",
+          "content": "Biên độ (A)"
+        },
+        {
+          "label": "C",
+          "content": "Pha ban đầu (φ)"
+        },
+        {
+          "label": "D",
+          "content": "Chu kỳ (T)"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Phương trình pha của dao động là (ωt + φ). Tại thời điểm t = 0, pha của dao động bằng φ, đại lượng này được gọi là pha ban đầu của dao động.",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3e2b43cb-289f-4f46-83a1-9fddb8d3d6e8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:32:37.412666Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

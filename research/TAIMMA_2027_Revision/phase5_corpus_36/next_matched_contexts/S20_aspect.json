@@ -1,0 +1,20 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 15,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Bài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\nmột thước đo chung là giá trị, tức dùng tiền tệ để đo lường. Thứ hai, chúng ta cần phân biệt hàng hóa và dịch vụ cuối cùng và hàng hóa và dịch vụ trung gian. Hàng hóa và dịch vụ cuối cùng là những loại hàng hóa và dịch vụ mà bản thân nó không được dùng để sản xuất ra hàng hóa khác mà chỉ dùng để bán cho người tiêu dùng cuối cùng mà thôi. Trong khi đó, hàng hóa và dịch vụ trung gian là những loại hàng hóa và dịch vụ được dùng làm đầu",
+  "contextSha256": "a0e32baf95d2a3ed51efaf02bcae83d822ff81cfed26745e888a0cc600525427",
+  "contextTokens": 248,
+  "status": "PREPARED"
+}

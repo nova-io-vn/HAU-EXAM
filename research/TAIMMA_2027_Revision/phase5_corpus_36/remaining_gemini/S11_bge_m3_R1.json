@@ -1,0 +1,136 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a495f318-6b40-4646-be3e-a877fd5c4f88",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhay dịch vụ của giáo viên, bác sĩ và nghệ sĩ... Hàng hóa có hai thuộc tính: giá trị sử dụng và giá trị. a) Giá trị sử dụng của hàng hóa Giá trị sử dụng của hàng hóa là công dụng của hàng hóa thoả mãn nhu cầu nào đó của con người. Bất cứ hàng hóa nào cũng có một hay một số công dụng nhất định. Chính công dụng đó (tính có ích đó) làm cho hàng hóa có giá trị sử dụng. Ví dụ, công dụng của gạo là để ăn, vậy giá trị sử dụng\n\nGiá trị sử dụng của hàng hóa là vật mang giá trị trao đổi. b) Giá trị của hàng hóa Muốn hiểu được giá trị của hàng hoá phải đi từ giá trị trao đổi. Giá trị trao đổi trước hết là một quan hệ về số lượng, là tỷ lệ theo đó một giá trị sử dụng loại này được trao đổi với những giá trị sử dụng loại khác. Thí dụ: 1m vải = 5 kg thóc. Tức là 1 mét vải có giá trị trao đổi bằng 5 kg thóc. Vấn đề là, tại sao vải và"
+  },
+  "contextTokens": 244,
+  "contextSha256": "8c78a1e6c68e1c4a50b4e75fe5cf5ec4d1eddd523bc7036f29b6cca4f0d8ea26",
+  "passages": [
+    {
+      "id": 17,
+      "page": 37
+    },
+    {
+      "id": 21,
+      "page": 38
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:17:23.419966+00:00",
+  "jobId": "d0b2cb13-e2d2-4933-af9c-5015e7597dbc",
+  "result": [
+    {
+      "question": "Theo quan điểm của kinh tế chính trị Mác - Lênin, yếu tố nào dưới đây được coi là 'vật mang giá trị trao đổi' của hàng hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giá trị sử dụng của hàng hóa"
+        },
+        {
+          "label": "B",
+          "content": "Sức lao động của người sản xuất"
+        },
+        {
+          "label": "C",
+          "content": "Chi phí nguyên vật liệu đầu vào"
+        },
+        {
+          "label": "D",
+          "content": "Mức độ khan hiếm của hàng hóa trên thị trường"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Giá trị sử dụng là công dụng của hàng hóa nhằm thỏa mãn nhu cầu con người. Trong trao đổi, giá trị sử dụng chính là vật mang giá trị trao đổi, vì người ta trao đổi các vật phẩm với nhau là để lấy công dụng của chúng.",
+      "language": "VI"
+    },
+    {
+      "question": "Giá trị sử dụng của hàng hóa được xác định bởi yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó."
+        },
+        {
+          "label": "B",
+          "content": "Công dụng của hàng hóa đó thỏa mãn nhu cầu nhất định của con người."
+        },
+        {
+          "label": "C",
+          "content": "Tỷ lệ trao đổi giữa hàng hóa đó với các hàng hóa khác trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Số lượng hàng hóa được tiêu thụ trên thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Theo lý thuyết, giá trị sử dụng của hàng hóa là công dụng của nó, giúp thỏa mãn một nhu cầu nào đó của con người (ví dụ: gạo để ăn, vải để mặc). Tính có ích này tạo nên giá trị sử dụng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong ví dụ '1m vải = 5kg thóc', giá trị trao đổi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là công dụng cụ thể của vải và thóc đối với người tiêu dùng."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng chi phí lao động để sản xuất ra 1m vải."
+        },
+        {
+          "label": "C",
+          "content": "Là một quan hệ về số lượng, tỷ lệ trao đổi giữa các giá trị sử dụng khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Là giá trị sử dụng của vải cao hơn giá trị sử dụng của thóc."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Giá trị trao đổi trước hết là một quan hệ về số lượng, là tỷ lệ theo đó một giá trị sử dụng loại này được trao đổi với những giá trị sử dụng loại khác. Ví dụ 1m vải = 5kg thóc thể hiện tỷ lệ này.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d0b2cb13-e2d2-4933-af9c-5015e7597dbc",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 464960,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:17:25.693360Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

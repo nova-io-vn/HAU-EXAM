@@ -1,0 +1,128 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:18:26.855773+00:00",
+  "jobId": "02fbb0cb-c935-4c6a-99b3-f0f37b63a89d",
+  "result": [
+    {
+      "question": "Trong quá trình hình thành ý tưởng kinh doanh, phương pháp 'động não' (brainstorming) yêu cầu các thành viên tham gia tuân thủ quy tắc nào sau đây để đảm bảo tính sáng tạo tối đa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phê bình ngay lập tức các ý tưởng không khả thi."
+        },
+        {
+          "label": "B",
+          "content": "Không phê bình, chỉ trích bất kỳ ý tưởng nào được nêu ra."
+        },
+        {
+          "label": "C",
+          "content": "Dành nhiều thời gian để viết chi tiết các ý tưởng ngay khi vừa nảy sinh."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên các ý tưởng mang tính truyền thống, thực tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo bài giảng, trong phương pháp động não, quy luật nghiêm khắc nhất là không phê bình chỉ trích vì sự phê bình sẽ làm cản trở quá trình sáng tạo và hạn chế dòng ý tưởng. Phương pháp này tập trung vào sự tự do thể hiện và số lượng ý tưởng thay vì đánh giá chất lượng ngay tại thời điểm đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, một ý tưởng kinh doanh được coi là thỏa mãn tiêu chuẩn của một 'cơ hội' kinh doanh khi nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi ý tưởng đó mang lại lợi nhuận ngay lập tức cho doanh nhân."
+        },
+        {
+          "label": "B",
+          "content": "Khi ý tưởng đó chỉ tập trung vào thị trường hiện tại của doanh nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Khi ý tưởng đó hấp dẫn với khách hàng, có thị trường rộng lớn và phù hợp với nguồn lực của doanh nhân."
+        },
+        {
+          "label": "D",
+          "content": "Khi ý tưởng đó chỉ cần sự may mắn mà không cần bản kế hoạch cụ thể."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Một ý tưởng kinh doanh tốt là ý tưởng bao gồm cơ hội kinh doanh (hấp dẫn, thị trường rộng, tạo giá trị) và phải phù hợp với nhà khởi nghiệp về nguồn lực và kỹ năng. Ý tưởng chỉ là suy nghĩ ban đầu, nó cần thỏa mãn các tiêu chuẩn này mới trở thành cơ hội kinh doanh thực sự.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện đánh giá và lựa chọn ý tưởng kinh doanh, đâu là tiêu chuẩn để loại bỏ một ý tưởng kinh doanh trong bảng đánh giá (Bảng 1.4)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ các ý tưởng có tổng số điểm nhỏ hơn 28."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ các ý tưởng có điểm số ở tiêu chí 'độc đáo' bằng 0."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ ý tưởng nếu tổng điểm thấp hơn 50."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ ý tưởng nếu không có sự ủng hộ của bạn bè."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo mục 1.2.4.2 của bài giảng, trong bảng đánh giá và lựa chọn ý tưởng kinh doanh, tiêu chuẩn loại bỏ các ý tưởng không phù hợp là khi tổng số điểm nhỏ hơn 28 hoặc ý tưởng đó không đạt điểm 4 ở từng tiêu chí thành phần.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "02fbb0cb-c935-4c6a-99b3-f0f37b63a89d",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239910,
+    "contextCharacters": 239910,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239910
+      }
+    ],
+    "createdAt": "2026-12-29T04:18:28.556891Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

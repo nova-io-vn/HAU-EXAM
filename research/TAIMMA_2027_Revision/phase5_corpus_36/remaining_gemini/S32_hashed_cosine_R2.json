@@ -1,0 +1,136 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\n21 lý (Rules), các khâu tính toán (Calculation) và dữ liệu nghiệp vụ (BLL Data). Lớp truy nhập dữ liệu gồm các giao diện lập trình cho dữ liệu (Data API) và các thủ tục lƣu trữ (Stored Procedures) có trách nhiệm truy vấn và xử lý dữ liệu từ kho dữ liệu (Data). Hình 1.9. Kiến trúc lô gic 3 lớp của ứng dụng web Hình 1.10. Các dạng kiến trúc ứng dụng web Hình 1.10 biểu diễn các dạng kiến tr"
+  },
+  "contextTokens": 256,
+  "contextSha256": "fc81ea0b20920471b021141d9af48d03cdeda7b0e277f9fdc720184c681dce43",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 1,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:25:06.738640+00:00",
+  "jobId": "faacaea8-e169-4693-9a47-ede3a5171977",
+  "result": [
+    {
+      "question": "Trong kiến trúc 3 lớp bảo mật ứng dụng web, nhiệm vụ chính của 'Lớp bảo mật máy chủ' (Host) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ vòng ngoài của hạ tầng mạng."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện bảo vệ nền tảng của hệ thống."
+        },
+        {
+          "label": "C",
+          "content": "Kiểm soát quyền truy nhập vào dữ liệu nghiệp vụ."
+        },
+        {
+          "label": "D",
+          "content": "Quản lý các giao diện lập trình cho dữ liệu (Data API)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo tài liệu, lớp bảo mật mạng thực hiện bảo vệ vòng ngoài, trong khi lớp bảo mật máy chủ có trách nhiệm thực hiện bảo vệ nền tảng của ứng dụng.",
+      "language": "VI"
+    },
+    {
+      "question": "Lớp nào trong mô hình bảo mật ứng dụng web chịu trách nhiệm chính về việc bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lớp bảo mật mạng (Network)."
+        },
+        {
+          "label": "B",
+          "content": "Lớp bảo mật máy chủ (Host)."
+        },
+        {
+          "label": "C",
+          "content": "Lớp bảo mật ứng dụng (Application)."
+        },
+        {
+          "label": "D",
+          "content": "Lớp lưu trữ dữ liệu (Data Layer)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Lớp bảo mật ứng dụng là lớp có chức năng thực hiện bảo vệ dữ liệu thông qua cơ chế kiểm soát quyền truy nhập của người dùng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong kiến trúc logic 3 lớp của ứng dụng web, thành phần nào thuộc lớp truy nhập dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các quy tắc nghiệp vụ (Rules)."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu nghiệp vụ (BLL Data)."
+        },
+        {
+          "label": "C",
+          "content": "Các thủ tục lưu trữ (Stored Procedures)."
+        },
+        {
+          "label": "D",
+          "content": "Các khâu tính toán (Calculation)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Lớp truy nhập dữ liệu bao gồm các giao diện lập trình cho dữ liệu (Data API) và các thủ tục lưu trữ (Stored Procedures) để truy vấn và xử lý dữ liệu.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "faacaea8-e169-4693-9a47-ede3a5171977",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 303003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:25:08.308605Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

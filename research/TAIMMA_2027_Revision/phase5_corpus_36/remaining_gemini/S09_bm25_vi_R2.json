@@ -1,0 +1,136 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo độ dài dữ liệu Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit. • Với P(n) là một đa thức bậc k thì O(P(n))\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được mở rộng trong khi ước lượng độphức tạp thuật toán. Nguyên tắc tổng: Nếu f1(x) có độ phức tạp là O(g1(x)) và f2(x) có độ phức tạp là O(g2(x)) thì độ phức tạp của (f1(x) + f2(x) là O( Max(g1"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c3d8049d5b87ee186c9bb61626bde4af28780d74dc69db3452db1f3a05f34c30",
+  "passages": [
+    {
+      "id": 20,
+      "page": 13
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:45:35.387626+00:00",
+  "jobId": "9dd4e4c4-ff7a-4c6e-9147-34414b80d67a",
+  "result": [
+    {
+      "question": "Theo các quy tắc xác định ký hiệu O lớn, nếu một thuật toán có độ phức tạp là hằng số, điều này có nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian thực hiện thuật toán tăng tỉ lệ thuận với độ dài dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Thời gian thực hiện thuật toán không phụ thuộc vào độ dài dữ liệu đầu vào."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian thực hiện thuật toán phụ thuộc vào bình phương độ dài dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Thời gian thực hiện thuật toán tăng theo cấp số nhân với độ dài dữ liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo quy tắc xác định O(g(x)), một thuật toán có độ phức tạp hằng số tức là thời gian thực thi không thay đổi cho dù độ dài dữ liệu thay đổi như thế nào.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi xác định độ phức tạp của một thuật toán chứa nhiều đoạn mã liên tiếp với độ phức tạp lần lượt là f1(x) = O(g1(x)) và f2(x) = O(g2(x)), ta áp dụng nguyên lý nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nguyên lý nhân: O(g1(x) * g2(x))"
+        },
+        {
+          "label": "B",
+          "content": "Nguyên lý trung bình: O((g1(x) + g2(x))/2)"
+        },
+        {
+          "label": "C",
+          "content": "Nguyên lý tổng: O(Max(g1(x), g2(x)))"
+        },
+        {
+          "label": "D",
+          "content": "Nguyên lý cộng dồn: O(g1(x) + g2(x))"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Dựa trên nguyên tắc tổng được đề cập trong học liệu, nếu f1(x) có độ phức tạp O(g1(x)) và f2(x) có độ phức tạp O(g2(x)) thì độ phức tạp tổng hợp là O(Max(g1(x), g2(x))).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi viết độ phức tạp của một thuật toán dưới dạng O(log(n)), quy ước về cơ số của logarit như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bắt buộc phải chỉ rõ cơ số là 2."
+        },
+        {
+          "label": "B",
+          "content": "Bắt buộc phải chỉ rõ cơ số là 10."
+        },
+        {
+          "label": "C",
+          "content": "Không cần chỉ rõ cơ số của phép logarit."
+        },
+        {
+          "label": "D",
+          "content": "Cơ số phải luôn là số tự nhiên e."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo quy tắc xác định O(g(x)) trong tài liệu, một thuật toán có độ phức tạp logarit của f(n) được viết là O(log(n)) mà không cần chỉ rõ cơ số.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9dd4e4c4-ff7a-4c6e-9147-34414b80d67a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:45:36.415333Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

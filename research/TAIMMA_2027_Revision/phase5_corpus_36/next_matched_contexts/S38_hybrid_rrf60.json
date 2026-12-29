@@ -1,0 +1,20 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 18,
+      "page": 50
+    },
+    {
+      "id": 1,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Trên cơ sở đó xác định số lƣợng lao động thừa thiếu, từ đó có kế hoạch tuyển dụng hoặc thực hiện các biện pháp nhằm cắt giảm nhân lực. 3.2. Quá trình kế hoạch hoá nguồn nhân lực Quá trình kế hoạch hóa nguồn nhân lực cần đƣợc thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lƣợc và chính sách kinh doanh của doanh nghiệp. Thông thƣờng, quá trình lập kế hoạch nhân lực đƣợc thực hiện theo các bƣớc sau đây: 1. Phân tích môi trƣờng và các\n\n40 CHƢƠNG 3: KẾ HOẠCH HÓA NGUỒN NHÂN LỰC 3.1. Khái quát kế hoạch hoá nguồn nhân lực 3.1.1. Khái niệm Kế hoạch hoá nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực để đáp ứng các nhu cầu đó trong tƣơng",
+  "contextSha256": "ebbac1af4f1b54edc23dede410e3594ca8b4d20847e9f9d7832bad85b9145eeb",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

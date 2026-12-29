@@ -1,0 +1,121 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:39:33.605639+00:00",
+  "jobId": "251c5bb3-556d-40f9-bccd-b892a0f163e8",
+  "result": [
+    {
+      "question": "Khi cần thông báo một thay đổi quan trọng về chính sách nhân sự cho toàn bộ công ty một cách chính thức và lưu trữ được văn bản, kênh truyền thông nào sau đây là phù hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhắn tin qua ứng dụng chat nội bộ (Zalo/Slack)"
+        },
+        {
+          "label": "B",
+          "content": "Gửi thông báo qua Email chính thức từ phòng Nhân sự"
+        },
+        {
+          "label": "C",
+          "content": "Thông báo miệng trong giờ giải lao"
+        },
+        {
+          "label": "D",
+          "content": "Đăng tải lên trang cá nhân của giám đốc"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Email chính thức là kênh truyền thông văn bản chuẩn mực, có tính xác thực cao, đảm bảo thông tin được truyền tải đầy đủ và có thể lưu trữ để tra cứu về sau trong môi trường doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Bạn cần thảo luận nhanh để giải quyết một vấn đề khẩn cấp phát sinh ngay lập tức trong dự án với đồng nghiệp cùng nhóm. Kênh truyền thông nào là hiệu quả nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gửi một bức thư giấy qua đường bưu điện"
+        },
+        {
+          "label": "B",
+          "content": "Gửi Email và chờ đợi phản hồi"
+        },
+        {
+          "label": "C",
+          "content": "Gọi điện thoại trực tiếp hoặc họp nhanh qua video call"
+        },
+        {
+          "label": "D",
+          "content": "Soạn thảo một báo cáo chi tiết"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Đối với các tình huống khẩn cấp cần phản hồi tức thì, các kênh giao tiếp thời gian thực như điện thoại hoặc họp trực tuyến giúp trao đổi thông tin nhanh chóng và giảm thiểu sự hiểu lầm.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong quá trình làm việc nhóm, khi nào thì nên lựa chọn kênh truyền thông trực tiếp (gặp mặt) thay vì trao đổi qua tin nhắn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi cần gửi một file đính kèm đơn giản"
+        },
+        {
+          "label": "B",
+          "content": "Khi cần trao đổi về các vấn đề phức tạp, nhạy cảm hoặc cần sự thấu hiểu cảm xúc"
+        },
+        {
+          "label": "C",
+          "content": "Khi muốn thông báo những việc vụn vặt không quan trọng"
+        },
+        {
+          "label": "D",
+          "content": "Khi muốn gửi lịch họp tự động"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Giao tiếp trực tiếp cho phép truyền tải ngôn ngữ cơ thể, giọng điệu và cảm xúc, rất cần thiết khi thảo luận các vấn đề nhạy cảm hoặc phức tạp mà tin nhắn văn bản dễ gây hiểu lầm.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "251c5bb3-556d-40f9-bccd-b892a0f163e8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:39:33.631868Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

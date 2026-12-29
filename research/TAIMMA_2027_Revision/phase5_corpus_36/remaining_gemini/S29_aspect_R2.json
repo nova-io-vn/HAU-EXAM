@@ -1,0 +1,136 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nDo yêu cầu nghiêm ngặt về thời gian trong các hệ điệu thời gian thực, bộ lập lịch phải đảm bảo các tác vụ phải đáp ứng về thời hạn. Do đó, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU. Trên thực tế, bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:"
+  },
+  "contextTokens": 232,
+  "contextSha256": "6989471dacfbb1504120975000de6eb2446542a380f4d6ae62d97fd1acc4b5f5",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 6,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:09:21.813715+00:00",
+  "jobId": "5f76b2b1-f7bd-4d3e-8bb8-b3123b6fc973",
+  "result": [
+    {
+      "question": "Trong các hệ điều hành nhúng, phương pháp phổ biến nào thường được sử dụng để các tác vụ chu kỳ thức dậy và thực thi công việc?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng hàm trễ Delay()"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng ngắt phần cứng liên tục"
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng vòng lặp vô tận không kiểm soát"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dựa vào bộ lập lịch ưu tiên mà không cần điều khiển thời gian"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Theo tài liệu, để thực thi các tác vụ chu kỳ trong hệ điều hành nhúng, hệ thống thường sử dụng hàm trễ Delay() để quản lý việc tác vụ thức dậy và hoạt động sau một khoảng thời gian nhất định.",
+      "language": "VI"
+    },
+    {
+      "question": "Yêu cầu quan trọng nhất đối với bộ lập lịch trong hệ điều hành thời gian thực liên quan đến các tác vụ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tối ưu hóa bộ nhớ cho mọi tác vụ"
+        },
+        {
+          "label": "B",
+          "content": "Đảm bảo các tác vụ phải đáp ứng đúng thời hạn (deadline)"
+        },
+        {
+          "label": "C",
+          "content": "Cho phép tất cả tác vụ chạy đồng thời trên CPU"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ cần thực thi theo thứ tự FIFO (Vào trước ra trước)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Do yêu cầu nghiêm ngặt về thời gian trong hệ điều hành thời gian thực, bộ lập lịch phải ưu tiên hàng đầu việc đảm bảo các tác vụ hoàn thành đúng thời hạn quy định.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi quản lý các tác vụ trong hệ điều hành thời gian thực, bộ lập lịch cần đảm bảo điều gì về quyền chiếm dụng tài nguyên CPU?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tất cả tác vụ có mức ưu tiên như nhau được chia sẻ CPU"
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ được tạo ra đầu tiên sẽ chiếm dụng CPU lâu nhất"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ duy nhất tác vụ có mức ưu tiên cao nhất được chiếm dụng tài nguyên CPU"
+        },
+        {
+          "label": "D",
+          "content": "Mọi tác vụ đều có quyền ưu tiên cao nhất tại mọi thời điểm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Để đảm bảo tính thời gian thực, bộ lập lịch phải phân chia mức ưu tiên và đảm bảo chỉ có tác vụ có mức ưu tiên cao nhất mới được phép chiếm dụng CPU tại một thời điểm.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5f76b2b1-f7bd-4d3e-8bb8-b3123b6fc973",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:12:35.039646Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

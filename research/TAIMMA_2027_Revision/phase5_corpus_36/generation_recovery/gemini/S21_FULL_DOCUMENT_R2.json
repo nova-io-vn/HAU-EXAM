@@ -1,0 +1,130 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3"
+  },
+  "originalJobId": "81a7c55d-d31c-4e2b-bba3-df8452ac7e07",
+  "attempt": 2,
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:52:39.106640+00:00",
+  "jobId": "e1b14238-4edd-407d-9548-73800a2d357d",
+  "result": [
+    {
+      "question": "Theo IEEE (1990), hoạt động rà soát phần mềm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là quá trình sửa lỗi (debugging) để đảm bảo mã nguồn chạy đúng."
+        },
+        {
+          "label": "B",
+          "content": "Là một quá trình hoặc một cuộc họp mà sản phẩm công việc được đưa ra cho các cá nhân liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Là giai đoạn cuối cùng trong vòng đời phát triển phần mềm để khách hàng ký nghiệm thu sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Là việc sử dụng các công cụ tự động để quét các lỗ hổng bảo mật của phần mềm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Theo định nghĩa của IEEE (1990) được trích dẫn trong chương 3, hoạt động rà soát là một quá trình hoặc cuộc họp nơi các sản phẩm công việc được trình bày cho những người liên quan (dự án, khách hàng, người dùng...) để lấy ý kiến phản hồi và phê duyệt.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục đích trực tiếp quan trọng nhất của hoạt động rà soát trong quá trình phát triển phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ghi lại những lỗi phân tích và thiết kế để làm cơ sở sửa chữa trong tương lai."
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra một nơi họp mặt không chính thức để trao đổi kiến thức chuyên môn."
+        },
+        {
+          "label": "C",
+          "content": "Phát hiện lỗi phân tích, thiết kế, xác định rủi ro và phê chuẩn sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường quan hệ cá nhân giữa các thành viên trong đội ngũ phát triển."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Mục đích trực tiếp của rà soát bao gồm: phát hiện lỗi phân tích/thiết kế, xác định rủi ro, xác định sự sai lệch so với tiêu chuẩn và phê chuẩn sản phẩm. Các lựa chọn khác thuộc về nhóm mục đích gián tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao rà soát lại được coi là một hoạt động có giá trị gián tiếp trong việc hỗ trợ đội ngũ phát triển?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nó giúp thay thế hoàn toàn cho việc kiểm thử phần mềm tự động."
+        },
+        {
+          "label": "B",
+          "content": "Nó cung cấp cơ hội họp mặt không chính thức để trao đổi kiến thức chuyên môn giữa các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Nó là yêu cầu bắt buộc để được cấp chứng chỉ ISO cho quy trình sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Nó giúp đẩy nhanh tiến độ lập trình của lập trình viên bằng cách loại bỏ tài liệu thiết kế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Bên cạnh mục đích trực tiếp là phát hiện lỗi, hoạt động rà soát còn có mục đích gián tiếp là tạo môi trường trao đổi kiến thức chuyên môn và ghi lại các lỗi để rút kinh nghiệm, hỗ trợ sửa lỗi trong tương lai.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e1b14238-4edd-407d-9548-73800a2d357d",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 319082,
+    "contextCharacters": 319082,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 319082
+      }
+    ],
+    "createdAt": "2026-12-29T10:52:41.741287Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

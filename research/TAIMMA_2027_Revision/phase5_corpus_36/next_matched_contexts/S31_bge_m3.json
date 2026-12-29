@@ -1,0 +1,20 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 16,
+      "page": 14
+    },
+    {
+      "id": 15,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn. Người ta phân biệt lượng vận động bên trong và lượng vận động bên ngoài - Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hện bài tập. Trong điều kiện nhất định thì lượng vận động bên ngoài và lượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận\n\ntốc độ trung bình. Ví dụ, tỉ lệ giữa kilômét chạy với tốc độ cần thiết trên tổng số kilômét đã vượt qua trong buổi tập. Các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn, ngược lại lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp. Vì cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những",
+  "contextSha256": "f8bcd3c424a0a4a6279fc81d4ff68524d6d98a23d9663d8a75e3136fbda091c7",
+  "contextTokens": 239,
+  "status": "PREPARED"
+}

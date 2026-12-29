@@ -1,0 +1,128 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:55:37.643313+00:00",
+  "jobId": "8a2caa4b-9463-43f3-a180-82bd613beda2",
+  "result": [
+    {
+      "question": "Trong hệ thống marketing công nghiệp, loại hình kênh phân phối nào sau đây được coi là kênh trực tiếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất -> Nhà phân phối công nghiệp -> Khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất -> Đại diện nhà sản xuất -> Khách hàng"
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất -> Khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất -> Đại diện nhà sản xuất -> Nhà phân phối -> Khách hàng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh trực tiếp là kênh không có sự tham gia của bất kỳ trung gian độc lập nào. Theo nội dung bài giảng, nhà sản xuất bán trực tiếp cho khách hàng mà không qua trung gian được gọi là kênh trực tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các nhà sản xuất hàng công nghiệp thường ưu tiên sử dụng kênh phân phối ngắn hoặc trực tiếp so với hàng tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì khách hàng công nghiệp muốn mua hàng với giá rẻ hơn thông qua trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Vì sản phẩm công nghiệp thường phức tạp, đòi hỏi dịch vụ kỹ thuật cao và mối quan hệ trực tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Vì kênh trực tiếp luôn có chi phí vận hành thấp hơn kênh gián tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Vì nhà sản xuất muốn khách hàng phải tự chịu trách nhiệm vận chuyển."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Do tính chất kỹ thuật phức tạp, yêu cầu cao về hỗ trợ kỹ thuật và dịch vụ hậu mãi, đồng thời giá trị đơn hàng thường lớn, các nhà sản xuất công nghiệp thường cần kiểm soát chặt chẽ thông qua kênh ngắn hoặc trực tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong hệ thống kênh phân phối công nghiệp, vai trò chính của 'Nhà phân phối công nghiệp' là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là người đại diện bán hàng độc lập dựa trên hoa hồng, không sở hữu hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Là người trung gian mua hàng từ nhà sản xuất, sở hữu hàng hóa và thực hiện chức năng kho bãi."
+        },
+        {
+          "label": "C",
+          "content": "Là khách hàng cuối cùng sử dụng hàng hóa trong quá trình sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Là đơn vị vận chuyển chuyên biệt chỉ làm nhiệm vụ giao hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Nhà phân phối công nghiệp là các trung gian sở hữu hàng hóa đã mua và thực hiện chức năng lưu kho, dự trữ hàng hóa, khác biệt với Đại diện nhà sản xuất (người không sở hữu hàng và ăn hoa hồng).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8a2caa4b-9463-43f3-a180-82bd613beda2",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 517235,
+    "contextCharacters": 517235,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 517235
+      }
+    ],
+    "createdAt": "2026-12-29T09:55:41.760218Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

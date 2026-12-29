@@ -1,0 +1,20 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 3,
+      "page": 13
+    },
+    {
+      "id": 7,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "thấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây chúng ta sẽ nghiên cứu những đặc trƣng cơ bản của dao động và sóng. A. DAO ĐỘNG 1. 1. DAO ĐỘNG CƠ 1. 1. 1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ\n\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - V",
+  "contextSha256": "e42d1ffe678eb3d403c39882d5062a2aabe46135e595fe7e2bd3dcc25f0cabd6",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

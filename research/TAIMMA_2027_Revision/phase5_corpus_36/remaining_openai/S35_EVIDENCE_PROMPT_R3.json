@@ -1,0 +1,130 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchính như lãi suất, lạm phát… chính phủ có thể hướng hoạt động thị trường tài chính, qua đó là hoạt động của nền kinh tế theo định hướng của mình.\n\nChương 2. Thị trường tài chính 45 2.2 CẤU TRÚC THỊ TRƯỜNG TÀI CHÍNH 2.2.1 Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính Thị trường tài chính được phân thành hai loại thị trường cơ bản sau: 2.2.1.1 Thị trường tiền tệ (Money market) Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống). Những người đi vay/phát hành trên thị trường này là những người đang thiếu hụt tạm thời về tiền tệ để"
+  },
+  "contextTokens": 192,
+  "contextSha256": "de44733f003164da8b46a948afbd84113e3e57e8417010d6094f1b2a9463a402",
+  "passages": [
+    {
+      "id": 16,
+      "page": 45
+    },
+    {
+      "id": 17,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:59:32.083279+00:00",
+  "jobId": "08409152-7933-442f-b817-66e35cfed5b2",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa trên loại chứng khoán được giao dịch."
+        },
+        {
+          "label": "B",
+          "content": "Dựa trên thời hạn đáo hạn của vốn lưu chuyển."
+        },
+        {
+          "label": "C",
+          "content": "Dựa trên quy mô vốn lưu chuyển."
+        },
+        {
+          "label": "D",
+          "content": "Dựa trên đối tượng tham gia thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính\", thị trường tài chính được phân thành hai loại cơ bản dựa trên thời hạn đáo hạn của vốn lưu chuyển. Điều này giúp phân biệt rõ ràng giữa thị trường tiền tệ và thị trường vốn."
+    },
+    {
+      "question": "Thị trường tiền tệ (Money market) đặc trưng bởi loại chứng khoán nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chứng khoán nợ dài hạn."
+        },
+        {
+          "label": "B",
+          "content": "Chứng khoán vốn cổ phần."
+        },
+        {
+          "label": "C",
+          "content": "Chứng khoán nợ ngắn hạn có thời hạn đáo hạn từ một năm trở xuống."
+        },
+        {
+          "label": "D",
+          "content": "Chứng khoán phái sinh."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ: \"Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống)\". Điều này cho thấy đặc điểm quan trọng của thị trường tiền tệ là giao dịch các công cụ tài chính ngắn hạn."
+    },
+    {
+      "question": "Ai thường là những người đi vay hoặc phát hành trên thị trường tiền tệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Những người có nhu cầu vốn dài hạn."
+        },
+        {
+          "label": "B",
+          "content": "Những người đang thiếu hụt tạm thời về tiền tệ."
+        },
+        {
+          "label": "C",
+          "content": "Nhà đầu tư cá nhân muốn đầu tư dài hạn."
+        },
+        {
+          "label": "D",
+          "content": "Các công ty phát hành cổ phiếu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Những người đi vay/phát hành trên thị trường này là những người đang thiếu hụt tạm thời về tiền tệ để...\". Điều này cho thấy thị trường tiền tệ phục vụ nhu cầu vốn ngắn hạn, tạm thời của các tổ chức hoặc cá nhân."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "08409152-7933-442f-b817-66e35cfed5b2",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 609967,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:59:33.943865Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

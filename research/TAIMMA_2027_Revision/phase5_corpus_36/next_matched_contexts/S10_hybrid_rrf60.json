@@ -1,0 +1,20 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 17,
+      "page": 60
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhơn, công nghệ thông tin truyền thông có thể cung cấp cho các trường học nguồn lực, nâng cao chất lượng dạy và học, và nâng cao hiệu quả hành chính và giảng dạy (xem Bảng 6). Bảng 6: Cơ hội và lợi ích thu được từ việc ứng dụng công nghệ thông tin truyền thông trong giáo dục Cơ hội Lợi ích Cơ hội tiếp cận tài liệu học tập chất lượng cao, không phân biệt vị trí Tài liệu học tập ở bất cứ đâu và có thể truy cập bất cứ lúc nào Kết nối người học",
+  "contextSha256": "8d22b4f0f5f25ab410c8ec5605fabb26d5d31ca5d6af6f099b2133956f5ef375",
+  "contextTokens": 231,
+  "status": "PREPARED"
+}

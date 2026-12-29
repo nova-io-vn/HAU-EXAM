@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Độ cong của đường cong phẳng",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "status": "COMPLETED",
+  "jobId": "c4511d81-6e22-4933-98e5-9163e4bb8395",
+  "trace": {
+    "jobId": "c4511d81-6e22-4933-98e5-9163e4bb8395",
+    "contextMode": "RAG",
+    "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 104,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 149998,
+    "contextCharacters": 3343,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 0.429371,
+        "characters": 1672
+      },
+      {
+        "index": 6,
+        "score": 0.427179,
+        "characters": 1609
+      }
+    ],
+    "createdAt": "2026-12-28T17:18:55.596885Z"
+  },
+  "questions": [
+    {
+      "question": "Độ cong của một đường cong phẳng tại một điểm cho biết đặc tính gì của đường cong tại điểm đó?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ thay đổi của tọa độ x theo thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Mức độ uốn cong hoặc biến dạng của đường cong tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Độ dài cung của đường cong từ điểm gốc đến điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Hướng di chuyển của điểm trên đường cong."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng thể hiện mức độ uốn cong của đường cong tại điểm đó, tức là đường cong có bị gập hay thẳng tại điểm đó như thế nào."
+    },
+    {
+      "question": "Công thức tính độ cong κ của một đường cong phẳng cho dưới dạng tham số x = x(t), y = y(t) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "κ = |x'(t) y''(t) - y'(t) x''(t)| / (x'(t)^2 + y'(t)^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "κ = (x'(t) + y'(t)) / (x''(t) + y''(t))"
+        },
+        {
+          "label": "C",
+          "content": "κ = (x''(t) y'(t) - y''(t) x'(t)) / (x'(t)^2 + y'(t)^2)"
+        },
+        {
+          "label": "D",
+          "content": "κ = (x'(t)^2 + y'(t)^2) / |x''(t) y''(t)|"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công thức tính độ cong κ của đường cong phẳng tham số được xác định bằng giá trị tuyệt đối của biểu thức x'(t) y''(t) - y'(t) x''(t) chia cho (x'(t)^2 + y'(t)^2) mũ 3/2, phản ánh sự thay đổi hướng của tiếp tuyến."
+    },
+    {
+      "question": "Tại sao không phải lúc nào đường cong phẳng cũng có thể biểu diễn dưới dạng y = f(x)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì một giá trị x có thể ứng với nhiều giá trị y khác nhau trên đường cong."
+        },
+        {
+          "label": "B",
+          "content": "Vì y luôn là hàm số tuyến tính của x."
+        },
+        {
+          "label": "C",
+          "content": "Vì x và y luôn độc lập với nhau."
+        },
+        {
+          "label": "D",
+          "content": "Vì y không thể biểu diễn dưới dạng hàm số của bất kỳ biến nào."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Một số đường cong phẳng không thể biểu diễn dưới dạng y = f(x) vì với một giá trị x0 có thể tồn tại nhiều giá trị y khác nhau, do đó cần biểu diễn tham số theo thời gian hoặc biến khác để mô tả chính xác đường cong."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

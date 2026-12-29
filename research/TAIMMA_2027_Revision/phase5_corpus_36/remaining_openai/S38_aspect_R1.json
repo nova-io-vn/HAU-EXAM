@@ -1,0 +1,130 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ncó kỹ năng của một tổ chức đã và đang trở thành lợi thế cạnh tranh của tổ chức. Do vậy, kế hoạch hóa nguồn nhân lực của tổ chức giữ vai trò quan trọng nhƣ kế hoạch hóa sản xuất, kế hoạch hóa tài chính, kế hoạch hóa Marketing… Kế hoạch hóa nguồn nhân lực là quá trình xây dựng chiến lƣợc nguồn nhân lực và thiết lập các chƣơng trình hoặc các chiến thuật để thực hiện các chiến lƣợc nguồn nhân lực đó. Do đó, làm tốt công tác kế hoạch hóa nguồn nhân lực sẽ giúp\n\nTrên cơ sở đó xác định số lƣợng lao động thừa thiếu, từ đó có kế hoạch tuyển dụng hoặc thực hiện các biện pháp nhằm cắt giảm nhân lực. 3.2. Quá trình kế hoạch hoá nguồn nhân lực Quá trình kế hoạch hóa nguồn nhân lực cần đƣợc thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lƣợc và chính sách kinh doanh của doanh nghiệp. Thông thƣờng, quá trình lập kế hoạch nhân lực đƣợc thực hiện theo các bƣớc"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c03ac127ef6428358dc262e6516933cd0ff4e09a4d218b20a45bce4ee40f6299",
+  "passages": [
+    {
+      "id": 4,
+      "page": 48
+    },
+    {
+      "id": 18,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:32:47.934235+00:00",
+  "jobId": "21a19acd-3947-4f2a-95c5-b4460963f58b",
+  "result": [
+    {
+      "question": "Quá trình kế hoạch hóa nguồn nhân lực có vai trò gì trong tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc tuyển dụng nhân sự mới."
+        },
+        {
+          "label": "B",
+          "content": "Giúp xây dựng chiến lược nguồn nhân lực và thiết lập các chương trình thực hiện."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ liên quan đến việc cắt giảm nhân lực khi cần thiết."
+        },
+        {
+          "label": "D",
+          "content": "Không ảnh hưởng đến các kế hoạch sản xuất và tài chính của tổ chức."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kế hoạch hóa nguồn nhân lực là quá trình xây dựng chiến lược nguồn nhân lực và thiết lập các chương trình hoặc chiến thuật để thực hiện chiến lược đó, giúp tổ chức sử dụng hiệu quả nguồn nhân lực và trở thành lợi thế cạnh tranh."
+    },
+    {
+      "question": "Trong quá trình kế hoạch hóa nguồn nhân lực, việc xác định số lượng lao động thừa hay thiếu giúp tổ chức làm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lập kế hoạch tuyển dụng hoặc cắt giảm nhân lực phù hợp."
+        },
+        {
+          "label": "B",
+          "content": "Bỏ qua các chiến lược kinh doanh hiện tại."
+        },
+        {
+          "label": "C",
+          "content": "Tăng chi phí nhân sự mà không có kế hoạch cụ thể."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào đào tạo nhân viên hiện tại."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Xác định số lượng lao động thừa hay thiếu giúp tổ chức có kế hoạch tuyển dụng hoặc thực hiện các biện pháp cắt giảm nhân lực, từ đó sử dụng nguồn nhân lực hiệu quả hơn."
+    },
+    {
+      "question": "Quá trình lập kế hoạch nhân lực thường được thực hiện như thế nào trong doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tách rời khỏi các chiến lược và chính sách kinh doanh."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện độc lập mà không cần liên hệ với các phòng ban khác."
+        },
+        {
+          "label": "C",
+          "content": "Thực hiện trong mối liên hệ mật thiết với chiến lược và chính sách kinh doanh của doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dựa vào dữ liệu nhân sự hiện có mà không cần dự báo tương lai."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Quá trình kế hoạch hóa nguồn nhân lực cần được thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lược và chính sách kinh doanh của doanh nghiệp để đảm bảo sự phù hợp và hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "21a19acd-3947-4f2a-95c5-b4460963f58b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 575780,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:32:51.508389Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

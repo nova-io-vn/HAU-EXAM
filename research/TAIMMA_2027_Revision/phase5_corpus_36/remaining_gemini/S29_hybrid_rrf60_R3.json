@@ -1,0 +1,136 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nthức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác là khai báo cáo tác vụ có tính chất chu kỳ. Trong trường hợp này, bộ lập lịch sẽ đánh thức các tác vụ thức dậy trong mỗi khoảng thời gian mà không phụ thuộc vào thời gian chạy của tác vụ (VD cứ mỗi 4s lại gọi một tác vụ). Một tác vụ có tính chất chu kỳ gọi một hàm tương tự như WaitUntilNext(), hàm này sẽ chặn tác vụ đến thời điểm chạy tiếp theo. Lập lịch không theo chu kỳ: Khác"
+  },
+  "contextTokens": 246,
+  "contextSha256": "2044b36b858cc48e06cac90d30bd0cd86449e09eb75369e189abf993c0307c6d",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 11,
+      "page": 73
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:18:54.346140+00:00",
+  "jobId": "ef175cef-8ba5-48d7-866d-5f8cd94170e4",
+  "result": [
+    {
+      "question": "Trong hệ điều hành nhúng, phương pháp lập lịch nào giúp tác vụ thức dậy sau một khoảng thời gian cố định mà không phụ thuộc vào thời gian thực thi của chính tác vụ đó?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng hàm trễ Delay() liên tục sau mỗi vòng lặp"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hàm WaitUntilNext() để chặn tác vụ đến thời điểm chạy tiếp theo"
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng cơ chế ngắt (Interrupt) để đánh thức tác vụ ngay lập tức"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng phương pháp lập lịch không theo chu kỳ (Aperiodic scheduling)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Hàm WaitUntilNext() cho phép bộ lập lịch quản lý tác vụ sao cho nó được đánh thức đúng vào mỗi khoảng thời gian định trước, bất kể tác vụ đó mất bao lâu để thực thi, khác với hàm Delay() vốn phụ thuộc vào thời điểm bắt đầu trễ.",
+      "language": "VI"
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa việc sử dụng hàm Delay() và việc khai báo tác vụ có tính chất chu kỳ với WaitUntilNext() là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàm Delay() giúp tác vụ chạy nhanh hơn trong mọi trường hợp"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hàm Delay() giúp tác vụ kiểm tra hệ thống chính xác hơn"
+        },
+        {
+          "label": "C",
+          "content": "Hàm Delay() phụ thuộc vào thời gian chạy của tác vụ, trong khi WaitUntilNext() đảm bảo chu kỳ thực thi ổn định"
+        },
+        {
+          "label": "D",
+          "content": "WaitUntilNext() làm giảm độ ưu tiên của tác vụ so với hàm Delay()"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Với Delay(), thời gian thực thi của tác vụ sẽ cộng dồn vào chu kỳ, làm sai lệch thời gian chạy dự kiến. Ngược lại, WaitUntilNext() chặn tác vụ cho đến thời điểm cố định tiếp theo, giúp duy trì chu kỳ chính xác.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các tác vụ nhúng có tính chất kiểm tra tính năng hệ thống thường được thiết lập theo phương pháp lập lịch chu kỳ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tiết kiệm bộ nhớ cho vi điều khiển"
+        },
+        {
+          "label": "B",
+          "content": "Vì các tác vụ này cần được thực thi định kỳ để đảm bảo tính ổn định và giám sát hệ thống"
+        },
+        {
+          "label": "C",
+          "content": "Vì lập lịch chu kỳ giúp loại bỏ hoàn toàn các tác vụ không theo chu kỳ"
+        },
+        {
+          "label": "D",
+          "content": "Vì phương pháp này cho phép tác vụ chạy liên tục không bao giờ ngủ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Việc thực thi các tác vụ kiểm tra theo chu kỳ giúp hệ thống đảm bảo các tính năng được giám sát đều đặn và kịp thời, một yêu cầu quan trọng trong các hệ điều hành nhúng thời gian thực.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ef175cef-8ba5-48d7-866d-5f8cd94170e4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:18:55.836966Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

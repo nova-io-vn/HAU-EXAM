@@ -1,0 +1,121 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:49:23.199075+00:00",
+  "jobId": "0a325ca0-ea54-40d5-8c9f-5766ddc199ea",
+  "result": [
+    {
+      "question": "Trong quy trình kế hoạch hóa nguồn nhân lực, bước nào đóng vai trò là nền tảng để xác định nhu cầu nhân sự trong tương lai?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh giá thực trạng nguồn nhân lực hiện tại"
+        },
+        {
+          "label": "B",
+          "content": "Dự báo nhu cầu nguồn nhân lực"
+        },
+        {
+          "label": "C",
+          "content": "Phân tích chiến lược kinh doanh của tổ chức"
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng các chương trình hành động"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Chiến lược kinh doanh là kim chỉ nam cho mọi hoạt động, trong đó có kế hoạch hóa nguồn nhân lực. Muốn biết cần bao nhiêu nhân sự và trình độ ra sao, trước hết phải hiểu mục tiêu và định hướng phát triển của tổ chức.",
+      "language": "VI"
+    },
+    {
+      "question": "Phương pháp dự báo nhu cầu nhân lực nào sau đây thường được sử dụng khi tổ chức muốn kết hợp kinh nghiệm của các nhà quản lý cấp cao với các số liệu thống kê?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp phân tích xu hướng"
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp chuyên gia (Delphi)"
+        },
+        {
+          "label": "C",
+          "content": "Phương pháp phân tích hồi quy"
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp định mức lao động"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Phương pháp Delphi (chuyên gia) cho phép thu thập ý kiến từ nhiều chuyên gia hoặc nhà quản lý để đi đến sự thống nhất, giúp kết hợp sự hiểu biết thực tiễn với đánh giá định lượng cho các dự báo dài hạn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi kết quả dự báo cho thấy nhu cầu nhân lực lớn hơn nguồn cung nhân lực hiện có, doanh nghiệp nên ưu tiên áp dụng giải pháp nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện tinh giản biên chế"
+        },
+        {
+          "label": "B",
+          "content": "Đào tạo lại nhân viên hiện tại"
+        },
+        {
+          "label": "C",
+          "content": "Tuyển dụng mới hoặc ký hợp đồng thuê ngoài"
+        },
+        {
+          "label": "D",
+          "content": "Khuyến khích nhân viên nghỉ hưu sớm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Khi nhu cầu lớn hơn cung (thiếu hụt nhân sự), doanh nghiệp cần các biện pháp gia tăng nguồn cung như tuyển dụng nhân sự mới từ bên ngoài hoặc thuê ngoài dịch vụ (outsourcing) để đáp ứng kịp thời các mục tiêu sản xuất kinh doanh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0a325ca0-ea54-40d5-8c9f-5766ddc199ea",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:49:23.329099Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

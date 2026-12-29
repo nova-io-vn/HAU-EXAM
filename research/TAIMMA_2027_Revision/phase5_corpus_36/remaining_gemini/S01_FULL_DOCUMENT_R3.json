@@ -1,0 +1,128 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:53:38.372197+00:00",
+  "jobId": "5f355982-a9c0-45b2-b830-f34a0a6bb38f",
+  "result": [
+    {
+      "question": "Trong phân tích spectrogram của tín hiệu tiếng nói, việc lựa chọn chiều dài cửa sổ phân tích ngắn (khoảng 10ms) dẫn đến hệ quả nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số cao và độ phân giải thời gian thấp."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải tần số thấp và độ phân giải thời gian cao."
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu bị méo dạng hoàn toàn và không quan sát được phổ."
+        },
+        {
+          "label": "D",
+          "content": "Làm tăng độ chính xác của các thành phần phổ tĩnh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Trong phân tích tín hiệu, có sự đánh đổi giữa độ phân giải thời gian và tần số. Cửa sổ ngắn giúp theo dõi tốt sự thay đổi nhanh của tín hiệu (độ phân giải thời gian cao) nhưng lại làm giảm khả năng phân tách các thành phần tần số gần nhau (độ phân giải tần số thấp).",
+      "language": "VI"
+    },
+    {
+      "question": "Lược đồ spectrogram băng hẹp (narrowband) được tạo ra khi sử dụng cửa sổ phân tích có đặc điểm như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ rất ngắn (dưới 5ms)."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ lớn (khoảng 40ms trở lên)."
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ luôn bằng 1 mẫu."
+        },
+        {
+          "label": "D",
+          "content": "Không phụ thuộc vào chiều dài cửa sổ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Spectrogram băng hẹp sử dụng cửa sổ dài để tăng độ phân giải tần số, cho phép quan sát rõ các đường hài (harmonics) của tín hiệu, nhưng lại làm giảm độ phân giải thời gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao spectrogram băng rộng (wideband) lại nhạy với sự thay đổi thời gian của tín hiệu hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó làm mờ đi các đỉnh formant."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó sử dụng cửa sổ có độ dài xấp xỉ chu kỳ cơ bản (pitch period), giúp hiển thị rõ các xung đóng mở thanh môn."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó loại bỏ hoàn toàn nhiễu từ môi trường."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó nén toàn bộ tín hiệu vào một dải tần duy nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Với cửa sổ ngắn (băng rộng), hệ thống có khả năng theo dõi các sự kiện diễn ra nhanh như xung đóng mở của dây thanh quản (glottal pulses), tạo ra các vằn thẳng đứng rõ rệt trong spectrogram ở những đoạn âm hữu thanh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5f355982-a9c0-45b2-b830-f34a0a6bb38f",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 256475,
+    "contextCharacters": 256475,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 256475
+      }
+    ],
+    "createdAt": "2026-12-29T08:53:40.493359Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

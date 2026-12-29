@@ -1,0 +1,12 @@
+{
+  "version": "HAU379-5184-v1",
+  "sampleSelection": "First completed attempt with three returned items per cell, by attempt chronology.",
+  "positionDependentKeptOriginal": 33,
+  "nonstandardOptionsKeptOriginal": 2,
+  "rows": 5184,
+  "byModel": {
+    "gemini-3.1-flash-lite": 2592,
+    "gpt-4.1-mini": 2592
+  },
+  "mappingSha256Utf8": "0d0b874b851a909abe0c0d98899becb1fede7ddb0d5841acd87b56f6b27d314c"
+}

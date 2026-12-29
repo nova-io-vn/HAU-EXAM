@@ -1,0 +1,121 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:28:23.215905+00:00",
+  "jobId": "1619791e-7d78-44d5-ba59-b0dc16aeeb9f",
+  "result": [
+    {
+      "question": "Thành phần nào sau đây được coi là cốt lõi trong việc tạo ra tính tương tác của các ứng dụng đa phương tiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản (Text)"
+        },
+        {
+          "label": "B",
+          "content": "Siêu liên kết (Hyperlink)"
+        },
+        {
+          "label": "C",
+          "content": "Hình ảnh tĩnh"
+        },
+        {
+          "label": "D",
+          "content": "Âm thanh nền"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Siêu liên kết (Hyperlink) cho phép người dùng điều hướng giữa các trang hoặc các nội dung khác nhau, tạo nên tính tương tác và phi tuyến tính đặc trưng của đa phương tiện.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lĩnh vực giáo dục, ứng dụng nào của đa phương tiện mang lại hiệu quả cao nhất cho việc mô phỏng các quy trình phức tạp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng bảng đen truyền thống"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng các phần mềm trình chiếu văn bản thuần túy"
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng video mô phỏng và hình ảnh động 3D"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng chỉ duy nhất âm thanh hướng dẫn"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Video mô phỏng và hình ảnh động 3D giúp người học hình dung trực quan các quy trình trừu tượng hoặc phức tạp mà văn bản hay âm thanh không thể truyền tải đầy đủ.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc kết hợp nhiều loại phương tiện (văn bản, âm thanh, hình ảnh) trong cùng một sản phẩm đa phương tiện nhằm mục đích chính là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm cho tệp tin có dung lượng lớn hơn"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường khả năng truyền tải thông tin và tạo sự hứng thú cho người dùng"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ để làm đẹp cho giao diện phần mềm"
+        },
+        {
+          "label": "D",
+          "content": "Để giảm bớt lượng văn bản cần đọc"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Mục tiêu của đa phương tiện là tối ưu hóa việc truyền đạt thông tin thông qua nhiều giác quan, giúp người dùng dễ hiểu, dễ nhớ và cảm thấy hứng thú hơn khi tiếp nhận nội dung.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1619791e-7d78-44d5-ba59-b0dc16aeeb9f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:28:23.137428Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

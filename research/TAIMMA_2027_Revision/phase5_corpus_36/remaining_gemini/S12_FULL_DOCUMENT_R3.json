@@ -1,0 +1,128 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:33:52.887626+00:00",
+  "jobId": "5cb8868b-93e8-49c3-98cc-3b2023e2f855",
+  "result": [
+    {
+      "question": "Trong quá trình hình thành ý tưởng kinh doanh, phương pháp 'động não' (brainstorming) yêu cầu các quy luật nghiêm khắc nào để đảm bảo hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khuyến khích phê bình, chỉ trích gay gắt để lọc ra ý tưởng tốt nhất ngay lập tức."
+        },
+        {
+          "label": "B",
+          "content": "Tập trung vào sự đánh giá logic, tính khả thi của ý tưởng ngay khi vừa nêu ra."
+        },
+        {
+          "label": "C",
+          "content": "Không phê bình chỉ trích, khuyến khích sự tự do, tốc độ nhanh chóng và việc 'nhảy cóc' ý tưởng."
+        },
+        {
+          "label": "D",
+          "content": "Giới hạn thời gian thảo luận tối đa 15 phút để đảm bảo sự tập trung của nhóm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo bài giảng, phương pháp động não có 4 quy luật: không phê bình/chỉ trích, khuyến khích sự tự do, quá trình phải diễn ra nhanh chóng và khuyến khích việc 'nhảy cóc' giữa các ý tưởng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá và lựa chọn ý tưởng kinh doanh, tiêu chuẩn nào sau đây là cơ sở để loại bỏ các ý tưởng kinh doanh không phù hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ tất cả các ý tưởng có tổng số điểm đánh giá nhỏ hơn 28."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ những ý tưởng có điểm số ở bất kỳ tiêu chí nào đạt mức cao nhất (6 điểm)."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ giữ lại các ý tưởng liên quan đến lĩnh vực công nghệ cao."
+        },
+        {
+          "label": "D",
+          "content": "Chấp nhận tất cả các ý tưởng dù điểm số thấp, miễn là nhà khởi nghiệp có đam mê."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Trong bảng đánh giá và lựa chọn ý tưởng kinh doanh ở chương 1, tiêu chuẩn loại bỏ các ý tưởng không phù hợp là khi tổng số điểm nhỏ hơn 28 hoặc không đạt điểm 4 ở từng tiêu chí.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo nội dung bài giảng, nguồn ý tưởng kinh doanh nào sau đây được coi là cách tiếp cận 'mua lại một tổ chức kinh doanh đang hoạt động'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tự phát triển một bằng sáng chế mới từ nghiên cứu cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Liên hệ với giám đốc ngân hàng đầu tư hoặc các nhà môi giới kinh doanh để tìm các doanh nghiệp đang có nhu cầu bán lại."
+        },
+        {
+          "label": "C",
+          "content": "Tham gia các buổi triển lãm thương mại để học hỏi đối thủ cạnh tranh."
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện một cuộc điều tra nhân khẩu học để tìm hiểu nhu cầu khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Việc mua lại một tổ chức kinh doanh đang hoạt động thông qua môi giới hoặc ngân hàng đầu tư là một cách tiếp cận phổ biến để tìm kiếm ý tưởng kinh doanh mới, giúp tiết kiệm thời gian và giảm bớt rủi ro.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5cb8868b-93e8-49c3-98cc-3b2023e2f855",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239910,
+    "contextCharacters": 239910,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239910
+      }
+    ],
+    "createdAt": "2026-12-29T09:40:18.361463Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

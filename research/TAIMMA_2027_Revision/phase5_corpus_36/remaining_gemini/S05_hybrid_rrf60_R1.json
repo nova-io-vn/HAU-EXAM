@@ -1,0 +1,136 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n16 | P a g e Hình 1.2.2D 1.3. Vai trò của phân tích định lượng trong kinh doanh Con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng ngàn năm; tuy nhiên, nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX. Các kỹ thuật nghiên cứu ngày nay đã được áp dụng thành công cho nhiều vấn đề phức tạp trong kinh doanh, chính phủ, y\n\nđịnh tính, vai trò của phân tích định lượng trong quá trình ra quyết định có thể khác nhau. Khi thiếu các yếu tố định tính và khi vấn đề và mô hình, dữ liệu đầu vào vẫn giữ nguyên, kết quả phân tích định lượng có thể tự động hóa quá trình ra quyết định. Ví dụ, một số công ty sử dụng các mô hình định lượng định lượng để tự động xác định khi nào để đặt mua thêm vật liệu. Tuy nhiên, trong hầu hết các trường hợp, phân tích định lượng sẽ là một trợ"
+  },
+  "contextTokens": 232,
+  "contextSha256": "a07fa05f38434c07a5169502efb13663a1b7f0f5fa7f088f82d51d65f77b86c8",
+  "passages": [
+    {
+      "id": 9,
+      "page": 17
+    },
+    {
+      "id": 18,
+      "page": 18
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:31:56.907091+00:00",
+  "jobId": "636fc57c-74dc-471b-97d0-09a9878de086",
+  "result": [
+    {
+      "question": "Theo tài liệu, việc nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng vào thực tế kinh doanh chủ yếu bắt đầu từ thời điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Từ hàng ngàn năm trước cùng với các công cụ toán học sơ khai."
+        },
+        {
+          "label": "B",
+          "content": "Là sản phẩm của thế kỷ XX."
+        },
+        {
+          "label": "C",
+          "content": "Từ khi bắt đầu cuộc cách mạng công nghiệp lần thứ nhất."
+        },
+        {
+          "label": "D",
+          "content": "Trong thập kỷ vừa qua nhờ vào sự phát triển của trí tuệ nhân tạo."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Dựa trên học liệu: 'nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX'.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong trường hợp nào phân tích định lượng có khả năng tự động hóa hoàn toàn quá trình ra quyết định kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi có sự kết hợp chặt chẽ giữa các yếu tố định tính và định lượng."
+        },
+        {
+          "label": "B",
+          "content": "Khi vấn đề và mô hình dữ liệu đầu vào mang tính biến đổi liên tục."
+        },
+        {
+          "label": "C",
+          "content": "Khi thiếu các yếu tố định tính và các dữ liệu đầu vào, mô hình vẫn giữ nguyên."
+        },
+        {
+          "label": "D",
+          "content": "Khi quy mô doanh nghiệp đủ lớn để triển khai hệ thống máy tính trung tâm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Theo tài liệu, khi thiếu các yếu tố định tính và mô hình, dữ liệu đầu vào không thay đổi, phân tích định lượng có thể tự động hóa quá trình ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là ví dụ được nhắc đến trong tài liệu về việc ứng dụng mô hình định lượng để tự động hóa quyết định trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định chiến lược marketing dựa trên cảm tính người dùng."
+        },
+        {
+          "label": "B",
+          "content": "Tự động đặt mua thêm vật liệu khi cần thiết."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích xu hướng tâm lý khách hàng trên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Thiết lập khung lương cho nhân viên mới dựa trên kinh nghiệm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu nêu rõ: 'Ví dụ, một số công ty sử dụng các mô hình định lượng để tự động xác định khi nào để đặt mua thêm vật liệu'.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "636fc57c-74dc-471b-97d0-09a9878de086",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239666,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:32:07.355881Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

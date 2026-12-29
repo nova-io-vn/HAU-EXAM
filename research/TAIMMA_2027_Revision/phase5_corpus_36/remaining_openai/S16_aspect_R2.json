@@ -1,0 +1,130 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nít sự lựa chọn, và nếu có, các kênh tiêu thụ. Nhƣng khách hàng chỉ có thể mua từ các kênh đã chấp nhận truyền thống, hoặc trung gian tất yếu sẽ không đảm nhận các sản phẩm của ngƣời quản lý. Do tính mong đợi của khách hàng và tính toàn vẹn của các sản phẩm công nghiệp, nên có sự nhấn mạnh tới việc bán hàng, dịch vụ và hỗ trợ kỹ thuật ở các kênh công nghiệp hơn là các kênh tiêu dùng. Mặc dù thực chất, ngƣời trung gian trong thị trƣờng tiêu dùng thì bền\n\n140 Hình 4.2: Cơ cấu của kênh tiêu thụ trong thị công nghiệp Hoa Kỳ Kênh phân phối Phần trăm đơn vị bán ra Nhà sản xuất – Nhà phân phối – Khách hàng 48,7% Nhà sản xuất – MR - Nhà phân phối – Khách hàng 16,8% Nhà sản xuất – Khách hàng 12,7% Nhà sản xuất – Chi nhánh bán hàng – Khách hàng 9,6% Nhà sản xuất – Chi nhánh bán hàng - Nhà phân"
+  },
+  "contextTokens": 256,
+  "contextSha256": "a6c3d9498eb653e0be1d3d4584c385cf958007603537e685d631c0275be41313",
+  "passages": [
+    {
+      "id": 24,
+      "page": 138
+    },
+    {
+      "id": 35,
+      "page": 140
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:07:29.785631+00:00",
+  "jobId": "ca2d1ccd-016e-4c96-a907-b52182023e2c",
+  "result": [
+    {
+      "question": "Trong cấu trúc kênh phân phối, tại sao các kênh công nghiệp thường nhấn mạnh đến việc bán hàng, dịch vụ và hỗ trợ kỹ thuật hơn các kênh tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì khách hàng công nghiệp có yêu cầu cao về tính toàn vẹn và hỗ trợ kỹ thuật của sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Do các kênh tiêu dùng không cần dịch vụ sau bán hàng."
+        },
+        {
+          "label": "C",
+          "content": "Vì sản phẩm công nghiệp thường có giá thấp hơn sản phẩm tiêu dùng."
+        },
+        {
+          "label": "D",
+          "content": "Do khách hàng công nghiệp không sử dụng trung gian trong phân phối."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khách hàng trong thị trường công nghiệp thường mong đợi sự toàn vẹn của sản phẩm và cần hỗ trợ kỹ thuật cũng như dịch vụ bán hàng tốt hơn, do đó các kênh công nghiệp tập trung nhiều hơn vào các yếu tố này so với kênh tiêu dùng."
+    },
+    {
+      "question": "Theo dữ liệu về cơ cấu kênh tiêu thụ trong thị trường công nghiệp Hoa Kỳ, kênh phân phối nào chiếm tỷ lệ phần trăm đơn vị bán ra cao nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất – Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất – MR - Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất – Khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất – Chi nhánh bán hàng – Khách hàng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo dữ liệu, kênh Nhà sản xuất – Nhà phân phối – Khách hàng chiếm 48,7% đơn vị bán ra, cao nhất trong các kênh phân phối được liệt kê."
+    },
+    {
+      "question": "Tại sao người trung gian trong thị trường tiêu dùng thường bền vững hơn so với thị trường công nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do tính mong đợi của khách hàng tiêu dùng và sự đa dạng của sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Vì người trung gian công nghiệp không cần thiết trong kênh phân phối."
+        },
+        {
+          "label": "C",
+          "content": "Do khách hàng công nghiệp chỉ mua trực tiếp từ nhà sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Vì sản phẩm công nghiệp không cần hỗ trợ kỹ thuật."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Người trung gian trong thị trường tiêu dùng bền vững hơn do khách hàng tiêu dùng có nhiều mong đợi đa dạng và sản phẩm cũng đa dạng hơn, tạo điều kiện cho trung gian phát triển và duy trì vai trò của mình."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ca2d1ccd-016e-4c96-a907-b52182023e2c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:07:33.500479Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

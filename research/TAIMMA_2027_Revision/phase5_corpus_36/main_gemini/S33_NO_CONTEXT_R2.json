@@ -1,0 +1,119 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "7988e5bc-e511-4385-b4bc-2b8a75383b77",
+  "result": [
+    {
+      "question": "Trong nghiên cứu khoa học, thang đo nào cho phép sắp xếp các đối tượng theo một trình tự cụ thể nhưng không xác định được khoảng cách chính xác giữa các thứ hạng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo thứ bậc (Ordinal scale) dùng để xếp hạng các đối tượng theo một trật tự nhất định (ví dụ: trình độ học vấn, mức độ hài lòng), nhưng không thể khẳng định khoảng cách giữa các thứ hạng là bằng nhau.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào phân biệt quan trọng nhất giữa thang đo khoảng và thang đo tỷ lệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có điểm số 0 tuyệt đối, cho phép tính tỷ lệ các giá trị"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo khoảng không có đơn vị đo lường"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo tỷ lệ không thể thực hiện các phép tính cộng trừ"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo khoảng cho phép so sánh gấp bao nhiêu lần"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Điểm khác biệt cốt lõi là thang đo tỷ lệ có 'số 0 tuyệt đối' (biểu thị sự vắng mặt hoàn toàn của thuộc tính), cho phép thực hiện các phép nhân/chia (tỷ lệ), trong khi thang đo khoảng có 'số 0 quy ước'.",
+      "language": "VI"
+    },
+    {
+      "question": "Biến số 'Màu sắc của các loại xe ô tô' nên được phân loại vào thang đo nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo định danh (Nominal scale) chỉ dùng để phân loại hoặc gắn nhãn các đối tượng mà không có hàm ý về thứ tự hay giá trị định lượng. Màu sắc không có thứ bậc ưu tiên hay khoảng cách toán học.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7988e5bc-e511-4385-b4bc-2b8a75383b77",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:06:43.108011Z"
+  },
+  "errorCode": null
+}

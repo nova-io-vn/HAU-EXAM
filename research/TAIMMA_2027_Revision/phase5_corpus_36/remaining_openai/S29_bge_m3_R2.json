@@ -1,0 +1,130 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác là khai báo cáo tác vụ có tính chất chu kỳ. Trong trường hợp này, bộ lập lịch sẽ đánh thức các tác vụ thức dậy trong mỗi khoảng thời gian mà không phụ thuộc vào thời gian chạy của tác vụ (VD cứ mỗi 4s lại gọi một tác vụ). Một tác vụ có tính chất chu kỳ gọi một hàm tương tự như WaitUntilNext(), hàm này sẽ chặn tác vụ đến thời điểm chạy tiếp theo. Lập lịch không theo chu kỳ: Khác\n\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác"
+  },
+  "contextTokens": 246,
+  "contextSha256": "7edc00e6c9a968f56e55bc0da0f71ee68ebf3c49fa35ca3566e354faa62681a0",
+  "passages": [
+    {
+      "id": 11,
+      "page": 73
+    },
+    {
+      "id": 10,
+      "page": 73
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:27:22.348357+00:00",
+  "jobId": "fb3e306b-e851-43ce-9b6a-bb6bfd7925e0",
+  "result": [
+    {
+      "question": "Lập lịch theo chu kỳ trong hệ điều hành nhúng có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ được đánh thức và thực thi không phụ thuộc vào thời gian chạy của tác vụ."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ chỉ được thực thi một lần khi hệ thống khởi động."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ luôn chạy liên tục mà không có trạng thái ngủ."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ không sử dụng hàm Delay() để trì hoãn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lập lịch theo chu kỳ cho phép các tác vụ thức dậy và thực thi theo khoảng thời gian cố định, không phụ thuộc vào thời gian chạy của tác vụ. Ví dụ, cứ mỗi 4 giây lại gọi một tác vụ, giúp đảm bảo tính định kỳ trong hoạt động."
+    },
+    {
+      "question": "Hàm WaitUntilNext() trong lập lịch theo chu kỳ có vai trò gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chặn tác vụ đến thời điểm chạy tiếp theo theo chu kỳ định sẵn."
+        },
+        {
+          "label": "B",
+          "content": "Kích hoạt tác vụ ngay lập tức khi có sự kiện xảy ra."
+        },
+        {
+          "label": "C",
+          "content": "Dừng hoàn toàn tác vụ và giải phóng bộ nhớ."
+        },
+        {
+          "label": "D",
+          "content": "Tăng tốc độ thực thi của tác vụ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàm WaitUntilNext() được sử dụng trong các tác vụ có tính chất chu kỳ để chặn tác vụ cho đến thời điểm chạy tiếp theo, giúp duy trì khoảng thời gian định kỳ giữa các lần thực thi."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa lập lịch theo chu kỳ và lập lịch không theo chu kỳ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lập lịch theo chu kỳ đánh thức tác vụ theo khoảng thời gian cố định, còn lập lịch không theo chu kỳ đánh thức tác vụ dựa trên sự kiện hoặc điều kiện khác."
+        },
+        {
+          "label": "B",
+          "content": "Lập lịch không theo chu kỳ luôn sử dụng hàm Delay() còn lập lịch theo chu kỳ không sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Lập lịch theo chu kỳ chỉ áp dụng cho hệ điều hành máy tính để bàn."
+        },
+        {
+          "label": "D",
+          "content": "Lập lịch không theo chu kỳ không thể đánh thức tác vụ khi hệ thống đang ngủ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lập lịch theo chu kỳ đánh thức tác vụ theo khoảng thời gian định sẵn, không phụ thuộc vào thời gian chạy của tác vụ, trong khi lập lịch không theo chu kỳ đánh thức tác vụ dựa trên các sự kiện hoặc điều kiện cụ thể."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fb3e306b-e851-43ce-9b6a-bb6bfd7925e0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:28:13.725409Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

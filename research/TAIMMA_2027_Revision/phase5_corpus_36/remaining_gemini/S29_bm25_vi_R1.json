@@ -1,0 +1,136 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nthức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác là khai báo cáo tác vụ có tính chất chu kỳ. Trong trường hợp này, bộ lập lịch sẽ đánh thức các tác vụ thức dậy trong mỗi khoảng thời gian mà không phụ thuộc vào thời gian chạy của tác vụ (VD cứ mỗi 4s lại gọi một tác vụ). Một tác vụ có tính chất chu kỳ gọi một hàm tương tự như WaitUntilNext(), hàm này sẽ chặn tác vụ đến thời điểm chạy tiếp theo. Lập lịch không theo chu kỳ: Khác"
+  },
+  "contextTokens": 246,
+  "contextSha256": "2044b36b858cc48e06cac90d30bd0cd86449e09eb75369e189abf993c0307c6d",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 11,
+      "page": 73
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:04:26.191848+00:00",
+  "jobId": "006cfaf4-dd52-4971-be22-f2ed9ce08720",
+  "result": [
+    {
+      "question": "Trong lập lịch tác vụ thời gian thực, hàm Delay() thường được sử dụng với mục đích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để chấm dứt hoàn toàn một tác vụ đang chạy."
+        },
+        {
+          "label": "B",
+          "content": "Để tạm dừng tác vụ và đưa nó vào trạng thái ngủ trong một khoảng thời gian nhất định."
+        },
+        {
+          "label": "C",
+          "content": "Để ép buộc bộ lập lịch chuyển đổi ngữ cảnh ngay lập tức."
+        },
+        {
+          "label": "D",
+          "content": "Để ngăn chặn các tác vụ khác truy cập vào tài nguyên hệ thống."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Trong hệ điều hành nhúng, hàm Delay() được sử dụng để đưa tác vụ vào trạng thái ngủ sau khi thực thi công việc, giúp tác vụ quay lại hoạt động sau một khoảng thời gian trễ đã định.",
+      "language": "VI"
+    },
+    {
+      "question": "Điểm khác biệt chính giữa việc sử dụng hàm Delay() và hàm WaitUntilNext() trong lập lịch tác vụ có tính chu kỳ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Delay() phụ thuộc vào thời gian chạy của tác vụ, còn WaitUntilNext() thì không."
+        },
+        {
+          "label": "B",
+          "content": "WaitUntilNext() làm tác vụ chạy nhanh hơn Delay()."
+        },
+        {
+          "label": "C",
+          "content": "Delay() chỉ dùng cho lập lịch không chu kỳ, còn WaitUntilNext() dùng cho lập lịch chu kỳ."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt, cả hai hàm đều thực hiện chức năng giống hệt nhau."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Khi dùng hàm Delay(), thời gian ngủ phụ thuộc vào thời điểm tác vụ kết thúc. Ngược lại, hàm WaitUntilNext() giúp tác vụ thức dậy theo đúng chu kỳ định sẵn mà không phụ thuộc vào thời gian thực thi của tác vụ đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lập lịch tác vụ có tính chu kỳ, nếu một tác vụ cần thực thi cứ mỗi 4 giây một lần, cơ chế nào sau đây đảm bảo tính chính xác về thời gian của chu kỳ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng vòng lặp vô tận không có hàm chờ."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hàm Delay() với giá trị cố định là 4 giây."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng cơ chế chặn tác vụ đến thời điểm chạy tiếp theo (như WaitUntilNext())."
+        },
+        {
+          "label": "D",
+          "content": "Yêu cầu người dùng tự kích hoạt tác vụ thủ công mỗi 4 giây."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Để đảm bảo chu kỳ (ví dụ mỗi 4s) không bị sai lệch do thời gian xử lý của tác vụ, hệ thống sử dụng các hàm chặn tác vụ đến thời điểm chạy tiếp theo như WaitUntilNext(), giúp bộ lập lịch kiểm soát chặt chẽ thời điểm thức dậy của tác vụ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "006cfaf4-dd52-4971-be22-f2ed9ce08720",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:04:28.013452Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

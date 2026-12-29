@@ -1,0 +1,136 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nphần trong cuộc sống hàng ngày của chúng ta. Một lĩnh vực phổ biến và quen thuộc nhất của phƣơng tiện truyền thông xã hội chính là cộng đồng xã hội- nơi mà sự tham gia một cách tập thể xây dựng và duy trì một trang cộng đồng. Định nghĩa chính xác thế nào là một cộng đồng trực tuyến và đâu không phải là một cộng đồng đó là một nhiệm vụ khó khăn với các nhà nghiên cứu. Có nhiều cách tiếp cậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một\n\ncó thể thỏa mãn nhu cầu kết nối, thu hút nguồn lực, giải trí và thông tin. Dù là trực tuyến hay phi trực tuyến, các thành viên cộng đồng tham gia, thảo luận, chia sẻ và tƣơng tác với nhau cũng nhƣ thu hút thành viên mới. Các thành viên có thể rất đa dạng, biến động phụ thuộc vào mức độ tham gia, các mối quan hệ thành viên và “sức khỏe” của cộng đồng.  Trao đổi (conversiations): Các cộng đồng giúp phát triển hoạt động truyền thông giữa các thành viên. các phƣơng tiện truyền thông"
+  },
+  "contextTokens": 254,
+  "contextSha256": "6a0af47499e81cd339b49841b12e10f0c853afe00a7f5f3ed3e079eb532eaffb",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 31,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:44:28.144093+00:00",
+  "jobId": "c3bd480c-9660-4962-8532-e8b4443699f2",
+  "result": [
+    {
+      "question": "Theo tài liệu, đâu là đặc điểm chung của các thành viên trong một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các thành viên luôn cố định và không thay đổi theo thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Các thành viên tham gia, thảo luận, chia sẻ và tương tác với nhau."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào việc giải trí mà không quan tâm đến thông tin."
+        },
+        {
+          "label": "D",
+          "content": "Không có khả năng thu hút thành viên mới gia nhập."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Dựa trên nội dung bài học, dù là trực tuyến hay phi trực tuyến, các thành viên cộng đồng đều tham gia, thảo luận, chia sẻ và tương tác với nhau để duy trì sự phát triển của cộng đồng.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây được đề cập là hoạt động giúp phát triển truyền thông giữa các thành viên trong cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự cô lập cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Việc hạn chế quyền chia sẻ nội dung."
+        },
+        {
+          "label": "C",
+          "content": "Trao đổi (conversations)."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tiếp nhận thông tin từ quản trị viên."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tài liệu chỉ rõ: 'Trao đổi (conversations): Các cộng đồng giúp phát triển hoạt động truyền thông giữa các thành viên'.",
+      "language": "VI"
+    },
+    {
+      "question": "Cộng đồng trực tuyến có thể thỏa mãn những nhu cầu nào của người dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ nhu cầu giải trí và mua sắm."
+        },
+        {
+          "label": "B",
+          "content": "Kết nối, thu hút nguồn lực, giải trí và thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ nhu cầu kết nối và tìm kiếm việc làm."
+        },
+        {
+          "label": "D",
+          "content": "Nhu cầu quản lý hệ thống truyền thông xã hội."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Theo văn bản, cộng đồng trực tuyến là nơi có thể thỏa mãn nhu cầu kết nối, thu hút nguồn lực, giải trí và thông tin của các thành viên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c3bd480c-9660-4962-8532-e8b4443699f2",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 291594,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:47:42.927876Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

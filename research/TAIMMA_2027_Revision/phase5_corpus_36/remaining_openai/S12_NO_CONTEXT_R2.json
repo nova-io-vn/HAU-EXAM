@@ -1,0 +1,115 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:00:55.507825+00:00",
+  "jobId": "b7378984-7b3d-4346-b3cf-d61c066f26de",
+  "result": [
+    {
+      "question": "Liệt kê ý tưởng kinh doanh có vai trò gì trong quá trình phát triển dự án?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp xác định rõ ràng mục tiêu tài chính của dự án."
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra nhiều lựa chọn để lựa chọn ý tưởng phù hợp nhất."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn các rủi ro trong kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Đảm bảo dự án sẽ thành công ngay từ đầu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Liệt kê ý tưởng kinh doanh giúp tạo ra nhiều lựa chọn khác nhau, từ đó có thể chọn ra ý tưởng phù hợp nhất với thị trường và khả năng thực hiện, góp phần tăng khả năng thành công cho dự án."
+    },
+    {
+      "question": "Phương pháp sàng lọc ý tưởng kinh doanh thường dựa trên tiêu chí nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Số lượng nhân viên trong công ty."
+        },
+        {
+          "label": "B",
+          "content": "Khả năng thực hiện và tiềm năng thị trường của ý tưởng."
+        },
+        {
+          "label": "C",
+          "content": "Mức độ phổ biến của ý tưởng trên mạng xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Thời gian hoàn thành dự án của đối thủ cạnh tranh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sàng lọc ý tưởng kinh doanh dựa trên khả năng thực hiện và tiềm năng thị trường giúp loại bỏ những ý tưởng không khả thi hoặc không phù hợp với nhu cầu khách hàng, từ đó tập trung nguồn lực vào những ý tưởng có triển vọng."
+    },
+    {
+      "question": "Khi nào nên tiến hành sàng lọc các ý tưởng kinh doanh trong quá trình phát triển dự án?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sau khi hoàn thành dự án."
+        },
+        {
+          "label": "B",
+          "content": "Ngay khi bắt đầu liệt kê ý tưởng."
+        },
+        {
+          "label": "C",
+          "content": "Sau khi đã liệt kê được một số lượng ý tưởng nhất định."
+        },
+        {
+          "label": "D",
+          "content": "Khi dự án gặp khó khăn về tài chính."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Sàng lọc ý tưởng nên được thực hiện sau khi đã liệt kê được nhiều ý tưởng để chọn ra những ý tưởng khả thi và phù hợp nhất, giúp tiết kiệm thời gian và nguồn lực cho các bước tiếp theo."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b7378984-7b3d-4346-b3cf-d61c066f26de",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:01:06.548611Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

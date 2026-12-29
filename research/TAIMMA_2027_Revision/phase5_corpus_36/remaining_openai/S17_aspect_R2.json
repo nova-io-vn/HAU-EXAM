@@ -1,0 +1,130 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nÝ nghĩa lịch sử:"
+  },
+  "contextTokens": 31,
+  "contextSha256": "91978f688833b66324b206b809b3014963768d931ba27efa1c3aa290093adf46",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 4,
+      "paragraph": 83
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:09:27.478284+00:00",
+  "jobId": "f1b59bb1-c556-4132-afde-f9de57bb1087",
+  "result": [
+    {
+      "question": "Ý nghĩa quan trọng nhất của Cương lĩnh chính trị đầu tiên trong cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ánh quy luật khách quan của xã hội Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Đưa ra kế hoạch phát triển kinh tế chi tiết."
+        },
+        {
+          "label": "C",
+          "content": "Xác định rõ vai trò của các tổ chức quốc tế."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung vào việc xây dựng quân đội mạnh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên là lần đầu tiên cách mạng Việt Nam có một bản chính thức phản ánh quy luật khách quan của xã hội, giúp định hướng đúng đắn cho phong trào cách mạng."
+    },
+    {
+      "question": "Cương lĩnh chính trị đầu tiên có ý nghĩa lịch sử như thế nào đối với cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là văn kiện đầu tiên thể hiện tư tưởng cách mạng Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Là bản kế hoạch kinh tế dài hạn cho đất nước."
+        },
+        {
+          "label": "C",
+          "content": "Là tài liệu hướng dẫn xây dựng quân đội nhân dân."
+        },
+        {
+          "label": "D",
+          "content": "Là văn kiện đầu tiên phản ánh quy luật khách quan của xã hội Việt Nam."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Ý nghĩa lịch sử của Cương lĩnh chính trị đầu tiên là nó phản ánh quy luật khách quan của xã hội Việt Nam, đánh dấu bước phát triển quan trọng trong nhận thức và tổ chức cách mạng."
+    },
+    {
+      "question": "Tại sao việc có một Cương lĩnh chính trị đầu tiên lại quan trọng đối với phong trào cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thống nhất tư tưởng và hành động trong phong trào cách mạng."
+        },
+        {
+          "label": "B",
+          "content": "Tạo điều kiện cho việc phát triển kinh tế thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Đảm bảo sự ủng hộ của các nước phương Tây."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường quan hệ ngoại giao với các nước láng giềng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên giúp thống nhất tư tưởng và hành động trong phong trào cách mạng, từ đó nâng cao hiệu quả đấu tranh và xây dựng lực lượng cách mạng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f1b59bb1-c556-4132-afde-f9de57bb1087",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:09:36.613337Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

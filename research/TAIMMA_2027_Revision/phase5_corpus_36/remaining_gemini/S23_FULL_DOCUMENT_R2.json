@@ -1,0 +1,128 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:37:22.197716+00:00",
+  "jobId": "9b149bf9-51f3-4deb-853d-39bd58c923e0",
+  "result": [
+    {
+      "question": "Theo tài liệu, đâu là sự khác biệt cơ bản giữa dữ liệu (data) và thông tin (information)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu là kết quả của quá trình xử lý thông tin, thông tin là các sự kiện thô."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu là các sự kiện hoặc quan sát thô, còn thông tin là dữ liệu đã được tổ chức có ý nghĩa."
+        },
+        {
+          "label": "C",
+          "content": "Không có sự khác biệt giữa dữ liệu và thông tin, hai khái niệm này là một."
+        },
+        {
+          "label": "D",
+          "content": "Thông tin là dữ liệu chưa qua xử lý, dữ liệu là thông tin đã được phân tích."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Theo chương 1, dữ liệu (data) là những sự kiện hoặc quan sát về các hiện tượng/giao dịch. Khi các dữ liệu này được tổ chức hoặc sắp xếp theo một cách có nghĩa, chúng trở thành thông tin (information).",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ thống thông tin quản lý (MIS) được định nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là một hệ thống chỉ bao gồm các thiết bị phần cứng để lưu trữ dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Là hệ thống tích hợp các yếu tố con người, thủ tục, CSDL và thiết bị để cung cấp thông tin cho nhà quản lý."
+        },
+        {
+          "label": "C",
+          "content": "Là tập hợp các phần mềm văn phòng dùng để soạn thảo văn bản và tính toán tài chính."
+        },
+        {
+          "label": "D",
+          "content": "Là hệ thống chỉ phục vụ cho việc gửi và nhận thư điện tử trong tổ chức."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Theo mục 1.2.1, Hệ thống thông tin quản lý (MIS) là hệ thống tích hợp các yếu tố con người, các thủ tục, các CSDL và các thiết bị được sử dụng để cung cấp những thông tin có ích cho các nhà quản lý và ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc trưng nào sau đây KHÔNG phải là thuộc tính của một thông tin có giá trị đối với người quản lý?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính chính xác (không chứa lỗi)."
+        },
+        {
+          "label": "B",
+          "content": "Tính đầy đủ (chứa mọi dữ liệu quan trọng)."
+        },
+        {
+          "label": "C",
+          "content": "Tính phức tạp cao (càng khó hiểu càng có giá trị)."
+        },
+        {
+          "label": "D",
+          "content": "Tính kịp thời (đến với người dùng vào thời điểm cần thiết)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Theo mục 1.1.1, các thuộc tính của thông tin có giá trị bao gồm tính chính xác, tính đầy đủ, tính đơn giản, tính kịp thời, v.v. Thông tin không nên quá phức tạp vì gây khó khăn cho người sử dụng, do đó tính phức tạp cao không phải là một đặc tính tốt.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9b149bf9-51f3-4deb-853d-39bd58c923e0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 403043,
+    "contextCharacters": 403043,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 403043
+      }
+    ],
+    "createdAt": "2026-12-29T07:37:23.611804Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

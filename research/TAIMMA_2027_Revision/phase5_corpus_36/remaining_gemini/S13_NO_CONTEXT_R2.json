@@ -1,0 +1,121 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:56:43.477534+00:00",
+  "jobId": "b6f4e47a-0920-472e-b46e-439c79c44425",
+  "result": [
+    {
+      "question": "Mô hình kho dữ liệu nào thường được tổ chức dựa trên các chủ đề (subject-oriented), tích hợp dữ liệu và hỗ trợ ra quyết định thay vì phục vụ các giao dịch hàng ngày?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ thống quản trị cơ sở dữ liệu giao dịch (OLTP)"
+        },
+        {
+          "label": "B",
+          "content": "Kho dữ liệu (Data Warehouse)"
+        },
+        {
+          "label": "C",
+          "content": "Cơ sở dữ liệu phân tán"
+        },
+        {
+          "label": "D",
+          "content": "Hệ thống tệp tin phẳng (Flat-file system)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Kho dữ liệu được thiết kế đặc biệt để phục vụ phân tích và hỗ trợ ra quyết định, tập trung vào các chủ đề cốt lõi của doanh nghiệp, khác với hệ thống OLTP vốn tập trung vào tốc độ xử lý các giao dịch đơn lẻ.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò chính của OLAP (Online Analytical Processing) trong kiến trúc kho dữ liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xử lý hàng triệu giao dịch cập nhật dữ liệu mỗi giây."
+        },
+        {
+          "label": "B",
+          "content": "Lưu trữ dữ liệu thô từ các nguồn bên ngoài."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích dữ liệu đa chiều để hỗ trợ truy vấn phức tạp và báo cáo kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Tự động xóa các dữ liệu cũ để tối ưu hóa bộ nhớ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "OLAP là công cụ mạnh mẽ cho phép người dùng thực hiện các thao tác phân tích đa chiều (như drill-down, slice, dice) trên dữ liệu lớn, phục vụ cho việc ra quyết định chiến lược.",
+      "language": "VI"
+    },
+    {
+      "question": "Mô hình 'Data Mart' khác với 'Data Warehouse' tổng quát ở đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Data Mart chứa dữ liệu của toàn bộ doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Data Mart thường tập trung vào một bộ phận hoặc lĩnh vực cụ thể."
+        },
+        {
+          "label": "C",
+          "content": "Data Mart không hỗ trợ các truy vấn OLAP."
+        },
+        {
+          "label": "D",
+          "content": "Data Mart yêu cầu phần cứng lớn hơn nhiều so với Data Warehouse."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Data Mart là một tập con của kho dữ liệu, được thiết kế chuyên biệt cho một nhóm người dùng, bộ phận hoặc lĩnh vực kinh doanh cụ thể (ví dụ: bộ phận tài chính, bộ phận bán hàng).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b6f4e47a-0920-472e-b46e-439c79c44425",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:56:43.481699Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

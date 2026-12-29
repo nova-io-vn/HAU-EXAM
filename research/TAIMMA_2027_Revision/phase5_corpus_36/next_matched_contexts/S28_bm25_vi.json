@@ -1,0 +1,20 @@
+{
+  "source": 28,
+  "sourceSha256": "edb3875179fe9f692846c4ec10154c619d290ba5f2cc470ff35eada8e255f065",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 27,
+      "page": 69
+    },
+    {
+      "id": 26,
+      "page": 69
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "hệ thống tới hệ điều hành và cho biết chính xác trạng thái có thể hay không thể thay đổi. Mô hình an toàn không sử dụng tất cả các trạng thái và các chức năng của hệ thống mà người thiết kế mô hình lựa chọn các biến liên quan đến vấn đề an ninh để lập mô hình. Việc xây dựng mô hình an toàn máy trạng thái liên quan đến việc xác định các thành phần của mô hình bao gồm các biến, các chức năng, các quy định,... cùng với trạng thái an toàn khởi đầu.\n\ntrạng thái thường được sử dụng vì mô hình này biểu diễn hệ thống máy tính gần giống cách thức thực hiện của hệ điều hành. Một trạng thái là khái niệm trừu tượng của bit hay byte trong hệ thống thay đổi khi hệ thống hoạt động. Các ô nhớ trên bộ nhớ hay trên đĩa cứng hay thanh ghi của bộ xử lý đều là các trạng thái. Các hàm chuyển dịch trạng thái là cách khái quát của các lời gọi hàm hệ thống tới hệ điều hành và cho biết chính xác trạng thái có thể",
+  "contextSha256": "2684a00b046b664186808afe3e286852c8f9ec56133b869c91505e4bd4210561",
+  "contextTokens": 226,
+  "status": "PREPARED"
+}

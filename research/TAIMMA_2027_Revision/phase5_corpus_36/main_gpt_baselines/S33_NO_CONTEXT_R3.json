@@ -1,0 +1,113 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:16.553889+00:00",
+  "jobId": "27173f4e-1109-434b-afea-f2e88444b788",
+  "result": [
+    {
+      "question": "Thang đo định danh có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ phân loại các đối tượng thành các nhóm không có thứ tự."
+        },
+        {
+          "label": "B",
+          "content": "Có thể sắp xếp các đối tượng theo thứ tự từ thấp đến cao."
+        },
+        {
+          "label": "C",
+          "content": "Khoảng cách giữa các giá trị có ý nghĩa định lượng."
+        },
+        {
+          "label": "D",
+          "content": "Có điểm gốc tuyệt đối và tỷ lệ giữa các giá trị có ý nghĩa."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh dùng để phân loại các đối tượng thành các nhóm khác nhau mà không có thứ tự hay khoảng cách định lượng giữa các nhóm."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thang đo thứ bậc và thang đo khoảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc có điểm gốc tuyệt đối, thang đo khoảng không có."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo khoảng cho biết thứ tự và khoảng cách giữa các giá trị, thang đo thứ bậc chỉ cho biết thứ tự."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc có thể tính tỷ lệ giữa các giá trị, thang đo khoảng không thể."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo khoảng chỉ dùng để phân loại, thang đo thứ bậc dùng để đo lường chính xác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc cho biết thứ tự các giá trị nhưng không xác định được khoảng cách chính xác giữa chúng, trong khi thang đo khoảng vừa cho biết thứ tự vừa cho biết khoảng cách có ý nghĩa giữa các giá trị."
+    },
+    {
+      "question": "Thang đo tỷ lệ khác thang đo khoảng ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ không có điểm gốc tuyệt đối."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ có điểm gốc tuyệt đối và cho phép so sánh tỷ lệ giữa các giá trị."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng có thể so sánh tỷ lệ giữa các giá trị, thang đo tỷ lệ không thể."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ chỉ dùng để phân loại, thang đo khoảng dùng để đo lường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ có điểm gốc tuyệt đối (ví dụ như số 0 thực sự biểu thị không có gì) nên có thể so sánh tỷ lệ giữa các giá trị, trong khi thang đo khoảng không có điểm gốc tuyệt đối nên không thể so sánh tỷ lệ."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "27173f4e-1109-434b-afea-f2e88444b788",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:32:19.119144Z"
+  },
+  "errorCode": null
+}

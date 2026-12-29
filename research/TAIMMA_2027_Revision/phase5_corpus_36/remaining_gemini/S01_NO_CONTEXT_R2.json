@@ -1,0 +1,121 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:31:42.799018+00:00",
+  "jobId": "12c73a86-7307-43c5-bfe6-ac791b2ea0f5",
+  "result": [
+    {
+      "question": "Khi tăng chiều dài cửa sổ (window length) trong phân tích phổ tiếng nói, điều gì sẽ xảy ra đối với độ phân giải thời gian và độ phân giải tần số?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải thời gian tăng, độ phân giải tần số giảm."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian giảm, độ phân giải tần số tăng."
+        },
+        {
+          "label": "C",
+          "content": "Cả độ phân giải thời gian và tần số đều tăng."
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải thời gian và tần số không thay đổi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo nguyên lý bất định trong xử lý tín hiệu, việc tăng chiều dài cửa sổ giúp quan sát kỹ hơn các thành phần tần số (tăng độ phân giải tần số) nhưng làm mất đi khả năng xác định chính xác thời điểm xảy ra sự kiện (giảm độ phân giải thời gian).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lược đồ phổ (spectrogram), việc lựa chọn chiều dài cửa sổ quá ngắn sẽ dẫn đến hiện tượng gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các vạch phổ trở nên quá mỏng và khó quan sát."
+        },
+        {
+          "label": "B",
+          "content": "Hiện tượng rò rỉ phổ (spectral leakage) giảm đáng kể."
+        },
+        {
+          "label": "C",
+          "content": "Độ phân giải tần số thấp, dẫn đến các vạch phổ bị nhòe ở trục tần số."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu bị biến dạng hoàn toàn do lỗi lấy mẫu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Khi cửa sổ quá ngắn, số lượng mẫu trong một khung bị giới hạn, dẫn đến việc ước lượng phổ không đủ chi tiết ở miền tần số, làm cho các vạch phổ (đặc biệt là các formant) trở nên nhòe và khó phân biệt.",
+      "language": "VI"
+    },
+    {
+      "question": "Ảnh hưởng của chiều dài cửa sổ đến việc phân tích tiếng nói có tính chu kỳ (voiced speech) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cửa sổ ngắn giúp nhìn rõ chu kỳ rung của dây thanh quản."
+        },
+        {
+          "label": "B",
+          "content": "Cửa sổ dài giúp quan sát tốt hơn cấu trúc hài bậc cao (harmonics)."
+        },
+        {
+          "label": "C",
+          "content": "Cửa sổ dài làm mất cấu trúc hài do hiện tượng quá độ tại biên cửa sổ."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến việc phân tích các đoạn voiced."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Đối với các đoạn tiếng nói có thanh (voiced), việc tăng chiều dài cửa sổ cho phép phân tích các hài bậc cao (harmonics) một cách sắc nét hơn do độ phân giải tần số được cải thiện, giúp tách biệt các đỉnh phổ rõ rệt hơn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "12c73a86-7307-43c5-bfe6-ac791b2ea0f5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:31:42.798866Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

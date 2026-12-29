@@ -1,0 +1,136 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ndữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\nthể thiết kế và chạy các trang web. Như vậy trường học trở thành một phần của Internet thông qua việc áp dụng những lợi ích của đa phương tiện đem lại. 1.3.2 Đa phương tiện trong kinh doanh Ứng dụng đa phương tiện trong kinh doanh bao gồm thuyết trình, đào tạo, tiếp thị, quảng cáo, trình diễn sản phẩm, mô phỏng, cơ sở dữ liệu, danh mục, tin nhắn nhanh và kết nối mạng"
+  },
+  "contextTokens": 227,
+  "contextSha256": "32478892431af4306ba799294a2b1a9bb51da5f750c3a61d9ac5b05fff1e3d1c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 20,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:28:23.663000+00:00",
+  "jobId": "efe3cf00-e019-4e2b-a073-a3975dba58f3",
+  "result": [
+    {
+      "question": "Theo tài liệu, đa phương tiện được chia thành mấy nhóm ứng dụng chính trong các lĩnh vực khác nhau?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hai nhóm"
+        },
+        {
+          "label": "B",
+          "content": "Ba nhóm"
+        },
+        {
+          "label": "C",
+          "content": "Bốn nhóm"
+        },
+        {
+          "label": "D",
+          "content": "Năm nhóm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Tài liệu chỉ rõ ứng dụng đa phương tiện có bốn nhóm ứng dụng chính: trong đào tạo, trong kinh doanh, trong gia đình và tại các địa điểm công cộng.",
+      "language": "VI"
+    },
+    {
+      "question": "Lĩnh vực nào sau đây được coi là sử dụng và cần đa phương tiện nhiều nhất theo nội dung đã cung cấp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kinh doanh"
+        },
+        {
+          "label": "B",
+          "content": "Đào tạo"
+        },
+        {
+          "label": "C",
+          "content": "Giải trí gia đình"
+        },
+        {
+          "label": "D",
+          "content": "Địa điểm công cộng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Mục 1.3.1 của tài liệu khẳng định đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Hoạt động nào sau đây KHÔNG được liệt kê là ứng dụng của đa phương tiện trong lĩnh vực kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thuyết trình và tiếp thị"
+        },
+        {
+          "label": "B",
+          "content": "Quảng cáo và trình diễn sản phẩm"
+        },
+        {
+          "label": "C",
+          "content": "Mô phỏng và cơ sở dữ liệu"
+        },
+        {
+          "label": "D",
+          "content": "Chẩn đoán y khoa từ xa"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Theo mục 1.3.2, các ứng dụng đa phương tiện trong kinh doanh bao gồm: thuyết trình, đào tạo, tiếp thị, quảng cáo, trình diễn sản phẩm, mô phỏng, cơ sở dữ liệu, danh mục, tin nhắn nhanh và kết nối mạng. Chẩn đoán y khoa không có trong danh sách này.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "efe3cf00-e019-4e2b-a073-a3975dba58f3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:31:33.797259Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

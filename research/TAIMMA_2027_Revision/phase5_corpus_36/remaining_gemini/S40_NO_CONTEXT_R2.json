@@ -1,0 +1,121 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:50:39.316015+00:00",
+  "jobId": "41f9df8e-cc11-48c5-b1f4-dc7317c21686",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt (Differentiated Marketing) được hiểu là chiến lược nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp tập trung nỗ lực vào một phân khúc thị trường duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp quyết định hoạt động trong một vài phân khúc thị trường và thiết kế các chương trình marketing riêng biệt cho từng phân khúc."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp bỏ qua sự khác biệt của các phân khúc và nhắm vào toàn bộ thị trường với một đề nghị duy nhất."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp chỉ phục vụ một nhóm khách hàng có thu nhập rất cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing phân biệt là chiến lược mà công ty nhắm đến nhiều phân khúc thị trường khác nhau và thiết kế các sản phẩm, chiến lược marketing riêng biệt để đáp ứng nhu cầu cụ thể của từng phân khúc đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Ưu điểm chính của việc áp dụng chiến lược marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tối ưu hóa chi phí sản xuất nhờ quy mô sản xuất hàng loạt không thay đổi."
+        },
+        {
+          "label": "B",
+          "content": "Giúp doanh nghiệp đạt được thị phần cao hơn và vị thế vững chắc hơn trong từng phân khúc thị trường được chọn."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn sự cạnh tranh từ các đối thủ khác trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Không đòi hỏi chi phí nghiên cứu thị trường hay quảng cáo phức tạp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Bằng cách tùy chỉnh sản phẩm và thông điệp cho từng phân khúc, doanh nghiệp tạo ra sự gắn kết tốt hơn với khách hàng, từ đó gia tăng doanh số và củng cố vị thế thương hiệu tại mỗi phân khúc đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nào một doanh nghiệp nên cân nhắc sử dụng chiến lược marketing phân biệt thay vì marketing đại trà?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi doanh nghiệp có nguồn lực hạn chế và muốn tiết kiệm tối đa chi phí marketing."
+        },
+        {
+          "label": "B",
+          "content": "Khi nhu cầu của người tiêu dùng trên thị trường rất đồng nhất và không có sự khác biệt."
+        },
+        {
+          "label": "C",
+          "content": "Khi thị trường có nhiều phân khúc với các nhu cầu đa dạng và doanh nghiệp có đủ tiềm lực để đáp ứng các nhu cầu đó một cách chuyên biệt."
+        },
+        {
+          "label": "D",
+          "content": "Khi doanh nghiệp chỉ muốn cung cấp duy nhất một loại sản phẩm cho toàn bộ thị trường."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Chiến lược marketing phân biệt đòi hỏi chi phí đầu tư cao cho việc thiết kế sản phẩm và truyền thông cho từng phân khúc. Do đó, nó chỉ phù hợp khi doanh nghiệp có nguồn lực đủ mạnh để khai thác nhiều phân khúc thị trường khác nhau.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "41f9df8e-cc11-48c5-b1f4-dc7317c21686",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:50:39.496262Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

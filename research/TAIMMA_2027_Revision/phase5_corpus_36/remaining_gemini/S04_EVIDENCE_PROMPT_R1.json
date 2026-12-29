@@ -1,0 +1,136 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ndữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\ntới cuộc sống của mọi người. 1.3.4 Đa phương tiện nơi công cộng Trong khách sạn, nhà ga, khu mua sắm, bảo tàng, thư viện, và các cửa hàng tạp hóa, đa phương tiện đã được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động, cung cấp thông tin và giúp đỡ cho các khách hàng. Đa phương tiện được truyền dữ liệu tới các thiết bị không dây như PDA và các thiết bị điện thoại di động, bởi tính ưu việt của nó đã làm giảm đi sự đòi hỏi của"
+  },
+  "contextTokens": 256,
+  "contextSha256": "ab54f9027f4418b8ae8666ae1b0861cda33961d40511fc9167bf526af32f5d75",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 29,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:12:04.735868+00:00",
+  "jobId": "625a7bd4-6be5-4681-bfc9-dffe3c94410d",
+  "result": [
+    {
+      "question": "Theo học liệu, đâu là một trong bốn nhóm ứng dụng chính của đa phương tiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ứng dụng trong nghiên cứu khoa học cơ bản"
+        },
+        {
+          "label": "B",
+          "content": "Ứng dụng trong đào tạo"
+        },
+        {
+          "label": "C",
+          "content": "Ứng dụng trong sản xuất công nghiệp nặng"
+        },
+        {
+          "label": "D",
+          "content": "Ứng dụng trong quản lý vận tải đường sắt"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Học liệu khẳng định: \"ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng.\" Do đó, đào tạo là một trong các nhóm chính.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong môi trường công cộng, đa phương tiện thường được triển khai thông qua hình thức nào để hỗ trợ khách hàng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thông qua các buổi hội thảo trực tiếp tại nhà ga"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng nhân viên tư vấn có trang bị máy tính bảng"
+        },
+        {
+          "label": "C",
+          "content": "Cài đặt tại các thiết bị đầu cuối hoặc quầy máy tính tự động"
+        },
+        {
+          "label": "D",
+          "content": "Phát sóng truyền hình trực tiếp tại khu mua sắm"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Học liệu nêu rõ: \"đa phương tiện đã được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động, cung cấp thông tin và giúp đỡ cho các khách hàng.\" Điều này chứng minh đa phương tiện đóng vai trò hỗ trợ trực tiếp tại các địa điểm này.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc truyền dữ liệu đa phương tiện tới các thiết bị không dây như PDA hoặc điện thoại di động mang lại lợi ích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm bớt sự đòi hỏi về hạ tầng dây dẫn cố định"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường độ phân giải của hình ảnh"
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn nhu cầu sử dụng máy tính"
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn các quầy thông tin công cộng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Học liệu chỉ ra rằng: \"bởi tính ưu việt của nó đã làm giảm đi sự đòi hỏi của\" các phương thức truyền thống/hạ tầng cố định. Việc sử dụng thiết bị không dây giúp linh hoạt hơn trong việc tiếp cận thông tin.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "625a7bd4-6be5-4681-bfc9-dffe3c94410d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:12:05.912998Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

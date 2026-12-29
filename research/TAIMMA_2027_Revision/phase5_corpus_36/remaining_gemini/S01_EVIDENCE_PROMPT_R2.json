@@ -1,0 +1,132 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:31:55.580273+00:00",
+  "jobId": "0e837dfb-a2d9-4953-a32d-9b67c4ef1bc6",
+  "result": [
+    {
+      "question": "Khi sử dụng cửa sổ phân tích có chiều dài ngắn (ví dụ: 10ms) trong việc xây dựng lược đồ phổ (spectrogram) tiếng nói, kết quả thu được sẽ như thế nào đối với các âm hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số trở nên rất mịn nhưng độ phân giải thời gian kém."
+        },
+        {
+          "label": "B",
+          "content": "Spectrogram biểu hiện rõ nét các đường vân (striations) tương ứng với chu kỳ dạng sóng."
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu bị làm mờ hoàn toàn và không thể xác định được cao độ."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt đáng kể so với cửa sổ dài."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo học liệu, khi chiều dài cửa sổ xấp xỉ chu kỳ dạng sóng, nó cho phép quan sát rõ các đặc tính thời gian của âm hữu thanh. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các [đường vân].'",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa chiều dài cửa sổ phân tích và chu kỳ dạng sóng trong tín hiệu âm hữu thanh ảnh hưởng thế nào đến lược đồ phổ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ càng lớn thì lược đồ phổ càng ít chi tiết."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến việc hiển thị dạng sóng."
+        },
+        {
+          "label": "C",
+          "content": "Khi chiều dài cửa sổ xấp xỉ chu kỳ dạng sóng, spectrogram hiển thị các đặc tính chi tiết theo thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ phải luôn gấp đôi chu kỳ dạng sóng để có độ chính xác cao nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Học liệu khẳng định rằng việc chọn độ dài cửa sổ tương đương chu kỳ sóng giúp phản ánh đúng bản chất tín hiệu trong spectrogram. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh.'",
+      "language": "VI"
+    },
+    {
+      "question": "Dựa trên học liệu, việc sử dụng cửa sổ có chiều dài 101 mẫu (tương đương 10ms) nhằm mục đích gì trong phân tích tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để lọc bỏ toàn bộ nhiễu tần số cao trong tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Để tăng cường độ phân giải tần số cho các âm vô thanh."
+        },
+        {
+          "label": "C",
+          "content": "Để phân tích tín hiệu âm hữu thanh bằng cách khớp với chu kỳ dạng sóng của nó."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm bớt dung lượng bộ nhớ khi xử lý tín hiệu dài."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc thiết lập độ dài cửa sổ 10ms (101 mẫu) được thực hiện để phù hợp với đặc điểm chu kỳ của âm hữu thanh. Trích dẫn: 'Lược đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tương ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh.'",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0e837dfb-a2d9-4953-a32d-9b67c4ef1bc6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:31:57.731253Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

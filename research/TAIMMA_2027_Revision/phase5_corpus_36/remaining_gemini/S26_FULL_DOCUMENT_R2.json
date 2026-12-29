@@ -1,0 +1,128 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:00:45.547658+00:00",
+  "jobId": "f3ca1d56-3bac-4b81-b430-6c583408edbd",
+  "result": [
+    {
+      "question": "Sự khác biệt chính giữa bộ bán cộng (Half Adder) và bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có 3 đầu vào, còn bộ cộng đầy đủ chỉ có 2 đầu vào."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng không có đầu vào nhớ (carry-in), trong khi bộ cộng đầy đủ có."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ chỉ thực hiện phép cộng 1 bit, còn bộ bán cộng thực hiện cộng nhiều bit."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng có đầu ra nhớ (carry-out), còn bộ cộng đầy đủ thì không."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (Half Adder) chỉ thực hiện phép cộng hai bit nhị phân (A và B) tạo ra tổng và số nhớ ra. Bộ cộng đầy đủ (Full Adder) thực hiện phép cộng ba bit (A, B và số nhớ vào từ hàng thấp hơn Ci) để tạo ra tổng và số nhớ ra.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bộ cộng song song 4 bit được xây dựng từ các bộ cộng toàn phần (Full Adder), nhược điểm chính của việc truyền số nhớ (carry) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mạch tiêu tốn quá nhiều năng lượng so với bộ cộng nối tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện được phép cộng số dương."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian trễ tích lũy qua các tầng bộ cộng làm giảm tốc độ tính toán."
+        },
+        {
+          "label": "D",
+          "content": "Kích thước của mạch quá lớn so với các loại khác."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Ở bộ cộng song song, số nhớ ra (Carry out) của tầng trước là số nhớ vào (Carry in) của tầng sau. Do đó, tầng cao phải đợi tầng thấp tính xong, dẫn đến thời gian trễ tích lũy tỉ lệ thuận với số bit cần cộng.",
+      "language": "VI"
+    },
+    {
+      "question": "Để khắc phục nhược điểm về thời gian trễ do truyền số nhớ trong bộ cộng song song n-bit, người ta sử dụng giải pháp nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng bộ cộng nhớ nhìn trước (Carry Look-Ahead Adder)."
+        },
+        {
+          "label": "B",
+          "content": "Thay thế các bộ cộng toàn phần bằng bộ cộng bán phần."
+        },
+        {
+          "label": "C",
+          "content": "Tăng số lượng cổng NAND trong mỗi bộ cộng toàn phần."
+        },
+        {
+          "label": "D",
+          "content": "Giảm điện áp nguồn nuôi của hệ thống."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng nhớ nhìn trước (Carry Look-Ahead Adder) tính toán số nhớ (carry) dựa trên các bit đầu vào ngay lập tức thay vì đợi kết quả từ tầng trước, giúp giảm đáng kể thời gian trễ và tăng tốc độ tính toán cho mạch cộng song song.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f3ca1d56-3bac-4b81-b430-6c583408edbd",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 286380,
+    "contextCharacters": 286380,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 286380
+      }
+    ],
+    "createdAt": "2026-12-29T08:00:47.424330Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

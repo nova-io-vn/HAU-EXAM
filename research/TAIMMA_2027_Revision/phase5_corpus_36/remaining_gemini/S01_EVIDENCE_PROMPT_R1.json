@@ -1,0 +1,132 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:11:39.221478+00:00",
+  "jobId": "05c85742-c744-4625-8d40-62afc3dcae4a",
+  "result": [
+    {
+      "question": "Khi sử dụng cửa sổ có chiều dài 101 mẫu (tương đương 10ms) để phân tích tín hiệu tiếng nói, chiều dài này có mối quan hệ như thế nào với chu kỳ dạng sóng trong các khoảng âm hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhỏ hơn nhiều so với chu kỳ dạng sóng."
+        },
+        {
+          "label": "B",
+          "content": "Xấp xỉ bằng chu kỳ của dạng sóng."
+        },
+        {
+          "label": "C",
+          "content": "Lớn hơn gấp nhiều lần chu kỳ dạng sóng."
+        },
+        {
+          "label": "D",
+          "content": "Không có mối liên hệ cụ thể với chu kỳ dạng sóng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo tài liệu, chiều dài cửa sổ 101 mẫu (10ms) được thiết kế để tương đương với đặc tính của tín hiệu. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh'. Điều này giúp lược đồ spectrogram hiển thị rõ các thành phần cấu trúc của âm hữu thanh.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn chiều dài cửa sổ trong phân tích spectrogram ảnh hưởng trực tiếp đến yếu tố nào của lược đồ phổ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải thời gian và tần số của lược đồ."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ làm thay đổi màu sắc hiển thị của spectrogram."
+        },
+        {
+          "label": "C",
+          "content": "Không ảnh hưởng đến kết quả hiển thị trên spectrogram."
+        },
+        {
+          "label": "D",
+          "content": "Làm thay đổi cường độ gốc của tín hiệu âm thanh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Trong xử lý tín hiệu tiếng nói, thay đổi độ dài cửa sổ (cửa sổ ngắn hay dài) sẽ làm thay đổi sự đánh đổi giữa độ phân giải thời gian và tần số. Trích dẫn: 'Hai lược đồ spectrogram được xây dựng với các hàm cửa sổ có độ dài khác nhau'. Điều này xác nhận việc thay đổi chiều dài cửa sổ là kỹ thuật để điều chỉnh đặc tính hiển thị của spectrogram.",
+      "language": "VI"
+    },
+    {
+      "question": "Dựa trên học liệu, tại sao việc sử dụng cửa sổ có độ dài 10ms lại có ý nghĩa trong việc phân tích các âm hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để làm giảm nhiễu trắng trong tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Để tăng cường độ phân giải thời gian cực cao."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó xấp xỉ chu kỳ dạng sóng, giúp hiển thị đặc trưng âm hữu thanh tốt hơn."
+        },
+        {
+          "label": "D",
+          "content": "Để lược bỏ hoàn toàn các âm vô thanh ra khỏi phổ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc khớp chiều dài cửa sổ với chu kỳ tín hiệu giúp các đặc tính tần số được thể hiện chính xác hơn. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh'. Nhờ đó, spectrogram phản ánh đúng cấu trúc dao động của âm hữu thanh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "05c85742-c744-4625-8d40-62afc3dcae4a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:11:43.115063Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

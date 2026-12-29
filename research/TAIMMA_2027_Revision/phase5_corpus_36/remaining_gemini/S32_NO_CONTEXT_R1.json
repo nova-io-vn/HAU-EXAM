@@ -1,0 +1,121 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:13:15.954020+00:00",
+  "jobId": "1601d09c-68c8-46a7-a0b3-1186ada2019f",
+  "result": [
+    {
+      "question": "Trong mô hình bảo mật nhiều lớp, biện pháp nào sau đây là quan trọng nhất để bảo vệ ở lớp máy chủ (Server Layer)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng tường lửa ứng dụng web (WAF)."
+        },
+        {
+          "label": "B",
+          "content": "Vô hiệu hóa các dịch vụ và cổng (port) không cần thiết."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng giao thức HTTPS cho toàn bộ trang web."
+        },
+        {
+          "label": "D",
+          "content": "Thực hiện kiểm tra xác thực người dùng tại phía máy khách."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Việc vô hiệu hóa các dịch vụ và cổng không cần thiết giúp giảm thiểu bề mặt tấn công của máy chủ, ngăn chặn kẻ tấn công khai thác các lỗ hổng từ những dịch vụ không được quản lý.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nói về bảo mật lớp ứng dụng (Application Layer), kỹ thuật nào dưới đây giúp ngăn chặn hiệu quả các cuộc tấn công tiêm nhiễm (Injection attacks)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng Prepared Statements (Truy vấn tham số hóa)."
+        },
+        {
+          "label": "B",
+          "content": "Nâng cấp hệ điều hành máy chủ thường xuyên."
+        },
+        {
+          "label": "C",
+          "content": "Đặt máy chủ trong mạng nội bộ (Internal network)."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng mật khẩu mạnh cho tài khoản quản trị."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Prepared Statements tách biệt mã lệnh SQL khỏi dữ liệu đầu vào của người dùng, làm cho kẻ tấn công không thể thực thi các lệnh SQL độc hại, đây là phương pháp phòng thủ tiêu chuẩn chống lại SQL Injection.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc áp dụng nguyên tắc 'Đặc quyền tối thiểu' (Least Privilege) lại quan trọng đối với bảo mật máy chủ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để làm cho máy chủ chạy nhanh hơn."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm bớt dung lượng bộ nhớ sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Để hạn chế tối đa thiệt hại nếu một tài khoản hoặc tiến trình bị chiếm quyền kiểm soát."
+        },
+        {
+          "label": "D",
+          "content": "Để đơn giản hóa việc quản lý mật khẩu của người dùng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Nguyên tắc đặc quyền tối thiểu đảm bảo rằng mỗi người dùng hoặc tiến trình chỉ có quyền truy cập vào các tài nguyên cần thiết để thực hiện công việc của họ. Nếu bị tấn công, kẻ gian sẽ bị giới hạn quyền hạn, không thể kiểm soát toàn bộ hệ thống.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1601d09c-68c8-46a7-a0b3-1186ada2019f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:13:15.912436Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

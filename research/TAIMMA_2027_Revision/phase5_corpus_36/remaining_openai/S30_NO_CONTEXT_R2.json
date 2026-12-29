@@ -1,0 +1,115 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:29:05.645106+00:00",
+  "jobId": "6dd78fbf-2ae8-41c3-8264-aac7b6226658",
+  "result": [
+    {
+      "question": "Vai trò chính của việc lắng nghe trong giải quyết mâu thuẫn kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp hiểu rõ nguyên nhân của mâu thuẫn."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ ra quyết định mà không cần thảo luận."
+        },
+        {
+          "label": "C",
+          "content": "Giúp tránh hoàn toàn các mâu thuẫn trong kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế việc đàm phán và thương lượng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp các bên hiểu rõ nguyên nhân và quan điểm của nhau, từ đó dễ dàng tìm ra giải pháp phù hợp để giải quyết mâu thuẫn."
+    },
+    {
+      "question": "Lắng nghe tích cực trong giải quyết mâu thuẫn kinh doanh có tác dụng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạo ra sự đồng thuận ngay lập tức."
+        },
+        {
+          "label": "B",
+          "content": "Giúp xây dựng lòng tin và giảm căng thẳng giữa các bên."
+        },
+        {
+          "label": "C",
+          "content": "Giúp bên yếu thế chiếm ưu thế."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn sự khác biệt trong quan điểm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe tích cực thể hiện sự tôn trọng và quan tâm, giúp các bên cảm thấy được thấu hiểu, từ đó xây dựng lòng tin và giảm căng thẳng trong quá trình giải quyết mâu thuẫn."
+    },
+    {
+      "question": "Khi nào việc lắng nghe được coi là hiệu quả nhất trong quá trình giải quyết mâu thuẫn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi chỉ nghe mà không phản hồi."
+        },
+        {
+          "label": "B",
+          "content": "Khi lắng nghe và đặt câu hỏi để làm rõ vấn đề."
+        },
+        {
+          "label": "C",
+          "content": "Khi lắng nghe nhưng giữ nguyên quan điểm cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Khi lắng nghe rồi bỏ qua ý kiến của bên kia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe hiệu quả không chỉ là nghe mà còn là hiểu sâu sắc thông tin, do đó việc đặt câu hỏi để làm rõ giúp tăng cường sự hiểu biết và tìm ra giải pháp phù hợp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6dd78fbf-2ae8-41c3-8264-aac7b6226658",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:29:38.747108Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

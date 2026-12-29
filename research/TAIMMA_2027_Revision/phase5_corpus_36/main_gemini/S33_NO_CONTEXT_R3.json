@@ -1,0 +1,119 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "7c68f77d-9998-426a-a2cd-dfd248500dad",
+  "result": [
+    {
+      "question": "Trong các thang đo, thang đo nào cho phép xác định thứ tự của các đối tượng nhưng không thể xác định chính xác khoảng cách giữa các giá trị?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh (Nominal)"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc (Ordinal)"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng (Interval)"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ (Ratio)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo thứ bậc cho phép xếp hạng các đối tượng theo một trật tự nhất định (như thấp đến cao, hài lòng đến không hài lòng) nhưng không thể định lượng được khoảng cách giữa các bậc là bao nhiêu.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào phân biệt thang đo tỷ lệ (Ratio) với thang đo khoảng (Interval)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng xác định thứ tự"
+        },
+        {
+          "label": "B",
+          "content": "Khả năng đo lường các giá trị bằng nhau"
+        },
+        {
+          "label": "C",
+          "content": "Sự tồn tại của điểm 0 tuyệt đối"
+        },
+        {
+          "label": "D",
+          "content": "Khả năng phân loại các đối tượng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ có điểm 0 tuyệt đối (0 nghĩa là không có gì), cho phép thực hiện các phép tính tỷ lệ (nhân, chia), trong khi thang đo khoảng có điểm 0 tương đối và không cho phép các phép tính tỷ lệ.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nghiên cứu về màu sắc của các loại xe hơi (Đỏ, Xanh, Đen, Trắng), chúng ta đang sử dụng thang đo nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo định danh được dùng để phân loại đối tượng vào các nhóm hoặc danh mục khác nhau mà không có ý nghĩa về thứ tự hay giá trị số học.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7c68f77d-9998-426a-a2cd-dfd248500dad",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:19:48.307922Z"
+  },
+  "errorCode": null
+}

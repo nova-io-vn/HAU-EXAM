@@ -1,0 +1,138 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1- Một số vấn đề chung về đạo đức kinh doanh 2 chuẩn mực đạo đức xã hội, biến nó thành thƣớc đo đánh giá, điều chình hành vi của mỗi cá nhân nhằm đạt tới một sự phù hợp giữa hành vi cá nhân với lợi ích xã hội. Trong quá trình hoạt động sinh sống, mỗi cá nhân không chỉ mƣu cầu lợi ích vật chất, lợi ích tinh thần, mà còn mƣu cầu sự tiến bộ của bản thân và đều muốn đƣợc dƣ luận xã hội ca ngợi, biểu đƣơng. Do đó, những tƣ tƣởng\n\nvà khi học chứng kiến sự lớn mạnh của các công ty Á Đông truyền thống. 1.1.2.2. Các nguyên tắc và chuẩn mực của đạo đức kinh doanh.  Tính trung thực: Tính trung thực là cốt lõi của các vấn đề đạo đức và đƣợc thể hiện ở nhiều khía cạnh. Trong lời nói/giao tiếp: giao tiếp có đạo đức bao gồm trao đổi những thông tin liên quan, chính xác tuyệt đối và không dối trá"
+  },
+  "contextTokens": 256,
+  "contextSha256": "cba79fb8b4ada03953684682d5445b63b264abd75ce3f69ca0f8a0eed341f941",
+  "passages": [
+    {
+      "id": 16,
+      "page": 8
+    },
+    {
+      "id": 36,
+      "page": 10
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "originalJobId": "c57541c5-6f43-4efe-add6-fce45d58ac7a",
+  "attempt": 3,
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:54:07.052496+00:00",
+  "jobId": "dcb9d941-cd64-4403-9ca8-cfc3df7cc68f",
+  "result": [
+    {
+      "question": "Theo tài liệu, chuẩn mực đạo đức xã hội đóng vai trò như thế nào đối với hành vi của cá nhân?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là công cụ để cá nhân đạt được lợi ích vật chất nhanh nhất."
+        },
+        {
+          "label": "B",
+          "content": "Là thước đo để đánh giá và điều chỉnh hành vi nhằm phù hợp với lợi ích xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Là quy định bắt buộc phải tuân theo để tránh sự trừng phạt của pháp luật."
+        },
+        {
+          "label": "D",
+          "content": "Là yếu tố không liên quan đến sự tiến bộ cá nhân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Dựa trên học liệu, chuẩn mực đạo đức xã hội được biến thành thước đo đánh giá và điều chỉnh hành vi của mỗi cá nhân nhằm đạt tới sự phù hợp giữa hành vi cá nhân với lợi ích xã hội.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao cá nhân trong quá trình sinh sống và hoạt động lại có xu hướng điều chỉnh hành vi theo các chuẩn mực xã hội?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì họ chỉ muốn mưu cầu lợi ích vật chất duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Vì họ không có nhu cầu phát triển bản thân."
+        },
+        {
+          "label": "C",
+          "content": "Vì ngoài lợi ích vật chất, tinh thần, họ còn mưu cầu sự tiến bộ bản thân và sự công nhận của dư luận xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Vì các công ty Á Đông truyền thống bắt buộc nhân viên phải làm như vậy."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Tài liệu nêu rõ cá nhân không chỉ mưu cầu lợi ích vật chất, tinh thần mà còn mưu cầu sự tiến bộ bản thân và muốn được dư luận xã hội ca ngợi, biểu dương.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong kinh doanh, tính trung thực được coi là cốt lõi của đạo đức và thể hiện rõ nhất qua yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng tối đa hóa lợi nhuận bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Sự khéo léo trong việc che giấu thông tin bất lợi cho công ty."
+        },
+        {
+          "label": "C",
+          "content": "Việc giao tiếp phải trao đổi thông tin liên quan, chính xác tuyệt đối và không dối trá."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ cần trung thực khi có sự giám sát của pháp luật."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Học liệu khẳng định tính trung thực là cốt lõi của các vấn đề đạo đức, trong đó giao tiếp có đạo đức yêu cầu thông tin phải liên quan, chính xác tuyệt đối và không dối trá.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dcb9d941-cd64-4403-9ca8-cfc3df7cc68f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:54:10.600686Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

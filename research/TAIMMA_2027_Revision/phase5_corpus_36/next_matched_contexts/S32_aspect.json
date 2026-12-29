@@ -1,0 +1,20 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 2,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\ndụng web trong tƣơng quan phân công chức năng giữa máy khách (Client) và máy chủ (Server). Ở bên trái, máy khách ―béo‖ (Rich Fat) đảm nhiệm nhiều chức năng, ví dụ gồm lớp trình diễn và lớp lô gic nghiệp vụ, trong khi đó máy chủ đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp truy nhập dữ liệu. Ngƣợc lại ở bên phải, máy khách ―gầy‖ (Thin) đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp trình diễn, trong khi đó",
+  "contextSha256": "898a0c5ab9411ca10b58d0e6a7654c4a4457de11a7c9bb6cad7e92d5e173b5f3",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

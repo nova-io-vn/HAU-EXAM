@@ -1,0 +1,20 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 2,
+      "page": 27
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Đảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\nniên yêu nước ở Nam Kỳ theo xu hướng cộng sản, lần lượt tổ chức nững chi bộ cộng sản. Tháng 11-1929, trên cơ sở các chi bộ cộng sản ở Nam Kỳ, An Nam Cộng sản Đảng được thành lập tại Khánh Hội, Sài Gòn, công bố Điều lệ, quyết định xuất bản Tạp chí Bônsơvích. Tại Trung Kỳ, Tân Việt Cách mạng đảng (là một tổ chức thanh niên yêu nước có cả Trần Phú, Nguyễn Thị",
+  "contextSha256": "b1528adca2a9b17b2da00a8aa52ca39ae7031e5acdf136dd9b60ba264e2e8e04",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:12:38.493979+00:00",
+  "jobId": "14892e30-0fca-4ef3-87c7-0764ae54a098",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân (PI) khác thu nhập khả dụng (DI) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "PI là thu nhập mà cá nhân nhận được trước khi trừ thuế, còn DI là thu nhập sau thuế."
+        },
+        {
+          "label": "B",
+          "content": "PI là thu nhập sau thuế, còn DI là thu nhập trước thuế."
+        },
+        {
+          "label": "C",
+          "content": "PI bao gồm cả thu nhập từ chuyển nhượng, còn DI không bao gồm."
+        },
+        {
+          "label": "D",
+          "content": "PI và DI là hai khái niệm đồng nghĩa."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập cá nhân (PI) là phần thu nhập mà cá nhân nhận được, chưa trừ các khoản thuế và đóng góp bắt buộc. Thu nhập khả dụng (DI) là phần thu nhập còn lại sau khi đã trừ thuế cá nhân và các khoản bắt buộc khác, là số tiền mà cá nhân có thể sử dụng để chi tiêu hoặc tiết kiệm."
+    },
+    {
+      "question": "Chỉ tiêu nào sau đây dùng để so sánh mức sống giữa các quốc gia một cách chính xác hơn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP danh nghĩa"
+        },
+        {
+          "label": "B",
+          "content": "GDP thực tế"
+        },
+        {
+          "label": "C",
+          "content": "GDP bình quân đầu người theo sức mua tương đương (PPP)"
+        },
+        {
+          "label": "D",
+          "content": "Tổng sản phẩm quốc dân (GNP)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "GDP bình quân đầu người theo sức mua tương đương (PPP) điều chỉnh sự khác biệt về mức giá giữa các quốc gia, giúp phản ánh chính xác hơn mức sống thực tế của người dân so với GDP danh nghĩa hay GDP thực tế."
+    },
+    {
+      "question": "Thu nhập khả dụng (DI) được tính như thế nào từ thu nhập cá nhân (PI)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "DI = PI + Thuế cá nhân"
+        },
+        {
+          "label": "B",
+          "content": "DI = PI - Thuế cá nhân"
+        },
+        {
+          "label": "C",
+          "content": "DI = PI + Chi chuyển nhượng của chính phủ"
+        },
+        {
+          "label": "D",
+          "content": "DI = PI - Chi chuyển nhượng của chính phủ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng (DI) là thu nhập cá nhân (PI) sau khi đã trừ đi các khoản thuế cá nhân và các khoản đóng góp bắt buộc khác, là số tiền mà cá nhân có thể sử dụng để chi tiêu hoặc tiết kiệm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "14892e30-0fca-4ef3-87c7-0764ae54a098",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 349134,
+    "contextCharacters": 349134,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 349134
+      }
+    ],
+    "createdAt": "2026-12-28T20:13:06.322044Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

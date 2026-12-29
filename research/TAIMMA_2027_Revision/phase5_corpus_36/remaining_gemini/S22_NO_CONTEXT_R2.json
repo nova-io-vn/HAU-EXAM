@@ -1,0 +1,121 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:31:21.406355+00:00",
+  "jobId": "555f4893-be4a-4fde-88e9-84312d89c418",
+  "result": [
+    {
+      "question": "Trong quá trình số hóa tín hiệu video, mục đích chính của việc chọn tần số lấy mẫu (sampling frequency) tuân theo định lý Nyquist là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tăng độ phân giải màu sắc của hình ảnh."
+        },
+        {
+          "label": "B",
+          "content": "Để tránh hiện tượng chồng phổ (aliasing) và đảm bảo khôi phục được tín hiệu gốc."
+        },
+        {
+          "label": "C",
+          "content": "Để giảm dung lượng lưu trữ của tệp video."
+        },
+        {
+          "label": "D",
+          "content": "Để tăng tốc độ khung hình (frame rate) của video."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Theo định lý Nyquist-Shannon, tần số lấy mẫu phải lớn hơn ít nhất hai lần tần số cao nhất của tín hiệu để tránh hiện tượng chồng phổ (aliasing), giúp tín hiệu số sau khi chuyển đổi có thể tái tạo chính xác tín hiệu analog ban đầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì sẽ xảy ra nếu tần số lấy mẫu của tín hiệu video thấp hơn tần số Nyquist?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tín hiệu video trở nên sắc nét hơn."
+        },
+        {
+          "label": "B",
+          "content": "Tốc độ xử lý video tăng lên đáng kể."
+        },
+        {
+          "label": "C",
+          "content": "Xuất hiện các nhiễu tần số thấp (aliasing) gây biến dạng hình ảnh."
+        },
+        {
+          "label": "D",
+          "content": "Không có ảnh hưởng gì đáng kể đến chất lượng video."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Khi lấy mẫu dưới ngưỡng Nyquist, các thành phần tần số cao bị 'gập' xuống dải tần số thấp, tạo ra hiện tượng răng cưa hoặc nhiễu hình ảnh gọi là aliasing, làm suy giảm chất lượng video.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong số hóa video kỹ thuật số, mối quan hệ giữa tần số lấy mẫu và băng thông của tín hiệu video là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số lấy mẫu tỉ lệ nghịch với băng thông tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Tần số lấy mẫu phải tỉ lệ thuận với băng thông để đảm bảo thu thập đủ thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Tần số lấy mẫu không phụ thuộc vào băng thông của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Tần số lấy mẫu luôn phải cố định bất kể băng thông tín hiệu là bao nhiêu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+      "explanation": "Băng thông của tín hiệu video xác định dải tần số cần truyền tải. Tần số lấy mẫu cần được chọn dựa trên băng thông này (thường gấp đôi tần số tối đa) để đảm bảo không mất mát thông tin quan trọng của tín hiệu video.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "555f4893-be4a-4fde-88e9-84312d89c418",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:31:21.497420Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

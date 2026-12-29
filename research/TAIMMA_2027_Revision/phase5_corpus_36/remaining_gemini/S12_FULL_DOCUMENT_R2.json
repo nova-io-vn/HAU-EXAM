@@ -1,0 +1,128 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:55:39.856143+00:00",
+  "jobId": "57b0e94d-a228-4750-9de0-3619aa2ae4f0",
+  "result": [
+    {
+      "question": "Theo tài liệu, phương pháp nào dưới đây được sử dụng để tập hợp nhiều ý tưởng kinh doanh một cách nhanh chóng mà không cho phép sự phê bình, chỉ trích trong quá trình thảo luận?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nghiên cứu thư viện và internet"
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp động não (brainstorming)"
+        },
+        {
+          "label": "C",
+          "content": "Nhóm tập trung (focus group)"
+        },
+        {
+          "label": "D",
+          "content": "Dựa vào kinh nghiệm cá nhân"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo chương 1, phương pháp động não (brainstorming) được thiết kế để tạo ra nhiều ý tưởng nhanh chóng bằng cách khuyến khích sự tự do và nghiêm cấm việc phê bình, chỉ trích để không làm cản trở quá trình sáng tạo.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá và lựa chọn ý tưởng kinh doanh, theo bảng 1.4 trong tài liệu, tiêu chuẩn nào dưới đây là điều kiện tối thiểu để loại bỏ một ý tưởng không phù hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng số điểm nhỏ hơn 40"
+        },
+        {
+          "label": "B",
+          "content": "Ý tưởng không đạt điểm cao nhất trong nhóm"
+        },
+        {
+          "label": "C",
+          "content": "Tổng số điểm nhỏ hơn 28 hoặc không đạt điểm 4 ở từng tiêu chí"
+        },
+        {
+          "label": "D",
+          "content": "Không có điểm tuyệt đối ở tiêu chí 'Tính độc đáo'"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo mục 1.2.4.2 của tài liệu, các tiêu chuẩn để loại bỏ ý tưởng không phù hợp bao gồm: loại bỏ các ý tưởng có tổng số điểm nhỏ hơn 28 hoặc những ý tưởng không đạt điểm 4 ở từng tiêu chí đánh giá.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là đặc điểm cần thiết của một 'cơ hội kinh doanh' theo quan điểm của Barringer & Ireland được trích dẫn trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hấp dẫn, bền vững, đúng lúc và gắn chặt với việc tạo giá trị cho người mua"
+        },
+        {
+          "label": "B",
+          "content": "Phải có nguồn vốn lớn, công nghệ hiện đại và thị trường độc quyền"
+        },
+        {
+          "label": "C",
+          "content": "Phải do người sáng lập tự nghĩ ra mà không cần quan sát xu hướng"
+        },
+        {
+          "label": "D",
+          "content": "Phải có khả năng mang lại lợi nhuận ngay lập tức trong tháng đầu tiên"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Mục 1.2.1.1 chỉ rõ một cơ hội kinh doanh thường có 4 đặc trưng cần thiết là: (1) hấp dẫn, (2) bền vững, (3) đúng lúc và (4) gắn chặt với sản phẩm, dịch vụ hay doanh nghiệp giúp tạo ra hay gia tăng giá trị cho người mua.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "57b0e94d-a228-4750-9de0-3619aa2ae4f0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239910,
+    "contextCharacters": 239910,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239910
+      }
+    ],
+    "createdAt": "2026-12-29T05:55:41.457079Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

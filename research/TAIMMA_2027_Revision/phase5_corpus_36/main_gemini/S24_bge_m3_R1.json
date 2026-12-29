@@ -1,0 +1,134 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "bge_m3",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)\n\n− \u0000 y 3 \u00013 = 0. Do điều kiện c̸ = 0 nên x, y̸ = 0. Vậy ta có hình bao của họ đường cong là đường \u0000 x 2 \u00012 − \u0000 y 3 \u00013 = 0 trừđiểm O (0, 0). 11"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "6331cef822d31e2df67bc0a81dce9ba1aa119455cf2c00bece47423eefe335ce",
+  "contextTokens": 248,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    },
+    {
+      "id": 19,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "cb6d191f-00b0-4479-afc2-489297589a66",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng có phương trình y = f(x). Công thức nào sau đây dùng để tính độ cong K(M) của đường cong tại điểm M(x, y)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K(M) = |y''| / (1 + y'^2)^3/2"
+        },
+        {
+          "label": "B",
+          "content": "K(M) = y'' / (1 + y'^2)^2"
+        },
+        {
+          "label": "C",
+          "content": "K(M) = |y'| / (1 + y'')^3/2"
+        },
+        {
+          "label": "D",
+          "content": "K(M) = |y''| / (1 + y'^2)^1/2"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo tài liệu học liệu, đối với đường cong cho bởi phương trình y = f(x), công thức tính độ cong là K(M) = |y''| / (1 + y'^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong được xác định bởi phương trình tham số x = x(t), y = y(t). Tử số của công thức tính độ cong K(M) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "x'y'' - y'x''"
+        },
+        {
+          "label": "B",
+          "content": "|x'y'' - y'x''|"
+        },
+        {
+          "label": "C",
+          "content": "x'x'' + y'y''"
+        },
+        {
+          "label": "D",
+          "content": "x'y' + x''y''"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Dựa trên công thức độ cong cho phương trình tham số: K(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2). Do đó, tử số là trị tuyệt đối của định thức cấp hai được tạo bởi đạo hàm bậc nhất và bậc hai.",
+      "language": "VI"
+    },
+    {
+      "question": "Giả sử một đường cong có phương trình y = x^2. Tính độ cong K của đường cong tại điểm có x = 0.",
+      "options": [
+        {
+          "label": "A",
+          "content": "0"
+        },
+        {
+          "label": "B",
+          "content": "1"
+        },
+        {
+          "label": "C",
+          "content": "2"
+        },
+        {
+          "label": "D",
+          "content": "4"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Với y = x^2, ta có y' = 2x và y'' = 2. Tại x = 0, y' = 0 và y'' = 2. Thay vào công thức K = |y''| / (1 + y'^2)^(3/2), ta có K = |2| / (1 + 0^2)^(3/2) = 2 / 1 = 2.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "cb6d191f-00b0-4479-afc2-489297589a66",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:56:56.039044Z"
+  },
+  "errorCode": null
+}

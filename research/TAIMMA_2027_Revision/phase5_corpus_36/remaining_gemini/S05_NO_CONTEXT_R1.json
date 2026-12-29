@@ -1,0 +1,121 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:31:56.616389+00:00",
+  "jobId": "f61c5d8d-19ae-4433-8ebb-923016f8a20e",
+  "result": [
+    {
+      "question": "Trong phân tích định lượng kinh doanh, việc sử dụng các mô hình toán học nhằm mục đích chính là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thay thế hoàn toàn vai trò của nhà quản trị trong việc ra quyết định."
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ nhà quản trị đưa ra các quyết định dựa trên dữ liệu khách quan thay vì chỉ dựa vào trực giác."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ tất cả các rủi ro tiềm ẩn trong quá trình vận hành doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu chi phí nhân sự trong bộ phận kế toán của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Mục tiêu chính của phân tích định lượng là cung cấp cơ sở dữ liệu khoa học, giúp nhà quản trị tối ưu hóa quyết định thay vì chỉ dựa vào cảm tính hoặc trực giác, qua đó tăng cường tính chính xác và hiệu quả.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây mô tả đúng nhất về giới hạn của phân tích định lượng trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích định lượng luôn cho kết quả chính xác 100% trong mọi tình huống thực tế."
+        },
+        {
+          "label": "B",
+          "content": "Phân tích định lượng không thể giải quyết các bài toán liên quan đến tối ưu hóa chi phí."
+        },
+        {
+          "label": "C",
+          "content": "Nhiều yếu tố định tính như văn hóa tổ chức, cảm xúc khách hàng thường khó có thể biểu diễn hoàn toàn bằng con số."
+        },
+        {
+          "label": "D",
+          "content": "Phân tích định lượng chỉ áp dụng cho các doanh nghiệp sản xuất, không dùng được cho doanh nghiệp dịch vụ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Phân tích định lượng dựa trên dữ liệu số học, nên các yếu tố định tính (như thái độ, văn hóa, tâm lý) khó được định lượng hóa chính xác, đây là một trong những giới hạn mà nhà quản trị cần cân nhắc kết hợp với tư duy định tính.",
+      "language": "VI"
+    },
+    {
+      "question": "Giai đoạn nào trong quy trình phân tích định lượng kinh doanh đóng vai trò quan trọng nhất để đảm bảo kết quả phân tích có giá trị thực tiễn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xây dựng mô hình toán học phức tạp nhất có thể."
+        },
+        {
+          "label": "B",
+          "content": "Thu thập và xử lý dữ liệu đầu vào sao cho đảm bảo tính chính xác và đại diện."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào việc in ấn báo cáo sau khi hoàn thành."
+        },
+        {
+          "label": "D",
+          "content": "Bỏ qua các bước kiểm định giả thuyết để rút ngắn thời gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Dữ liệu là đầu vào của mọi mô hình định lượng. Nếu dữ liệu không chính xác hoặc không mang tính đại diện (Garbage In, Garbage Out), kết quả phân tích sẽ dẫn đến những quyết định sai lầm cho doanh nghiệp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f61c5d8d-19ae-4433-8ebb-923016f8a20e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:31:56.601011Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

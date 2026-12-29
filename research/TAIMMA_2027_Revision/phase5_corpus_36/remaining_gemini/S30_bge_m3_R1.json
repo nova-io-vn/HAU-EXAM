@@ -1,0 +1,136 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n45 - Lắng nghe để giải quyết các mâu thuẫn, xung đột Trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đánh giá một cách chính xác. Nếu có sự sai lệch thì thiệt hại về lợi ích nhiều khi không lường trước được. Trong giao tiếp nội bộ cũng như giao tiếp với bên ngoài, lắng nghe mang lại rất nhiều lợi ích cho doanh nghiệp. Trong giao tiếp nội bộ: - Một thông tin từ cấp trên xuống cấp dưới, các quyết định, mệnh lệnh, chỉ thị đều phải được thu nhận\n\ncác xung đột không đáng có và giúp cho bầu không khí làm việc trong doanh nghiệp hiệu quả hơn. Trong giao tiếp với bên ngoài: - Một là, đối với các thông tin từ cơ quan quản lý Nhà nước. Lắng nghe giúp doanh nghiệp nắm bắt được xu hướng khuyến khích hay hạn chế một mặt hàng nào đó. Vì thế, sẽ quyết định mở rộng hay thu hẹp sản xuất kinh doanh. - Hai là, lắng nghe sẽ giúp doanh nghiệp thực thi đúng pháp luật, theo dõi được diễn biến thị trường. Từ đó, doanh nghiệp"
+  },
+  "contextTokens": 246,
+  "contextSha256": "499610ca42a9c8b025f7d52fe17011cca7008eca7181ba6cd3917cb77602156c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 46
+    },
+    {
+      "id": 18,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:09:50.854006+00:00",
+  "jobId": "b4caa533-9206-4b19-86a5-62bfdd6957b3",
+  "result": [
+    {
+      "question": "Trong bối cảnh giải quyết mâu thuẫn kinh doanh, tại sao việc lắng nghe các thông tin từ cấp trên xuống cấp dưới lại đóng vai trò quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp nhân viên tránh phải thực hiện các nhiệm vụ khó khăn."
+        },
+        {
+          "label": "B",
+          "content": "Giúp thu nhận chính xác các quyết định, mệnh lệnh, chỉ thị, từ đó giảm thiểu xung đột không đáng có."
+        },
+        {
+          "label": "C",
+          "content": "Giúp cấp dưới có quyền phản biện mọi quyết định của cấp trên."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường sự kiểm soát chặt chẽ của nhà quản lý đối với nhân viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Theo học liệu, việc lắng nghe các quyết định, mệnh lệnh, chỉ thị từ cấp trên giúp đảm bảo thông tin được tiếp nhận chính xác, từ đó ngăn ngừa các xung đột không đáng có và tạo bầu không khí làm việc hiệu quả hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Lợi ích chính của việc lắng nghe thông tin từ các cơ quan quản lý Nhà nước đối với doanh nghiệp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tránh việc phải nộp thuế cho Nhà nước."
+        },
+        {
+          "label": "B",
+          "content": "Để nắm bắt xu hướng khuyến khích hay hạn chế mặt hàng, từ đó quyết định mở rộng hay thu hẹp sản xuất."
+        },
+        {
+          "label": "C",
+          "content": "Để yêu cầu cơ quan quản lý thay đổi chính sách theo lợi ích của doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm bớt sự kiểm tra, giám sát từ phía Nhà nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe thông tin từ cơ quan quản lý Nhà nước giúp doanh nghiệp hiểu rõ xu hướng chính sách, từ đó đưa ra các quyết định chiến lược đúng đắn về việc mở rộng hay thu hẹp hoạt động kinh doanh.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lắng nghe trong giao tiếp với bên ngoài (như thị trường) mang lại lợi ích gì cho doanh nghiệp trong việc giải quyết mâu thuẫn và rủi ro?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp doanh nghiệp quảng bá sản phẩm tốt hơn cho khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Giúp doanh nghiệp thay đổi giá cả theo ý muốn của mình."
+        },
+        {
+          "label": "C",
+          "content": "Giúp thực thi đúng pháp luật và theo dõi được diễn biến thị trường để tránh các rủi ro."
+        },
+        {
+          "label": "D",
+          "content": "Giúp doanh nghiệp triệt tiêu toàn bộ đối thủ cạnh tranh trên thị trường."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe diễn biến thị trường và quy định pháp luật giúp doanh nghiệp thực thi đúng pháp luật và chủ động theo dõi các thay đổi, từ đó hạn chế sai sót và các xung đột pháp lý tiềm ẩn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b4caa533-9206-4b19-86a5-62bfdd6957b3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 251937,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:09:51.865152Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

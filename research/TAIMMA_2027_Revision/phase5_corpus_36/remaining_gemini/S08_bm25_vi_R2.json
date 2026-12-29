@@ -1,0 +1,136 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình thuần nhất, ta chỉ có hai khả năng :  Hệ có duy nhất một nghiệm (nghiệm gồm toàn số 0) mà ta gọi là nghiệm tầm thường.  Hệ có ít nhất một nghiệm không tầm thường. Khi đó hệ có vô số nghiệm. Để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, ta chỉ cần thực hiện các phép biến đổi trên ma trận các hệ số. Ví dụ 11. Giải hệ phương trình tuyến tính thuần nhất 1\n\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                               (2.9) "
+  },
+  "contextTokens": 256,
+  "contextSha256": "e252a4b7299e77a0fa1ea253ad02cf0eec0bb6a07712bab9e991551170727137",
+  "passages": [
+    {
+      "id": 13,
+      "page": 50
+    },
+    {
+      "id": 12,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:44:31.392655+00:00",
+  "jobId": "f9198fee-73d7-4de3-9c64-d4081976d157",
+  "result": [
+    {
+      "question": "Đối với một hệ phương trình tuyến tính thuần nhất, khẳng định nào sau đây là luôn đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ phương trình luôn có ít nhất một nghiệm duy nhất là nghiệm tầm thường."
+        },
+        {
+          "label": "B",
+          "content": "Hệ phương trình luôn có vô số nghiệm."
+        },
+        {
+          "label": "C",
+          "content": "Hệ phương trình không bao giờ có nghiệm không tầm thường."
+        },
+        {
+          "label": "D",
+          "content": "Hệ phương trình có thể vô nghiệm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Mọi hệ phương trình tuyến tính thuần nhất đều có nghiệm tầm thường (nghiệm gồm toàn các số 0). Do đó, hệ phương trình không bao giờ vô nghiệm. Hệ chỉ có thể có duy nhất nghiệm tầm thường hoặc có vô số nghiệm (nếu có thêm nghiệm không tầm thường).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, ta thực hiện các phép biến đổi sơ cấp trên đối tượng nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ trên các ẩn số của hệ phương trình."
+        },
+        {
+          "label": "B",
+          "content": "Trên ma trận mở rộng của hệ phương trình."
+        },
+        {
+          "label": "C",
+          "content": "Trên ma trận các hệ số của hệ phương trình."
+        },
+        {
+          "label": "D",
+          "content": "Trên ma trận cột các hệ số tự do."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Theo lý thuyết, để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, ta chỉ cần thực hiện các phép biến đổi sơ cấp trên ma trận các hệ số của hệ phương trình đó, vì các hệ số tự do đều bằng 0.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều kiện nào sau đây dẫn đến việc hệ phương trình tuyến tính thuần nhất có nghiệm không tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ phương trình có số phương trình bằng số ẩn số."
+        },
+        {
+          "label": "B",
+          "content": "Hệ phương trình có duy nhất một nghiệm tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Hệ phương trình có tồn tại ít nhất một nghiệm khác không."
+        },
+        {
+          "label": "D",
+          "content": "Hệ phương trình có tất cả các hệ số đều bằng 0."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Theo định nghĩa, nếu hệ phương trình tuyến tính thuần nhất có một nghiệm khác với nghiệm tầm thường (gồm toàn các số 0), thì nghiệm đó được gọi là nghiệm không tầm thường. Khi hệ có nghiệm không tầm thường, hệ chắc chắn sẽ có vô số nghiệm.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f9198fee-73d7-4de3-9c64-d4081976d157",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:44:34.639327Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

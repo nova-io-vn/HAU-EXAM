@@ -1,0 +1,130 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một kênh có độ dài này có thể đƣợc coi là ngắn. Khi ngƣời trung gian đƣợc sử dụng ở thị trƣờng công nghiệp, họ khác với những ngƣời trung gian ở thị trƣờng tiêu dùng. Hai dạng trung gian thống trị trong thị trƣờng công\n\nnghiệp Kiểm tra kênh tiêu thụ (Channel Control) Các kênh đƣợc kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ Thƣờng đƣợc kiểm tra bởi nhà sản xuất, mặc dù một số nhà phân phối đôi khi kiểm tra thêm Độ dài kênh Thƣờng dài, qua nhiều cấp của các trung"
+  },
+  "contextTokens": 256,
+  "contextSha256": "f5daca091678c445d3f453e5c2fcdff0491760cbcf1c1aa0cba7c8c58d8f76fc",
+  "passages": [
+    {
+      "id": 19,
+      "page": 138
+    },
+    {
+      "id": 31,
+      "page": 139
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:07:30.178997+00:00",
+  "jobId": "f1eee8d6-dadb-499e-a3f6-95e8b2737818",
+  "result": [
+    {
+      "question": "Kênh phân phối có trung gian thường được coi là ngắn hay dài trong thị trường công nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngắn vì chỉ qua một hoặc hai trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Dài vì qua nhiều cấp trung gian."
+        },
+        {
+          "label": "C",
+          "content": "Ngắn vì không có trung gian."
+        },
+        {
+          "label": "D",
+          "content": "Dài vì trung gian kiểm soát toàn bộ kênh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, khi sử dụng trung gian trong thị trường công nghiệp, các kênh này vẫn tương đối ngắn, thường chỉ qua một hoặc hai trung gian như đại diện nhà sản xuất và nhà phân phối công nghiệp."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa trung gian trong thị trường công nghiệp và thị trường tiêu dùng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Trung gian trong thị trường công nghiệp thường kiểm soát kênh phân phối."
+        },
+        {
+          "label": "B",
+          "content": "Trung gian trong thị trường công nghiệp có vai trò khác so với trung gian thị trường tiêu dùng."
+        },
+        {
+          "label": "C",
+          "content": "Trung gian trong thị trường tiêu dùng luôn là nhà sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Trung gian trong thị trường tiêu dùng không tồn tại."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu chỉ rõ rằng trung gian ở thị trường công nghiệp khác với trung gian ở thị trường tiêu dùng về vai trò và chức năng trong kênh phân phối."
+    },
+    {
+      "question": "Ai thường kiểm soát kênh phân phối trong thị trường công nghiệp theo học liệu đã cho?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất hoặc tổ chức bán lẻ."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ nhà phân phối."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ người tiêu dùng cuối cùng."
+        },
+        {
+          "label": "D",
+          "content": "Các trung gian không kiểm soát kênh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, các kênh phân phối thường được kiểm tra bởi nhà sản xuất hoặc các tổ chức bán lẻ, mặc dù một số nhà phân phối cũng có thể kiểm tra thêm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f1eee8d6-dadb-499e-a3f6-95e8b2737818",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:08:48.138328Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:09:37.860280+00:00",
+  "jobId": "8a6e0889-7dbc-4673-b3fa-9ea229a62dae",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại điện áp của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K' = K + Kht"
+        },
+        {
+          "label": "B",
+          "content": "K' = K / (1 + K.Kht)"
+        },
+        {
+          "label": "C",
+          "content": "K' = K - Kht"
+        },
+        {
+          "label": "D",
+          "content": "K' = K * Kht"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo công thức hồi tiếp âm, hệ số khuếch đại của mạch có hồi tiếp âm được tính là K' = K / (1 + K.Kht), trong đó K là hệ số khuếch đại không hồi tiếp và Kht là hệ số hồi tiếp. Hồi tiếp âm làm giảm hệ số khuếch đại ban đầu."
+    },
+    {
+      "question": "Ảnh hưởng của hồi tiếp âm đến độ ổn định hệ số khuếch đại của mạch khuếch đại đảo là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm hệ số khuếch đại biến đổi nhiều hơn"
+        },
+        {
+          "label": "B",
+          "content": "Không ảnh hưởng đến độ ổn định"
+        },
+        {
+          "label": "C",
+          "content": "Làm hệ số khuếch đại ổn định hơn, giảm sai số tương đối"
+        },
+        {
+          "label": "D",
+          "content": "Làm hệ số khuếch đại tăng lên gấp đôi"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hồi tiếp âm giúp làm ổn định hệ số khuếch đại bằng cách giảm sai số tương đối của hệ số khuếch đại so với trường hợp không có hồi tiếp. Cụ thể, sai số giảm đi một lượng bằng độ sâu hồi tiếp g = 1 + K.Kht."
+    },
+    {
+      "question": "Hồi tiếp âm nối tiếp điện áp làm thay đổi trở kháng vào của mạch khuếch đại đảo như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm trở kháng vào g lần"
+        },
+        {
+          "label": "B",
+          "content": "Tăng trở kháng vào g lần"
+        },
+        {
+          "label": "C",
+          "content": "Không thay đổi trở kháng vào"
+        },
+        {
+          "label": "D",
+          "content": "Giảm trở kháng ra g lần"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hồi tiếp âm nối tiếp điện áp làm tăng trở kháng vào của mạch khuếch đại lên g lần, trong đó g là độ sâu hồi tiếp (g = 1 + K.Kht). Điều này giúp cải thiện khả năng ghép tầng và giảm ảnh hưởng của nguồn tín hiệu."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8a6e0889-7dbc-4673-b3fa-9ea229a62dae",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 207604,
+    "contextCharacters": 207604,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 207604
+      }
+    ],
+    "createdAt": "2026-12-28T21:11:24.527900Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:58:59.763393+00:00",
+  "jobId": "694256c9-5bac-4829-9a6c-d2e301a3c1f0",
+  "result": [
+    {
+      "question": "Ý nghĩa lịch sử của Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chấm dứt sự khủng hoảng, bế tắc về đường lối cứu nước; cách mạng Việt Nam trở thành bộ phận khăng khít của cách mạng thế giới."
+        },
+        {
+          "label": "B",
+          "content": "Khẳng định sự phân tán lực lượng cách mạng và thiếu thống nhất tổ chức."
+        },
+        {
+          "label": "C",
+          "content": "Đưa ra khẩu hiệu cách mạng ruộng đất làm nhiệm vụ hàng đầu."
+        },
+        {
+          "label": "D",
+          "content": "Phản ánh sự thất bại của phong trào công nhân và yêu nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên đánh dấu sự kết hợp giữa chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân, yêu nước, chấm dứt khủng hoảng về đường lối cứu nước và đưa cách mạng Việt Nam trở thành một bộ phận khăng khít của cách mạng thế giới."
+    },
+    {
+      "question": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam có ý nghĩa gì đối với phong trào công nhân và yêu nước?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là sản phẩm kết hợp của chủ nghĩa Mác – Lênin với phong trào công nhân và yêu nước."
+        },
+        {
+          "label": "B",
+          "content": "Là nguyên nhân dẫn đến sự phân tán lực lượng cách mạng."
+        },
+        {
+          "label": "C",
+          "content": "Là bản cương lĩnh không phản ánh quy luật khách quan của xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Là văn kiện chỉ tập trung vào phong trào phong kiến."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên là sự kết hợp giữa chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân, yêu nước, tạo nền tảng cho sự phát triển cách mạng vô sản ở Việt Nam."
+    },
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên của Đảng được coi là nhân tố hàng đầu đưa cách mạng Việt Nam đến thắng lợi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó lần đầu tiên có bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó chỉ tập trung vào đấu tranh phong kiến mà không quan tâm đến công nhân."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó không có sự liên kết với phong trào cách mạng thế giới."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó khuyến khích sự phân tán lực lượng cách mạng trên cả nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên là bản cương lĩnh chính trị đầu tiên phản ánh đúng quy luật khách quan của xã hội Việt Nam, tạo nền tảng vững chắc cho sự lãnh đạo của Đảng và đưa cách mạng Việt Nam đến thắng lợi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "694256c9-5bac-4829-9a6c-d2e301a3c1f0",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 18209,
+    "contextCharacters": 18209,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 18209
+      }
+    ],
+    "createdAt": "2026-12-28T20:59:48.661210Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:13:40.394045+00:00",
+  "jobId": "c72379d8-5c0f-4830-a102-d3ca526594be",
+  "result": [
+    {
+      "question": "Trong lập lịch cho các tác vụ thời gian thực, đâu là sự khác biệt chính giữa phương pháp sử dụng vòng lặp polling và phương pháp sử dụng ngắt?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp ngắt chỉ phù hợp với các hệ thống không yêu cầu tính thời gian thực."
+        },
+        {
+          "label": "B",
+          "content": "Trong phương pháp polling, thời gian phản ứng phụ thuộc vào vị trí của tác vụ trong vòng lặp chính, trong khi ngắt cho phép phản ứng gần như ngay lập tức."
+        },
+        {
+          "label": "C",
+          "content": "Phương pháp polling luôn có độ ưu tiên cao hơn phương pháp ngắt."
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp ngắt tốn ít tài nguyên phần cứng hơn so với polling."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Trong lập lịch polling, hệ thống phải đợi đến khi đến lượt tác vụ đó được kiểm tra trong vòng lặp, dẫn đến thời gian trễ không ổn định. Ngược lại, cơ chế ngắt cho phép hệ thống tạm dừng tác vụ hiện tại để đáp ứng sự kiện ngay khi nó xảy ra, giúp thời gian phản ứng nhanh và chính xác hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi lập lịch theo chu kỳ cho các tác vụ thời gian thực, phương pháp 'WaitUntilNext()' có tác dụng gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nó khóa CPU hoàn toàn để tiết kiệm năng lượng cho đến khi có ngắt phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Nó buộc tác vụ phải thực hiện lại ngay lập tức mà không cần đợi bộ lập lịch."
+        },
+        {
+          "label": "C",
+          "content": "Nó chặn tác vụ cho đến thời điểm cần thực hiện lần tiếp theo của chu kỳ, giúp tác vụ hoạt động đúng theo chu kỳ định sẵn."
+        },
+        {
+          "label": "D",
+          "content": "Nó xóa bỏ mọi ưu tiên của tác vụ khác để dành tài nguyên cho tác vụ hiện tại."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Hàm 'WaitUntilNext()' hoặc các cơ chế tương tự được sử dụng để quản lý các tác vụ có tính chu kỳ, giúp tác vụ chỉ 'thức dậy' và hoạt động tại đúng thời điểm cần thiết, sau đó tự chặn lại để giải phóng CPU cho các tác vụ khác.",
+      "language": "VI"
+    },
+    {
+      "question": "Cơ chế 'Lập lịch chiếm quyền thực thi' (Preemptive Scheduling) trong hệ điều hành thời gian thực có đặc điểm quan trọng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ đang chạy sẽ tiếp tục cho đến khi kết thúc hoàn toàn dù có tác vụ ưu tiên cao hơn xuất hiện."
+        },
+        {
+          "label": "B",
+          "content": "Hệ thống chỉ cho phép một tác vụ chạy duy nhất từ khi khởi động cho đến khi tắt nguồn."
+        },
+        {
+          "label": "C",
+          "content": "Khi một tác vụ có mức ưu tiên cao hơn trở nên sẵn sàng, nó có thể dừng tác vụ đang chạy có mức ưu tiên thấp hơn để thực thi ngay lập tức."
+        },
+        {
+          "label": "D",
+          "content": "Nó không cần quan tâm đến mức ưu tiên mà chỉ chạy theo thứ tự tác vụ nào được nạp vào trước."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Lập lịch chiếm quyền thực thi là đặc trưng của hệ điều hành thời gian thực. Nó đảm bảo các tác vụ quan trọng (ưu tiên cao) luôn được xử lý sớm nhất có thể bằng cách ngắt (chiếm quyền) các tác vụ ít quan trọng hơn đang chiếm giữ CPU.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c72379d8-5c0f-4830-a102-d3ca526594be",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 400014,
+    "contextCharacters": 400014,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 400014
+      }
+    ],
+    "createdAt": "2026-12-29T08:13:41.950234Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

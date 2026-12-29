@@ -1,0 +1,128 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:04:52.136289+00:00",
+  "jobId": "cbb73e61-da33-4484-b71a-ee894b3ebedf",
+  "result": [
+    {
+      "question": "Trong hệ điều hành thời gian thực, cách tiếp cận nào cho phép hệ thống phản ứng ngay lập tức với các sự kiện xảy ra mà không cần phải đợi hoàn thành chu kỳ vòng lặp polling?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lập lịch theo chu kỳ (Sequential scheduling)"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng ngắt (Interrupts)"
+        },
+        {
+          "label": "C",
+          "content": "Lập lịch Round-robin"
+        },
+        {
+          "label": "D",
+          "content": "Vòng lặp kiểm soát đơn giản"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Phương pháp sử dụng ngắt (interrupts) cho phép hệ thống dừng chương trình đang chạy hiện tại và chuyển sang xử lý ngay lập tức khi có sự kiện xảy ra, khác với phương pháp polling vốn phải chờ đến khi chương trình kiểm tra đến điều kiện tương ứng trong vòng lặp.",
+      "language": "VI"
+    },
+    {
+      "question": "Đối với các tác vụ có tính chất chu kỳ trong hệ điều hành nhúng, phương pháp nào thường được sử dụng để đánh thức tác vụ chạy vào các thời điểm cố định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng polling liên tục"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng hàm trễ Delay() hoặc WaitUntilNext()"
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng ngắt từ ngoại vi bất kỳ"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng cơ chế ưu tiên cao nhất"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Các tác vụ chu kỳ thường sử dụng các hàm trễ như Delay() hoặc các hàm quản lý thời gian như WaitUntilNext() để block tác vụ cho đến thời điểm được lập lịch tiếp theo, thay vì chạy liên tục hoặc chờ đợi ngắt từ phần cứng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lập lịch chiếm quyền thực thi (preemptive scheduling), điều gì xảy ra khi một tác vụ có mức ưu tiên cao hơn chuyển sang trạng thái sẵn sàng (ready)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ ưu tiên thấp hơn sẽ dừng lại ngay lập tức và tác vụ ưu tiên cao hơn sẽ chiếm quyền điều khiển CPU."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ ưu tiên thấp hơn tiếp tục chạy cho đến khi hết chu kỳ thời gian (time slice) của nó."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ ưu tiên cao hơn sẽ phải đợi tác vụ ưu tiên thấp hơn tự nguyện giải phóng CPU."
+        },
+        {
+          "label": "D",
+          "content": "Hệ thống sẽ chuyển cả hai tác vụ vào hàng đợi và chạy lần lượt."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Lập lịch chiếm quyền (preemptive) cho phép tác vụ có mức ưu tiên cao hơn ngay lập tức chiếm quyền thực thi từ tác vụ có mức ưu tiên thấp hơn đang chạy, giúp đảm bảo thời gian phản ứng nhanh và có thể dự đoán được cho các tác vụ quan trọng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "cbb73e61-da33-4484-b71a-ee894b3ebedf",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 400014,
+    "contextCharacters": 400014,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 400014
+      }
+    ],
+    "createdAt": "2026-12-29T05:04:53.755358Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

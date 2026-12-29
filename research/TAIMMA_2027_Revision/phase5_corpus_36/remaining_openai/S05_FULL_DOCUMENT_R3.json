@@ -1,0 +1,122 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:41:38.245219+00:00",
+  "jobId": "ca6f1f77-cf3a-4266-8d5c-8ed7f4ad0f56",
+  "result": [
+    {
+      "question": "Vai trò chính của phân tích định lượng trong kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp đưa ra quyết định dựa trên dữ liệu và giảm sự phụ thuộc vào phỏng đoán."
+        },
+        {
+          "label": "B",
+          "content": "Thay thế hoàn toàn các yếu tố định tính trong quá trình ra quyết định."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dùng để phân tích tài chính và kế toán trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung vào việc thu thập dữ liệu mà không cần phân tích sâu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng giúp chuyển dữ liệu thô thành thông tin hữu ích để hỗ trợ ra quyết định quản lý hiệu quả, giảm sự phụ thuộc vào cảm tính hay phỏng đoán. Nó không thay thế hoàn toàn các yếu tố định tính mà bổ sung cho quá trình ra quyết định."
+    },
+    {
+      "question": "Theo bài giảng, tại sao các nhà quản lý nên phát triển kỹ năng đánh giá các phương pháp phân tích định lượng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để có thể thực hiện các phân tích thống kê phức tạp thay cho các chuyên gia."
+        },
+        {
+          "label": "B",
+          "content": "Để nhận ra các tình huống áp dụng thống kê, thực hiện phân tích đơn giản, và đánh giá tính hợp lệ của kết quả."
+        },
+        {
+          "label": "C",
+          "content": "Để thay thế hoàn toàn các nhà phân tích thống kê trong công ty."
+        },
+        {
+          "label": "D",
+          "content": "Để tránh phải sử dụng phần mềm thống kê như Excel hay SPSS."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kỹ năng đánh giá các phương pháp phân tích định lượng giúp nhà quản lý nhận biết khi nào nên áp dụng thống kê, thực hiện các phân tích đơn giản, diễn giải kết quả và giao tiếp hiệu quả với các nhà phân tích chuyên môn, từ đó nâng cao chất lượng quyết định."
+    },
+    {
+      "question": "Phân tích định lượng trong kinh doanh có thể giúp doanh nghiệp đạt được điều gì sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tự động hóa toàn bộ quá trình ra quyết định mà không cần sự can thiệp của con người."
+        },
+        {
+          "label": "B",
+          "content": "Cải tiến quy trình kinh doanh, dự báo hoạt động và đưa ra các kết luận dựa trên dữ liệu."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn các yếu tố định tính như cảm xúc và kinh nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc thu thập dữ liệu mà không cần phân tích."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng giúp doanh nghiệp tóm tắt và hiển thị dữ liệu, tiếp cận các kết luận từ dữ liệu, thực hiện dự báo đáng tin cậy và cải tiến quy trình kinh doanh, từ đó nâng cao hiệu quả và lợi nhuận."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ca6f1f77-cf3a-4266-8d5c-8ed7f4ad0f56",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239666,
+    "contextCharacters": 239666,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239666
+      }
+    ],
+    "createdAt": "2026-12-28T20:41:49.837729Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 26,
+      "page": 37
+    },
+    {
+      "id": 28,
+      "page": 38
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "mức khấu hao hàng năm như sau: - Tỷ lệ khấu hao hàng năm của tài sản cố định theo phương pháp khấu hao đường thẳng là 20%. - Tỷ lệ khấu hao nhanh theo phương pháp số dư giảm dần bằng 20% x 2 (hệ số điều chỉnh) = 40% - Mức trích khấu hao hàng năm của tài sản cố định trên được xác định cụ thể theo bảng dưới đây: Đơn vị tính: Đồng PTIT\n\nnăm thứ nhất đến hết năm thứ 3 được tính bằng giá trị còn lại của tài sản cố định nhân với tỷ lệ khấu hao nhanh (40%). + Từ năm thứ 4 trở đi, mức khấu hao hàng năm bằng giá trị còn lại của tài sản cố định (đầu năm thứ 4) chia cho số năm sử dụng còn lại của tài sản cố định (10.800.000 : 2 = 5.400.000). Vì tại năm thứ 4: mức khấu hao theo phương pháp số dư giảm dần (10.800.000 x 40%= 4.320.000) thấp hơn mức khấu hao tính bình quân giữa",
+  "contextSha256": "d74b70c6639035239b03c44768bfdab95af34d08b8c6fcc0144fbc14b5980f5e",
+  "contextTokens": 252,
+  "status": "PREPARED"
+}

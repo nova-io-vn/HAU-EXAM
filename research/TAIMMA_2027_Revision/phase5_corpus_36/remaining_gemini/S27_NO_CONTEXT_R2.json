@@ -1,0 +1,121 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:06:10.829593+00:00",
+  "jobId": "25d46856-3d6a-4a3a-a296-aeba0e9c153a",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức trong kinh doanh đóng vai trò gì đối với sự phát triển bền vững của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ làm tăng chi phí vận hành và giảm lợi nhuận ngắn hạn."
+        },
+        {
+          "label": "B",
+          "content": "Giúp xây dựng uy tín, niềm tin với khách hàng và tạo lợi thế cạnh tranh lâu dài."
+        },
+        {
+          "label": "C",
+          "content": "Là công cụ để doanh nghiệp đối phó với các cơ quan quản lý nhà nước."
+        },
+        {
+          "label": "D",
+          "content": "Không có ảnh hưởng gì đáng kể đến kết quả kinh doanh của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh giúp doanh nghiệp tạo dựng hình ảnh thương hiệu tốt, tăng cường sự tin tưởng từ khách hàng và đối tác, từ đó tạo nền tảng vững chắc cho sự phát triển bền vững thay vì chỉ tập trung vào lợi nhuận ngắn hạn.",
+      "language": "VI"
+    },
+    {
+      "question": "Hành động nào sau đây được coi là vi phạm chuẩn mực đạo đức trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp thông tin trung thực về tính năng sản phẩm cho khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện đúng các cam kết bảo hành và chăm sóc sau bán hàng."
+        },
+        {
+          "label": "C",
+          "content": "Quảng cáo sai sự thật về công dụng của sản phẩm để tăng doanh số nhanh chóng."
+        },
+        {
+          "label": "D",
+          "content": "Tạo môi trường làm việc công bằng và an toàn cho người lao động."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Quảng cáo sai sự thật là hành vi gian lận thương mại, gây thiệt hại cho người tiêu dùng và làm giảm uy tín của doanh nghiệp, đây là hành vi vi phạm đạo đức kinh doanh nghiêm trọng.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc tuân thủ chuẩn mực đạo đức lại quan trọng đối với nhân viên trong một tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để nhân viên không bị phạt tiền khi làm việc."
+        },
+        {
+          "label": "B",
+          "content": "Giúp nhân viên tạo ra văn hóa làm việc tích cực, chuyên nghiệp và gắn kết đội ngũ."
+        },
+        {
+          "label": "C",
+          "content": "Để nhân viên có thể dễ dàng yêu cầu tăng lương từ lãnh đạo."
+        },
+        {
+          "label": "D",
+          "content": "Việc tuân thủ đạo đức chỉ là trách nhiệm của lãnh đạo, không liên quan đến nhân viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Khi nhân viên tuân thủ các chuẩn mực đạo đức, họ sẽ tạo ra một môi trường làm việc minh bạch, tôn trọng lẫn nhau, từ đó thúc đẩy hiệu quả công việc và sự gắn kết lâu dài với tổ chức.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "25d46856-3d6a-4a3a-a296-aeba0e9c153a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:06:10.925337Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nliên kết đơn (Single Linked List) Như ta đã biết mảng (array) là tập có thứ tự các phần tử có cùng chung một kiểu dữ liệu và được tổ chức liên tục nhau trong bộ nhớ. Ưu điểm lớn nhất của mảng là đơn giản và sử lý nhanh nhờ cơ chế tru cập phần tử trực tiếp vào các phần tử của m"
+  },
+  "contextTokens": 256,
+  "contextSha256": "525b2f42003a63eb585eac0d1f143b2a98f3d2c4a14d10cc591aa6f38c06f612",
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 8,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:33:33.520595+00:00",
+  "jobId": "017de049-8521-4373-abfd-a2cd43ef93a1",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động chính của cấu trúc dữ liệu ngăn xếp (Stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "C",
+          "content": "Truy cập ngẫu nhiên"
+        },
+        {
+          "label": "D",
+          "content": "Sắp xếp theo thứ tự tăng dần"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) hoạt động dựa trên nguyên tắc LIFO (Last In, First Out), nghĩa là phần tử được thêm vào sau cùng sẽ được lấy ra đầu tiên. Theo học liệu: 'Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi'. Việc nắm vững nguyên tắc này giúp hiểu rõ cách ngăn xếp quản lý dữ liệu trong bộ nhớ.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong cấu trúc hàng đợi (Queue), nguyên tắc truy xuất dữ liệu nào được áp dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "Truy cập trực tiếp theo chỉ số"
+        },
+        {
+          "label": "C",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "D",
+          "content": "FILO (First In, Last Out)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) tuân thủ nguyên tắc FIFO (First In, First Out), tức là phần tử vào trước sẽ được xử lý trước. Học liệu đã liệt kê: 'Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi'. Nguyên tắc FIFO giúp đảm bảo tính tuần tự trong việc xử lý các yêu cầu.",
+      "language": "VI"
+    },
+    {
+      "question": "So với mảng (array), đặc điểm nào sau đây mô tả đúng cách tổ chức dữ liệu của các cấu trúc như ngăn xếp hay hàng đợi trong chương 4?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mảng có cơ chế truy cập trực tiếp còn ngăn xếp/hàng đợi là các kiểu dữ liệu trừu tượng (ADTs)"
+        },
+        {
+          "label": "B",
+          "content": "Mảng và ngăn xếp đều hoạt động theo nguyên tắc LIFO"
+        },
+        {
+          "label": "C",
+          "content": "Cả ba đều là cấu trúc dữ liệu lưu trữ liên tục trong bộ nhớ"
+        },
+        {
+          "label": "D",
+          "content": "Hàng đợi có ưu điểm truy cập trực tiếp giống như mảng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Mảng là một kiểu tổ chức dữ liệu cơ bản, trong khi ngăn xếp và hàng đợi là các kiểu dữ liệu trừu tượng (ADTs). Trích dẫn: 'một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó'. Điều này phân biệt rõ ràng giữa cách truy cập trực tiếp của mảng và cách xử lý qua phép toán của ADTs.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "017de049-8521-4373-abfd-a2cd43ef93a1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:33:35.144039Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

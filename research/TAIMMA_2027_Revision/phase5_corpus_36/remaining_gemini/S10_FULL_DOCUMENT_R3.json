@@ -1,0 +1,128 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:22:39.414660+00:00",
+  "jobId": "38b33465-2df4-42ec-88a3-8de084b16572",
+  "result": [
+    {
+      "question": "Dựa trên nội dung tài liệu, mối liên hệ giữa việc đầu tư vào công nghệ thông tin truyền thông (ICT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có mối liên hệ rõ ràng nào giữa đầu tư vào ICT và năng suất kinh tế ở các nước đang phát triển."
+        },
+        {
+          "label": "B",
+          "content": "Các quốc gia có mức độ phát triển kinh tế cao thường đi kèm với tỷ lệ thâm nhập ICT cao, chứng tỏ mối liên hệ tích cực giữa đầu tư ICT và năng suất."
+        },
+        {
+          "label": "C",
+          "content": "Việc đầu tư vào ICT chỉ mang lại hiệu quả kinh tế cho các tập đoàn lớn, không ảnh hưởng đến năng suất của các doanh nghiệp vừa và nhỏ."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào ICT thường làm giảm năng suất kinh tế do chi phí đầu tư ban đầu quá lớn so với lợi ích thu được."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu chỉ ra rằng các quốc gia có mức độ phát triển kinh tế cao cũng là các quốc gia có tỷ lệ thâm nhập ICT cao, và ICT đóng vai trò quan trọng trong việc thúc đẩy tăng trưởng kinh tế cũng như nâng cao năng suất của các doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, các doanh nghiệp vừa và nhỏ (SME) có thể nâng cao hiệu quả hoạt động kinh tế thông qua việc sử dụng công nghệ thông tin truyền thông như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ bằng cách thay thế toàn bộ nhân công bằng máy móc để giảm chi phí nhân sự."
+        },
+        {
+          "label": "B",
+          "content": "Bằng cách tăng giá bán sản phẩm để bù đắp chi phí đầu tư công nghệ."
+        },
+        {
+          "label": "C",
+          "content": "Bằng cách giảm chi phí truyền thông nội bộ/bên ngoài, khám phá thị trường mới và cải thiện quản lý hàng tồn kho để tăng lợi nhuận."
+        },
+        {
+          "label": "D",
+          "content": "Bằng cách phụ thuộc hoàn toàn vào hỗ trợ tài chính từ chính phủ để duy trì hoạt động."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nêu rõ các doanh nghiệp nhỏ nâng cao hiệu quả thông qua việc giảm chi phí liên quan đến truyền thông, khám phá thị trường toàn cầu, tăng lượng nhu cầu và cải thiện quản lý hàng tồn kho, từ đó tăng lợi nhuận.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc đầu tư vào cơ sở hạ tầng ICT đơn thuần thường không đủ để thúc đẩy năng suất kinh tế và phát triển ở các nước đang phát triển?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì ICT chỉ là công nghệ hỗ trợ, không đóng vai trò quyết định trong phát triển kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Vì cần phải kết hợp với việc cải thiện môi trường pháp lý thuận lợi, kỹ năng kinh doanh và các biện pháp hỗ trợ trực tiếp cho người nghèo."
+        },
+        {
+          "label": "C",
+          "content": "Vì công nghệ thông tin luôn đi kèm với rủi ro bảo mật quá cao."
+        },
+        {
+          "label": "D",
+          "content": "Vì người dân ở các nước đang phát triển không có khả năng học sử dụng công nghệ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nhấn mạnh rằng đầu tư cơ sở hạ tầng là cần thiết nhưng chưa đủ; chính phủ cần tạo môi trường thuận lợi (đăng ký đơn giản, yêu cầu pháp lý, kỹ năng tài chính) và các chương trình hỗ trợ trực tiếp để tối ưu hóa việc sử dụng ICT cho năng suất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "38b33465-2df4-42ec-88a3-8de084b16572",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 210003,
+    "contextCharacters": 210003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 210003
+      }
+    ],
+    "createdAt": "2026-12-29T09:22:40.621073Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

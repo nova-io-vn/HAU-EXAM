@@ -1,0 +1,116 @@
+{
+  "main_gpt_baselines": {
+    "cells": 18,
+    "status": {
+      "COMPLETED": 18
+    },
+    "requested": 54,
+    "returned": 54,
+    "providerMismatch": [],
+    "recoveredCells": 0,
+    "byMethod": {
+      "FULL_DOCUMENT": 9,
+      "NO_CONTEXT": 9
+    },
+    "repetitions": [
+      1,
+      2,
+      3
+    ]
+  },
+  "main_gpt_matched": {
+    "cells": 45,
+    "status": {
+      "COMPLETED": 45
+    },
+    "requested": 135,
+    "returned": 135,
+    "providerMismatch": [],
+    "recoveredCells": 36,
+    "byMethod": {
+      "aspect": 9,
+      "bge_m3": 9,
+      "bm25_vi": 9,
+      "hashed_cosine": 9,
+      "hybrid_rrf60": 9
+    },
+    "repetitions": [
+      1,
+      2,
+      3
+    ]
+  },
+  "main_gemini": {
+    "cells": 63,
+    "status": {
+      "COMPLETED": 61,
+      "FAILED": 2
+    },
+    "requested": 189,
+    "returned": 183,
+    "providerMismatch": [],
+    "recoveredCells": 0,
+    "byMethod": {
+      "aspect": 9,
+      "bge_m3": 9,
+      "bm25_vi": 9,
+      "FULL_DOCUMENT": 8,
+      "hashed_cosine": 9,
+      "hybrid_rrf60": 8,
+      "NO_CONTEXT": 9
+    },
+    "repetitions": [
+      1,
+      2,
+      3
+    ]
+  },
+  "remaining_openai": {
+    "cells": 630,
+    "status": {
+      "COMPLETED": 628,
+      "FAILED": 2
+    },
+    "requested": 1890,
+    "returned": 1884,
+    "providerMismatch": [],
+    "recoveredCells": 0,
+    "byMethod": {
+      "aspect": 90,
+      "bge_m3": 89,
+      "bm25_vi": 90,
+      "FULL_DOCUMENT": 90,
+      "hashed_cosine": 90,
+      "hybrid_rrf60": 90,
+      "NO_CONTEXT": 89
+    },
+    "repetitions": [
+      1,
+      2,
+      3
+    ]
+  },
+  "remaining_gemini": {
+    "cells": 42,
+    "status": {
+      "COMPLETED": 40,
+      "FAILED": 2
+    },
+    "requested": 126,
+    "returned": 120,
+    "providerMismatch": [],
+    "recoveredCells": 0,
+    "byMethod": {
+      "aspect": 6,
+      "bge_m3": 5,
+      "bm25_vi": 6,
+      "FULL_DOCUMENT": 5,
+      "hashed_cosine": 6,
+      "hybrid_rrf60": 6,
+      "NO_CONTEXT": 6
+    },
+    "repetitions": [
+      1
+    ]
+  }
+}

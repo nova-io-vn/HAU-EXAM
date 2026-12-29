@@ -1,0 +1,130 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nđầu ra: S0 (Subtract Output) kết quả phép trừ ở cột thứ i. B0 (Borrow Out) là đầu ra “mượn”. Bảng 2-19 là bảng trạng thái của bộ trừ đầy đủ. PTIT"
+  },
+  "contextTokens": 202,
+  "contextSha256": "7cfc18cf759eef2aa7e69d8b6b7d5639da6889f185f576537e7649f25aafe13f",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 14,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:27:38.154799+00:00",
+  "jobId": "c680e10c-8e15-4313-9dd2-2e9dc0593fbe",
+  "result": [
+    {
+      "question": "Bộ bán cộng (Half Adder) khác bộ cộng đầy đủ (Full Adder) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng chỉ thực hiện phép cộng hai bit mà không có bit nhớ vào."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng có thể cộng ba bit đầu vào cùng lúc."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng có khả năng xử lý phép trừ."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng luôn cho kết quả chính xác hơn bộ cộng đầy đủ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ bán cộng chỉ thực hiện phép cộng hai bit đầu vào mà không có bit nhớ vào (carry-in), trong khi bộ cộng đầy đủ có thêm đầu vào bit nhớ để thực hiện phép cộng ba bit (hai bit dữ liệu và một bit nhớ)."
+    },
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng như thế nào từ các bộ cộng 1 bit?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kết nối tuần tự bốn bộ cộng đầy đủ 1 bit, đầu ra carry của bit thấp nối vào carry-in của bit cao hơn."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng bốn bộ bán cộng nối song song mà không có kết nối carry."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dùng một bộ cộng đầy đủ 1 bit để thực hiện cộng 4 bit cùng lúc."
+        },
+        {
+          "label": "D",
+          "content": "Kết nối bốn bộ cộng đầy đủ 1 bit nhưng không truyền carry giữa các bit."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song 4 bit được tạo thành bằng cách nối tuần tự bốn bộ cộng đầy đủ 1 bit, trong đó đầu ra carry của bit thấp được nối làm carry-in cho bit cao hơn, cho phép thực hiện phép cộng 4 bit chính xác."
+    },
+    {
+      "question": "Nhược điểm chính của bộ cộng song song 4 bit là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian trễ tăng do tín hiệu carry phải truyền qua từng bộ cộng 1 bit."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện phép cộng hai số nhị phân."
+        },
+        {
+          "label": "C",
+          "content": "Không hỗ trợ phép cộng có bit nhớ vào."
+        },
+        {
+          "label": "D",
+          "content": "Kích thước mạch quá nhỏ, không đủ để xử lý dữ liệu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nhược điểm của bộ cộng song song là thời gian trễ tăng lên do tín hiệu carry phải truyền tuần tự qua từng bộ cộng 1 bit, gây chậm trễ trong quá trình cộng các số có nhiều bit."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c680e10c-8e15-4313-9dd2-2e9dc0593fbe",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:28:18.020672Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

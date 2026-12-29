@@ -1,0 +1,136 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n45 - Lắng nghe để giải quyết các mâu thuẫn, xung đột Trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đánh giá một cách chính xác. Nếu có sự sai lệch thì thiệt hại về lợi ích nhiều khi không lường trước được. Trong giao tiếp nội bộ cũng như giao tiếp với bên ngoài, lắng nghe mang lại rất nhiều lợi ích cho doanh nghiệp. Trong giao tiếp nội bộ: - Một thông tin từ cấp trên xuống cấp dưới, các quyết định, mệnh lệnh, chỉ thị đều phải được thu nhận\n\nnăng hết sức quan trọng trong giao tiếp, đặc biệt là trong giao tiếp kinh doanh, gắn liền với lợi ích của chủ thể. Lắng nghe là quá trình tập trung chú ý để giải mã sóng âm thanh thành ngữ nghĩa. Thông thường người ta lắng nghe vì một số mục đích như: - Lắng nghe để thoả mãn nhu cầu thu thập thông tin - Lắng nghe để hiểu người khác một cách tốt hơn - Lắng nghe nhắm thoả mãn nhu cầu của đối tượng - Lắng nghe nhằm tạo ra mối quan hệ tốt đẹp với"
+  },
+  "contextTokens": 248,
+  "contextSha256": "19c71f5100d3a78878a638f45ccd0a1bc58962937109bded9a54f01c5bee1dba",
+  "passages": [
+    {
+      "id": 15,
+      "page": 46
+    },
+    {
+      "id": 13,
+      "page": 45
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:10:03.559970+00:00",
+  "jobId": "ae2b3b3d-6092-4651-b12e-83442fb33b30",
+  "result": [
+    {
+      "question": "Trong bối cảnh kinh doanh, tại sao việc lắng nghe được đánh giá là một kỹ năng quan trọng để giải quyết mâu thuẫn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp doanh nghiệp áp đặt ý kiến của cấp trên lên cấp dưới một cách nhanh chóng."
+        },
+        {
+          "label": "B",
+          "content": "Giúp thu nhận thông tin chính xác, tránh các sai lệch dẫn đến thiệt hại về lợi ích."
+        },
+        {
+          "label": "C",
+          "content": "Cho phép doanh nghiệp cắt giảm chi phí đào tạo nhân sự trực tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn nhu cầu truyền đạt mệnh lệnh bằng văn bản."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe giúp đánh giá thông tin một cách chính xác, từ đó giảm thiểu sự sai lệch thông tin – vốn là nguyên nhân gây ra các thiệt hại về lợi ích không lường trước được trong kinh doanh.",
+      "language": "VI"
+    },
+    {
+      "question": "Lắng nghe trong giao tiếp kinh doanh được định nghĩa là quá trình gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình ghi nhớ toàn bộ nội dung lời nói của đối phương."
+        },
+        {
+          "label": "B",
+          "content": "Quá trình tập trung chú ý để giải mã sóng âm thanh thành ngữ nghĩa."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình chờ đợi đến lượt mình để phản bác ý kiến của người khác."
+        },
+        {
+          "label": "D",
+          "content": "Quá trình thu thập tài liệu để chuẩn bị cho các cuộc đàm phán."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Theo tài liệu, lắng nghe không chỉ là nghe thấy âm thanh mà là quá trình tập trung chú ý để chuyển đổi sóng âm thanh đó thành ngữ nghĩa để hiểu nội dung giao tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu không phải là một trong những mục đích cơ bản của việc lắng nghe trong giao tiếp kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thoả mãn nhu cầu thu thập thông tin."
+        },
+        {
+          "label": "B",
+          "content": "Hiểu người khác một cách tốt hơn."
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra mối quan hệ tốt đẹp với đối tác."
+        },
+        {
+          "label": "D",
+          "content": "Dùng để kiểm soát hành vi và thái độ của đối phương theo ý muốn cá nhân."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Các mục đích của lắng nghe bao gồm thu thập thông tin, hiểu người khác, thoả mãn nhu cầu đối tượng và xây dựng mối quan hệ. Việc 'kiểm soát hành vi đối phương' không được liệt kê là mục đích chính đáng của kỹ năng lắng nghe.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ae2b3b3d-6092-4651-b12e-83442fb33b30",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 251937,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:10:04.600669Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

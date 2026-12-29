@@ -1,0 +1,130 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình thuần nhất, ta chỉ có hai khả năng :  Hệ có duy nhất một nghiệm (nghiệm gồm toàn số 0) mà ta gọi là nghiệm tầm thường.  Hệ có ít nhất một nghiệm không tầm thường. Khi đó hệ có vô số nghiệm. Để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, ta chỉ cần thực hiện các phép biến đổi trên ma trận các hệ số. Ví dụ 11. Giải hệ phương trình tuyến tính thuần nhất 1\n\nmặt hàng nào đó thay đổi thì nó không những ảnh hưởng tới lượng cung   iS Q và lượng cầu   i D Q của bản thân mặt hàng đó, mà nó còn ảnh hưởng tới giá và lượng cung, lượng cầu của các mặt hàng còn lại. Người ta thường biểu diễn sự phụ thuộc của lượng cung và lượng cầu vào giá của các hàng hóa bởi hàm cung và hàm cầu như sau:     i i S i 1 2 n D i 1 2 n Q S P ,"
+  },
+  "contextTokens": 256,
+  "contextSha256": "7c17861a60569a6d4f2bd4f11156b989496c57e3286749387e8c76e36c7d7904",
+  "passages": [
+    {
+      "id": 13,
+      "page": 50
+    },
+    {
+      "id": 19,
+      "page": 51
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:53:32.576689+00:00",
+  "jobId": "be4c82c5-5d3b-4aa5-ac79-9a17bd5e7c69",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có bao nhiêu nghiệm tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có một nghiệm tầm thường là nghiệm toàn số 0."
+        },
+        {
+          "label": "B",
+          "content": "Có vô số nghiệm tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Không có nghiệm tầm thường."
+        },
+        {
+          "label": "D",
+          "content": "Có đúng hai nghiệm tầm thường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nghiệm tầm thường của hệ phương trình tuyến tính thuần nhất là nghiệm duy nhất gồm toàn số 0. Đây là nghiệm cơ bản nhất và luôn tồn tại với mọi hệ thuần nhất."
+    },
+    {
+      "question": "Khi nào hệ phương trình tuyến tính thuần nhất có vô số nghiệm không tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi hệ có ma trận hệ số có hạng nhỏ hơn số ẩn."
+        },
+        {
+          "label": "B",
+          "content": "Khi hệ có ma trận hệ số có hạng bằng số ẩn."
+        },
+        {
+          "label": "C",
+          "content": "Khi hệ không có nghiệm nào."
+        },
+        {
+          "label": "D",
+          "content": "Khi hệ có nghiệm duy nhất là nghiệm tầm thường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nếu hạng của ma trận hệ số nhỏ hơn số ẩn, hệ có ít nhất một nghiệm không tầm thường, tức là có vô số nghiệm khác ngoài nghiệm toàn 0."
+    },
+    {
+      "question": "Phương pháp Gauss được sử dụng như thế nào để giải hệ phương trình tuyến tính thuần nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện các phép biến đổi trên ma trận hệ số để tìm nghiệm."
+        },
+        {
+          "label": "B",
+          "content": "Thay trực tiếp nghiệm tầm thường vào hệ để kiểm tra."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng định thức để tính nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Giải từng phương trình riêng biệt rồi ghép nghiệm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp Gauss giải hệ bằng cách thực hiện các phép biến đổi sơ cấp trên ma trận hệ số để đưa về dạng bậc thang, từ đó xác định nghiệm của hệ."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "be4c82c5-5d3b-4aa5-ac79-9a17bd5e7c69",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:54:21.241659Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

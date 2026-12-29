@@ -1,0 +1,137 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "aspect",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nliên kết đơn (Single Linked List) Như ta đã biết mảng (array) là tập có thứ tự các phần tử có cùng chung một kiểu dữ liệu và được tổ chức liên tục nhau trong bộ nhớ. Ưu điểm lớn nhất của mảng là đơn giản và sử lý nhanh nhờ cơ chế tru cập phần tử trực tiếp vào các phần tử của m"
+  },
+  "contextSha256": "525b2f42003a63eb585eac0d1f143b2a98f3d2c4a14d10cc591aa6f38c06f612",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 8,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:52:52.704121+00:00",
+  "jobId": "356fd7a2-b7eb-42ef-80e1-79b6afc58eec",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO) - phần tử vào trước ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO) - phần tử vào sau ra trước"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO) - phần tử vào trước ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO) - phần tử vào sau ra sau"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra đầu tiên. Đây là đặc điểm cơ bản giúp ngăn xếp xử lý dữ liệu theo thứ tự ngược lại với thứ tự nhập."
+    },
+    {
+      "question": "Hàng đợi (queue) khác ngăn xếp (stack) ở điểm nào về nguyên tắc xử lý phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi theo nguyên tắc LIFO, ngăn xếp theo FIFO"
+        },
+        {
+          "label": "B",
+          "content": "Cả hai đều theo nguyên tắc FIFO"
+        },
+        {
+          "label": "C",
+          "content": "Hàng đợi theo FIFO, ngăn xếp theo LIFO"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều theo nguyên tắc LIFO"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi xử lý theo nguyên tắc FIFO (First In First Out), tức phần tử vào trước sẽ ra trước, trong khi ngăn xếp xử lý theo LIFO (Last In First Out), phần tử vào sau sẽ ra trước. Đây là điểm khác biệt cơ bản giữa hai cấu trúc dữ liệu này."
+    },
+    {
+      "question": "Trong trường hợp nào nguyên tắc LIFO của ngăn xếp được áp dụng hiệu quả nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi cần xử lý các tác vụ theo thứ tự nhập vào"
+        },
+        {
+          "label": "B",
+          "content": "Khi cần lưu trữ và truy xuất dữ liệu theo thứ tự ngược lại với thứ tự nhập"
+        },
+        {
+          "label": "C",
+          "content": "Khi cần xử lý dữ liệu theo thứ tự tuần tự từ đầu đến cuối"
+        },
+        {
+          "label": "D",
+          "content": "Khi cần truy xuất dữ liệu ngẫu nhiên không theo thứ tự nào"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc LIFO của ngăn xếp rất phù hợp khi cần truy xuất dữ liệu theo thứ tự ngược lại với thứ tự nhập, ví dụ như trong việc gọi hàm đệ quy, hoàn tác thao tác hoặc xử lý biểu thức toán học."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "356fd7a2-b7eb-42ef-80e1-79b6afc58eec",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:53:18.107523Z"
+  },
+  "errorCode": null,
+  "failedAttempts": [
+    {
+      "jobId": "1a5a6b7a-4725-4bcf-9bfe-b7e811ddb698",
+      "status": "FAILED",
+      "errorCode": "PROVIDER_FAILURE",
+      "submittedAt": "2026-12-28T17:42:02.869383+00:00"
+    }
+  ]
+}

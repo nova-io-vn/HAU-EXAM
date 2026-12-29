@@ -1,0 +1,115 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:03:30.249188+00:00",
+  "jobId": "575b3747-96e0-41ca-9f8e-cabd0b5d380b",
+  "result": [
+    {
+      "question": "Rà soát phần mềm là gì trong quá trình phát triển phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình kiểm tra mã nguồn để tìm lỗi và cải thiện chất lượng."
+        },
+        {
+          "label": "B",
+          "content": "Việc thử nghiệm phần mềm bằng cách chạy các trường hợp kiểm thử."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình thiết kế giao diện người dùng cho phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Việc triển khai phần mềm lên môi trường thực tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Rà soát phần mềm là quá trình kiểm tra mã nguồn hoặc tài liệu để phát hiện lỗi, sai sót nhằm cải thiện chất lượng phần mềm trước khi đưa vào thử nghiệm hoặc triển khai."
+    },
+    {
+      "question": "Mục tiêu chính của việc rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng tốc độ chạy của phần mềm."
+        },
+        {
+          "label": "B",
+          "content": "Phát hiện và sửa lỗi sớm để giảm chi phí sửa chữa sau này."
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra tài liệu hướng dẫn sử dụng phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Đánh giá hiệu suất của phần mềm trong môi trường thực tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu chính của rà soát phần mềm là phát hiện lỗi sớm trong quá trình phát triển để giảm chi phí và thời gian sửa chữa, đồng thời nâng cao chất lượng sản phẩm."
+    },
+    {
+      "question": "Phương pháp nào sau đây không phải là hình thức rà soát phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Rà soát chính thức (Formal Review)."
+        },
+        {
+          "label": "B",
+          "content": "Rà soát đồng đẳng (Peer Review)."
+        },
+        {
+          "label": "C",
+          "content": "Kiểm thử tự động (Automated Testing)."
+        },
+        {
+          "label": "D",
+          "content": "Rà soát nhanh (Walkthrough)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Kiểm thử tự động là quá trình chạy các trường hợp kiểm thử bằng công cụ tự động, không phải là hình thức rà soát phần mềm vốn tập trung vào việc xem xét mã nguồn hoặc tài liệu một cách thủ công hoặc bán thủ công."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "575b3747-96e0-41ca-9f8e-cabd0b5d380b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:03:41.220985Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

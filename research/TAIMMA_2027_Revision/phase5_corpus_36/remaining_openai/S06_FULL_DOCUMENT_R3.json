@@ -1,0 +1,122 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:42:55.157390+00:00",
+  "jobId": "a9ea38b1-998b-4c41-996d-a676d17183f5",
+  "result": [
+    {
+      "question": "Khi tình huống truyền thông rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương, kênh truyền thông nào là phù hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Họp bàn, hội nghị để thảo luận và làm rõ vấn đề"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng báo cáo, bản ghi nhớ, thư từ"
+        },
+        {
+          "label": "C",
+          "content": "Giao tiếp trực tiếp, nói chuyện trực tiếp"
+        },
+        {
+          "label": "D",
+          "content": "Tổ chức họp nhóm, hội nghị đa phương tiện"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tình huống truyền thông rõ ràng và theo thường lệ, các kênh truyền thông có tính rõ ràng cao như báo cáo, bản ghi nhớ, thư từ là phù hợp nhất để truyền tải thông tin một cách chính xác và tiết kiệm thời gian. Các hình thức như họp bàn hay giao tiếp trực tiếp thường không cần thiết và có thể gây lãng phí thời gian."
+    },
+    {
+      "question": "Trong trường hợp thông tin truyền thông có tính mơ hồ như nguyên nhân doanh thu giảm hoặc thị phần thu hẹp, phương thức truyền thông nào nên được ưu tiên sử dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gửi email hoặc thư từ để truyền tải thông tin"
+        },
+        {
+          "label": "B",
+          "content": "Tổ chức họp bàn, hội nghị để thảo luận và làm rõ vấn đề"
+        },
+        {
+          "label": "C",
+          "content": "Phân phát báo cáo, tài liệu in ấn"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng bảng thông báo để phổ biến thông tin"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi thông tin có tính mơ hồ và cần làm rõ, phương thức truyền thông tương tác như họp bàn, hội nghị sẽ giúp các bên tham gia thảo luận, trao đổi và làm rõ vấn đề hiệu quả hơn. Sử dụng email hoặc thư từ trong trường hợp này có thể kéo dài thời gian và tăng khả năng hiểu lầm."
+    },
+    {
+      "question": "Yếu tố nào sau đây KHÔNG phải là tiêu chí để lựa chọn kênh truyền thông phù hợp trong tổ chức?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính thường lệ của thông tin"
+        },
+        {
+          "label": "B",
+          "content": "Tính mơ hồ của thông tin"
+        },
+        {
+          "label": "C",
+          "content": "Tính phong phú của phương tiện truyền thông"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng nhân viên trong tổ chức"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi lựa chọn kênh truyền thông, các yếu tố quan trọng cần xem xét là tính thường lệ của thông tin, tính mơ hồ của thông tin và tính phong phú của phương tiện truyền thông. Số lượng nhân viên không phải là tiêu chí trực tiếp ảnh hưởng đến việc lựa chọn kênh truyền thông phù hợp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a9ea38b1-998b-4c41-996d-a676d17183f5",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 324835,
+    "contextCharacters": 324835,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 324835
+      }
+    ],
+    "createdAt": "2026-12-28T20:43:32.748094Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nTrên cơ sở đó xác định số lƣợng lao động thừa thiếu, từ đó có kế hoạch tuyển dụng hoặc thực hiện các biện pháp nhằm cắt giảm nhân lực. 3.2. Quá trình kế hoạch hoá nguồn nhân lực Quá trình kế hoạch hóa nguồn nhân lực cần đƣợc thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lƣợc và chính sách kinh doanh của doanh nghiệp. Thông thƣờng, quá trình lập kế hoạch nhân lực đƣợc thực hiện theo các bƣớc sau đây: 1. Phân tích môi trƣờng và các\n\n40 CHƢƠNG 3: KẾ HOẠCH HÓA NGUỒN NHÂN LỰC 3.1. Khái quát kế hoạch hoá nguồn nhân lực 3.1.1. Khái niệm Kế hoạch hoá nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực để đáp ứng các nhu cầu đó trong tƣơng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "ebbac1af4f1b54edc23dede410e3594ca8b4d20847e9f9d7832bad85b9145eeb",
+  "passages": [
+    {
+      "id": 18,
+      "page": 50
+    },
+    {
+      "id": 1,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:03:49.174461+00:00",
+  "jobId": "f9218b0b-2516-4dbb-b41c-c5c0121d51a8",
+  "result": [
+    {
+      "question": "Quá trình kế hoạch hóa nguồn nhân lực cần được thực hiện trong mối liên hệ mật thiết với yếu tố nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình xây dựng và thực hiện các chiến lược và chính sách kinh doanh của doanh nghiệp"
+        },
+        {
+          "label": "B",
+          "content": "Quá trình tuyển dụng và đào tạo nhân viên mới"
+        },
+        {
+          "label": "C",
+          "content": "Quá trình đánh giá hiệu quả làm việc của nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Quá trình quản lý tài chính và ngân sách của doanh nghiệp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Quá trình kế hoạch hóa nguồn nhân lực phải gắn liền với việc xây dựng và thực hiện các chiến lược, chính sách kinh doanh để đảm bảo nguồn nhân lực đáp ứng được mục tiêu hoạt động của tổ chức."
+    },
+    {
+      "question": "Bước đầu tiên trong quá trình lập kế hoạch nhân lực thường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích môi trường và các yếu tố ảnh hưởng"
+        },
+        {
+          "label": "B",
+          "content": "Xác định số lượng lao động cần tuyển dụng"
+        },
+        {
+          "label": "C",
+          "content": "Đào tạo và phát triển nhân viên hiện có"
+        },
+        {
+          "label": "D",
+          "content": "Đánh giá hiệu quả công việc của nhân viên"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích môi trường và các yếu tố ảnh hưởng là bước đầu tiên trong quá trình lập kế hoạch nhân lực nhằm hiểu rõ các điều kiện bên trong và bên ngoài tác động đến nhu cầu nhân lực."
+    },
+    {
+      "question": "Mục đích chính của việc xác định số lượng lao động thừa hoặc thiếu trong kế hoạch hóa nguồn nhân lực là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để xây dựng kế hoạch tuyển dụng hoặc cắt giảm nhân lực phù hợp"
+        },
+        {
+          "label": "B",
+          "content": "Để đánh giá hiệu quả làm việc của từng nhân viên"
+        },
+        {
+          "label": "C",
+          "content": "Để lập kế hoạch đào tạo kỹ năng cho nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Để xác định mức lương và phúc lợi cho nhân viên"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc xác định số lượng lao động thừa hoặc thiếu giúp doanh nghiệp có kế hoạch tuyển dụng hoặc thực hiện các biện pháp cắt giảm nhân lực nhằm cân bằng nguồn nhân lực với nhu cầu thực tế."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f9218b0b-2516-4dbb-b41c-c5c0121d51a8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 575780,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:03:52.839311Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

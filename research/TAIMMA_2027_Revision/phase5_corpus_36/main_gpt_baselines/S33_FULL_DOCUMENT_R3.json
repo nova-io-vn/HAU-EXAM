@@ -1,0 +1,120 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:16.882517+00:00",
+  "jobId": "2dca180a-3d47-4c9c-90ad-d00b931a352e",
+  "result": [
+    {
+      "question": "Thang đo định danh trong thống kê có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các giá trị được đánh số nhưng không có quan hệ hơn kém giữa các giá trị."
+        },
+        {
+          "label": "B",
+          "content": "Các giá trị được đánh số và có khoảng cách đều nhau giữa các giá trị."
+        },
+        {
+          "label": "C",
+          "content": "Các giá trị được đánh số theo thứ tự có quan hệ hơn kém nhưng không đều nhau."
+        },
+        {
+          "label": "D",
+          "content": "Các giá trị được đánh số với điểm gốc tuyệt đối để so sánh tỷ lệ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh (hay thang đo đặt tên) chỉ dùng để phân biệt các biểu hiện của tiêu thức, các giá trị được đánh số nhưng không có quan hệ hơn kém, do đó các phép tính như cộng trừ không có ý nghĩa. Ví dụ: giới tính được đánh số 1 là nam, 2 là nữ nhưng không có nghĩa là 2 lớn hơn 1."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thang đo thứ bậc và thang đo khoảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc có quan hệ thứ tự giữa các giá trị nhưng khoảng cách không đều nhau, còn thang đo khoảng có khoảng cách đều nhau."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc có điểm gốc tuyệt đối, thang đo khoảng không có."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc dùng để đo các đặc tính vật lý, thang đo khoảng dùng để đo các đặc tính xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo thứ bậc có thể thực hiện các phép tính cộng trừ, thang đo khoảng không thể."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc thể hiện quan hệ thứ tự giữa các giá trị nhưng khoảng cách giữa các giá trị không nhất thiết phải bằng nhau, ví dụ như hạng huân chương. Thang đo khoảng có khoảng cách đều nhau giữa các giá trị, cho phép thực hiện các phép tính cộng trừ có ý nghĩa, ví dụ như thang điểm đánh giá từ 1 đến 5."
+    },
+    {
+      "question": "Thang đo tỷ lệ khác biệt như thế nào so với thang đo khoảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có điểm gốc tuyệt đối (0) nên có thể so sánh tỷ lệ giữa các giá trị, còn thang đo khoảng không có điểm gốc tuyệt đối."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ không có quan hệ thứ tự, thang đo khoảng có."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo tỷ lệ chỉ dùng để đo các đặc tính phi lượng hóa, thang đo khoảng dùng cho lượng hóa."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ không thể thực hiện các phép tính nhân chia, thang đo khoảng có thể."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có điểm gốc tuyệt đối (0), cho phép so sánh tỷ lệ giữa các giá trị, ví dụ như cân nặng, chiều cao. Thang đo khoảng không có điểm gốc tuyệt đối nên không thể so sánh tỷ lệ một cách chính xác."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2dca180a-3d47-4c9c-90ad-d00b931a352e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 364510,
+    "contextCharacters": 364510,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 364510
+      }
+    ],
+    "createdAt": "2026-12-28T17:32:32.635345Z"
+  },
+  "errorCode": null
+}

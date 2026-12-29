@@ -1,0 +1,136 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n72 Hình 2.5: Mức độ linh hoạt và rõ ràng xét trên phƣơng tiện và tình huống truyền thông Nguồn: McShane S.L. (2005), Organizational Behavior, p.333 Thông qua mô hính này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. Ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương....thí nên sử dụng kênh truyền thông có tình rõ ràng cao như báo cáo, bản ghi nhớ, thư từ. Nếu\n\nđược giá trị của tổ chức. Khi truyền thông nội bộ để các thông điệp có thể đến tai công chúng mục tiêu một cách rõ ràng và chuẩn xác đền từng đơn vị thí các hoạt động truyền thông cần phải được thực hiện theo quy trính và được kiểm soát, điều chỉnh thường xuyên. 17 Một mục tin tức không được công bố trong phiên bản Tháng 9 năm 2003 của Chuyên gia Quản lý (Professional Manager) Phƣơng tiện truyền thông T"
+  },
+  "contextTokens": 256,
+  "contextSha256": "87daf78860097e1e86dba260ef9509ed271aa30821091d3aff66446e8de04a04",
+  "passages": [
+    {
+      "id": 14,
+      "page": 72
+    },
+    {
+      "id": 17,
+      "page": 72
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:05:43.688857+00:00",
+  "jobId": "57381d33-2cd8-4ecd-a9f6-a72b19a8c406",
+  "result": [
+    {
+      "question": "Dựa trên mô hình mức độ linh hoạt và rõ ràng của phương tiện truyền thông, khi doanh nghiệp cần thông báo về các quy định làm việc hoặc hệ thống tính lương thường lệ, loại hình kênh truyền thông nào được coi là tối ưu nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thảo luận nhóm trực tiếp"
+        },
+        {
+          "label": "B",
+          "content": "Họp mặt toàn thể công ty"
+        },
+        {
+          "label": "C",
+          "content": "Báo cáo, bản ghi nhớ hoặc thư từ"
+        },
+        {
+          "label": "D",
+          "content": "Cuộc gọi điện thoại ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Đối với các tình huống rõ ràng, mang tính thường lệ như quy định làm việc hay hệ thống lương thưởng, các kênh truyền thông có độ rõ ràng cao như văn bản (báo cáo, bản ghi nhớ, thư từ) là lựa chọn phù hợp nhất để đảm bảo thông tin được truyền tải chính xác và lưu trữ được.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn kênh truyền thông trong tổ chức cần đảm bảo các thông điệp đến được với công chúng mục tiêu một cách rõ ràng và chuẩn xác. Theo học liệu, yếu tố nào cần được thực hiện đối với các hoạt động truyền thông nội bộ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện theo quy trình và được kiểm soát, điều chỉnh thường xuyên"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng duy nhất các kênh truyền thông kỹ thuật số"
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên các kênh truyền thông phi chính thức để tạo sự gần gũi"
+        },
+        {
+          "label": "D",
+          "content": "Bỏ qua việc phản hồi để tiết kiệm thời gian truyền thông"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Để thông điệp truyền thông nội bộ đến được công chúng mục tiêu một cách rõ ràng và chuẩn xác đến từng đơn vị, các hoạt động cần phải tuân thủ quy trình chặt chẽ, đồng thời được kiểm soát và điều chỉnh thường xuyên.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi áp dụng mô hình mức độ linh hoạt và rõ ràng trong truyền thông, người làm truyền thông cần dựa vào yếu tố nào để xác định kênh truyền thông phù hợp nhất cho từng trường hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí của phương tiện truyền thông"
+        },
+        {
+          "label": "B",
+          "content": "Mức độ rõ ràng và tính chất của tình huống truyền thông"
+        },
+        {
+          "label": "C",
+          "content": "Số lượng nhân viên tham gia vào tổ chức"
+        },
+        {
+          "label": "D",
+          "content": "Sở thích cá nhân của người lãnh đạo"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Mô hình McShane (2005) nhấn mạnh rằng người làm truyền thông cần căn cứ vào mức độ linh hoạt và rõ ràng của phương tiện truyền thông đối chiếu với tính chất của tình huống (thường lệ hay phức tạp) để đưa ra quyết định lựa chọn kênh truyền thông hiệu quả nhất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "57381d33-2cd8-4ecd-a9f6-a72b19a8c406",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 324835,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:05:45.529446Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

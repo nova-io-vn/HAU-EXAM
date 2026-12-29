@@ -1,0 +1,122 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:40:20.586893+00:00",
+  "jobId": "714ff6a1-6d13-40cc-8be2-4054f510aa53",
+  "result": [
+    {
+      "question": "Trong các thành phần cơ bản của đa phương tiện, thành phần nào sau đây không thuộc nhóm năm thành phần chính?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản"
+        },
+        {
+          "label": "B",
+          "content": "Âm thanh"
+        },
+        {
+          "label": "C",
+          "content": "Hình ảnh động"
+        },
+        {
+          "label": "D",
+          "content": "Phần mềm lập trình"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Năm thành phần cơ bản của đa phương tiện gồm: văn bản, âm thanh, hình ảnh tĩnh, hình ảnh động và video. Phần mềm lập trình không phải là thành phần cơ bản mà là công cụ hỗ trợ tích hợp các thành phần này."
+    },
+    {
+      "question": "Ứng dụng đa phương tiện trong đào tạo có ưu điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thay thế hoàn toàn giáo viên truyền thống"
+        },
+        {
+          "label": "B",
+          "content": "Giúp tăng cường khả năng tư duy và sáng tạo của sinh viên"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ phù hợp với các môn học thực hành"
+        },
+        {
+          "label": "D",
+          "content": "Giảm sự tương tác giữa người học và giảng viên"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng đa phương tiện trong đào tạo giúp tăng cường khả năng tư duy, học hỏi và sáng tạo của sinh viên, mở ra môi trường học tập tốt hơn và tăng tính chuyên môn, thực tế. Nó không thay thế hoàn toàn giáo viên mà hỗ trợ họ."
+    },
+    {
+      "question": "Trong ứng dụng đa phương tiện cho quảng cáo, yếu tố nào sau đây được coi là điểm nổi bật của quảng cáo đa phương tiện so với quảng cáo truyền thống?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ sử dụng văn bản và hình ảnh tĩnh"
+        },
+        {
+          "label": "B",
+          "content": "Tính tương tác và khả năng kết hợp nhiều phương tiện như âm thanh, hình ảnh động, video"
+        },
+        {
+          "label": "C",
+          "content": "Không cần sự sáng tạo trong thiết kế"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ phát trên các phương tiện truyền hình"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Quảng cáo đa phương tiện nổi bật với khả năng kết hợp nhiều thành phần như âm thanh, hình ảnh động, video và đặc biệt là tính tương tác, giúp thu hút và giữ chân khách hàng hiệu quả hơn so với quảng cáo truyền thống chỉ dùng văn bản và hình ảnh tĩnh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "714ff6a1-6d13-40cc-8be2-4054f510aa53",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 150758,
+    "contextCharacters": 150758,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 150758
+      }
+    ],
+    "createdAt": "2026-12-28T20:40:38.665286Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

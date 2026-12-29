@@ -1,0 +1,128 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:01:36.702620+00:00",
+  "jobId": "f731879f-8f21-4d74-9822-92ca5e54c8e9",
+  "result": [
+    {
+      "question": "Trong hệ thống Marketing công nghiệp, sự khác biệt cơ bản nhất khi sử dụng 'Kênh trực tiếp' so với 'Kênh sử dụng nhà phân phối công nghiệp' là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh trực tiếp luôn đảm bảo lợi nhuận cao hơn cho nhà sản xuất."
+        },
+        {
+          "label": "B",
+          "content": "Kênh trực tiếp giúp nhà sản xuất kiểm soát tốt hơn các hoạt động bán hàng và dịch vụ khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Kênh sử dụng nhà phân phối luôn có chi phí vận hành thấp hơn kênh trực tiếp trong mọi trường hợp."
+        },
+        {
+          "label": "D",
+          "content": "Kênh sử dụng nhà phân phối loại bỏ hoàn toàn trách nhiệm của nhà sản xuất đối với khách hàng cuối cùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh trực tiếp cho phép nhà sản xuất nắm quyền kiểm soát cao đối với quá trình bán hàng, đào tạo nhân viên và dịch vụ hỗ trợ kỹ thuật, vốn là những yếu tố quan trọng trong Marketing công nghiệp, mặc dù chi phí vận hành thường cao hơn so với việc sử dụng trung gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các nhà sản xuất công nghiệp thường ưu tiên sử dụng 'Đại diện nhà sản xuất' (Manufacturers' Representatives - MR) thay vì xây dựng lực lượng bán hàng trực tiếp của công ty ở những thị trường có nhu cầu thời vụ hoặc khu vực nhỏ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì MR sở hữu toàn bộ hàng hóa và chịu trách nhiệm lưu kho."
+        },
+        {
+          "label": "B",
+          "content": "Vì MR giúp nhà sản xuất không phải trả hoa hồng bán hàng."
+        },
+        {
+          "label": "C",
+          "content": "Vì sử dụng MR giúp nhà sản xuất giảm chi phí bán hàng cố định vì họ chỉ trả hoa hồng dựa trên kết quả bán hàng thực tế."
+        },
+        {
+          "label": "D",
+          "content": "Vì MR luôn có trình độ kỹ thuật cao hơn nhân viên của chính công ty."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Đại diện nhà sản xuất (MR) là những nhân viên bán hàng độc lập được trả hoa hồng. Việc sử dụng họ giúp nhà sản xuất linh hoạt hơn về chi phí, đặc biệt hữu ích khi thị trường có tính thời vụ hoặc không đủ lớn để duy trì chi phí cố định cho một lực lượng bán hàng trực tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nào thì một doanh nghiệp công nghiệp nên cân nhắc việc chuyển đổi từ mô hình kênh bán hàng trực tiếp sang sử dụng hệ thống nhà phân phối công nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi sản phẩm cực kỳ phức tạp và đòi hỏi sự hỗ trợ kỹ thuật trực tiếp của chuyên gia hãng."
+        },
+        {
+          "label": "B",
+          "content": "Khi doanh nghiệp muốn cắt giảm chi phí kho bãi, chi phí tín dụng và muốn tận dụng mạng lưới khách hàng sẵn có của trung gian địa phương."
+        },
+        {
+          "label": "C",
+          "content": "Khi doanh nghiệp muốn kiểm soát tuyệt đối giá bán lẻ và thông điệp truyền thông đến khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Khi sản phẩm chỉ bán cho một khách hàng duy nhất với giá trị đơn hàng rất lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Sử dụng nhà phân phối công nghiệp giúp doanh nghiệp giảm bớt áp lực về quản lý kho hàng, xử lý đơn hàng và cấp tín dụng cho khách hàng, đồng thời tận dụng được các mối quan hệ địa phương của nhà phân phối, từ đó tối ưu hóa chi phí vận hành so với kênh trực tiếp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f731879f-8f21-4d74-9822-92ca5e54c8e9",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 517235,
+    "contextCharacters": 517235,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 517235
+      }
+    ],
+    "createdAt": "2026-12-29T06:01:41.047046Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

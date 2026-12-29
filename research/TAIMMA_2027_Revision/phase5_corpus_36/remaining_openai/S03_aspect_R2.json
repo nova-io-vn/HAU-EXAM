@@ -1,0 +1,130 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây chúng ta sẽ nghiên cứu những đặc trƣng cơ bản của dao động và sóng. A. DAO ĐỘNG 1. 1. DAO ĐỘNG CƠ 1. 1. 1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ\n\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - V"
+  },
+  "contextTokens": 256,
+  "contextSha256": "e42d1ffe678eb3d403c39882d5062a2aabe46135e595fe7e2bd3dcc25f0cabd6",
+  "passages": [
+    {
+      "id": 3,
+      "page": 13
+    },
+    {
+      "id": 7,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:44:46.000100+00:00",
+  "jobId": "a1deb4aa-1094-4e35-a42e-fc3db23d6ea9",
+  "result": [
+    {
+      "question": "Biên độ của dao động điều hòa biểu thị điều gì trong chuyển động của vật?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khoảng cách lớn nhất vật chuyển động khỏi vị trí cân bằng"
+        },
+        {
+          "label": "B",
+          "content": "Thời gian để vật hoàn thành một chu kỳ dao động"
+        },
+        {
+          "label": "C",
+          "content": "Số lần vật dao động trong một giây"
+        },
+        {
+          "label": "D",
+          "content": "Tốc độ cực đại của vật trong dao động"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Biên độ là đại lượng đặc trưng cho độ lớn của dao động, thể hiện khoảng cách cực đại mà vật đi từ vị trí cân bằng đến vị trí biên. Nó không phải là thời gian hay tần số, mà là độ lệch lớn nhất trong dao động điều hòa."
+    },
+    {
+      "question": "Chu kỳ của dao động điều hòa được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian để vật đi từ vị trí cân bằng đến vị trí biên một lần"
+        },
+        {
+          "label": "B",
+          "content": "Thời gian để vật hoàn thành một dao động đầy đủ trở về vị trí ban đầu"
+        },
+        {
+          "label": "C",
+          "content": "Số dao động trong một giây"
+        },
+        {
+          "label": "D",
+          "content": "Tần số góc của dao động nhân với 2π"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chu kỳ T là khoảng thời gian để vật thực hiện một dao động hoàn chỉnh, tức là từ vị trí ban đầu trở về vị trí đó lần tiếp theo. Chu kỳ là đại lượng nghịch đảo của tần số."
+    },
+    {
+      "question": "Tần số của dao động điều hòa được tính theo công thức nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ν = 1 / T"
+        },
+        {
+          "label": "B",
+          "content": "ν = 2π / T"
+        },
+        {
+          "label": "C",
+          "content": "ν = ω × T"
+        },
+        {
+          "label": "D",
+          "content": "ν = T / 2π"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số ν là số dao động thực hiện trong một giây, được tính bằng nghịch đảo của chu kỳ T, tức là ν = 1/T. Tần số góc ω liên quan đến tần số qua công thức ω = 2πν."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a1deb4aa-1094-4e35-a42e-fc3db23d6ea9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:45:52.611747Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

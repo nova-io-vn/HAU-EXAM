@@ -1,0 +1,126 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "status": "COMPLETED",
+  "jobId": "a7030a83-ef4b-4f56-9ee3-1f7dd38adca7",
+  "result": [
+    {
+      "question": "Ngăn xếp (Stack) được xây dựng dựa trên nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First-In, First-Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last-In, First-Out)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last-In, Last-Out)"
+        },
+        {
+          "label": "D",
+          "content": "FILO (First-In, Last-Out)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) là cấu trúc dữ liệu hoạt động theo nguyên tắc LIFO (Last-In, First-Out), nghĩa là phần tử nào được thêm vào sau cùng sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Hàng đợi (Queue) được xây dựng dựa trên nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "LIFO (Last-In, First-Out)"
+        },
+        {
+          "label": "B",
+          "content": "FIFO (First-In, First-Out)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last-In, Last-Out)"
+        },
+        {
+          "label": "D",
+          "content": "FILO (First-In, Last-Out)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) là cấu trúc dữ liệu hoạt động theo nguyên tắc FIFO (First-In, First-Out), nghĩa là phần tử nào được thêm vào trước sẽ được lấy ra trước.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong các ứng dụng thực tế dưới đây, đâu là ứng dụng tiêu biểu của cấu trúc ngăn xếp (Stack)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xây dựng hệ thống lập lịch cho các tiến trình trong máy tính"
+        },
+        {
+          "label": "B",
+          "content": "Quản lý các bản tin trong hàng đợi đợi gửi đi"
+        },
+        {
+          "label": "C",
+          "content": "Giải quyết các giải thuật đệ quy"
+        },
+        {
+          "label": "D",
+          "content": "Biểu diễn đồ thị bằng danh sách kề"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) được sử dụng để xây dựng các giải thuật đệ quy vì nó cho phép lưu trữ trạng thái các hàm đang chờ gọi. Hệ thống lập lịch thường sử dụng hàng đợi (Queue).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a7030a83-ef4b-4f56-9ee3-1f7dd38adca7",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 373626,
+    "contextCharacters": 373626,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 373626
+      }
+    ],
+    "createdAt": "2026-12-28T18:11:33.259156Z"
+  },
+  "errorCode": null
+}

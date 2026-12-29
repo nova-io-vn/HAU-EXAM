@@ -1,0 +1,121 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:58:38.371472+00:00",
+  "jobId": "83f8efb2-0e43-4d0a-806c-1997255a4b0b",
+  "result": [
+    {
+      "question": "Công ty A mua một thiết bị sản xuất với nguyên giá 500 triệu đồng. Thời gian sử dụng hữu ích ước tính là 5 năm. Tính mức khấu hao hàng năm theo phương pháp đường thẳng.",
+      "options": [
+        {
+          "label": "A",
+          "content": "80 triệu đồng"
+        },
+        {
+          "label": "B",
+          "content": "100 triệu đồng"
+        },
+        {
+          "label": "C",
+          "content": "125 triệu đồng"
+        },
+        {
+          "label": "D",
+          "content": "50 triệu đồng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo phương pháp đường thẳng, mức khấu hao hàng năm = Nguyên giá / Thời gian sử dụng hữu ích = 500 triệu / 5 năm = 100 triệu đồng/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Doanh nghiệp mua một chiếc ô tô vận tải với giá 800 triệu đồng, giá trị thanh lý ước tính là 50 triệu đồng. Thời gian khấu hao là 10 năm. Mức khấu hao mỗi năm là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "80 triệu đồng"
+        },
+        {
+          "label": "B",
+          "content": "70 triệu đồng"
+        },
+        {
+          "label": "C",
+          "content": "75 triệu đồng"
+        },
+        {
+          "label": "D",
+          "content": "85 triệu đồng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao hàng năm = (Nguyên giá - Giá trị thanh lý ước tính) / Thời gian sử dụng = (800 - 50) / 10 = 75 triệu đồng/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Một tài sản cố định có nguyên giá 600 triệu đồng, khấu hao trong 8 năm. Sau 2 năm sử dụng, giá trị còn lại trên sổ sách của tài sản là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "450 triệu đồng"
+        },
+        {
+          "label": "B",
+          "content": "525 triệu đồng"
+        },
+        {
+          "label": "C",
+          "content": "400 triệu đồng"
+        },
+        {
+          "label": "D",
+          "content": "150 triệu đồng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao hàng năm = 600 / 8 = 75 triệu đồng. Sau 2 năm, giá trị khấu hao lũy kế = 75 * 2 = 150 triệu. Giá trị còn lại = 600 - 150 = 450 triệu đồng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "83f8efb2-0e43-4d0a-806c-1997255a4b0b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:58:38.397065Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

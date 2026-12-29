@@ -74,9 +74,22 @@ public final class AiJob {
     }
 
     public void cancel(Instant now) {
-        require(JobStatus.PENDING);
+        if (status != JobStatus.PENDING && status != JobStatus.PAUSED)
+            throw new InvalidJobTransitionException("Only queued or paused jobs can be cancelled");
         status = JobStatus.CANCELLED;
         completedAt = now;
+        updatedAt = now;
+    }
+
+    public void pause(Instant now) {
+        require(JobStatus.PENDING);
+        status = JobStatus.PAUSED;
+        updatedAt = now;
+    }
+
+    public void resume(Instant now) {
+        require(JobStatus.PAUSED);
+        status = JobStatus.PENDING;
         updatedAt = now;
     }
 

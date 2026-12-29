@@ -1,0 +1,130 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n16 | P a g e Hình 1.2.2D 1.3. Vai trò của phân tích định lượng trong kinh doanh Con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng ngàn năm; tuy nhiên, nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX. Các kỹ thuật nghiên cứu ngày nay đã được áp dụng thành công cho nhiều vấn đề phức tạp trong kinh doanh, chính phủ, y\n\nđịnh tính, vai trò của phân tích định lượng trong quá trình ra quyết định có thể khác nhau. Khi thiếu các yếu tố định tính và khi vấn đề và mô hình, dữ liệu đầu vào vẫn giữ nguyên, kết quả phân tích định lượng có thể tự động hóa quá trình ra quyết định. Ví dụ, một số công ty sử dụng các mô hình định lượng định lượng để tự động xác định khi nào để đặt mua thêm vật liệu. Tuy nhiên, trong hầu hết các trường hợp, phân tích định lượng sẽ là một trợ"
+  },
+  "contextTokens": 232,
+  "contextSha256": "a07fa05f38434c07a5169502efb13663a1b7f0f5fa7f088f82d51d65f77b86c8",
+  "passages": [
+    {
+      "id": 9,
+      "page": 17
+    },
+    {
+      "id": 18,
+      "page": 18
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:41:38.557946+00:00",
+  "jobId": "7e6af3bf-83e2-446f-917a-cef1cdbd4b2d",
+  "result": [
+    {
+      "question": "Vai trò chính của phân tích định lượng trong kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp tự động hóa hoàn toàn quá trình ra quyết định mà không cần yếu tố định tính."
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ ra quyết định dựa trên dữ liệu và mô hình toán học để giải quyết các vấn đề phức tạp."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn các phương pháp định tính trong kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ áp dụng cho các vấn đề đơn giản và không phức tạp trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng sử dụng các kỹ thuật toán học và mô hình để hỗ trợ giải quyết các vấn đề phức tạp trong kinh doanh, giúp ra quyết định chính xác hơn dựa trên dữ liệu. Tuy nhiên, nó không hoàn toàn thay thế yếu tố định tính hay tự động hóa toàn bộ quá trình."
+    },
+    {
+      "question": "Trong trường hợp nào phân tích định lượng có thể tự động hóa quá trình ra quyết định trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi vấn đề phức tạp và dữ liệu đầu vào thay đổi liên tục."
+        },
+        {
+          "label": "B",
+          "content": "Khi thiếu các yếu tố định tính và mô hình, dữ liệu đầu vào giữ nguyên."
+        },
+        {
+          "label": "C",
+          "content": "Khi cần đánh giá các yếu tố cảm xúc và con người trong quyết định."
+        },
+        {
+          "label": "D",
+          "content": "Khi không có dữ liệu hoặc mô hình toán học hỗ trợ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng có thể tự động hóa quá trình ra quyết định khi các yếu tố định tính không ảnh hưởng và mô hình cùng dữ liệu đầu vào được giữ ổn định, cho phép hệ thống đưa ra quyết định dựa trên các thuật toán đã thiết lập."
+    },
+    {
+      "question": "Tại sao phân tích định lượng trở thành một công cụ quan trọng trong kinh doanh hiện đại?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó là sản phẩm của thế kỷ XXI và chỉ mới được áp dụng gần đây."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó giúp giải quyết các vấn đề phức tạp bằng cách sử dụng các kỹ thuật toán học và mô hình nghiên cứu."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó loại bỏ hoàn toàn sự cần thiết của các quyết định dựa trên kinh nghiệm và trực giác."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó chỉ áp dụng cho các doanh nghiệp nhỏ và vừa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng trở nên quan trọng vì nó cung cấp các công cụ toán học và mô hình nghiên cứu giúp doanh nghiệp giải quyết các vấn đề phức tạp một cách hiệu quả, từ đó nâng cao chất lượng và độ chính xác của quyết định kinh doanh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7e6af3bf-83e2-446f-917a-cef1cdbd4b2d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239666,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:42:23.931225Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

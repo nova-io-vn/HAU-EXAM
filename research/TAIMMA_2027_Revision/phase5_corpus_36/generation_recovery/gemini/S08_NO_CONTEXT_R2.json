@@ -1,0 +1,123 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "originalJobId": "f42be246-ef90-436d-97d1-98464f67a493",
+  "attempt": 3,
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:51:03.000753+00:00",
+  "jobId": "82126baa-feb9-4aa0-9b29-5b46790db19f",
+  "result": [
+    {
+      "question": "Cho hệ phương trình tuyến tính thuần nhất Ax = 0 với A là ma trận cấp 3x3 và det(A) ≠ 0. Hệ phương trình này có bao nhiêu nghiệm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vô số nghiệm"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ có nghiệm tầm thường (nghiệm không)"
+        },
+        {
+          "label": "C",
+          "content": "Có đúng một nghiệm khác 0"
+        },
+        {
+          "label": "D",
+          "content": "Vô nghiệm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Khi định thức của ma trận hệ số A khác 0 (det(A) ≠ 0), ma trận A khả nghịch. Do đó, phương trình Ax = 0 chỉ có nghiệm duy nhất là x = A⁻¹ * 0 = 0 (nghiệm tầm thường).",
+      "language": "VI"
+    },
+    {
+      "question": "Điều kiện cần và đủ để hệ phương trình tuyến tính thuần nhất Ax = 0 (với A là ma trận vuông cấp n) có nghiệm không tầm thường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "det(A) ≠ 0"
+        },
+        {
+          "label": "B",
+          "content": "Hạng của ma trận A nhỏ hơn n"
+        },
+        {
+          "label": "C",
+          "content": "det(A) = 0"
+        },
+        {
+          "label": "D",
+          "content": "Cả B và C đều đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Hệ phương trình thuần nhất Ax = 0 có nghiệm không tầm thường khi và chỉ khi ma trận A suy biến, tức là det(A) = 0 hoặc hạng của ma trận r(A) < n.",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu hệ phương trình tuyến tính thuần nhất có số ẩn nhiều hơn số phương trình, thì hệ đó sẽ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn vô nghiệm"
+        },
+        {
+          "label": "B",
+          "content": "Luôn có nghiệm tầm thường và vô số nghiệm không tầm thường"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ có nghiệm tầm thường"
+        },
+        {
+          "label": "D",
+          "content": "Không thể kết luận được"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Trong hệ phương trình tuyến tính thuần nhất, nếu số ẩn lớn hơn số phương trình (n > m), ma trận hệ số sẽ có hạng r(A) ≤ m < n. Vì số ẩn tự do sẽ bằng n - r(A) > 0, hệ luôn có vô số nghiệm (bao gồm cả nghiệm tầm thường và nghiệm không tầm thường).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "82126baa-feb9-4aa0-9b29-5b46790db19f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:51:03.126376Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

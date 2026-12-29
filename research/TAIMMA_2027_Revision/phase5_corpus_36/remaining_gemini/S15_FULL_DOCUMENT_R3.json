@@ -1,0 +1,128 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:51:51.658353+00:00",
+  "jobId": "dcea44b6-b1a5-4c30-8b2c-f1869bcf5126",
+  "result": [
+    {
+      "question": "Theo tài liệu bài giảng, đâu là một trong những đặc trưng cơ bản giúp duy trì trật tự và vận hành hiệu quả trong một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự kiểm soát tuyệt đối từ quản trị viên"
+        },
+        {
+          "label": "B",
+          "content": "Các chuẩn mực hành vi (standards of behavior)"
+        },
+        {
+          "label": "C",
+          "content": "Việc yêu cầu thành viên trả phí tham gia"
+        },
+        {
+          "label": "D",
+          "content": "Giới hạn số lượng thành viên trong nhóm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tài liệu chỉ rõ rằng cộng đồng ảo cần có những chuẩn mực và nguyên tắc điều khiển hành vi (dù có thể được công bố hoặc không nói ra) để vận hành, nếu thiếu chúng sẽ dẫn đến sự đảo lộn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khái niệm 'Sự có mặt' (presence) trong cộng đồng trực tuyến được hiểu như thế nào theo bài giảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là việc thành viên phải luôn luôn trực tuyến 24/7"
+        },
+        {
+          "label": "B",
+          "content": "Là kết quả của sự tương tác giữa con người với máy tính trung gian để tạo cảm giác thực"
+        },
+        {
+          "label": "C",
+          "content": "Là số lượng bạn bè mà một thành viên có trong danh sách"
+        },
+        {
+          "label": "D",
+          "content": "Là việc bắt buộc phải sử dụng webcam khi tham gia"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Bài giảng định nghĩa sự có mặt là kết quả của sự tương tác giữa con người với máy tính trung gian (hoặc thiết bị), tạo cho người tham gia cảm giác họ đang thực sự hiện diện trong không gian trao đổi.",
+      "language": "VI"
+    },
+    {
+      "question": "Mô hình chính trị đặc trưng của hầu hết các cộng đồng trực tuyến được bài giảng nhắc đến là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chủ nghĩa tập quyền"
+        },
+        {
+          "label": "B",
+          "content": "Sự dân chủ"
+        },
+        {
+          "label": "C",
+          "content": "Chủ nghĩa phân cấp nghiêm ngặt"
+        },
+        {
+          "label": "D",
+          "content": "Chế độ phong kiến kỹ thuật số"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Theo bài giảng, mô hình chính trị đặc trưng của cộng đồng trực tuyến là sự dân chủ, nơi những người dẫn đầu nổi lên nhờ uy tín mà họ xây dựng được từ mạng lưới thành viên, thay vì sự áp đặt từ tầng lớp quản lý bên trên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dcea44b6-b1a5-4c30-8b2c-f1869bcf5126",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 291594,
+    "contextCharacters": 291594,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 291594
+      }
+    ],
+    "createdAt": "2026-12-29T09:51:53.912539Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

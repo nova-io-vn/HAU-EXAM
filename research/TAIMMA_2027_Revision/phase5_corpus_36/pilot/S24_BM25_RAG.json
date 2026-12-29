@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "BM25_RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Độ cong của đường cong phẳng",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "status": "COMPLETED",
+  "jobId": "ce738421-9d7f-4e65-b238-1b0b336aa60f",
+  "trace": {
+    "jobId": "ce738421-9d7f-4e65-b238-1b0b336aa60f",
+    "contextMode": "BM25_RAG",
+    "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 104,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 149998,
+    "contextCharacters": 3769,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 6.392505,
+        "characters": 1672
+      },
+      {
+        "index": 13,
+        "score": 6.181345,
+        "characters": 2034
+      }
+    ],
+    "createdAt": "2026-12-28T17:18:41.211930Z"
+  },
+  "questions": [
+    {
+      "question": "Độ cong của một đường cong phẳng tại một điểm được định nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ thay đổi của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Độ dài của đoạn cung nhỏ nhất trên đường cong."
+        },
+        {
+          "label": "C",
+          "content": "Góc tạo bởi tiếp tuyến và pháp tuyến tại điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Tốc độ thay đổi của tọa độ điểm trên đường cong theo tham số t."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng được định nghĩa là tốc độ thay đổi của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó, thể hiện mức độ 'uốn cong' của đường cong tại điểm đó."
+    },
+    {
+      "question": "Công thức nào sau đây biểu diễn véc tơ tiếp tuyến đơn vị của đường cong γ(t) = (x(t), y(t)) trong mặt phẳng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "~N(t) = (x'(t), y'(t))"
+        },
+        {
+          "label": "B",
+          "content": "~N(t) = (x'(t), y'(t)) / |(x'(t), y'(t))|"
+        },
+        {
+          "label": "C",
+          "content": "~N(t) = (x(t), y(t)) / |(x(t), y(t))|"
+        },
+        {
+          "label": "D",
+          "content": "~N(t) = (x''(t), y''(t)) / |(x''(t), y''(t))|"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Véc tơ tiếp tuyến đơn vị được xác định bằng cách lấy đạo hàm của hàm tham số (x'(t), y'(t)) rồi chuẩn hóa nó bằng cách chia cho độ dài của véc tơ đó, tức là ~N(t) = (x'(t), y'(t)) / |(x'(t), y'(t))|."
+    },
+    {
+      "question": "Để tính độ cong C của đường cong phẳng γ(t), công thức nào sau đây là chính xác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C = |d~N/ds|, với ~N là véc tơ tiếp tuyến đơn vị và s là độ dài cung."
+        },
+        {
+          "label": "B",
+          "content": "C = |γ'(t)|, với γ'(t) là đạo hàm của γ theo t."
+        },
+        {
+          "label": "C",
+          "content": "C = |dγ/dt| / |dγ/ds|."
+        },
+        {
+          "label": "D",
+          "content": "C = |d²γ/dt²|."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong C được định nghĩa là độ lớn của đạo hàm véc tơ tiếp tuyến đơn vị theo độ dài cung s, tức là C = |d~N/ds|, phản ánh tốc độ thay đổi hướng của đường cong."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

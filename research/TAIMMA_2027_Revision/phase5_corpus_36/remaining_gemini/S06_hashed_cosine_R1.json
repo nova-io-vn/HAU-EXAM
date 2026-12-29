@@ -1,0 +1,136 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n72 Hình 2.5: Mức độ linh hoạt và rõ ràng xét trên phƣơng tiện và tình huống truyền thông Nguồn: McShane S.L. (2005), Organizational Behavior, p.333 Thông qua mô hính này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. Ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương....thí nên sử dụng kênh truyền thông có tình rõ ràng cao như báo cáo, bản ghi nhớ, thư từ. Nếu\n\nđược giá trị của tổ chức. Khi truyền thông nội bộ để các thông điệp có thể đến tai công chúng mục tiêu một cách rõ ràng và chuẩn xác đền từng đơn vị thí các hoạt động truyền thông cần phải được thực hiện theo quy trính và được kiểm soát, điều chỉnh thường xuyên. 17 Một mục tin tức không được công bố trong phiên bản Tháng 9 năm 2003 của Chuyên gia Quản lý (Professional Manager) Phƣơng tiện truyền thông T"
+  },
+  "contextTokens": 256,
+  "contextSha256": "87daf78860097e1e86dba260ef9509ed271aa30821091d3aff66446e8de04a04",
+  "passages": [
+    {
+      "id": 14,
+      "page": 72
+    },
+    {
+      "id": 17,
+      "page": 72
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:32:36.332038+00:00",
+  "jobId": "556e9847-25ab-4547-a815-973154bbdda4",
+  "result": [
+    {
+      "question": "Dựa trên mô hình mức độ linh hoạt và rõ ràng của McShane (2005), khi cần truyền đạt các thông tin mang tính chất thường lệ, rõ ràng như quy định làm việc hoặc hệ thống tính lương, người quản lý nên ưu tiên sử dụng kênh truyền thông nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cuộc họp mặt trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Báo cáo, bản ghi nhớ hoặc thư từ."
+        },
+        {
+          "label": "C",
+          "content": "Trao đổi qua điện thoại."
+        },
+        {
+          "label": "D",
+          "content": "Thảo luận nhóm không chính thức."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Theo tài liệu, đối với các tình huống rõ ràng và mang tính thường lệ, các kênh truyền thông có độ rõ ràng cao như báo cáo, bản ghi nhớ, hoặc thư từ là lựa chọn tối ưu vì chúng đảm bảo tính chính xác và lưu trữ được thông tin.",
+      "language": "VI"
+    },
+    {
+      "question": "Để đảm bảo các thông điệp truyền thông nội bộ đến được công chúng mục tiêu một cách rõ ràng và chuẩn xác nhất, các hoạt động truyền thông cần phải đáp ứng yêu cầu nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ truyền đạt bằng lời nói trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện theo quy trình và được kiểm soát, điều chỉnh thường xuyên."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng tất cả các kênh truyền thông cùng một lúc."
+        },
+        {
+          "label": "D",
+          "content": "Giới hạn thông tin chỉ dành cho ban lãnh đạo cấp cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Để thông điệp truyền thông nội bộ đạt hiệu quả cao và chuẩn xác đến từng đơn vị, tài liệu nhấn mạnh rằng các hoạt động này cần được thực hiện theo quy trình chuẩn và có sự kiểm soát, điều chỉnh liên tục.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn kênh truyền thông dựa trên mô hình của McShane giúp người làm truyền thông đạt được lợi ích gì chính yếu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm thiểu tuyệt đối chi phí vận hành doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Loại bỏ hoàn toàn các hiểu lầm trong giao tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Xác định được kênh truyền thông phù hợp nhất với từng tình huống công việc cụ thể."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường khả năng giải trí của các thông điệp nội bộ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+      "explanation": "Mô hình mức độ linh hoạt và rõ ràng được thiết kế để hỗ trợ người làm truyền thông xác định một cách cơ bản kênh truyền thông nào là tốt nhất, phù hợp nhất với đặc thù của từng trường hợp truyền đạt.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "556e9847-25ab-4547-a815-973154bbdda4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 324835,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:35:56.695380Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

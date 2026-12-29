@@ -1,0 +1,137 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)\n\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 7 • Đường cong Cycloid này vềsau xuất hiện trong bài toán \"Brachistochrone\" sau. Cho hai điểm A và B sao cho điểm A cao hơn điểm B. Hãy tìm đường cong nối A với B sao cho khi ta thảmột viên bi từA, viên bi chạy theo đường cong đó (d"
+  },
+  "contextSha256": "d7dda23b6c70090d3c1a76f91cdedfc6ce32e31b1223ca05a586b551991a22b7",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    },
+    {
+      "id": 1,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:48:32.507961+00:00",
+  "jobId": "09ec3c04-9e41-4a74-9c70-062278963340",
+  "result": [
+    {
+      "question": "Độ cong của đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là độ lớn của đạo hàm bậc nhất của hàm số tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là độ lớn của đạo hàm bậc hai của hàm số tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là tỉ số giữa đạo hàm bậc hai và một hàm số liên quan đến đạo hàm bậc nhất tại điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Là khoảng cách từ điểm đó đến tâm đường tròn ngoại tiếp đường cong."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong C(M) tại một điểm M trên đường cong y = f(x) được tính theo công thức C(M) = |y''| / (1 + (y')^2)^(3/2), tức là tỉ số giữa đạo hàm bậc hai và một biểu thức liên quan đến đạo hàm bậc nhất. Điều này phản ánh mức độ 'cong' của đường cong tại điểm đó."
+    },
+    {
+      "question": "Công thức tính độ cong của đường cong cho bởi phương trình tham số x = x(t), y = y(t) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x' y'' - y' x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = (x'' + y'') / (x' + y')"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |x'' y' - y'' x'| / (x'^2 + y'^2)^(1/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |x' y' - x'' y''| / (x'^2 + y'^2)^2"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công thức đúng cho độ cong của đường cong tham số là C(M) = |x' y'' - y' x''| / (x'^2 + y'^2)^(3/2). Đây là công thức chuẩn được sử dụng để tính độ cong khi đường cong được biểu diễn dưới dạng tham số."
+    },
+    {
+      "question": "Đường cong Cycloid có vai trò gì trong bài toán \"Brachistochrone\"?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là đường cong có độ cong lớn nhất trong tất cả các đường cong."
+        },
+        {
+          "label": "B",
+          "content": "Là đường cong nối hai điểm sao cho thời gian đi từ điểm cao đến điểm thấp là ngắn nhất."
+        },
+        {
+          "label": "C",
+          "content": "Là đường cong có độ dài ngắn nhất nối hai điểm."
+        },
+        {
+          "label": "D",
+          "content": "Là đường cong có độ cong không đổi tại mọi điểm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong bài toán Brachistochrone, đường cong Cycloid là đường cong nối hai điểm A và B sao cho một vật rơi tự do từ A đến B theo đường cong này sẽ mất thời gian ngắn nhất. Đây là ứng dụng nổi bật của phép tính vi phân trong hình học phẳng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "09ec3c04-9e41-4a74-9c70-062278963340",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:48:58.845812Z"
+  },
+  "errorCode": null,
+  "failedAttempts": [
+    {
+      "jobId": "33ae8978-8f32-42d2-9fa3-6dd05c2f9ff2",
+      "status": "FAILED",
+      "errorCode": "PROVIDER_FAILURE",
+      "submittedAt": "2026-12-28T17:42:00.236951+00:00"
+    }
+  ]
+}

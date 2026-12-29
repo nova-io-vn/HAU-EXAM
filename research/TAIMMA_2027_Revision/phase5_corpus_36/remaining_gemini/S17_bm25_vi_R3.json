@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nÝ nghĩa lịch sử:"
+  },
+  "contextTokens": 31,
+  "contextSha256": "91978f688833b66324b206b809b3014963768d931ba27efa1c3aa290093adf46",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 4,
+      "paragraph": 83
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:56:41.324585+00:00",
+  "jobId": "4d8e58c2-3ce2-40ca-9096-422d63fe3905",
+  "result": [
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên của Đảng (1930) được đánh giá là phản ánh đúng quy luật khách quan của xã hội Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó xác định nhiệm vụ tập trung vào vấn đề dân chủ trước, dân tộc sau."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó giải quyết đúng đắn mối quan hệ giữa nhiệm vụ dân tộc và nhiệm vụ giai cấp."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó chỉ tập trung vào việc giải phóng giai cấp công nhân và nông dân."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó khẳng định vai trò lãnh đạo tuyệt đối của tầng lớp tiểu tư sản."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên đã chỉ rõ cách mạng Việt Nam là cách mạng tư sản dân quyền và thổ địa cách mạng, sau đó tiến lên xã hội cộng sản. Việc đặt nhiệm vụ giải phóng dân tộc lên hàng đầu nhưng gắn liền với quyền lợi giai cấp là sự phản ánh đúng thực tiễn xã hội thuộc địa nửa phong kiến.",
+      "language": "VI"
+    },
+    {
+      "question": "Điểm nào sau đây thể hiện ý nghĩa lịch sử quan trọng nhất của Cương lĩnh chính trị đầu tiên (2/1930)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chấm dứt hoàn toàn sự khủng hoảng về đường lối cứu nước kéo dài từ cuối thế kỷ XIX."
+        },
+        {
+          "label": "B",
+          "content": "Khẳng định Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp tư sản."
+        },
+        {
+          "label": "C",
+          "content": "Đưa phong trào yêu nước theo khuynh hướng phong kiến lên vị trí chủ đạo."
+        },
+        {
+          "label": "D",
+          "content": "Xác định mục tiêu duy nhất là cải cách kinh tế theo mô hình phương Tây."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Sự ra đời của Cương lĩnh đã chấm dứt thời kỳ khủng hoảng về đường lối cứu nước và giai cấp lãnh đạo, mở ra con đường cách mạng vô sản phù hợp với quy luật khách quan của lịch sử Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Nội dung nào trong Cương lĩnh chính trị đầu tiên cho thấy sự vận dụng sáng tạo chủ nghĩa Mác - Lênin vào hoàn cảnh Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bỏ qua nhiệm vụ giải phóng dân tộc để tập trung xây dựng chính quyền công nông."
+        },
+        {
+          "label": "B",
+          "content": "Đoàn kết toàn dân, lấy công nông là gốc, nhưng đồng thời lôi kéo các tầng lớp tư sản, tiểu tư sản vào mặt trận dân tộc thống nhất."
+        },
+        {
+          "label": "C",
+          "content": "Khẳng định cách mạng Việt Nam không cần sự giúp đỡ của quốc tế."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn vai trò của nông dân trong liên minh công - nông."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh không chỉ xác định công nông là động lực chính mà còn coi trọng việc đoàn kết các giai cấp, tầng lớp khác trong mặt trận dân tộc, cho thấy sự vận dụng linh hoạt, sáng tạo phù hợp với đặc điểm xã hội Việt Nam.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4d8e58c2-3ce2-40ca-9096-422d63fe3905",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:56:41.616301Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

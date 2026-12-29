@@ -1,0 +1,121 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:13:27.788814+00:00",
+  "jobId": "692a9b27-4134-4979-9796-ba65b0c0507a",
+  "result": [
+    {
+      "question": "Trong hệ thống thời gian thực, sự khác biệt chính giữa lập lịch theo chu kỳ (Cyclic Scheduling) và lập lịch ưu tiên (Priority-based Scheduling) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lập lịch theo chu kỳ dựa trên các sự kiện ngẫu nhiên, trong khi lập lịch ưu tiên dựa trên đồng hồ."
+        },
+        {
+          "label": "B",
+          "content": "Lập lịch theo chu kỳ sử dụng một bảng lịch trình cố định trước, còn lập lịch ưu tiên đưa ra quyết định tại thời điểm thực thi."
+        },
+        {
+          "label": "C",
+          "content": "Lập lịch theo chu kỳ luôn yêu cầu phần cứng phức tạp hơn so với lập lịch ưu tiên."
+        },
+        {
+          "label": "D",
+          "content": "Lập lịch ưu tiên luôn đảm bảo tính xác định cao hơn so với lập lịch theo chu kỳ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Lập lịch theo chu kỳ (Cyclic Executive) hoạt động dựa trên một bảng lịch trình được thiết kế sẵn (offline), trong khi lập lịch dựa trên ưu tiên (như Rate Monotonic) đưa ra quyết định lập lịch động tại thời điểm chạy (online).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi sử dụng phương pháp lập lịch theo chu kỳ (Cyclic Executive), điều kiện tiên quyết để hệ thống hoạt động ổn định là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tất cả các tác vụ phải có cùng chu kỳ thực thi."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thời gian thực thi của các tác vụ trong một chu kỳ phải nhỏ hơn hoặc bằng độ dài của chu kỳ đó."
+        },
+        {
+          "label": "C",
+          "content": "Hệ thống phải có số lượng tác vụ lớn hơn số lượng nhân CPU."
+        },
+        {
+          "label": "D",
+          "content": "Tất cả các tác vụ phải được ưu tiên theo thứ tự thời gian đến (Arrival time)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Trong mô hình Cyclic Executive, để đảm bảo tính tuần hoàn và không bị trễ hạn, tổng thời gian thực thi (WCET) của các tác vụ trong một chu kỳ nhỏ (major cycle) không được vượt quá thời lượng của chu kỳ đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Cơ chế nào thường được sử dụng để kích hoạt tác vụ thời gian thực dựa trên sự kiện (Event-driven) thay vì dựa trên thời gian?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ đếm thời gian (Timer interrupt)."
+        },
+        {
+          "label": "B",
+          "content": "Vòng lặp vô hạn (Infinite loop polling)."
+        },
+        {
+          "label": "C",
+          "content": "Ngắt ngoại vi (External hardware interrupts)."
+        },
+        {
+          "label": "D",
+          "content": "Bảng lịch trình cố định (Cyclic table)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Trong lập lịch dựa trên sự kiện, các tác vụ thường được kích hoạt bởi các tín hiệu ngắt (interrupts) từ phần cứng hoặc sự kiện từ phần mềm, cho phép phản ứng nhanh chóng với các thay đổi môi trường thay vì đợi đến lượt trong bảng chu kỳ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "692a9b27-4134-4979-9796-ba65b0c0507a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:13:27.823378Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,115 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:20:40.733790+00:00",
+  "jobId": "2dec8e11-2bb8-4450-87f7-39e389ddbc71",
+  "result": [
+    {
+      "question": "Rà soát phần mềm là gì trong quá trình phát triển phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình kiểm tra và đánh giá mã nguồn để phát hiện lỗi và cải thiện chất lượng."
+        },
+        {
+          "label": "B",
+          "content": "Việc viết mã mới để thêm tính năng cho phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Quá trình thiết kế giao diện người dùng cho phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Việc triển khai phần mềm lên môi trường sản xuất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Rà soát phần mềm là quá trình kiểm tra và đánh giá mã nguồn hoặc tài liệu liên quan nhằm phát hiện lỗi, sai sót và cải thiện chất lượng phần mềm trước khi đưa vào sử dụng."
+    },
+    {
+      "question": "Mục tiêu chính của việc rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng tốc độ phát triển phần mềm."
+        },
+        {
+          "label": "B",
+          "content": "Phát hiện lỗi và cải thiện chất lượng phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Tối ưu hóa giao diện người dùng."
+        },
+        {
+          "label": "D",
+          "content": "Giảm chi phí phần cứng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu chính của rà soát phần mềm là phát hiện lỗi, sai sót trong mã nguồn hoặc tài liệu để cải thiện chất lượng và độ tin cậy của phần mềm."
+    },
+    {
+      "question": "Trong quá trình rà soát phần mềm, ai thường tham gia để đảm bảo hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ lập trình viên viết mã."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ khách hàng sử dụng phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Nhóm phát triển, kiểm thử và các bên liên quan khác."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ quản lý dự án."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Rà soát phần mềm hiệu quả thường có sự tham gia của nhiều bên như nhóm phát triển, kiểm thử và các bên liên quan nhằm đảm bảo phát hiện lỗi đa chiều và cải thiện chất lượng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2dec8e11-2bb8-4450-87f7-39e389ddbc71",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:21:29.846038Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 24,
+      "page": 31
+    },
+    {
+      "id": 29,
+      "page": 32
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "hàng với kỳ hạn phụ thuộc vào thời hạn hiệu lực của thẻ. - Thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền - Thẻ tín dụng mất phí cao khi rút tiền mặt - Chủ thẻ có thể thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư trong hóa đơn tuy nhiên, phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo. 2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép\n\nnhận thẻ và được chuyển đến ngân hàng phát hành muộn hơn (không có kết nối trực tiếp vào thời điểm thanh toán). Giá trị những giao dịch sẽ được khấu trừ vào tài khoản của chủ thẻ sau đó vài ngày, thường là từ hai đến ba ngày. Phân loại theo phạm vi khu vực - Thẻ ghi nợ nội địa: Là loại thẻ được sử dụng để giao dịch ở trong nước, hiện nay đa phần chúng ta đều sử dụng thẻ ghi nợ nội địa. Các thẻ nội địa ở Việt Nam đa phần vẫn được làm",
+  "contextSha256": "4e62832709f803591209676166934cd7e33073a276b47654157b1a476c3d4b70",
+  "contextTokens": 248,
+  "status": "PREPARED"
+}

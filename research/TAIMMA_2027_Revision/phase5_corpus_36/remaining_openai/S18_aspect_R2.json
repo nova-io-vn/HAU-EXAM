@@ -1,0 +1,130 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nĐảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\nniên yêu nước ở Nam Kỳ theo xu hướng cộng sản, lần lượt tổ chức nững chi bộ cộng sản. Tháng 11-1929, trên cơ sở các chi bộ cộng sản ở Nam Kỳ, An Nam Cộng sản Đảng được thành lập tại Khánh Hội, Sài Gòn, công bố Điều lệ, quyết định xuất bản Tạp chí Bônsơvích. Tại Trung Kỳ, Tân Việt Cách mạng đảng (là một tổ chức thanh niên yêu nước có cả Trần Phú, Nguyễn Thị"
+  },
+  "contextTokens": 256,
+  "contextSha256": "b1528adca2a9b17b2da00a8aa52ca39ae7031e5acdf136dd9b60ba264e2e8e04",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 2,
+      "page": 27
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:10:43.612137+00:00",
+  "jobId": "5673402c-dba2-4f93-8699-d46243439e4c",
+  "result": [
+    {
+      "question": "Văn kiện nào được thông qua tại Hội nghị thành lập Đảng do lãnh tụ Nguyễn Ái Quốc soạn thảo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Lời kêu gọi toàn quốc kháng chiến"
+        },
+        {
+          "label": "C",
+          "content": "Bản Tuyên ngôn Độc lập"
+        },
+        {
+          "label": "D",
+          "content": "Hiến pháp nước Việt Nam Dân chủ Cộng hòa"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tại Hội nghị thành lập Đảng, hai văn kiện quan trọng do Nguyễn Ái Quốc soạn thảo được thông qua là Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng, phản ánh đường lối phát triển và chiến lược cách mạng."
+    },
+    {
+      "question": "Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Định hướng phát triển kinh tế thị trường"
+        },
+        {
+          "label": "B",
+          "content": "Giải quyết vấn đề cách mạng nước ta theo chỉ thị của Quốc tế Cộng sản"
+        },
+        {
+          "label": "C",
+          "content": "Thành lập chính quyền dân chủ nhân dân"
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng nền giáo dục hiện đại"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên của Đảng tập trung vào việc giải quyết vấn đề cách mạng Việt Nam theo chỉ thị của Quốc tế Cộng sản, thể hiện rõ trong lời mở đầu của Nguyễn Ái Quốc."
+    },
+    {
+      "question": "Tổ chức nào được thành lập vào tháng 11-1929 trên cơ sở các chi bộ cộng sản ở Nam Kỳ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "An Nam Cộng sản Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Đảng Cộng sản Việt Nam"
+        },
+        {
+          "label": "C",
+          "content": "Tân Việt Cách mạng đảng"
+        },
+        {
+          "label": "D",
+          "content": "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tháng 11-1929, trên cơ sở các chi bộ cộng sản ở Nam Kỳ, An Nam Cộng sản Đảng được thành lập tại Khánh Hội, Sài Gòn, đánh dấu bước phát triển quan trọng trong phong trào cách mạng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5673402c-dba2-4f93-8699-d46243439e4c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 610270,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:10:45.134844Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,133 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "aspect",
+  "replicate": 2,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)"
+  },
+  "contextSha256": "b80a5865d64f24d7d5e5f831496ed7f4fe69bd7bbbe9abcb246a225c5aa75e57",
+  "contextTokens": 170,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:47:38.337641+00:00",
+  "jobId": "327df345-ff75-4617-8031-98a29d925785",
+  "result": [
+    {
+      "question": "Độ cong của đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tỉ số giữa độ dài cung và bán kính đường tròn ngoại tiếp tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là độ lớn của đạo hàm bậc nhất của hàm số tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là độ lớn của đạo hàm bậc hai của hàm số tại điểm đó chia cho (1 + đạo hàm bậc nhất bình phương) mũ 3/2."
+        },
+        {
+          "label": "D",
+          "content": "Là góc tạo bởi tiếp tuyến và trục hoành tại điểm đó."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong C(M) của đường cong y = f(x) tại điểm M được tính theo công thức C(M) = |y''| / (1 + (y')²)^(3/2), trong đó y' và y'' lần lượt là đạo hàm bậc nhất và bậc hai của hàm số tại điểm đó. Công thức này cho biết mức độ 'cong' của đường cong tại điểm xét."
+    },
+    {
+      "question": "Cho đường cong tham số x = x(t), y = y(t). Công thức tính độ cong C(M) tại điểm M là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x' y'' - y' x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = (x' y'' + y' x'') / (x'^2 + y'^2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |x'' y''| / (x'^2 + y'^2)^(1/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = (x' y' - x'' y'') / (x'^2 + y'^2)^2"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường cong tham số được tính bằng công thức C(M) = |x' y'' - y' x''| / (x'^2 + y'^2)^(3/2). Đây là công thức chuẩn dùng để xác định độ cong tại điểm M dựa trên các đạo hàm bậc nhất và bậc hai của các hàm tham số x(t), y(t)."
+    },
+    {
+      "question": "Đối với đường cong cho bởi phương trình cực r = r(φ), độ cong tại điểm được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa vào công thức C(M) = |r² + 2(r')² - r r''| / (r² + (r')²)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "Dựa vào công thức C(M) = |r'| / r"
+        },
+        {
+          "label": "C",
+          "content": "Dựa vào công thức C(M) = r'' / (1 + (r')²)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "Dựa vào công thức C(M) = (r + r'') / (r')²"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường cong trong tọa độ cực r = r(φ) được tính theo công thức C(M) = |r² + 2(r')² - r r''| / (r² + (r')²)^(3/2), trong đó r' và r'' là đạo hàm bậc nhất và bậc hai của r theo φ. Công thức này giúp xác định độ cong của đường cong khi biểu diễn dưới dạng tọa độ cực."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "327df345-ff75-4617-8031-98a29d925785",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:47:39.428227Z"
+  },
+  "errorCode": null,
+  "failedAttempts": [
+    {
+      "jobId": "6c045f2b-0fe3-4d5b-b557-a088661ae8bd",
+      "status": "FAILED",
+      "errorCode": "PROVIDER_FAILURE",
+      "submittedAt": "2026-12-28T17:41:54.009368+00:00"
+    }
+  ]
+}

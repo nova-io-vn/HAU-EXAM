@@ -1,0 +1,122 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:18:31.712657+00:00",
+  "jobId": "39417776-0c85-473d-bced-3190e45a72d6",
+  "result": [
+    {
+      "question": "Lắng nghe có vai trò gì trong việc giải quyết mâu thuẫn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp các bên hiểu rõ nguyên nhân và quan điểm của nhau để tìm ra giải pháp phù hợp."
+        },
+        {
+          "label": "B",
+          "content": "Làm tăng sự căng thẳng và tranh cãi giữa các bên."
+        },
+        {
+          "label": "C",
+          "content": "Giúp người nói chiếm ưu thế trong cuộc tranh luận."
+        },
+        {
+          "label": "D",
+          "content": "Làm giảm sự hợp tác và tăng khả năng thất bại trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe hiệu quả giúp các bên trong mâu thuẫn hiểu được quan điểm và nguyên nhân của nhau, từ đó tạo điều kiện để giải quyết mâu thuẫn một cách hợp lý và xây dựng, hạn chế tranh cãi không cần thiết."
+    },
+    {
+      "question": "Trong giao tiếp kinh doanh, lợi ích của kỹ năng lắng nghe trong giải quyết mâu thuẫn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thu thập thông tin chính xác và hiểu đúng ý của đối tác để xử lý mâu thuẫn hiệu quả."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ phản ứng mà không cần quan tâm đến nội dung."
+        },
+        {
+          "label": "C",
+          "content": "Giúp người nghe tránh phải tham gia vào cuộc tranh luận."
+        },
+        {
+          "label": "D",
+          "content": "Giúp người nói kiểm soát hoàn toàn cuộc giao tiếp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Kỹ năng lắng nghe giúp người nghe tập trung, hiểu đúng thông điệp và thu thập thông tin chính xác, từ đó có thể xử lý mâu thuẫn một cách hiệu quả và xây dựng trong kinh doanh."
+    },
+    {
+      "question": "Để lắng nghe hiệu quả trong quá trình giải quyết mâu thuẫn kinh doanh, người nghe cần thực hiện điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tập trung chú ý, thể hiện sự đồng cảm và đặt câu hỏi để làm rõ thông tin."
+        },
+        {
+          "label": "B",
+          "content": "Ngắt lời người nói để thể hiện quan điểm của mình."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ nghe một phần thông tin quan trọng và bỏ qua các chi tiết khác."
+        },
+        {
+          "label": "D",
+          "content": "Phán xét ngay lập tức và phản bác lại ý kiến của người nói."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe hiệu quả đòi hỏi người nghe phải tập trung, thể hiện sự đồng cảm, tôn trọng người nói và đặt câu hỏi để làm rõ thông tin, giúp quá trình giải quyết mâu thuẫn diễn ra thuận lợi và hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "39417776-0c85-473d-bced-3190e45a72d6",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 251937,
+    "contextCharacters": 251937,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 251937
+      }
+    ],
+    "createdAt": "2026-12-28T21:18:32.703873Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

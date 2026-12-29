@@ -1,0 +1,128 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:47:55.116283+00:00",
+  "jobId": "a62d9282-8c4d-4af8-8bf1-1e854e233ace",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt được hiểu là gì trong quản trị marketing?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp chỉ tập trung vào một đoạn thị trường duy nhất với một chiến lược marketing hỗn hợp."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp phát triển và thực hiện nhiều chiến lược marketing hỗn hợp nhằm vào nhiều đoạn thị trường khác nhau."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp áp dụng một chiến lược marketing chung cho toàn bộ thị trường mà không có sự khác biệt."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp chỉ tập trung vào những thị trường ngách mà các đối thủ lớn thường bỏ qua."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Theo bài giảng, phương thức marketing phân biệt là việc doanh nghiệp phát triển và thực hiện nhiều chiến lược marketing hỗn hợp (sản phẩm, giá, phân phối, xúc tiến) nhằm vào nhiều đoạn thị trường khác nhau, mỗi đoạn sẽ có các biện pháp riêng biệt để tối ưu hóa sự thỏa mãn khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Ưu điểm chính của việc áp dụng phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiết kiệm tối đa chi phí sản xuất và chi phí marketing cho doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Giúp doanh nghiệp tránh được mọi xung đột nội bộ trong các chiến lược."
+        },
+        {
+          "label": "C",
+          "content": "Đáp ứng tốt nhu cầu đa dạng của khách hàng, tăng hiệu quả khai thác thị trường và giảm rủi ro kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Cho phép doanh nghiệp độc quyền khai thác một đoạn thị trường hẹp với chi phí thấp nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Chiến lược này đáp ứng tốt nhu cầu đa dạng của khách hàng ở các phân khúc khác nhau, nhờ đó tăng hiệu quả khai thác thị trường, tăng doanh số/lợi nhuận và giảm rủi ro nhờ sự đa dạng hóa các đoạn thị trường mà doanh nghiệp khai thác.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong phương thức marketing phân biệt, doanh nghiệp thường áp dụng cách thức nào để tạo sự linh hoạt trong sản phẩm/dịch vụ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào một sản phẩm duy nhất để đạt quy mô kinh tế lớn."
+        },
+        {
+          "label": "B",
+          "content": "Cung cấp tổ hợp sản phẩm gồm các yếu tố chung cho mọi khách hàng và các yếu tố riêng biệt cho từng đoạn thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Luôn luôn bán tất cả các sản phẩm với cùng một mức giá cho mọi khách hàng trên toàn thế giới."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các yếu tố riêng biệt để đơn giản hóa quá trình sản xuất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Doanh nghiệp có thể cung cấp sản phẩm linh hoạt bằng cách kết hợp: những yếu tố giá trị chung cho mọi khách hàng (để tiết kiệm chi phí) và các yếu tố mang lại giá trị riêng biệt, đặc thù cho từng đoạn thị trường để tăng khả năng thỏa mãn khách hàng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a62d9282-8c4d-4af8-8bf1-1e854e233ace",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 761819,
+    "contextCharacters": 761819,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 761819
+      }
+    ],
+    "createdAt": "2026-12-29T10:48:01.162540Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:39:06.032940+00:00",
+  "jobId": "416126f7-868c-43c7-a800-c43ce0d73f3b",
+  "result": [
+    {
+      "question": "Văn kiện nào dưới đây được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam (tháng 2-1930) và được coi là Cương lĩnh chính trị đầu tiên của Đảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luận cương chính trị (10-1930)"
+        },
+        {
+          "label": "B",
+          "content": "Chánh cương vắn tắt và Sách lược vắn tắt của Đảng"
+        },
+        {
+          "label": "C",
+          "content": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội"
+        },
+        {
+          "label": "D",
+          "content": "Chính cương của Đảng (2-1951)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Tại Hội nghị thành lập Đảng đầu năm 1930, lãnh tụ Nguyễn Ái Quốc đã soạn thảo và Hội nghị đã thông qua 'Chánh cương vắn tắt của Đảng' và 'Sách lược vắn tắt của Đảng', đây là hai văn kiện cơ bản cấu thành Cương lĩnh chính trị đầu tiên của Đảng.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục tiêu chiến lược của cách mạng Việt Nam được xác định trong Cương lĩnh chính trị đầu tiên của Đảng (2-1930) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung đánh đổ đế quốc Pháp để giành độc lập dân tộc"
+        },
+        {
+          "label": "C",
+          "content": "Thực hiện ngay cuộc cách mạng xã hội chủ nghĩa trên toàn quốc"
+        },
+        {
+          "label": "D",
+          "content": "Đánh đổ phong kiến là nhiệm vụ hàng đầu, quan trọng nhất"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Cương lĩnh chính trị đầu tiên xác định đường lối chiến lược của cách mạng Việt Nam là 'chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản', phản ánh tính chất cách mạng thuộc địa nằm trong phạm trù cách mạng vô sản.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo Cương lĩnh chính trị đầu tiên của Đảng (2-1930), giai cấp nào giữ vai trò lãnh đạo cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giai cấp nông dân"
+        },
+        {
+          "label": "B",
+          "content": "Tầng lớp tiểu tư sản trí thức"
+        },
+        {
+          "label": "C",
+          "content": "Giai cấp công nhân"
+        },
+        {
+          "label": "D",
+          "content": "Giai cấp tư sản dân tộc"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Cương lĩnh chính trị đầu tiên khẳng định: 'Đảng là đội tiên phong của vô sản giai cấp, phải thu phục cho được đại bộ phận giai cấp mình, phải làm cho giai cấp mình lãnh đạo được dân chúng'. Do đó, giai cấp công nhân giữ vai trò lãnh đạo cách mạng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "416126f7-868c-43c7-a800-c43ce0d73f3b",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 610270,
+    "contextCharacters": 610270,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 610270
+      }
+    ],
+    "createdAt": "2026-12-29T04:39:07.516314Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

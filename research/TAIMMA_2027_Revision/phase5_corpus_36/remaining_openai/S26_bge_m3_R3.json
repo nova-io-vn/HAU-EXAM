@@ -1,0 +1,130 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nDo vậy thời gian trễ rất lớn, đặc biệt khi số bit của mỗi số hạng tăng lên đủ lớn. Để khắc phục nhược điểm đó người ta dùng bộ cộng nhớ nhanh hay bộ cộng nhớ nhìn trước (Fast carry hay Carry look Ahead). 2.6.2. Mạch hiệu. 2.6.2.1. Mạch bán hiệu (HS-Half Subtract) Mạch bán hiệu có 2 đầu vào: a0 là bit có trọng số nhỏ nhất của số A."
+  },
+  "contextTokens": 256,
+  "contextSha256": "9ecda9b104617432b6701cac098ce38465d1d7b5af0d79988cd8b23e9b8b1472",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 11,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:12:10.094273+00:00",
+  "jobId": "50fcc169-c542-400c-885c-be6dc8540885",
+  "result": [
+    {
+      "question": "Bộ bán cộng (Half Adder) khác bộ cộng đầy đủ (Full Adder) ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng chỉ có hai đầu vào, không có đầu vào carry."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng có thể cộng nhiều bit cùng lúc."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng có đầu vào carry và đầu ra carry."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng có thể thực hiện phép trừ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ bán cộng chỉ có hai đầu vào là hai bit cần cộng và không có đầu vào carry, trong khi bộ cộng đầy đủ có thêm đầu vào carry từ phép cộng bit thấp hơn, giúp thực hiện cộng nhiều bit nối tiếp."
+    },
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng như thế nào từ bộ cộng 1 bit?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nối 4 bộ cộng 1 bit theo kiểu nối tiếp, đầu ra carry của bit thấp nối vào đầu vào carry của bit cao hơn."
+        },
+        {
+          "label": "B",
+          "content": "Dùng một bộ cộng 1 bit để cộng từng bit một cách tuần tự."
+        },
+        {
+          "label": "C",
+          "content": "Dùng 4 bộ cộng 1 bit hoạt động độc lập và kết quả được ghép lại."
+        },
+        {
+          "label": "D",
+          "content": "Dùng bộ cộng đầy đủ cho bit thấp nhất và bộ bán cộng cho các bit còn lại."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song 4 bit được tạo thành bằng cách nối 4 bộ cộng 1 bit (full adder) theo chuỗi, trong đó đầu ra carry của bit thấp được đưa làm đầu vào carry của bit cao hơn, giúp thực hiện phép cộng 4 bit đồng thời."
+    },
+    {
+      "question": "Nhược điểm chính của bộ cộng song song khi số bit tăng lên là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian trễ tăng do carry phải truyền qua từng bit."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện phép cộng với số âm."
+        },
+        {
+          "label": "C",
+          "content": "Tốn quá nhiều năng lượng khi hoạt động."
+        },
+        {
+          "label": "D",
+          "content": "Kết quả cộng không chính xác khi số bit lớn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi số bit tăng lên, thời gian trễ của bộ cộng song song tăng do tín hiệu carry phải truyền tuần tự qua từng bộ cộng 1 bit, làm chậm quá trình cộng tổng thể. Để khắc phục, người ta sử dụng bộ cộng nhớ nhanh (carry look ahead)."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "50fcc169-c542-400c-885c-be6dc8540885",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:13:17.660692Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

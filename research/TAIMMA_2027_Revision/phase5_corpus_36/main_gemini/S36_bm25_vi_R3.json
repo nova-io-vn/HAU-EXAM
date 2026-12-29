@@ -1,0 +1,134 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 75 <Kiểu N> <Thành viên N>; }; Khi đó, danh sách liên kết đơn được định nghĩa như sau: struct node { Item infor"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "c2d0ddcfbb12c213e88dafb9cda8413a8e8f7fe647930e4095f7052b39186354",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 12,
+      "page": 78
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "80436149-edd7-49f5-bbc6-73ff79c16986",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động chính của cấu trúc dữ liệu Ngăn xếp (Stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last In, Last Out)"
+        },
+        {
+          "label": "D",
+          "content": "Truy cập ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) hoạt động theo nguyên tắc LIFO (Last In, First Out), nghĩa là phần tử được thêm vào sau cùng sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong cấu trúc dữ liệu Hàng đợi (Queue), nếu các phần tử được thêm vào theo thứ tự 1, 2, 3 thì phần tử nào sẽ được lấy ra đầu tiên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử 3"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử 2"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử 1"
+        },
+        {
+          "label": "D",
+          "content": "Không xác định"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) tuân theo nguyên tắc FIFO (First In, First Out). Do đó, phần tử vào đầu tiên (1) sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Ứng dụng nào sau đây thể hiện rõ nhất nguyên tắc hoạt động của Ngăn xếp (Stack)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xử lý các tiến trình trong hệ điều hành theo lượt"
+        },
+        {
+          "label": "B",
+          "content": "Quản lý hàng đợi in ấn của máy in"
+        },
+        {
+          "label": "C",
+          "content": "Chức năng Undo (quay lại bước trước) trong trình soạn thảo văn bản"
+        },
+        {
+          "label": "D",
+          "content": "Truyền dữ liệu giữa các máy tính trong mạng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Chức năng Undo sử dụng ngăn xếp để lưu lại các thao tác, hành động thực hiện sau cùng sẽ được đảo ngược trước (LIFO), phù hợp với cơ chế của ngăn xếp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "80436149-edd7-49f5-bbc6-73ff79c16986",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:23:36.694229Z"
+  },
+  "errorCode": null
+}

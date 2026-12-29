@@ -1,0 +1,121 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:07:41.599050+00:00",
+  "jobId": "0a7cab0c-ab28-4e0b-ae1d-c5969046b110",
+  "result": [
+    {
+      "question": "Trong các phát biểu dưới đây, đâu là định nghĩa chính xác nhất về 'Dữ liệu' (Data)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là những kết luận đã được phân tích để đưa ra quyết định."
+        },
+        {
+          "label": "B",
+          "content": "Là các sự kiện, con số hoặc ký hiệu thô chưa qua xử lý."
+        },
+        {
+          "label": "C",
+          "content": "Là tập hợp các chương trình máy tính dùng để quản lý tổ chức."
+        },
+        {
+          "label": "D",
+          "content": "Là tri thức được rút ra từ kinh nghiệm thực tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu là các giá trị, con số hoặc sự kiện thô chưa có ngữ cảnh hoặc ý nghĩa cụ thể. Sau khi được xử lý và sắp xếp, chúng mới trở thành thông tin.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự khác biệt cơ bản giữa 'Thông tin' (Information) và 'Dữ liệu' (Data) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thông tin mang tính thô, dữ liệu đã được xử lý."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu là kết quả của việc xử lý thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Thông tin là dữ liệu đã được xử lý, sắp xếp để có ý nghĩa trong một ngữ cảnh nhất định."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt giữa dữ liệu và thông tin."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu (đầu vào) cần trải qua quá trình xử lý để trở thành Thông tin (đầu ra) có ý nghĩa, giúp người dùng hiểu rõ hơn về một vấn đề hoặc hỗ trợ ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Thành phần nào KHÔNG phải là một bộ phận của Hệ thống thông tin quản lý (MIS)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần cứng và phần mềm máy tính."
+        },
+        {
+          "label": "B",
+          "content": "Con người và các quy trình vận hành."
+        },
+        {
+          "label": "C",
+          "content": "Dữ liệu thô chưa được thu thập."
+        },
+        {
+          "label": "D",
+          "content": "Mạng lưới truyền thông và cơ sở dữ liệu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Hệ thống thông tin quản lý bao gồm các thành phần: phần cứng, phần mềm, dữ liệu đã được tổ chức, con người và quy trình. Dữ liệu thô chỉ là nguyên liệu đầu vào, không phải là một thành phần cấu trúc của hệ thống.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0a7cab0c-ab28-4e0b-ae1d-c5969046b110",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:07:41.703121Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

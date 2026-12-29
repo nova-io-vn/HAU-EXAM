@@ -1,0 +1,130 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n45 - Lắng nghe để giải quyết các mâu thuẫn, xung đột Trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đánh giá một cách chính xác. Nếu có sự sai lệch thì thiệt hại về lợi ích nhiều khi không lường trước được. Trong giao tiếp nội bộ cũng như giao tiếp với bên ngoài, lắng nghe mang lại rất nhiều lợi ích cho doanh nghiệp. Trong giao tiếp nội bộ: - Một thông tin từ cấp trên xuống cấp dưới, các quyết định, mệnh lệnh, chỉ thị đều phải được thu nhận\n\nnăng hết sức quan trọng trong giao tiếp, đặc biệt là trong giao tiếp kinh doanh, gắn liền với lợi ích của chủ thể. Lắng nghe là quá trình tập trung chú ý để giải mã sóng âm thanh thành ngữ nghĩa. Thông thường người ta lắng nghe vì một số mục đích như: - Lắng nghe để thoả mãn nhu cầu thu thập thông tin - Lắng nghe để hiểu người khác một cách tốt hơn - Lắng nghe nhắm thoả mãn nhu cầu của đối tượng - Lắng nghe nhằm tạo ra mối quan hệ tốt đẹp với"
+  },
+  "contextTokens": 248,
+  "contextSha256": "19c71f5100d3a78878a638f45ccd0a1bc58962937109bded9a54f01c5bee1dba",
+  "passages": [
+    {
+      "id": 15,
+      "page": 46
+    },
+    {
+      "id": 13,
+      "page": 45
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:29:05.428800+00:00",
+  "jobId": "fab3a63d-1fb9-4abb-bcfd-f874bb04c42f",
+  "result": [
+    {
+      "question": "Vai trò chính của việc lắng nghe trong giải quyết mâu thuẫn kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thu thập thông tin chính xác để đánh giá tình hình."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ ra quyết định mà không cần thảo luận."
+        },
+        {
+          "label": "C",
+          "content": "Thể hiện quyền lực của người quản lý trong giao tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu sự tham gia của các bên liên quan."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp thu thập thông tin chính xác, từ đó đánh giá đúng tình hình mâu thuẫn, tránh sai lệch thông tin gây thiệt hại cho doanh nghiệp."
+    },
+    {
+      "question": "Trong giao tiếp nội bộ, lắng nghe có lợi ích nào sau đây trong việc giải quyết xung đột?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thu nhận đầy đủ các quyết định, mệnh lệnh từ cấp trên."
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra sự cạnh tranh giữa các phòng ban."
+        },
+        {
+          "label": "C",
+          "content": "Giảm sự minh bạch trong thông tin."
+        },
+        {
+          "label": "D",
+          "content": "Làm giảm sự hợp tác giữa các nhân viên."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe trong giao tiếp nội bộ giúp thu nhận đầy đủ và chính xác các quyết định, mệnh lệnh từ cấp trên, từ đó giảm thiểu mâu thuẫn do hiểu sai hoặc thiếu thông tin."
+    },
+    {
+      "question": "Lắng nghe nhằm tạo ra mối quan hệ tốt đẹp trong kinh doanh có tác động như thế nào đến việc giải quyết mâu thuẫn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp xây dựng sự tin tưởng và hiểu biết giữa các bên."
+        },
+        {
+          "label": "B",
+          "content": "Tăng khả năng áp đặt ý kiến cá nhân."
+        },
+        {
+          "label": "C",
+          "content": "Giảm sự quan tâm đến nhu cầu của đối tượng."
+        },
+        {
+          "label": "D",
+          "content": "Làm phức tạp thêm các vấn đề mâu thuẫn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp tạo dựng sự tin tưởng và hiểu biết lẫn nhau, từ đó hỗ trợ giải quyết mâu thuẫn một cách hiệu quả và bền vững trong kinh doanh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "fab3a63d-1fb9-4abb-bcfd-f874bb04c42f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 251937,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:29:16.729269Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

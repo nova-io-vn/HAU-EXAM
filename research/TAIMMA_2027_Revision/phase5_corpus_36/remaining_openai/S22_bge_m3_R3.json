@@ -1,0 +1,130 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđoạn đầu tiên của quá trình biến đổi tín hiệu tương tự sang tín hiệu số là lấy mẫu (có nghĩa là rời rạc tín hiệu tương tự theo thời gian). Do đó tần số lấy mẫu là một trong những thông số cơ bản của hệ thống kỹ thuật số. Có nhiều yếu tố quyết định việc lựa chọn tần số lấy mẫu. Tần số lấy mẫu cần được xác định sao cho hình ảnh nhận được có chất lượng cao nhất, tín hiệu truyền đi với tốc độ bit nhỏ nhất, độ rộng băng tần nhỏ nhất và\n\ncác dòng và các mành. Tần số lấy mẫu phù hợp với cấu trúc mẫu sẽ cho phép khôi phục hình ảnh tốt nhất. Do vậy, tần số lấy mẫu và cấu trúc lấy mẫu phải thích hợp theo cả ba chiều t,x,y. Có ba dạng liên kết vị trí các điểm lấy mẫu được sử dụng cho cấu trúc lấy mẫu tín hiệu video:  Cấu trúc trực giao: PTIT"
+  },
+  "contextTokens": 207,
+  "contextSha256": "282c9d9777469cfa63f3e5b1aaba93de3e4e7d6cf7dcc252ca5941634767b35a",
+  "passages": [
+    {
+      "id": 9,
+      "page": 55
+    },
+    {
+      "id": 23,
+      "page": 57
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:05:11.560383+00:00",
+  "jobId": "6ff7acd7-a705-461d-b896-0079d8307728",
+  "result": [
+    {
+      "question": "Tại sao tần số lấy mẫu là một trong những thông số cơ bản trong quá trình số hóa tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì tần số lấy mẫu quyết định độ phân giải màu sắc của hình ảnh."
+        },
+        {
+          "label": "B",
+          "content": "Vì tần số lấy mẫu ảnh hưởng đến chất lượng hình ảnh, tốc độ bit truyền và băng thông sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Vì tần số lấy mẫu chỉ ảnh hưởng đến kích thước file video."
+        },
+        {
+          "label": "D",
+          "content": "Vì tần số lấy mẫu quyết định tốc độ làm mới màn hình."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu là bước đầu tiên trong quá trình biến đổi tín hiệu tương tự sang số, ảnh hưởng trực tiếp đến chất lượng hình ảnh nhận được, tốc độ bit truyền đi và độ rộng băng tần cần thiết. Do đó, nó là một trong những thông số cơ bản của hệ thống kỹ thuật số."
+    },
+    {
+      "question": "Yếu tố nào sau đây KHÔNG phải là lý do quyết định việc lựa chọn tần số lấy mẫu trong số hóa tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chất lượng hình ảnh nhận được."
+        },
+        {
+          "label": "B",
+          "content": "Tốc độ bit truyền đi."
+        },
+        {
+          "label": "C",
+          "content": "Độ rộng băng tần của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Màu sắc của đối tượng trong video."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu được lựa chọn dựa trên các yếu tố như chất lượng hình ảnh, tốc độ bit truyền và độ rộng băng tần. Màu sắc của đối tượng trong video không ảnh hưởng trực tiếp đến việc chọn tần số lấy mẫu."
+    },
+    {
+      "question": "Tần số lấy mẫu phù hợp với cấu trúc mẫu trong số hóa tín hiệu video có vai trò gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp khôi phục hình ảnh tốt nhất theo ba chiều thời gian và không gian."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ giúp giảm kích thước file video."
+        },
+        {
+          "label": "C",
+          "content": "Tăng tốc độ truyền tín hiệu mà không ảnh hưởng đến chất lượng."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn nhiễu trong tín hiệu video."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu phù hợp với cấu trúc mẫu (bao gồm ba chiều t, x, y) sẽ cho phép khôi phục hình ảnh tốt nhất, đảm bảo chất lượng hình ảnh cao và hiệu quả trong quá trình số hóa."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6ff7acd7-a705-461d-b896-0079d8307728",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:05:59.625898Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

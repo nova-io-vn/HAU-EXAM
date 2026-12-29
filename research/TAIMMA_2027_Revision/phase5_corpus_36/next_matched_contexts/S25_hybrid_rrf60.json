@@ -1,0 +1,20 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 7,
+      "page": 48
+    },
+    {
+      "id": 5,
+      "page": 47
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R  (2-3) Như vậy khi có hồi tiếp âm hệ số khuếch đại của mạch nhỏ hơn K0 và chỉ phụ thuộc vào linh kiện ngoài. Nếu chọn R1 bằng Rht thì Ur = -UV mạch có tính chất đảo\n\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105",
+  "contextSha256": "6568013e089f00761f2226bf1577c41ae54fd6dedd69f5bf50b7b4c1aebd6201",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

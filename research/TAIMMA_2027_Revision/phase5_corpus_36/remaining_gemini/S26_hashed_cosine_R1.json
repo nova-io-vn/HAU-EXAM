@@ -1,0 +1,136 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\n67 Nếu Ci = 0 thì FA trở thành HA. 2.6.1.3. Bộ cộng song song 4 bit. Giả sử, có hai số nhị phân 4 bit A và B. Trong đó: 3 2 1 0 A A .A .A .A  3 2 1 0 B B .B .B .B  Hình 2. 45. Bộ cộng song song 4 bit. Với A0, B"
+  },
+  "contextTokens": 256,
+  "contextSha256": "460793fe7011161636d10c1f9579fa2e2a6bdd86592985482f9c74d65b26e519",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 8,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:57:05.882295+00:00",
+  "jobId": "f9585201-de46-417a-8d22-3b6e09005cab",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa bộ bán cộng (Half Adder - HA) và bộ cộng đầy đủ (Full Adder - FA) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ FA có khả năng thực hiện phép cộng nhiều bit hơn bộ HA."
+        },
+        {
+          "label": "B",
+          "content": "Bộ FA có thêm đầu vào cho số nhớ từ hàng thấp hơn (Ci), còn bộ HA thì không."
+        },
+        {
+          "label": "C",
+          "content": "Bộ HA sử dụng cổng logic phức tạp hơn bộ FA."
+        },
+        {
+          "label": "D",
+          "content": "Bộ FA không tạo ra số nhớ đầu ra (Carry out)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (HA) chỉ cộng hai bit đơn lẻ, trong khi bộ cộng đầy đủ (FA) có thêm đầu vào Carry-in (Ci) để tiếp nhận số nhớ từ vị trí bit thấp hơn, cho phép thực hiện phép cộng chính xác trong các mạch cộng song song.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thiết lập một bộ cộng song song 4 bit, điều gì xảy ra nếu tín hiệu nhớ (Carry) từ bộ cộng trước không được truyền sang bộ cộng kế tiếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mạch sẽ thực hiện phép cộng nhanh hơn đáng kể."
+        },
+        {
+          "label": "B",
+          "content": "Kết quả tổng của phép cộng vẫn hoàn toàn chính xác."
+        },
+        {
+          "label": "C",
+          "content": "Kết quả tổng sẽ bị sai do không tính đến giá trị nhớ từ các bit thấp hơn."
+        },
+        {
+          "label": "D",
+          "content": "Các bộ cộng FA sẽ tự động chuyển đổi thành bộ cộng HA."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Trong bộ cộng song song, mỗi bộ cộng FA (trừ bộ đầu tiên) phụ thuộc vào Carry-out của bộ trước đó. Nếu không truyền Carry, giá trị số nhớ giữa các hàng bit không được cộng vào, dẫn đến kết quả cuối cùng bị sai.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, nếu tín hiệu nhớ đầu vào Ci của một bộ cộng đầy đủ (FA) bằng 0, bộ cộng đó sẽ hoạt động tương đương với thiết bị nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng song song 4 bit."
+        },
+        {
+          "label": "B",
+          "content": "Cổng logic AND."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng (Half Adder - HA)."
+        },
+        {
+          "label": "D",
+          "content": "Bộ chuyển đổi mã nhị phân."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Theo nguyên lý thiết kế, khi tín hiệu nhớ đầu vào Ci = 0, bộ cộng đầy đủ (FA) chỉ thực hiện cộng hai bit đầu vào A và B mà không có giá trị nhớ cộng thêm, chức năng này hoàn toàn trùng khớp với bộ bán cộng (HA).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f9585201-de46-417a-8d22-3b6e09005cab",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:57:07.707241Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

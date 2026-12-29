@@ -1,0 +1,115 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:56:59.483249+00:00",
+  "jobId": "10ad386b-8426-44bc-b1cf-0390cd9c253e",
+  "result": [
+    {
+      "question": "Kênh phân phối có trung gian là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh phân phối trực tiếp từ nhà sản xuất đến người tiêu dùng."
+        },
+        {
+          "label": "B",
+          "content": "Kênh phân phối có sự tham gia của các bên trung gian như đại lý, nhà bán buôn."
+        },
+        {
+          "label": "C",
+          "content": "Kênh phân phối chỉ bao gồm nhà sản xuất và nhà bán lẻ."
+        },
+        {
+          "label": "D",
+          "content": "Kênh phân phối không có sự tham gia của bất kỳ bên thứ ba nào."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kênh phân phối có trung gian là kênh trong đó có sự tham gia của các bên trung gian như đại lý, nhà bán buôn, giúp phân phối sản phẩm từ nhà sản xuất đến người tiêu dùng cuối cùng."
+    },
+    {
+      "question": "Ưu điểm chính của kênh phân phối không có trung gian là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm chi phí và tăng khả năng kiểm soát sản phẩm."
+        },
+        {
+          "label": "B",
+          "content": "Tăng số lượng trung gian để mở rộng thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Giảm sự tương tác trực tiếp với khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Phân phối sản phẩm qua nhiều kênh khác nhau."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Kênh phân phối không có trung gian giúp nhà sản xuất giảm chi phí do không phải trả hoa hồng cho bên trung gian và tăng khả năng kiểm soát trực tiếp quá trình bán hàng và chất lượng dịch vụ."
+    },
+    {
+      "question": "Khi nào doanh nghiệp nên sử dụng kênh phân phối có trung gian?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi muốn kiểm soát chặt chẽ toàn bộ quá trình bán hàng."
+        },
+        {
+          "label": "B",
+          "content": "Khi muốn mở rộng phạm vi tiếp cận khách hàng và giảm chi phí vận hành."
+        },
+        {
+          "label": "C",
+          "content": "Khi sản phẩm có giá trị thấp và cần bán trực tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Khi doanh nghiệp chỉ có thể bán hàng trực tuyến."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sử dụng kênh phân phối có trung gian giúp doanh nghiệp mở rộng phạm vi tiếp cận khách hàng nhanh hơn và giảm chi phí vận hành do tận dụng mạng lưới của các bên trung gian."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "10ad386b-8426-44bc-b1cf-0390cd9c253e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:57:45.228805Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

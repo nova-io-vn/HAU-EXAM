@@ -1,0 +1,130 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchính như lãi suất, lạm phát… chính phủ có thể hướng hoạt động thị trường tài chính, qua đó là hoạt động của nền kinh tế theo định hướng của mình.\n\nChương 2. Thị trường tài chính 45 2.2 CẤU TRÚC THỊ TRƯỜNG TÀI CHÍNH 2.2.1 Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính Thị trường tài chính được phân thành hai loại thị trường cơ bản sau: 2.2.1.1 Thị trường tiền tệ (Money market) Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống). Những người đi vay/phát hành trên thị trường này là những người đang thiếu hụt tạm thời về tiền tệ để"
+  },
+  "contextTokens": 192,
+  "contextSha256": "de44733f003164da8b46a948afbd84113e3e57e8417010d6094f1b2a9463a402",
+  "passages": [
+    {
+      "id": 16,
+      "page": 45
+    },
+    {
+      "id": 17,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:45:04.776014+00:00",
+  "jobId": "ab0c977a-2895-4b8b-b645-6ba3ae30c80c",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa trên loại chứng khoán được giao dịch."
+        },
+        {
+          "label": "B",
+          "content": "Dựa trên thời hạn đáo hạn của vốn lưu chuyển."
+        },
+        {
+          "label": "C",
+          "content": "Dựa trên quy mô vốn lưu chuyển."
+        },
+        {
+          "label": "D",
+          "content": "Dựa trên đối tượng tham gia thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính\" là tiêu chí phân loại thị trường tài chính. Điều này có nghĩa là phân loại dựa trên thời hạn đáo hạn của vốn lưu chuyển, ví dụ như thị trường tiền tệ với các chứng khoán nợ ngắn hạn có thời hạn đáo hạn từ một năm trở xuống."
+    },
+    {
+      "question": "Thị trường tiền tệ (Money market) được đặc trưng bởi đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giao dịch các chứng khoán nợ dài hạn trên một năm."
+        },
+        {
+          "label": "B",
+          "content": "Giao dịch các chứng khoán nợ ngắn hạn có thời hạn đáo hạn từ một năm trở xuống."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ giao dịch cổ phiếu và chứng khoán vốn."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dành cho các tổ chức tài chính lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu rõ: \"Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống).\" Do đó, đặc điểm chính của thị trường tiền tệ là giao dịch các chứng khoán nợ ngắn hạn."
+    },
+    {
+      "question": "Vai trò của chính phủ trong việc định hướng hoạt động thị trường tài chính theo kỳ hạn vốn lưu chuyển là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chính phủ không can thiệp vào thị trường tài chính."
+        },
+        {
+          "label": "B",
+          "content": "Chính phủ điều chỉnh lãi suất và lạm phát để hướng hoạt động thị trường tài chính."
+        },
+        {
+          "label": "C",
+          "content": "Chính phủ chỉ kiểm soát thị trường vốn dài hạn."
+        },
+        {
+          "label": "D",
+          "content": "Chính phủ chỉ hỗ trợ các tổ chức tài chính lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"chính như lãi suất, lạm phát… chính phủ có thể hướng hoạt động thị trường tài chính, qua đó là hoạt động của nền kinh tế theo định hướng của mình.\" Điều này cho thấy chính phủ sử dụng các công cụ như lãi suất và lạm phát để điều chỉnh và định hướng hoạt động của thị trường tài chính."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ab0c977a-2895-4b8b-b645-6ba3ae30c80c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 609967,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:45:06.900285Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

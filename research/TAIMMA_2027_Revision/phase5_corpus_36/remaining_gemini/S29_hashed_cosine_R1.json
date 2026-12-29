@@ -1,0 +1,136 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthành phần phần cứng sau: • CPU, cache, và MMU. • Thiết lập bản đồ bộ nhớ. • Hỗ trợ xử lý ngắt và các trường hợp đặc biệt. • Truy cập bộ nhớ trực tiếp (DMA).\n\nDo yêu cầu nghiêm ngặt về thời gian trong các hệ điệu thời gian thực, bộ lập lịch phải đảm bảo các tác vụ phải đáp ứng về thời hạn. Do đó, bộ lập lịch phải phân chia mức độ ưu tiên của các tác vụ và đảm bảo rằng chỉ có duy nhất tác vụ với mức ưu tiên cao nhất đang được chiếm dụng tài nguyên CPU. Trên thực tế, bộ lập lịch xem xét các tác vụ như một hệ thống máy trạng thái (state machine). Các trạng thái như sau:"
+  },
+  "contextTokens": 159,
+  "contextSha256": "25644a26adb0970a5857db68408adf0789a470f732bcdaefaf9406d20063ff99",
+  "passages": [
+    {
+      "id": 28,
+      "page": 75
+    },
+    {
+      "id": 6,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:05:04.840727+00:00",
+  "jobId": "2b7e3e85-aaad-475b-bdb2-7119b8247e0f",
+  "result": [
+    {
+      "question": "Trong hệ điều hành thời gian thực, tại sao bộ lập lịch cần phải phân chia mức độ ưu tiên của các tác vụ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tối ưu hóa dung lượng bộ nhớ cache."
+        },
+        {
+          "label": "B",
+          "content": "Để đảm bảo các tác vụ quan trọng nhất luôn đáp ứng được thời hạn (deadline) khắt khe."
+        },
+        {
+          "label": "C",
+          "content": "Để giảm bớt gánh nặng xử lý cho đơn vị quản lý bộ nhớ (MMU)."
+        },
+        {
+          "label": "D",
+          "content": "Để cho phép tất cả các tác vụ chạy song song cùng lúc trên một CPU đơn nhân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Trong hệ thống thời gian thực, yêu cầu nghiêm ngặt về thời gian đòi hỏi bộ lập lịch phải ưu tiên các tác vụ khẩn cấp để đảm bảo chúng hoàn thành đúng hạn, vì CPU chỉ có thể thực thi một tác vụ có mức ưu tiên cao nhất tại một thời điểm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi coi các tác vụ là một hệ thống máy trạng thái (state machine) trong lập lịch, bộ lập lịch thực hiện chức năng chính nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quản lý việc truyền dữ liệu qua DMA mà không cần CPU."
+        },
+        {
+          "label": "B",
+          "content": "Thay đổi địa chỉ vật lý trong thiết lập bản đồ bộ nhớ."
+        },
+        {
+          "label": "C",
+          "content": "Theo dõi và chuyển đổi trạng thái của tác vụ để đảm bảo tác vụ ưu tiên cao nhất được chiếm dụng CPU."
+        },
+        {
+          "label": "D",
+          "content": "Tự động kích hoạt các ngắt phần cứng ngay lập tức."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Bộ lập lịch theo dõi trạng thái của các tác vụ để quản lý sự chuyển đổi giữa các trạng thái (như đang chạy, sẵn sàng, bị chặn), từ đó quyết định tác vụ nào được quyền sử dụng CPU dựa trên mức ưu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Thành phần nào sau đây đóng vai trò quan trọng trong việc hỗ trợ hệ điều hành thực hiện quản lý các tác vụ và bảo vệ bộ nhớ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có CPU."
+        },
+        {
+          "label": "B",
+          "content": "DMA và các thiết bị ngoại vi."
+        },
+        {
+          "label": "C",
+          "content": "CPU, Cache và MMU (Đơn vị quản lý bộ nhớ)."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có hệ thống ngắt phần cứng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "CPU, Cache và MMU là các thành phần phần cứng cốt lõi giúp hệ điều hành thực hiện các thao tác lập lịch, thiết lập bản đồ bộ nhớ và đảm bảo hiệu suất truy xuất dữ liệu trong các hệ thống thời gian thực.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2b7e3e85-aaad-475b-bdb2-7119b8247e0f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:05:06.144272Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

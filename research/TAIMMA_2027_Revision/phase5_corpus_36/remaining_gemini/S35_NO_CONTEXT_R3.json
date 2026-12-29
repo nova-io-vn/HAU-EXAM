@@ -1,0 +1,121 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:40:28.250851+00:00",
+  "jobId": "7e284907-ee8c-4366-8818-fa57024146c1",
+  "result": [
+    {
+      "question": "Dựa trên kỳ hạn của vốn lưu chuyển, thị trường tài chính được phân loại thành hai bộ phận chính nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường sơ cấp và thị trường thứ cấp."
+        },
+        {
+          "label": "B",
+          "content": "Thị trường tiền tệ và thị trường vốn."
+        },
+        {
+          "label": "C",
+          "content": "Thị trường tập trung và thị trường phi tập trung."
+        },
+        {
+          "label": "D",
+          "content": "Thị trường nợ và thị trường vốn cổ phần."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Theo tiêu chí kỳ hạn của vốn, thị trường tài chính được chia thành thị trường tiền tệ (giao dịch các công cụ tài chính ngắn hạn, dưới 1 năm) và thị trường vốn (giao dịch các công cụ tài chính trung và dài hạn, từ 1 năm trở lên).",
+      "language": "VI"
+    },
+    {
+      "question": "Công cụ tài chính nào sau đây thường được giao dịch trên thị trường tiền tệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cổ phiếu thường."
+        },
+        {
+          "label": "B",
+          "content": "Trái phiếu chính phủ kỳ hạn 10 năm."
+        },
+        {
+          "label": "C",
+          "content": "Tín phiếu kho bạc (T-bills)."
+        },
+        {
+          "label": "D",
+          "content": "Trái phiếu doanh nghiệp dài hạn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Thị trường tiền tệ là nơi giao dịch các công cụ tài chính có tính thanh khoản cao và kỳ hạn ngắn (thường dưới 1 năm). Tín phiếu kho bạc là ví dụ điển hình của công cụ thị trường tiền tệ.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm cơ bản của thị trường vốn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dùng để huy động vốn lưu động ngắn hạn cho doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Các công cụ tài chính có kỳ hạn thanh toán dưới 1 năm."
+        },
+        {
+          "label": "C",
+          "content": "Đáp ứng nhu cầu đầu tư dài hạn cho sự phát triển kinh tế."
+        },
+        {
+          "label": "D",
+          "content": "Có mức độ rủi ro thấp nhất trong các loại thị trường tài chính."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Thị trường vốn cung cấp nguồn vốn trung và dài hạn cho các doanh nghiệp và chính phủ để đầu tư vào các dự án phát triển, tài sản cố định, với kỳ hạn thường là từ 1 năm trở lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7e284907-ee8c-4366-8818-fa57024146c1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:40:28.397575Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:58:23.323842+00:00",
+  "jobId": "b761818d-8b3e-4214-b9c4-0a858db9c7ce",
+  "result": [
+    {
+      "question": "Hội nghị thành lập Đảng Cộng sản Việt Nam (đầu năm 1930) đã thông qua những văn kiện quan trọng nào, được coi là Cương lĩnh chính trị đầu tiên của Đảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chánh cương vắn tắt, Sách lược vắn tắt và Chương trình tóm tắt."
+        },
+        {
+          "label": "B",
+          "content": "Tuyên ngôn độc lập và Điều lệ Đảng."
+        },
+        {
+          "label": "C",
+          "content": "Luận cương chính trị và Điều lệ Đảng."
+        },
+        {
+          "label": "D",
+          "content": "Đường Cách mệnh và Chính cương của Đảng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Tại Hội nghị thành lập Đảng đầu năm 1930, dưới sự chủ trì của Nguyễn Ái Quốc, các văn kiện được thông qua gồm Chánh cương vắn tắt, Sách lược vắn tắt, Chương trình tóm tắt và Điều lệ vắn tắt của Đảng. Hai văn kiện Chánh cương vắn tắt và Sách lược vắn tắt được coi là Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong Cương lĩnh chính trị đầu tiên của Đảng (tháng 2-1930), mục tiêu chiến lược của cách mạng Việt Nam được xác định là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung đánh đổ phong kiến để giành ruộng đất cho dân cày."
+        },
+        {
+          "label": "B",
+          "content": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+        },
+        {
+          "label": "C",
+          "content": "Đánh đổ đế quốc chủ nghĩa Pháp và tay sai để thực hiện cách mạng xã hội chủ nghĩa ngay lập tức."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung đánh đổ đế quốc, sau đó mới tiến hành cách mạng ruộng đất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Cương lĩnh chính trị đầu tiên do Nguyễn Ái Quốc soạn thảo đã xác định đường lối chiến lược của cách mạng Việt Nam là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản, phản ánh tính chất của cách mạng thuộc địa nằm trong phạm trù cách mạng vô sản.",
+      "language": "VI"
+    },
+    {
+      "question": "Vấn đề nào sau đây phản ánh tư tưởng chiến lược đại đoàn kết dân tộc trong Cương lĩnh chính trị đầu tiên của Đảng (tháng 2-1930)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đoàn kết tất cả các giai cấp, kể cả tư sản và địa chủ mà không có phân biệt."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ dựa vào giai cấp công nhân và nông dân, không liên lạc với các giai cấp khác."
+        },
+        {
+          "label": "C",
+          "content": "Đoàn kết công nhân và nông dân làm gốc, đồng thời thu phục, lôi cuốn các tầng lớp trung nông, tiểu tư sản, trí thức và lợi dụng hoặc làm cho phú nông, trung, tiểu địa chủ trung lập."
+        },
+        {
+          "label": "D",
+          "content": "Đoàn kết toàn bộ nhân dân, không phân biệt đối xử với bất kỳ ai, kể cả tầng lớp tư sản mại bản."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Cương lĩnh chính trị đầu tiên xác định công nông là lực lượng nòng cốt, đồng thời chủ trương thu phục, lôi kéo các tầng lớp yêu nước khác; đối với các tầng lớp tư sản, địa chủ chưa rõ mặt phản cách mạng thì phải lợi dụng hoặc làm cho họ đứng trung lập, nhằm tập hợp lực lượng rộng rãi nhất để chống đế quốc và tay sai.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b761818d-8b3e-4214-b9c4-0a858db9c7ce",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 610270,
+    "contextCharacters": 610270,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 610270
+      }
+    ],
+    "createdAt": "2026-12-29T09:58:24.864105Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

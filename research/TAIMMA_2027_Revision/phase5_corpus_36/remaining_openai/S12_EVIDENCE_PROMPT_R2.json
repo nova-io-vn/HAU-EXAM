@@ -1,0 +1,130 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu\n\nMô tả dịch vụ khách hàng  Mô tả khách hàng mục tiêu 1.3. NHỮNG VẤN ĐỀ CHUNG VỀ KẾ HOẠCH KINH DOANH Sau khi nhận diện cơ hội kinh doanh và hình thành ý tƣởng cũng nhƣ mô hình kinh doanh cho dự án khởi sự, bƣớc tiếp theo là chuẩn bị một kế hoạch kinh doanh. Sau"
+  },
+  "contextTokens": 256,
+  "contextSha256": "5afe1909e512da54bad58a4cc7c968697cfe7e7fed263f45d8a70b48c5197515",
+  "passages": [
+    {
+      "id": 17,
+      "page": 40
+    },
+    {
+      "id": 23,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:39:45.801010+00:00",
+  "jobId": "eae077c0-3492-4093-ae14-cae98978ea9a",
+  "result": [
+    {
+      "question": "Bước đầu tiên trong quá trình liệt kê ý tưởng kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh giá các ý tưởng kinh doanh theo tiêu chí cho điểm."
+        },
+        {
+          "label": "B",
+          "content": "Liệt kê các ý tưởng kinh doanh theo mức độ quan tâm và sắp xếp ưu tiên."
+        },
+        {
+          "label": "C",
+          "content": "Chuẩn bị kế hoạch kinh doanh chi tiết."
+        },
+        {
+          "label": "D",
+          "content": "Nhận diện cơ hội kinh doanh và hình thành mô hình kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, bước 1 là \"Liệt kê các ý tưởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tưởng theo thứ tự ưu tiên.\" Điều này giúp người khởi sự tập trung vào những ý tưởng quan trọng nhất trước khi đánh giá."
+    },
+    {
+      "question": "Phương pháp đánh giá các ý tưởng kinh doanh được mô tả trong học liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cho điểm từ 0 đến 6 theo từng tiêu chí được nêu."
+        },
+        {
+          "label": "B",
+          "content": "Phỏng vấn khách hàng mục tiêu để lấy ý kiến."
+        },
+        {
+          "label": "C",
+          "content": "So sánh với các đối thủ cạnh tranh trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Thử nghiệm sản phẩm trực tiếp với người dùng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ: \"Người khởi sự có thể đánh giá bằng phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí được nêu.\" Đây là cách thức định lượng giúp lựa chọn ý tưởng phù hợp."
+    },
+    {
+      "question": "Sau khi liệt kê và đánh giá các ý tưởng kinh doanh, bước tiếp theo trong quá trình khởi sự kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chuẩn bị một kế hoạch kinh doanh."
+        },
+        {
+          "label": "B",
+          "content": "Tìm kiếm nguồn vốn đầu tư."
+        },
+        {
+          "label": "C",
+          "content": "Phát triển sản phẩm mẫu."
+        },
+        {
+          "label": "D",
+          "content": "Tiếp thị và quảng bá sản phẩm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu: \"Sau khi nhận diện cơ hội kinh doanh và hình thành ý tưởng cũng như mô hình kinh doanh cho dự án khởi sự, bước tiếp theo là chuẩn bị một kế hoạch kinh doanh.\" Đây là bước quan trọng để triển khai ý tưởng thành công."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "eae077c0-3492-4093-ae14-cae98978ea9a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239910,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:39:47.262611Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

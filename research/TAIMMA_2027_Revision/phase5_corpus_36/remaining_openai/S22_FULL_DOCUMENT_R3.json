@@ -1,0 +1,122 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:05:11.768662+00:00",
+  "jobId": "c2ca9ec1-cb59-4d71-817f-7bba91977023",
+  "result": [
+    {
+      "question": "Vai trò chính của tần số lấy mẫu trong quá trình số hóa tín hiệu video là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định độ phân giải màu của tín hiệu video."
+        },
+        {
+          "label": "B",
+          "content": "Đảm bảo tín hiệu số hóa không bị chồng phổ và méo tín hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Tăng tốc độ truyền tín hiệu video qua mạng."
+        },
+        {
+          "label": "D",
+          "content": "Giảm dung lượng bộ nhớ cần thiết để lưu trữ tín hiệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu quyết định việc rời rạc hóa tín hiệu tương tự theo thời gian. Nếu tần số lấy mẫu không đủ lớn (thấp hơn 2 lần tần số tối đa của tín hiệu), hiện tượng chồng phổ (aliasing) sẽ xảy ra, gây méo tín hiệu khi khôi phục. Do đó, tần số lấy mẫu phải đảm bảo ≥ 2 lần tần số tối đa của tín hiệu để tránh méo và chồng phổ."
+    },
+    {
+      "question": "Trong số hóa tín hiệu video thành phần theo chuẩn 4:2:2, tần số lấy mẫu của tín hiệu chói (Y) và tín hiệu màu (R-Y, B-Y) thường được chọn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số lấy mẫu của Y, R-Y và B-Y đều bằng nhau."
+        },
+        {
+          "label": "B",
+          "content": "Tần số lấy mẫu của Y gấp đôi tần số lấy mẫu của R-Y và B-Y."
+        },
+        {
+          "label": "C",
+          "content": "Tần số lấy mẫu của R-Y và B-Y gấp đôi tần số lấy mẫu của Y."
+        },
+        {
+          "label": "D",
+          "content": "Tần số lấy mẫu của Y bằng 4 lần tần số sóng mang màu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo chuẩn 4:2:2, tần số lấy mẫu của tín hiệu chói Y thường là 13,5 MHz, trong khi tần số lấy mẫu của hai tín hiệu hiệu số màu R-Y và B-Y là 6,75 MHz, tức bằng một nửa tần số lấy mẫu của Y. Điều này tận dụng đặc điểm mắt người kém nhạy với màu sắc so với độ sáng."
+    },
+    {
+      "question": "Nếu chọn tần số lấy mẫu tín hiệu video tổng hợp không phải là bội số của tần số sóng mang phụ (fSC), điều gì có thể xảy ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tín hiệu video sẽ có chất lượng cao hơn do giảm nhiễu."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện các thành phần tín hiệu phụ gây méo điều chế chéo (intermodulation)."
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu màu sẽ được truyền đi với băng thông nhỏ hơn."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu chói sẽ bị triệt tiêu hoàn toàn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tần số lấy mẫu không phải là bội số của tần số sóng mang phụ, các thành phần tín hiệu phụ do liên hợp giữa tần số lấy mẫu và sóng mang phụ hoặc các hài của sóng mang phụ sẽ xuất hiện trong phổ tín hiệu lấy mẫu, gây ra méo điều chế chéo (intermodulation), làm giảm chất lượng tín hiệu video."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c2ca9ec1-cb59-4d71-817f-7bba91977023",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 372352,
+    "contextCharacters": 372352,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 372352
+      }
+    ],
+    "createdAt": "2026-12-28T21:06:23.603414Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

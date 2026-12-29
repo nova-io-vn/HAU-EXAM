@@ -1,0 +1,130 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nĐảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\nthống nhất các tổ chức cộng sản thành một chính đảng duy nhất được hoàn thành với Quyết nghị của Lâm thời chấp ủy Đảng Cộng sản Việt Nam, chấp nhận Đông Dương Cộng sản Liên đoàn gia nhập Đảng Cộng sản Việt Nam. Hội nghị thành lập Đảng Cộng sản Việt Nam dưới sự chủ trì của lãnh tụ Nguyễn Ái Quốc có giá trị như một Đại hội Đảng. Sau Hội nghị, Nguyễn Ái Quốc ra Lời kêu gọi nhân dịp thành lập Đảng. Mở đầu Lời"
+  },
+  "contextTokens": 256,
+  "contextSha256": "0fa65d1375a7ed67f7db966137090fcf3ab94c8d99c5d2618cab32ae78cab1be",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 18,
+      "page": 29
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:00:03.609510+00:00",
+  "jobId": "42f11b7d-dd62-4ab8-89a2-5170e528ee1b",
+  "result": [
+    {
+      "question": "Văn kiện nào được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Bản Tuyên ngôn Độc lập và Hiến pháp đầu tiên"
+        },
+        {
+          "label": "C",
+          "content": "Lời kêu gọi toàn quốc kháng chiến và Chỉ thị kháng chiến"
+        },
+        {
+          "label": "D",
+          "content": "Bản án chế độ thực dân Pháp và Luận cương chính trị"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tại Hội nghị thành lập Đảng Cộng sản Việt Nam, hai văn kiện quan trọng được thông qua là Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng, phản ánh đường lối phát triển và chiến lược cách mạng của Đảng."
+    },
+    {
+      "question": "Ai là người chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam và có giá trị như một Đại hội Đảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phan Bội Châu"
+        },
+        {
+          "label": "B",
+          "content": "Nguyễn Ái Quốc"
+        },
+        {
+          "label": "C",
+          "content": "Trần Phú"
+        },
+        {
+          "label": "D",
+          "content": "Lê Hồng Phong"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hội nghị thành lập Đảng Cộng sản Việt Nam được chủ trì bởi lãnh tụ Nguyễn Ái Quốc và có giá trị như một Đại hội Đảng, đánh dấu bước ngoặt quan trọng trong lịch sử cách mạng Việt Nam."
+    },
+    {
+      "question": "Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng do ai soạn thảo và có ý nghĩa gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do lãnh tụ Nguyễn Ái Quốc soạn thảo, xác định đường lối cách mạng và chiến lược phát triển của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Do các đại biểu Hội nghị soạn thảo, tập trung vào vấn đề kinh tế và văn hóa"
+        },
+        {
+          "label": "C",
+          "content": "Do Quốc tế Cộng sản soạn thảo, chỉ định nhiệm vụ quốc tế cho Đảng"
+        },
+        {
+          "label": "D",
+          "content": "Do chính quyền thực dân Pháp soạn thảo nhằm kiểm soát phong trào cách mạng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lãnh tụ Nguyễn Ái Quốc là người soạn thảo Cương lĩnh chính trị đầu tiên của Đảng, trong đó xác định rõ đường lối cách mạng và chiến lược phát triển, là nền tảng cho hoạt động của Đảng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "42f11b7d-dd62-4ab8-89a2-5170e528ee1b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 610270,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:00:05.039276Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,115 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:42:55.376837+00:00",
+  "jobId": "d867b676-6f9f-42ab-9160-ccda0ddf29c6",
+  "result": [
+    {
+      "question": "Kênh truyền thông nào là phù hợp nhất khi bạn cần truyền đạt thông tin quan trọng và chính xác đến toàn bộ nhân viên trong công ty?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Email công ty"
+        },
+        {
+          "label": "B",
+          "content": "Họp trực tiếp"
+        },
+        {
+          "label": "C",
+          "content": "Bảng tin nội bộ"
+        },
+        {
+          "label": "D",
+          "content": "Mạng xã hội cá nhân"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Email công ty là kênh truyền thông chính thức, giúp truyền đạt thông tin quan trọng một cách nhanh chóng và chính xác đến toàn bộ nhân viên, đồng thời có thể lưu trữ để tham khảo sau này."
+    },
+    {
+      "question": "Trong trường hợp cần phản hồi nhanh và trao đổi ý kiến trực tiếp giữa các thành viên trong nhóm, bạn nên chọn kênh truyền thông nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Email"
+        },
+        {
+          "label": "B",
+          "content": "Họp trực tiếp hoặc gọi điện thoại"
+        },
+        {
+          "label": "C",
+          "content": "Bản tin nội bộ"
+        },
+        {
+          "label": "D",
+          "content": "Thông báo qua mạng xã hội"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Họp trực tiếp hoặc gọi điện thoại giúp trao đổi thông tin nhanh chóng, rõ ràng và có thể phản hồi ngay lập tức, phù hợp với tình huống cần thảo luận và ra quyết định nhanh."
+    },
+    {
+      "question": "Khi muốn xây dựng hình ảnh thương hiệu và tạo sự tương tác với khách hàng, kênh truyền thông nào là lựa chọn hiệu quả nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bản tin nội bộ"
+        },
+        {
+          "label": "B",
+          "content": "Email nội bộ"
+        },
+        {
+          "label": "C",
+          "content": "Mạng xã hội"
+        },
+        {
+          "label": "D",
+          "content": "Họp trực tiếp với nhân viên"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Mạng xã hội là kênh truyền thông hiệu quả để xây dựng thương hiệu và tương tác trực tiếp với khách hàng, giúp tăng cường sự nhận biết và tạo mối quan hệ thân thiết."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d867b676-6f9f-42ab-9160-ccda0ddf29c6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:44:00.628508Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

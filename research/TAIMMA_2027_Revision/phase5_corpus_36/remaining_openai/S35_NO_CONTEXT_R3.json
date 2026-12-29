@@ -1,0 +1,115 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:24:44.318705+00:00",
+  "jobId": "c8d6c496-fe7b-4ddf-a776-84e99e35a8e0",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian tồn tại của công cụ tài chính trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Loại tài sản được giao dịch trên thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng nhà đầu tư tham gia thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Mức độ rủi ro của các công cụ tài chính."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân loại thị trường tài chính theo kỳ hạn vốn lưu chuyển dựa trên thời gian tồn tại của các công cụ tài chính, tức là kỳ hạn ngắn hạn hay dài hạn của vốn được lưu chuyển trên thị trường."
+    },
+    {
+      "question": "Thị trường vốn lưu chuyển ngắn hạn thường có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giao dịch các công cụ tài chính có kỳ hạn trên 1 năm."
+        },
+        {
+          "label": "B",
+          "content": "Giao dịch các công cụ tài chính có kỳ hạn dưới 1 năm."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ giao dịch cổ phiếu và trái phiếu dài hạn."
+        },
+        {
+          "label": "D",
+          "content": "Không có tính thanh khoản cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường vốn lưu chuyển ngắn hạn là nơi giao dịch các công cụ tài chính có kỳ hạn dưới 1 năm, giúp doanh nghiệp và tổ chức tài chính đáp ứng nhu cầu vốn ngắn hạn."
+    },
+    {
+      "question": "Vai trò chính của thị trường vốn lưu chuyển dài hạn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cung cấp vốn cho các dự án đầu tư dài hạn và phát triển kinh doanh."
+        },
+        {
+          "label": "B",
+          "content": "Hỗ trợ thanh khoản cho các khoản vay ngắn hạn."
+        },
+        {
+          "label": "C",
+          "content": "Tạo điều kiện cho giao dịch hàng hóa tiêu dùng."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu rủi ro tín dụng trong ngắn hạn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường vốn lưu chuyển dài hạn cung cấp nguồn vốn cần thiết cho các dự án đầu tư dài hạn, giúp doanh nghiệp mở rộng và phát triển bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c8d6c496-fe7b-4ddf-a776-84e99e35a8e0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:25:19.350626Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

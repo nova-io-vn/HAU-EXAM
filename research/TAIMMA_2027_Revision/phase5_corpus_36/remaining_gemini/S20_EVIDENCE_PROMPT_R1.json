@@ -1,0 +1,136 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nBài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\nmột thước đo chung là giá trị, tức dùng tiền tệ để đo lường. Thứ hai, chúng ta cần phân biệt hàng hóa và dịch vụ cuối cùng và hàng hóa và dịch vụ trung gian. Hàng hóa và dịch vụ cuối cùng là những loại hàng hóa và dịch vụ mà bản thân nó không được dùng để sản xuất ra hàng hóa khác mà chỉ dùng để bán cho người tiêu dùng cuối cùng mà thôi. Trong khi đó, hàng hóa và dịch vụ trung gian là những loại hàng hóa và dịch vụ được dùng làm đầu"
+  },
+  "contextTokens": 248,
+  "contextSha256": "a0e32baf95d2a3ed51efaf02bcae83d822ff81cfed26745e888a0cc600525427",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 15,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:41:14.120666+00:00",
+  "jobId": "25d257d0-24ac-461c-9918-7bfbb913cc39",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân (Personal Income - PI) được hiểu như thế nào trong hệ thống tài khoản quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng giá trị hàng hóa và dịch vụ trung gian sản xuất ra trong một năm."
+        },
+        {
+          "label": "B",
+          "content": "Là toàn bộ thu nhập mà các cá nhân trong nền kinh tế thực sự nhận được."
+        },
+        {
+          "label": "C",
+          "content": "Là phần thu nhập còn lại sau khi cá nhân đã nộp toàn bộ thuế thu nhập cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Là chỉ tiêu dùng để đo lường sản lượng quốc gia bằng đơn vị đô la Mỹ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập cá nhân (PI) phản ánh lượng thu nhập thực tế mà cá nhân nhận được trước khi trừ thuế thu nhập cá nhân. Trích dẫn từ học liệu: 'Thu nhập cá nhân (PI – Personal Income)'. Định nghĩa này cho thấy đây là luồng thu nhập chảy vào tay người tiêu dùng trước khi thực hiện các nghĩa vụ thuế trực thu.",
+      "language": "VI"
+    },
+    {
+      "question": "Thu nhập khả dụng (Disposable Income - Yd hoặc DI) có ý nghĩa kinh tế gì đối với hộ gia đình?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là thu nhập dùng để đo lường hiệu quả của sản xuất trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Là thu nhập mà hộ gia đình có thể dùng để chi tiêu hoặc tiết kiệm sau khi đã hoàn thành nghĩa vụ thuế."
+        },
+        {
+          "label": "C",
+          "content": "Là tổng giá trị của tất cả hàng hóa và dịch vụ cuối cùng mà quốc gia sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Là chỉ tiêu so sánh tốc độ tăng trưởng kinh tế giữa các quốc gia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng là phần thu nhập cuối cùng hộ gia đình được quyền quyết định sử dụng. Trích dẫn từ học liệu: 'Thu nhập khả dụng (Yd hay DI – Dispossable Income)'. Mối liên hệ ở đây là thu nhập này đại diện cho khả năng chi tiêu thực tế sau thuế của cá nhân.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá thành tựu kinh tế của một quốc gia so với thế giới, các nhà nghiên cứu thường sử dụng các chỉ tiêu nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ sử dụng duy nhất các hàng hóa trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng các chỉ tiêu tuyệt đối như GDP, GNP, NDP với đơn vị tính là đô la Mỹ."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa trên số lượng hàng hóa sản xuất ra mà không dùng đơn vị tiền tệ."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ sử dụng tốc độ tăng trưởng của hàng hóa dịch vụ trung gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Để so sánh quốc tế, việc quy đổi về một đơn vị tiền tệ chung là cần thiết. Trích dẫn từ học liệu: 'Ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ'. Điều này khẳng định việc sử dụng các chỉ tiêu này dưới dạng giá trị tiền tệ là phương pháp chuẩn để so sánh quy mô kinh tế.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "25d257d0-24ac-461c-9918-7bfbb913cc39",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 349134,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:41:16.011286Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

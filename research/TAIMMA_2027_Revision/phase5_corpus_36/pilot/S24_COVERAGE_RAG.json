@@ -1,0 +1,122 @@
+{
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "COVERAGE_RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Độ cong của đường cong phẳng",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "status": "COMPLETED",
+  "jobId": "e70073c4-2829-420c-a15a-7f8eee363ba4",
+  "trace": {
+    "jobId": "e70073c4-2829-420c-a15a-7f8eee363ba4",
+    "contextMode": "COVERAGE_RAG",
+    "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 104,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 149998,
+    "contextCharacters": 2065,
+    "retrievedChunks": [
+      {
+        "index": 13,
+        "score": 0.161985,
+        "characters": 2034
+      }
+    ],
+    "createdAt": "2026-12-28T17:18:12.494653Z"
+  },
+  "questions": [
+    {
+      "question": "Độ cong của đường cong phẳng tại một điểm được định nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ thay đổi độ dài cung theo thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Tốc độ thay đổi hướng của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Độ dài của véc tơ tiếp tuyến tại điểm đó."
+        },
+        {
+          "label": "D",
+          "content": "Góc tạo bởi véc tơ pháp tuyến và véc tơ tiếp tuyến tại điểm đó."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường cong tại một điểm được định nghĩa là tốc độ thay đổi của véc tơ tiếp tuyến đơn vị theo độ dài cung tại điểm đó, thể hiện sự biến thiên hướng của đường cong."
+    },
+    {
+      "question": "Công thức nào sau đây biểu diễn véc tơ tiếp tuyến đơn vị ~N(t) của đường cong γ(t) = (x(t), y(t)) trong mặt phẳng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "~N(t) = (x(t), y(t)) / |(x(t), y(t))|"
+        },
+        {
+          "label": "B",
+          "content": "~N(t) = (x'(t), y'(t)) / |(x'(t), y'(t))|"
+        },
+        {
+          "label": "C",
+          "content": "~N(t) = (x''(t), y''(t)) / |(x''(t), y''(t))|"
+        },
+        {
+          "label": "D",
+          "content": "~N(t) = (y'(t), -x'(t)) / |(y'(t), -x'(t))|"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Véc tơ tiếp tuyến đơn vị được xác định bằng cách lấy đạo hàm của hàm tham số (x'(t), y'(t)) rồi chuẩn hóa bằng cách chia cho độ dài của nó."
+    },
+    {
+      "question": "Để tính độ cong C của đường cong phẳng γ(t), ta cần tính đại lượng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo hàm của véc tơ tiếp tuyến đơn vị theo biến t."
+        },
+        {
+          "label": "B",
+          "content": "Đạo hàm của véc tơ tiếp tuyến đơn vị theo độ dài cung s."
+        },
+        {
+          "label": "C",
+          "content": "Đạo hàm của véc tơ pháp tuyến theo biến t."
+        },
+        {
+          "label": "D",
+          "content": "Đạo hàm của véc tơ pháp tuyến theo độ dài cung s."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong được định nghĩa là độ lớn của đạo hàm véc tơ tiếp tuyến đơn vị theo độ dài cung s, tức là C = |d~N/ds|."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\nthuận không nối trực tiếp xuống đất mà thông qua một điện trở R có trị số: R = R1//Rht. Đối với mạch khuếch đại thuận (hình 2-8) điện áp vào không đưa trực tiếp tới của thuận mà thông qua một điện trở R có trị số: R = R1//Rht. 2.3. Các mạch điện ứng dụng bộ KĐTT 2"
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bedccf2a362ab39e82cda051a4dc773b1ef54235f90c9bf6bdb0a3d8511a767",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 13,
+      "page": 49
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:49:06.329381+00:00",
+  "jobId": "80635bb8-2321-4aa4-99aa-5f4348b5dc99",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (KĐTT) lý tưởng, hệ thức nào sau đây đúng khi xét tại nút đảo (nút N) của mạch?",
+      "options": [
+        {
+          "label": "A",
+          "content": "I1 - Iht = 0"
+        },
+        {
+          "label": "B",
+          "content": "I1 + Iht = 0"
+        },
+        {
+          "label": "C",
+          "content": "I1 * Iht = 0"
+        },
+        {
+          "label": "D",
+          "content": "I1 / Iht = 0"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa trên lý thuyết về bộ KĐTT lý tưởng, dòng điện đi vào các cổng vào đảo và không đảo bằng 0. Tại nút N (nút đảo), theo định luật Kirchhoff về dòng điện, tổng các dòng điện đi tới nút bằng tổng các dòng điện đi ra, dẫn đến I1 + Iht = 0.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ số nén đồng pha (G) của bộ khuếch đại thuật toán được xác định bởi công thức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G = K / Kdp"
+        },
+        {
+          "label": "B",
+          "content": "G = Kdp / K"
+        },
+        {
+          "label": "C",
+          "content": "G = K * Kdp"
+        },
+        {
+          "label": "D",
+          "content": "G = K + Kdp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo tài liệu tham khảo, hệ số nén đồng pha được tính bằng tỉ số giữa hệ số khuếch đại vi sai (K) và hệ số khuếch đại đồng pha (Kdp), công thức là G = K/Kdp.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong các mạch khuếch đại dùng KĐTT, giá trị điện trở R nối vào cổng thuận (để cân bằng) thường được tính theo công thức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "R = R1 + Rht"
+        },
+        {
+          "label": "B",
+          "content": "R = Rht / R1"
+        },
+        {
+          "label": "C",
+          "content": "R = R1 // Rht"
+        },
+        {
+          "label": "D",
+          "content": "R = (R1 * Rht) / 2"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Để hạn chế sai số trong mạch khuếch đại, điện trở nối vào cổng thuận thường được chọn bằng điện trở tương đương của mạch phản hồi và mạch vào, công thức là R = R1 // Rht (R1 song song với Rht).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "80635bb8-2321-4aa4-99aa-5f4348b5dc99",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:49:07.493348Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

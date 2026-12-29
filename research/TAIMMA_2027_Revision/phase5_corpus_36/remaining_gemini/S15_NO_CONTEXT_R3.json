@@ -1,0 +1,121 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:47:55.993376+00:00",
+  "jobId": "de407427-9fba-4870-83ab-a733398bccd1",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây là yếu tố cốt lõi để xác định một nhóm người được gọi là cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng chung một thiết bị phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Có sự tương tác và kết nối dựa trên sở thích, mục tiêu hoặc mối quan tâm chung thông qua Internet."
+        },
+        {
+          "label": "C",
+          "content": "Sống trong cùng một khu vực địa lý."
+        },
+        {
+          "label": "D",
+          "content": "Phải trả phí hàng tháng để tham gia vào nhóm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Cộng đồng trực tuyến được hình thành dựa trên nhu cầu chia sẻ và tương tác của các cá nhân có cùng mối quan tâm thông qua môi trường số, không phụ thuộc vào vị trí địa lý hay thiết bị cụ thể.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò chính của 'sự tương tác thường xuyên' trong một cộng đồng trực tuyến là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tăng lưu lượng truy cập vào trang web hoặc ứng dụng."
+        },
+        {
+          "label": "B",
+          "content": "Để thu thập thông tin cá nhân của người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Để xây dựng lòng tin, sự gắn kết và duy trì các mối quan hệ giữa các thành viên trong cộng đồng."
+        },
+        {
+          "label": "D",
+          "content": "Để ép buộc các thành viên phải tuân thủ quy định của quản trị viên."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Tương tác là 'chất keo' gắn kết cộng đồng. Thông qua các cuộc thảo luận và chia sẻ, thành viên tạo dựng được niềm tin và sự gắn kết bền vững hơn với các thành viên khác.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây thường đóng vai trò quan trọng trong việc duy trì sự vận hành ổn định của một cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng các thuật toán quảng cáo tự động."
+        },
+        {
+          "label": "B",
+          "content": "Có các quy tắc ứng xử (nội quy) và sự điều phối từ người quản trị hoặc nhóm thành viên nòng cốt."
+        },
+        {
+          "label": "C",
+          "content": "Yêu cầu tất cả thành viên phải công khai danh tính thực."
+        },
+        {
+          "label": "D",
+          "content": "Giới hạn số lượng thành viên tham gia dưới 100 người."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+      "explanation": "Để cộng đồng hoạt động lành mạnh và bền vững, việc có các quy định ứng xử rõ ràng và sự điều phối (moderation) là cần thiết để ngăn chặn các xung đột và duy trì giá trị cốt lõi của cộng đồng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "de407427-9fba-4870-83ab-a733398bccd1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:51:06.209943Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

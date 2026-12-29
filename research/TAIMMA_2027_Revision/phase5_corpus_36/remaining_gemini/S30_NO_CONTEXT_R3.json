@@ -1,0 +1,121 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:27:13.227232+00:00",
+  "jobId": "978c9dec-a4fd-403b-8377-f0d4ea12db7d",
+  "result": [
+    {
+      "question": "Trong bối cảnh giải quyết mâu thuẫn kinh doanh, kỹ năng lắng nghe chủ động đóng vai trò quan trọng nhất là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để chiếm ưu thế và áp đặt quan điểm của mình lên đối phương."
+        },
+        {
+          "label": "B",
+          "content": "Để thu thập thông tin, hiểu rõ nhu cầu và cảm xúc thực sự của đối tác."
+        },
+        {
+          "label": "C",
+          "content": "Để trì hoãn thời gian suy nghĩ cho các bước đàm phán tiếp theo."
+        },
+        {
+          "label": "D",
+          "content": "Để tìm ra các lỗ hổng trong lập luận của đối phương nhằm tấn công lại."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe chủ động giúp người giải quyết mâu thuẫn nắm bắt được cốt lõi vấn đề, xây dựng sự tin tưởng và tạo nền tảng để tìm ra giải pháp đôi bên cùng có lợi (win-win), thay vì đối đầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc lắng nghe mà không ngắt lời lại giúp giảm thiểu căng thẳng trong các cuộc tranh chấp kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì điều đó cho thấy sự phục tùng tuyệt đối trước đối phương."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó tạo cơ hội cho đối phương trình bày hết quan điểm, cảm thấy được tôn trọng và hạ thấp cơ chế phòng thủ."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó làm cho đối phương quên đi những đòi hỏi ban đầu của họ."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó giúp người lắng nghe có thời gian để tìm kiếm sự hỗ trợ từ bên thứ ba."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Sự tôn trọng thông qua việc lắng nghe không ngắt lời giúp đối phương cảm thấy mình được lắng nghe và thấu hiểu, từ đó giảm bớt cảm xúc tiêu cực và thái độ thù địch, tạo điều kiện thuận lợi cho việc đối thoại hòa bình.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đối diện với một mâu thuẫn kinh doanh phức tạp, việc 'lắng nghe phản hồi' (phản chiếu lại những gì đã nghe) mang lại lợi ích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp người nói cảm thấy mình đang bị kiểm tra kiến thức."
+        },
+        {
+          "label": "B",
+          "content": "Giúp đảm bảo thông tin được truyền tải chính xác, tránh hiểu lầm và xác nhận sự thấu hiểu giữa hai bên."
+        },
+        {
+          "label": "C",
+          "content": "Giúp kết thúc cuộc thảo luận nhanh hơn để chuyển sang việc ký kết hợp đồng."
+        },
+        {
+          "label": "D",
+          "content": "Giúp thay đổi quan điểm của đối phương ngay lập tức để phù hợp với ý muốn của mình."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Việc phản hồi (như câu: 'Tôi hiểu ý bạn là...') giúp kiểm chứng sự hiểu biết của người nghe, tránh các sai lệch thông tin do chủ quan, từ đó xây dựng sự đồng thuận dựa trên dữ liệu chuẩn xác thay vì suy diễn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "978c9dec-a4fd-403b-8377-f0d4ea12db7d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:27:13.364895Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

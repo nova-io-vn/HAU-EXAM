@@ -1,0 +1,121 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:54:29.267614+00:00",
+  "jobId": "3810db9d-7461-4507-ae88-408202159cb3",
+  "result": [
+    {
+      "question": "Một vật dao động điều hòa có phương trình x = 5cos(4πt + π/2) cm. Biên độ dao động của vật là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "4π cm"
+        },
+        {
+          "label": "B",
+          "content": "5 cm"
+        },
+        {
+          "label": "C",
+          "content": "2,5 cm"
+        },
+        {
+          "label": "D",
+          "content": "10 cm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Phương trình dao động điều hòa có dạng tổng quát x = Acos(ωt + φ). So sánh với phương trình đã cho, ta thấy biên độ A = 5 cm.",
+      "language": "VI"
+    },
+    {
+      "question": "Một vật dao động điều hòa với tần số góc ω = 10 rad/s. Chu kỳ dao động của vật là:",
+      "options": [
+        {
+          "label": "A",
+          "content": "0,2π s"
+        },
+        {
+          "label": "B",
+          "content": "0,5π s"
+        },
+        {
+          "label": "C",
+          "content": "1 s"
+        },
+        {
+          "label": "D",
+          "content": "0,1π s"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Chu kỳ dao động được tính theo công thức T = 2π/ω. Thay ω = 10 rad/s vào ta được T = 2π/10 = 0,2π (s).",
+      "language": "VI"
+    },
+    {
+      "question": "Một chất điểm dao động điều hòa thực hiện được 20 dao động toàn phần trong thời gian 5 giây. Tần số dao động của chất điểm là:",
+      "options": [
+        {
+          "label": "A",
+          "content": "4 Hz"
+        },
+        {
+          "label": "B",
+          "content": "0,25 Hz"
+        },
+        {
+          "label": "C",
+          "content": "2 Hz"
+        },
+        {
+          "label": "D",
+          "content": "5 Hz"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Tần số dao động f được tính bằng số dao động thực hiện được chia cho thời gian: f = N/t = 20 / 5 = 4 Hz.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3810db9d-7461-4507-ae88-408202159cb3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:54:29.371784Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

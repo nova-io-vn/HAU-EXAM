@@ -1,0 +1,120 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "replicate": 3,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:17.548835+00:00",
+  "jobId": "572253f7-5f84-40d2-898b-b1e7dbdda0f1",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (Stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vào trước ra trước (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Vào sau ra trước (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Vào sau ra sau (LILO)"
+        },
+        {
+          "label": "D",
+          "content": "Vào trước ra sau (FILO)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được đưa vào sau cùng sẽ được lấy ra trước tiên. Đây là đặc điểm cơ bản của ngăn xếp, khác với hàng đợi."
+    },
+    {
+      "question": "Trong hàng đợi (Queue), nguyên tắc xử lý các phần tử là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vào trước ra trước (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Vào sau ra trước (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Vào trước ra sau (FILO)"
+        },
+        {
+          "label": "D",
+          "content": "Vào sau ra sau (LILO)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out), tức là phần tử được đưa vào đầu tiên sẽ được lấy ra đầu tiên. Đây là đặc điểm cơ bản của hàng đợi, khác với ngăn xếp."
+    },
+    {
+      "question": "Trong ngăn xếp được biểu diễn bằng mảng, thao tác nào sau đây là đúng khi thêm một phần tử mới?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm chỉ số top xuống 1 và lưu phần tử mới tại vị trí top"
+        },
+        {
+          "label": "B",
+          "content": "Tăng chỉ số top lên 1 và lưu phần tử mới tại vị trí top"
+        },
+        {
+          "label": "C",
+          "content": "Lưu phần tử mới tại vị trí 0 và giữ nguyên chỉ số top"
+        },
+        {
+          "label": "D",
+          "content": "Lưu phần tử mới tại vị trí cuối mảng mà không thay đổi top"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi thêm phần tử vào ngăn xếp biểu diễn bằng mảng, chỉ số top được tăng lên 1 để trỏ đến vị trí mới, sau đó phần tử được lưu tại vị trí top. Đây là cách duy trì nguyên tắc LIFO trong ngăn xếp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "572253f7-5f84-40d2-898b-b1e7dbdda0f1",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 373626,
+    "contextCharacters": 373626,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 373626
+      }
+    ],
+    "createdAt": "2026-12-28T17:33:10.102631Z"
+  },
+  "errorCode": null
+}

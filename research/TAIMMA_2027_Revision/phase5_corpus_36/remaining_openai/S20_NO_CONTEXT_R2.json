@@ -1,0 +1,115 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:12:38.876921+00:00",
+  "jobId": "86a21fc6-d280-47c8-822b-c0770732763f",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân là gì trong kinh tế học?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập của một quốc gia trong một năm."
+        },
+        {
+          "label": "B",
+          "content": "Tổng số tiền mà một cá nhân nhận được từ các nguồn thu nhập khác nhau trong một khoảng thời gian nhất định."
+        },
+        {
+          "label": "C",
+          "content": "Số tiền mà chính phủ chi trả cho các dịch vụ công cộng."
+        },
+        {
+          "label": "D",
+          "content": "Tổng giá trị hàng hóa và dịch vụ mà một cá nhân tiêu dùng trong một năm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập cá nhân là tổng số tiền mà một cá nhân nhận được từ các nguồn thu nhập khác nhau như lương, tiền thưởng, lợi tức đầu tư trong một khoảng thời gian nhất định, thường là một năm."
+    },
+    {
+      "question": "Thu nhập khả dụng của một cá nhân được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thu nhập cá nhân trừ đi thuế và các khoản đóng góp bắt buộc."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập quốc dân chia cho dân số."
+        },
+        {
+          "label": "C",
+          "content": "Tổng số tiền tiết kiệm của cá nhân trong một năm."
+        },
+        {
+          "label": "D",
+          "content": "Tổng thu nhập cá nhân cộng với các khoản trợ cấp xã hội."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng là phần thu nhập cá nhân còn lại sau khi đã trừ đi các khoản thuế và đóng góp bắt buộc, là số tiền thực tế mà cá nhân có thể sử dụng để chi tiêu hoặc tiết kiệm."
+    },
+    {
+      "question": "Chỉ tiêu nào sau đây thường được dùng để so sánh mức sống giữa các quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng sản phẩm quốc nội (GDP) danh nghĩa."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập bình quân đầu người theo sức mua tương đương (PPP)."
+        },
+        {
+          "label": "C",
+          "content": "Tỷ lệ thất nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Tổng thu nhập cá nhân của một quốc gia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập bình quân đầu người theo sức mua tương đương (PPP) điều chỉnh sự khác biệt về mức giá giữa các quốc gia, giúp so sánh chính xác hơn mức sống thực tế của người dân."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "86a21fc6-d280-47c8-822b-c0770732763f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:14:02.153879Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

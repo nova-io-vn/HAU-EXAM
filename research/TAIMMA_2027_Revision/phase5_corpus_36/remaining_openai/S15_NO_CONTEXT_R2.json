@@ -1,0 +1,115 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:06:10.713791+00:00",
+  "jobId": "771c9641-b11f-437f-a5a2-3541de4e6ab8",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây không phải là đặc điểm nhận biết của cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thành viên có thể tương tác và chia sẻ thông tin qua mạng Internet."
+        },
+        {
+          "label": "B",
+          "content": "Thành viên phải gặp mặt trực tiếp để thảo luận."
+        },
+        {
+          "label": "C",
+          "content": "Cộng đồng có mục đích hoặc sở thích chung."
+        },
+        {
+          "label": "D",
+          "content": "Thành viên có thể tham gia từ nhiều địa điểm khác nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến đặc trưng bởi việc tương tác qua mạng Internet mà không cần gặp mặt trực tiếp. Việc gặp mặt trực tiếp không phải là đặc điểm bắt buộc."
+    },
+    {
+      "question": "Yếu tố nào giúp xây dựng sự gắn kết trong cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có một người quản trị duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Thành viên chia sẻ mục tiêu và sở thích chung."
+        },
+        {
+          "label": "C",
+          "content": "Không có quy tắc hoặc hướng dẫn nào."
+        },
+        {
+          "label": "D",
+          "content": "Thành viên không được phép trao đổi thông tin cá nhân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sự gắn kết trong cộng đồng trực tuyến được xây dựng dựa trên mục tiêu và sở thích chung của các thành viên, tạo nên sự đồng thuận và tương tác tích cực."
+    },
+    {
+      "question": "Một trong những thách thức phổ biến khi quản lý cộng đồng trực tuyến là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khó khăn trong việc tổ chức các buổi họp mặt trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Việc duy trì sự tương tác liên tục giữa các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Không có cách nào để chia sẻ thông tin."
+        },
+        {
+          "label": "D",
+          "content": "Thành viên không thể truy cập mạng Internet."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Duy trì sự tương tác liên tục là thách thức lớn vì các thành viên có thể có lịch trình khác nhau hoặc mất hứng thú, ảnh hưởng đến sự phát triển của cộng đồng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "771c9641-b11f-437f-a5a2-3541de4e6ab8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:07:18.644567Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

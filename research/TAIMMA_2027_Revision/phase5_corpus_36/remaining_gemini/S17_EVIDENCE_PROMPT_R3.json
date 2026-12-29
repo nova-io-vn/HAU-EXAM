@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nÝ nghĩa lịch sử:"
+  },
+  "contextTokens": 31,
+  "contextSha256": "91978f688833b66324b206b809b3014963768d931ba27efa1c3aa290093adf46",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 4,
+      "paragraph": 83
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:57:32.334728+00:00",
+  "jobId": "b6f9575b-e561-40ad-9146-6fe013389748",
+  "result": [
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên của Đảng được đánh giá là phản ánh đúng quy luật khách quan của xã hội Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó đề cao vai trò của giai cấp tư sản trong cách mạng."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó xác định đúng tính chất và nhiệm vụ của cách mạng thuộc địa."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó chỉ tập trung vào việc giành độc lập dân tộc bằng con đường ngoại giao."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó bác bỏ hoàn toàn vai trò lãnh đạo của giai cấp công nhân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh đầu tiên đã xác định chính xác con đường cách mạng là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản. Điều này phù hợp với đặc điểm xã hội thuộc địa nửa phong kiến. Trích dẫn: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.' Mối liên hệ: Việc nắm bắt được quy luật khách quan giúp Đảng đề ra đường lối chiến lược đúng đắn, dẫn dắt phong trào cách mạng phát triển.",
+      "language": "VI"
+    },
+    {
+      "question": "Ý nghĩa lịch sử quan trọng nhất của việc thông qua Cương lĩnh chính trị đầu tiên của Đảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chấm dứt hoàn toàn sự thống trị của thực dân Pháp."
+        },
+        {
+          "label": "B",
+          "content": "Đánh dấu sự thống nhất về tư tưởng, chính trị và tổ chức của các tổ chức cộng sản."
+        },
+        {
+          "label": "C",
+          "content": "Giúp Đảng trở thành đảng duy nhất nắm quyền lực chính phủ."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung toàn bộ nguồn lực vào việc phát triển kinh tế thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh đã giúp thống nhất các tổ chức cộng sản riêng lẻ thành một chính đảng duy nhất, tạo nền tảng vững chắc về tư tưởng. Trích dẫn: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.' Mối liên hệ: Sự phản ánh đúng quy luật khách quan là cơ sở khoa học để Đảng quy tụ các lực lượng yêu nước dưới một ngọn cờ duy nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc Cương lĩnh chính trị đầu tiên ra đời mang lại bước ngoặt gì cho phong trào cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chuyển hướng từ đấu tranh quân sự sang đấu tranh nghị trường."
+        },
+        {
+          "label": "B",
+          "content": "Chấm dứt sự khủng hoảng về đường lối và giai cấp lãnh đạo cách mạng."
+        },
+        {
+          "label": "C",
+          "content": "Phụ thuộc hoàn toàn vào đường lối của quốc tế cộng sản mà không cần sáng tạo."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào đấu tranh giai cấp mà bỏ qua lợi ích dân tộc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Trước khi có Cương lĩnh, phong trào yêu nước Việt Nam rơi vào bế tắc về đường lối; Cương lĩnh đã giải quyết triệt để sự khủng hoảng này. Trích dẫn: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.' Mối liên hệ: Khi đường lối phù hợp với quy luật khách quan, cách mạng thoát khỏi tình trạng tự phát và tiến tới con đường tự giác, khoa học.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b6f9575b-e561-40ad-9146-6fe013389748",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:57:32.464148Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

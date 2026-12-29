@@ -1,0 +1,20 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 17,
+      "page": 40
+    },
+    {
+      "id": 16,
+      "page": 39
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu\n\nlợi nhuận cao và có tiềm năng tăng trƣởng. 1.2.4.2. Các bước đánh giá và lựa chọn ý tưởng kinh doanh Bảng 1.4.giúp các nhà khởi sự kinh doanh đánh giá và lựa chọn ý tƣởng kinh doanh thích hợp. Các bƣớc cần tiến hành bao gồm: PTIT",
+  "contextSha256": "ecdbd915e71838bdf332ce19902bde4637748a564590bad6afb308fbd2862be0",
+  "contextTokens": 244,
+  "status": "PREPARED"
+}

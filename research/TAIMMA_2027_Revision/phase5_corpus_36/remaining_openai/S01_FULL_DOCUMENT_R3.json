@@ -1,0 +1,122 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:37:23.707851+00:00",
+  "jobId": "869252e7-9343-4aac-960d-a547815d3495",
+  "result": [
+    {
+      "question": "Ảnh hưởng của chiều dài cửa sổ phân tích đến độ phân giải thời gian và tần số trong lược đồ phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ càng ngắn thì độ phân giải thời gian càng cao và độ phân giải tần số càng thấp."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải thời gian càng cao và độ phân giải tần số càng thấp."
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến độ phân giải thời gian và tần số."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ càng ngắn thì độ phân giải thời gian và tần số đều tăng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chiều dài cửa sổ phân tích ngắn, lược đồ phổ sẽ có độ phân giải thời gian cao vì có thể phản ánh rõ các biến đổi nhanh theo thời gian, nhưng độ phân giải tần số thấp do cửa sổ ngắn không đủ để phân tích chi tiết phổ. Ngược lại, cửa sổ dài cho độ phân giải tần số cao nhưng độ phân giải thời gian thấp."
+    },
+    {
+      "question": "Lược đồ phổ tiếng nói băng rộng và băng hẹp khác nhau như thế nào về chiều dài cửa sổ phân tích?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ băng rộng sử dụng cửa sổ phân tích ngắn, còn lược đồ băng hẹp sử dụng cửa sổ phân tích dài."
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ băng rộng sử dụng cửa sổ phân tích dài, còn lược đồ băng hẹp sử dụng cửa sổ phân tích ngắn."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai loại lược đồ đều sử dụng cửa sổ phân tích có chiều dài bằng nhau."
+        },
+        {
+          "label": "D",
+          "content": "Lược đồ băng rộng và băng hẹp không liên quan đến chiều dài cửa sổ phân tích."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lược đồ phổ băng rộng dùng cửa sổ phân tích ngắn (khoảng 10ms) nên có độ phân giải thời gian cao, thể hiện rõ các chu kỳ pitch riêng biệt. Lược đồ phổ băng hẹp dùng cửa sổ dài hơn (khoảng 40ms) nên có độ phân giải tần số cao nhưng kém nhạy với sự thay đổi theo thời gian."
+    },
+    {
+      "question": "Tại sao việc chọn chiều dài cửa sổ phân tích phù hợp lại quan trọng trong phân tích tín hiệu tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì chiều dài cửa sổ ảnh hưởng đến khả năng biểu diễn đặc trưng phổ và thời gian của tín hiệu tiếng nói."
+        },
+        {
+          "label": "B",
+          "content": "Vì chiều dài cửa sổ quyết định tần số lấy mẫu của tín hiệu."
+        },
+        {
+          "label": "C",
+          "content": "Vì chiều dài cửa sổ càng dài thì tín hiệu tiếng nói càng bị méo."
+        },
+        {
+          "label": "D",
+          "content": "Vì chiều dài cửa sổ không ảnh hưởng đến kết quả phân tích tín hiệu tiếng nói."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chiều dài cửa sổ phân tích quyết định phạm vi thời gian mà tín hiệu được xem là tĩnh (bán tĩnh), ảnh hưởng đến độ chính xác của đặc trưng phổ và khả năng phản ánh các biến đổi theo thời gian của tín hiệu tiếng nói. Chọn cửa sổ quá dài hoặc quá ngắn đều làm giảm hiệu quả phân tích."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "869252e7-9343-4aac-960d-a547815d3495",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 256475,
+    "contextCharacters": 256475,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 256475
+      }
+    ],
+    "createdAt": "2026-12-28T20:38:14.935009Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

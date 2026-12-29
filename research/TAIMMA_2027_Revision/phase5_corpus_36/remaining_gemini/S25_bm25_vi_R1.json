@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R  (2-3) Như vậy khi có hồi tiếp âm hệ số khuếch đại của mạch nhỏ hơn K0 và chỉ phụ thuộc vào linh kiện ngoài. Nếu chọn R1 bằng Rht thì Ur = -UV mạch có tính chất đảo\n\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105"
+  },
+  "contextTokens": 256,
+  "contextSha256": "6568013e089f00761f2226bf1577c41ae54fd6dedd69f5bf50b7b4c1aebd6201",
+  "passages": [
+    {
+      "id": 7,
+      "page": 48
+    },
+    {
+      "id": 5,
+      "page": 47
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:48:29.595184+00:00",
+  "jobId": "05518740-006b-408b-bbfe-da4f68f0f356",
+  "result": [
+    {
+      "question": "Đối với mạch khuếch đại đảo dùng hồi tiếp âm, công thức tính hệ số khuếch đại (K) được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = R1 / Rht"
+        },
+        {
+          "label": "B",
+          "content": "K = - (Rht / R1)"
+        },
+        {
+          "label": "C",
+          "content": "K = Rht / R1"
+        },
+        {
+          "label": "D",
+          "content": "K = - (R1 / Rht)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa trên công thức (2-3) trong tài liệu, hệ số khuếch đại của mạch khuếch đại đảo có hồi tiếp âm được tính bằng tỉ số giữa điện trở hồi tiếp (Rht) và điện trở đầu vào (R1) với giá trị âm: K = - (Rht / R1).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi chọn điện trở đầu vào R1 bằng điện trở hồi tiếp Rht trong mạch khuếch đại đảo, mạch sẽ có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại bằng 0"
+        },
+        {
+          "label": "B",
+          "content": "Điện áp ra bằng điện áp vào (Ur = Uv)"
+        },
+        {
+          "label": "C",
+          "content": "Mạch có tính chất đảo (Ur = -Uv)"
+        },
+        {
+          "label": "D",
+          "content": "Mạch trở thành bộ khuếch đại đồng pha"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo tài liệu, nếu chọn R1 = Rht, thì theo công thức K = - (Rht / R1), ta có K = -1. Khi đó, điện áp ra Ur = -Uv, do đó mạch có tính chất đảo tín hiệu.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ số nén đồng pha (G) của bộ khuếch đại thuật toán được đánh giá qua tỉ số nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G = K0 / Kdp"
+        },
+        {
+          "label": "B",
+          "content": "G = Kdp / K0"
+        },
+        {
+          "label": "C",
+          "content": "G = Rht / R1"
+        },
+        {
+          "label": "D",
+          "content": "G = R1 / Rht"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa trên công thức (2-2) trong tài liệu, hệ số nén đồng pha được tính bằng G = K0 / Kdp, trong đó K0 là hệ số khuếch đại và Kdp là hệ số khuếch đại đồng pha. Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "05518740-006b-408b-bbfe-da4f68f0f356",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:48:30.662862Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

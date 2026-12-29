@@ -1,0 +1,115 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:15:56.977161+00:00",
+  "jobId": "825158bd-11f5-4c5c-9995-44a120dcaaa1",
+  "result": [
+    {
+      "question": "Vai trò chính của tần số lấy mẫu trong số hóa tín hiệu video là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định độ phân giải màu của video."
+        },
+        {
+          "label": "B",
+          "content": "Đảm bảo tín hiệu số hóa không bị mất thông tin và tái tạo chính xác tín hiệu gốc."
+        },
+        {
+          "label": "C",
+          "content": "Tăng tốc độ truyền dữ liệu video qua mạng."
+        },
+        {
+          "label": "D",
+          "content": "Giảm kích thước tệp video sau khi số hóa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu quyết định số lần tín hiệu analog được đo trong một giây, giúp tái tạo chính xác tín hiệu gốc mà không bị mất thông tin theo định lý Nyquist."
+    },
+    {
+      "question": "Nếu tần số lấy mẫu quá thấp khi số hóa tín hiệu video, điều gì có thể xảy ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tín hiệu số hóa sẽ có chất lượng cao hơn."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện hiện tượng nhiễu và méo tín hiệu (aliasing)."
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu video sẽ được nén hiệu quả hơn."
+        },
+        {
+          "label": "D",
+          "content": "Tăng độ sáng của hình ảnh video."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tần số lấy mẫu thấp hơn mức cần thiết theo định lý Nyquist, hiện tượng aliasing xảy ra làm méo tín hiệu và giảm chất lượng hình ảnh video."
+    },
+    {
+      "question": "Tần số lấy mẫu tối thiểu cần thiết để số hóa tín hiệu video được xác định dựa trên yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số tối đa của tín hiệu video gốc."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải màn hình hiển thị."
+        },
+        {
+          "label": "C",
+          "content": "Dung lượng bộ nhớ lưu trữ."
+        },
+        {
+          "label": "D",
+          "content": "Tốc độ khung hình của video."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định lý Nyquist, tần số lấy mẫu phải lớn hơn hoặc bằng hai lần tần số tối đa của tín hiệu để tránh mất thông tin và tái tạo chính xác tín hiệu gốc."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "825158bd-11f5-4c5c-9995-44a120dcaaa1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:15:56.816650Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp Kiểm tra kênh tiêu thụ (Channel Control) Các kênh đƣợc kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ Thƣờng đƣợc kiểm tra bởi nhà sản xuất, mặc dù một số nhà phân phối đôi khi kiểm tra thêm Độ dài kênh Thƣờng dài, qua nhiều cấp của các trung gian độc lập Thƣờng ngắn và trực tiếp nếu không dùng trung gian, ngay cả có ngƣời trung gian. Trung gian, môi giới Dùng các dạng nhƣ: bán thƣơng mại lẻ, ngƣời giao hàng, môi giới đại lý… Có hai dạng thƣờng dùng nhất: nhà\n\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một k"
+  },
+  "contextTokens": 256,
+  "contextSha256": "63b06975c999f94c8f328f3d338b73be34333e4d6c2b2af2453156d6fb5b69cb",
+  "passages": [
+    {
+      "id": 31,
+      "page": 139
+    },
+    {
+      "id": 19,
+      "page": 138
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:55:10.708330+00:00",
+  "jobId": "a00255c1-e3ca-453e-b320-a2a7c4c1910c",
+  "result": [
+    {
+      "question": "Đặc điểm nào dưới đây mô tả đúng nhất về độ dài của kênh phân phối khi sử dụng các trung gian thương mại?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh thường rất ngắn và trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Kênh thường dài, đi qua nhiều cấp của các trung gian độc lập."
+        },
+        {
+          "label": "C",
+          "content": "Kênh chỉ bao gồm một cấp trung gian duy nhất."
+        },
+        {
+          "label": "D",
+          "content": "Kênh không bao giờ sử dụng trung gian môi giới."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Theo tài liệu, các kênh phân phối thường dài và đi qua nhiều cấp của các trung gian độc lập khi sử dụng các hình thức trung gian như bán thương mại lẻ, người giao hàng hoặc môi giới đại lý.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong quản trị kênh phân phối, ai là đối tượng thường nắm quyền kiểm tra (Channel Control) kênh tiêu thụ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ duy nhất các đại lý môi giới."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ duy nhất người tiêu dùng cuối cùng."
+        },
+        {
+          "label": "C",
+          "content": "Các nhà sản xuất hoặc các tổ chức bán lẻ."
+        },
+        {
+          "label": "D",
+          "content": "Các đơn vị vận chuyển độc lập."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Dựa trên nội dung về kiểm tra kênh (Channel Control), các kênh phân phối thường được kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi không sử dụng trung gian trong kênh phân phối, cấu trúc kênh thường có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh rất dài và phức tạp."
+        },
+        {
+          "label": "B",
+          "content": "Kênh thường ngắn và trực tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Kênh bắt buộc phải qua nhiều cấp trung gian."
+        },
+        {
+          "label": "D",
+          "content": "Kênh không thể kiểm soát được bởi nhà sản xuất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Tài liệu chỉ rõ rằng kênh phân phối thường ngắn và trực tiếp nếu không dùng trung gian, và ngay cả khi có người trung gian, cấu trúc này vẫn có xu hướng ngắn hơn so với kênh truyền thống nhiều cấp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a00255c1-e3ca-453e-b320-a2a7c4c1910c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:55:14.427851Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

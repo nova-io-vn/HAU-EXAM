@@ -1,0 +1,136 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu\n\nMô tả dịch vụ khách hàng  Mô tả khách hàng mục tiêu 1.3. NHỮNG VẤN ĐỀ CHUNG VỀ KẾ HOẠCH KINH DOANH Sau khi nhận diện cơ hội kinh doanh và hình thành ý tƣởng cũng nhƣ mô hình kinh doanh cho dự án khởi sự, bƣớc tiếp theo là chuẩn bị một kế hoạch kinh doanh. Sau"
+  },
+  "contextTokens": 256,
+  "contextSha256": "5afe1909e512da54bad58a4cc7c968697cfe7e7fed263f45d8a70b48c5197515",
+  "passages": [
+    {
+      "id": 17,
+      "page": 40
+    },
+    {
+      "id": 23,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:54:48.798011+00:00",
+  "jobId": "12a1f17d-9f12-4e0a-99ae-421ef0c57e21",
+  "result": [
+    {
+      "question": "Trong bước liệt kê các ý tưởng kinh doanh, cách sắp xếp nào sau đây được khuyến nghị để tối ưu hóa việc lựa chọn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sắp xếp theo thứ tự bảng chữ cái"
+        },
+        {
+          "label": "B",
+          "content": "Sắp xếp theo mức độ bạn quan tâm, ý tưởng quan tâm nhất đặt lên đầu"
+        },
+        {
+          "label": "C",
+          "content": "Sắp xếp theo ý tưởng có lợi nhuận cao nhất đặt lên đầu"
+        },
+        {
+          "label": "D",
+          "content": "Sắp xếp theo ý tưởng ít tốn kém chi phí nhất đặt lên đầu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo tài liệu, tại Bước 1, người khởi sự cần liệt kê các ý tưởng theo mức độ quan tâm và đặt ý tưởng được quan tâm nhất lên đầu danh sách để ưu tiên xem xét.",
+      "language": "VI"
+    },
+    {
+      "question": "Phương pháp nào được đề cập trong tài liệu để đánh giá các ý tưởng kinh doanh sau khi đã liệt kê?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp thảo luận nhóm"
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp SWOT"
+        },
+        {
+          "label": "C",
+          "content": "Phương pháp cho điểm theo thang từ 0 đến 6"
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp khảo sát thị trường ngẫu nhiên"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Tài liệu chỉ rõ ở Bước 2: Người khởi sự có thể đánh giá các ý tưởng kinh doanh bằng phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí.",
+      "language": "VI"
+    },
+    {
+      "question": "Sau khi đã nhận diện cơ hội và hình thành mô hình kinh doanh, bước tiếp theo trong quy trình khởi sự kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiến hành huy động vốn ngay lập tức"
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện marketing thử nghiệm"
+        },
+        {
+          "label": "C",
+          "content": "Chuẩn bị một kế hoạch kinh doanh"
+        },
+        {
+          "label": "D",
+          "content": "Đăng ký thành lập doanh nghiệp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo mục 1.3 của tài liệu, sau khi nhận diện cơ hội và hình thành ý tưởng/mô hình kinh doanh, bước tiếp theo bắt buộc là chuẩn bị một kế hoạch kinh doanh.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "12a1f17d-9f12-4e0a-99ae-421ef0c57e21",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239910,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:54:50.422629Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "status": "COMPLETED",
+  "jobId": "486c790c-658e-4199-986c-bc51417b773c",
+  "trace": {
+    "jobId": "486c790c-658e-4199-986c-bc51417b773c",
+    "contextMode": "RAG",
+    "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 145,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 373626,
+    "contextCharacters": 4718,
+    "retrievedChunks": [
+      {
+        "index": 70,
+        "score": 0.458735,
+        "characters": 2347
+      },
+      {
+        "index": 75,
+        "score": 0.432645,
+        "characters": 2307
+      }
+    ],
+    "createdAt": "2026-12-28T17:21:40.825061Z"
+  },
+  "questions": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (stack) được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vào trước ra trước (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Vào sau ra trước (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Vào trước ra sau (FIFO)"
+        },
+        {
+          "label": "D",
+          "content": "Vào sau ra sau (LILO)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được đưa vào cuối cùng sẽ được lấy ra trước nhất. Đây là đặc điểm cơ bản của ngăn xếp, khác với hàng đợi."
+    },
+    {
+      "question": "Trong hàng đợi (queue), nguyên tắc nào được áp dụng để xử lý các phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vào trước ra trước (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Vào sau ra trước (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Vào trước ra sau (LILO)"
+        },
+        {
+          "label": "D",
+          "content": "Vào sau ra sau (FILO)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out), tức là phần tử được đưa vào trước sẽ được lấy ra trước. Điều này giống như hàng đợi thực tế, ví dụ như xếp hàng mua vé."
+    },
+    {
+      "question": "Khi sử dụng ngăn xếp để lưu trữ các phần tử, thao tác nào sau đây là thao tác cơ bản để lấy phần tử ra khỏi ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Push"
+        },
+        {
+          "label": "B",
+          "content": "Pop"
+        },
+        {
+          "label": "C",
+          "content": "Enqueue"
+        },
+        {
+          "label": "D",
+          "content": "Dequeue"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thao tác Pop là thao tác lấy phần tử ra khỏi ngăn xếp theo nguyên tắc LIFO. Push là thao tác đưa phần tử vào ngăn xếp. Enqueue và Dequeue là các thao tác trên hàng đợi."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

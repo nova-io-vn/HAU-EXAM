@@ -1,0 +1,136 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng với kỳ hạn phụ thuộc vào thời hạn hiệu lực của thẻ. - Thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền - Thẻ tín dụng mất phí cao khi rút tiền mặt - Chủ thẻ có thể thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư trong hóa đơn tuy nhiên, phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo. 2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép\n\nnợ nội địa. Các thẻ nội địa ở Việt Nam đa phần vẫn được làm bằng công nghệ thẻ từ. - Thẻ ghi nợ quốc tế : Là loại thẻ được sử dụng để giao dịch ở nước ngoài, số lượng người sử dụng thẻ ghi nợ quốc tế thì ít hơn. Hiện nay tất cả các thẻ ghi nợ quốc tế ở Việt Nam đều sử dụng công nghệ chip thông minh. ü Đặc điểm của thẻ ghi nợ Chi tiêu tới đâu, khấu trừ tài khoản luôn tới đó Thẻ ghi nợ đơn giản là một tài khoản"
+  },
+  "contextTokens": 251,
+  "contextSha256": "5ba53137b36ad213905d3451199b700fd0f4d716b57b8670ad95a8e1876e3eb2",
+  "passages": [
+    {
+      "id": 24,
+      "page": 31
+    },
+    {
+      "id": 30,
+      "page": 32
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:18:42.175508+00:00",
+  "jobId": "f1f8b006-02e0-42b7-9b5b-1189fe1ddc33",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất về cơ chế thanh toán giữa thẻ tín dụng và thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng khấu trừ trực tiếp từ tài khoản, thẻ ghi nợ cho phép vay tiền ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả sau, thẻ ghi nợ chỉ được chi tiêu trong phạm vi số dư tài khoản."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng không có lãi suất, thẻ ghi nợ luôn tính lãi khi rút tiền mặt."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng chỉ dùng được trong nước, thẻ ghi nợ chỉ dùng được ở nước ngoài."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ ghi nợ hoạt động dựa trên nguyên tắc 'chi tiêu tới đâu, khấu trừ tài khoản tới đó', trong khi thẻ tín dụng cấp cho chủ thẻ một hạn mức tín dụng để chi tiêu trước và thanh toán lại sau.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra nếu chủ thẻ tín dụng không thanh toán toàn bộ số dư phát sinh trong hóa đơn cuối tháng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khoản dư nợ còn lại sẽ bị hủy bỏ hoàn toàn."
+        },
+        {
+          "label": "B",
+          "content": "Chủ thẻ sẽ bị khóa thẻ ngay lập tức mà không cần thông báo."
+        },
+        {
+          "label": "C",
+          "content": "Phần dư nợ trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo."
+        },
+        {
+          "label": "D",
+          "content": "Ngân hàng sẽ tự động chuyển khoản nợ đó sang thẻ ghi nợ của khách hàng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo đặc điểm của thẻ tín dụng, chủ thẻ có thể thanh toán một phần số dư, nhưng phần dư nợ trả chậm sẽ bị tính lãi suất và cộng dồn vào kỳ sao kê tiếp theo.",
+      "language": "VI"
+    },
+    {
+      "question": "Nhận định nào sau đây về thẻ ghi nợ quốc tế tại Việt Nam là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tất cả thẻ ghi nợ quốc tế tại Việt Nam hiện nay đều sử dụng công nghệ chip thông minh."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ ghi nợ quốc tế chỉ được sử dụng để giao dịch trong lãnh thổ Việt Nam."
+        },
+        {
+          "label": "C",
+          "content": "Người sử dụng thẻ ghi nợ quốc tế phải chịu phí rút tiền mặt thấp hơn thẻ tín dụng."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ ghi nợ quốc tế không yêu cầu phải có tài khoản tiền gửi đi kèm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo học liệu, hiện nay tất cả các loại thẻ ghi nợ quốc tế ở Việt Nam đều đã được chuyển đổi sang sử dụng công nghệ chip thông minh để đảm bảo tính bảo mật khi giao dịch.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f1f8b006-02e0-42b7-9b5b-1189fe1ddc33",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 258283,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:18:43.416704Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

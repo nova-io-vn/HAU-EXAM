@@ -1,0 +1,122 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:10:43.828453+00:00",
+  "jobId": "72f07c45-7565-45dc-b1ff-55ca216c871a",
+  "result": [
+    {
+      "question": "Văn kiện nào được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam tháng 2-1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Luận cương chính trị của Đảng Cộng sản Đông Dương"
+        },
+        {
+          "label": "C",
+          "content": "Chính cương của Đảng (2-1951)"
+        },
+        {
+          "label": "D",
+          "content": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tại Hội nghị thành lập Đảng Cộng sản Việt Nam tháng 2-1930, các đại biểu đã thông qua các văn kiện quan trọng do Nguyễn Ái Quốc soạn thảo gồm Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng. Đây được xem là Cương lĩnh chính trị đầu tiên của Đảng, xác định đường lối chiến lược và sách lược của cách mạng Việt Nam."
+    },
+    {
+      "question": "Mục tiêu chiến lược được xác định trong Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung vào đấu tranh giai cấp công nhân"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ thực hiện cách mạng ruộng đất trước khi giành độc lập dân tộc"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào đấu tranh chống phong kiến"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên của Đảng xác định mục tiêu chiến lược là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản. Điều này thể hiện rõ tính cách mạng thuộc địa nằm trong phạm trù của cách mạng vô sản, đồng thời xác định nhiệm vụ đánh đổ đế quốc và phong kiến để giành độc lập dân tộc và ruộng đất cho dân cày."
+    },
+    {
+      "question": "Tại Hội nghị thành lập Đảng Cộng sản Việt Nam, điều kiện để gia nhập Đảng được quy định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phải tin theo chủ nghĩa cộng sản, chương trình Đảng và Quốc tế Cộng sản, hăng hái tranh đấu và dám hy sinh"
+        },
+        {
+          "label": "B",
+          "content": "Phải là công nhân hoặc nông dân"
+        },
+        {
+          "label": "C",
+          "content": "Phải có bằng cấp chính trị và được giới thiệu bởi 3 đảng viên"
+        },
+        {
+          "label": "D",
+          "content": "Phải tham gia các tổ chức công hội, nông hội và cứu tế"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hội nghị thành lập Đảng quy định điều kiện vào Đảng là những người tin theo chủ nghĩa cộng sản, chương trình Đảng và Quốc tế Cộng sản, hăng hái tranh đấu, dám hy sinh, phục tùng mệnh lệnh Đảng và đóng kinh phí, chịu phấn đấu trong một bộ phận Đảng. Đây là tiêu chuẩn chính trị và phẩm chất cách mạng để trở thành đảng viên."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "72f07c45-7565-45dc-b1ff-55ca216c871a",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 610270,
+    "contextCharacters": 610270,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 610270
+      }
+    ],
+    "createdAt": "2026-12-28T20:11:08.895900Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nBài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\n(GDP – Gross Domestic Product). · Sản phẩm quốc gia ròng (NNP – Net National Prodcut) · Sản phẩm quốc nội ròng (NDP – Net Domestic Product). ▪ Nhóm chỉ tiêu thu nhập gồm 3 chỉ tiêu: · Thu nhập quốc gia (NI – National Income)"
+  },
+  "contextTokens": 201,
+  "contextSha256": "b86e19af4a43135e66264568351499864a86f3606b173a218685d0085fe72afc",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 8,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:12:38.679115+00:00",
+  "jobId": "6d7439af-e329-4597-8033-5db64766d14a",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân (Personal Income - PI) được hiểu là gì trong kinh tế vĩ mô?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập mà các cá nhân nhận được trước khi trừ thuế."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập quốc gia sau khi trừ thuế và các khoản đóng góp xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Tổng giá trị sản phẩm quốc nội trong một năm."
+        },
+        {
+          "label": "D",
+          "content": "Thu nhập mà chính phủ thu được từ thuế thu nhập cá nhân."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập cá nhân (PI) là tổng thu nhập mà các cá nhân nhận được từ mọi nguồn trước khi trừ thuế thu nhập cá nhân và các khoản đóng góp bắt buộc khác. Đây là cơ sở để tính thu nhập khả dụng."
+    },
+    {
+      "question": "Thu nhập khả dụng (Disposable Income - Yd) được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thu nhập cá nhân trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập quốc gia cộng với thu nhập từ nước ngoài."
+        },
+        {
+          "label": "C",
+          "content": "Tổng giá trị sản phẩm quốc nội trừ đi khấu hao."
+        },
+        {
+          "label": "D",
+          "content": "Thu nhập quốc gia trừ đi các khoản chi tiêu của chính phủ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng là phần thu nhập mà các cá nhân thực sự có thể sử dụng để chi tiêu hoặc tiết kiệm, được tính bằng thu nhập cá nhân trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc."
+    },
+    {
+      "question": "Trong các chỉ tiêu so sánh quốc tế, chỉ tiêu nào phản ánh chính xác nhất giá trị sản phẩm quốc nội sau khi trừ khấu hao?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP (Tổng sản phẩm quốc nội)"
+        },
+        {
+          "label": "B",
+          "content": "NNP (Sản phẩm quốc gia ròng)"
+        },
+        {
+          "label": "C",
+          "content": "NDP (Sản phẩm quốc nội ròng)"
+        },
+        {
+          "label": "D",
+          "content": "NI (Thu nhập quốc gia)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "NDP (Net Domestic Product) là chỉ tiêu phản ánh giá trị sản phẩm quốc nội sau khi đã trừ đi khấu hao tài sản cố định, do đó thể hiện chính xác hơn giá trị sản xuất thực tế của nền kinh tế."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6d7439af-e329-4597-8033-5db64766d14a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 349134,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:13:40.197303Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

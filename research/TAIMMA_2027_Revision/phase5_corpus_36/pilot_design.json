@@ -1,0 +1,62 @@
+[
+  {
+    "source": {
+      "source": 24,
+      "filename": "Giải tích II.pdf",
+      "sha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+      "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+      "size": 2004535,
+      "localFilename": "Giải tích II.pdf"
+    },
+    "scope": {
+      "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+      "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e"
+    },
+    "subjectCode": "PROD-QAGT2",
+    "topic": "Độ cong của đường cong phẳng",
+    "physicalPageReference": 11,
+    "structureStatus": "READY",
+    "structureId": "e3208482-3f31-40a3-99ba-164cfc8e77fe"
+  },
+  {
+    "source": {
+      "source": 33,
+      "filename": "Bài giảng Thống kê doanh nghiệp - 2019.pdf",
+      "sha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+      "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+      "size": 12256875,
+      "localFilename": "Bài giảng Thống kê doanh nghiệp - 2019.pdf"
+    },
+    "scope": {
+      "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+      "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb"
+    },
+    "subjectCode": "RAG379-TKDN",
+    "topic": "Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ",
+    "physicalPageReference": 17,
+    "structureStatus": "READY",
+    "structureId": "9434a6a6-ec0c-4153-8101-38c593be3d87"
+  },
+  {
+    "source": {
+      "source": 36,
+      "filename": "BG Cấu trúc dữ liệu và giải thuật - 2016.pdf",
+      "sha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+      "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+      "size": 7508151,
+      "localFilename": "BG Cấu trúc dữ liệu và giải thuật - 2016.pdf"
+    },
+    "scope": {
+      "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+      "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de"
+    },
+    "subjectCode": "PTIT379-T01",
+    "topic": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "physicalPageReference": 77,
+    "structureStatus": "READY",
+    "structureId": "01307d61-606f-47ee-8b3e-1733caa04ed0"
+  }
+]

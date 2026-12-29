@@ -1,0 +1,122 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:39:41.638476+00:00",
+  "jobId": "9e3af927-3a88-426a-ac36-0597826661cb",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản giữa thẻ tín dụng và thẻ ghi nợ trong thanh toán là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả tiền sau, thẻ ghi nợ chi tiêu dựa trên số dư tài khoản."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng chỉ dùng để rút tiền mặt, thẻ ghi nợ chỉ dùng để thanh toán hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng không cần xác thực khi giao dịch, thẻ ghi nợ luôn cần xác thực."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng được phát hành bởi ngân hàng, thẻ ghi nợ do tổ chức tài chính phát hành."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ tín dụng cho phép chủ thẻ chi tiêu trong hạn mức tín dụng được cấp và trả tiền sau, còn thẻ ghi nợ chi tiêu dựa trên số dư hiện có trong tài khoản tiền gửi của chủ thẻ, tức là chi tiêu tới đâu trừ tiền tới đó."
+    },
+    {
+      "question": "Trong các đặc điểm sau, đặc điểm nào chỉ đúng với thẻ ghi nợ mà không áp dụng cho thẻ tín dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có hạn mức tín dụng được cấp bởi ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Chi tiêu dựa trên số dư tài khoản tiền gửi hiện có."
+        },
+        {
+          "label": "C",
+          "content": "Có thể chi tiêu trước trả tiền sau trong hạn mức tín dụng."
+        },
+        {
+          "label": "D",
+          "content": "Phí rút tiền mặt cao hơn so với thanh toán hàng hóa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ ghi nợ cho phép chi tiêu dựa trên số dư tài khoản tiền gửi hiện có của chủ thẻ, không có hạn mức tín dụng như thẻ tín dụng. Các đặc điểm còn lại liên quan đến thẻ tín dụng."
+    },
+    {
+      "question": "Khi sử dụng thẻ tín dụng và thẻ ghi nợ, rủi ro nào sau đây thường gặp nhiều hơn đối với chủ thẻ tín dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không kiểm soát được chi tiêu dẫn đến thấu chi vượt hạn mức."
+        },
+        {
+          "label": "B",
+          "content": "Không thể rút tiền mặt tại ATM."
+        },
+        {
+          "label": "C",
+          "content": "Chi tiêu bị giới hạn bởi số dư tài khoản."
+        },
+        {
+          "label": "D",
+          "content": "Không thể thanh toán trực tuyến."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chủ thẻ tín dụng thường được chi tiêu trước trả tiền sau trong hạn mức tín dụng, nên có nguy cơ không kiểm soát được chi tiêu dẫn đến thấu chi vượt hạn mức, gây rủi ro tài chính cho chủ thẻ."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9e3af927-3a88-426a-ac36-0597826661cb",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 258283,
+    "contextCharacters": 258283,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 258283
+      }
+    ],
+    "createdAt": "2026-12-28T19:40:09.446893Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

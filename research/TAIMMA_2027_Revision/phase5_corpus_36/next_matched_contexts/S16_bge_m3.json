@@ -1,0 +1,20 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 19,
+      "page": 138
+    },
+    {
+      "id": 35,
+      "page": 140
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một kênh có độ dài này có thể đƣợc coi là ngắn. Khi ngƣời trung gian đƣợc sử dụng ở thị trƣờng công nghiệp, họ khác với những ngƣời trung gian ở thị trƣờng tiêu dùng. Hai dạng trung gian thống trị trong thị trƣờng công\n\n140 Hình 4.2: Cơ cấu của kênh tiêu thụ trong thị công nghiệp Hoa Kỳ Kênh phân phối Phần trăm đơn vị bán ra Nhà sản xuất – Nhà phân phối – Khách hàng 48,7% Nhà sản xuất – MR - Nhà phân phối – Khách hàng 16,8% Nhà sản xuất – Khách hàng 12,7",
+  "contextSha256": "10c0c93e0f3cb54356bb04d52bc61ee9ff9187f658e6c65b7ce434e83d329cd1",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

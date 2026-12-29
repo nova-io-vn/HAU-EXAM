@@ -1,0 +1,136 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nĐảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\nniên yêu nước ở Nam Kỳ theo xu hướng cộng sản, lần lượt tổ chức nững chi bộ cộng sản. Tháng 11-1929, trên cơ sở các chi bộ cộng sản ở Nam Kỳ, An Nam Cộng sản Đảng được thành lập tại Khánh Hội, Sài Gòn, công bố Điều lệ, quyết định xuất bản Tạp chí Bônsơvích. Tại Trung Kỳ, Tân Việt Cách mạng đảng (là một tổ chức thanh niên yêu nước có cả Trần Phú, Nguyễn Thị"
+  },
+  "contextTokens": 256,
+  "contextSha256": "b1528adca2a9b17b2da00a8aa52ca39ae7031e5acdf136dd9b60ba264e2e8e04",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 2,
+      "page": 27
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:13:28.868049+00:00",
+  "jobId": "d04bc763-18e0-484e-b262-fab12484fc7e",
+  "result": [
+    {
+      "question": "Hai văn kiện nào sau đây đã được Hội nghị thành lập Đảng thông qua, phản ánh đường hướng phát triển và chiến lược cách mạng của Đảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cương lĩnh chính trị đầu tiên và Luận cương chính trị"
+        },
+        {
+          "label": "B",
+          "content": "Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng"
+        },
+        {
+          "label": "C",
+          "content": "Điều lệ Đảng và Tuyên ngôn của Đảng"
+        },
+        {
+          "label": "D",
+          "content": "Chánh cương vắn tắt và Điều lệ Đảng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Học liệu khẳng định: “Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng”. Đây là những văn bản quan trọng định hình đường lối cách mạng ngay từ khi Đảng mới thành lập.",
+      "language": "VI"
+    },
+    {
+      "question": "Người soạn thảo các văn kiện được thông qua tại Hội nghị thành lập Đảng năm 1930 là ai?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Trần Phú"
+        },
+        {
+          "label": "B",
+          "content": "Nguyễn Ái Quốc"
+        },
+        {
+          "label": "C",
+          "content": "Hồ Tùng Mậu"
+        },
+        {
+          "label": "D",
+          "content": "Lê Hồng Phong"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Dựa trên học liệu: “Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng...”. Điều này xác định rõ vai trò lãnh đạo và trực tiếp soạn thảo văn kiện nền tảng của Nguyễn Ái Quốc đối với Đảng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lời kêu gọi của mình, Nguyễn Ái Quốc đã khẳng định điều gì về việc thực hiện nhiệm vụ cách mạng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đã hoàn thành việc vận động các tổ chức cộng sản hợp nhất."
+        },
+        {
+          "label": "B",
+          "content": "Đã hoàn thành việc soạn thảo Điều lệ Đảng mới."
+        },
+        {
+          "label": "C",
+          "content": "Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ."
+        },
+        {
+          "label": "D",
+          "content": "Đã hoàn thành nhiệm vụ xây dựng các chi bộ tại Nam Kỳ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Học liệu trích dẫn lời kêu gọi của Người: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Câu nói này cho thấy sự kết nối mật thiết giữa chỉ đạo từ Quốc tế Cộng sản và vai trò của Nguyễn Ái Quốc trong việc thống nhất các tổ chức cộng sản.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d04bc763-18e0-484e-b262-fab12484fc7e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 610270,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:13:30.445074Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

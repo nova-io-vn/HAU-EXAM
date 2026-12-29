@@ -1,0 +1,20 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 12,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\ncấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và lợi nhuận. • Mặc dù tăng trưởng kinh tế không phải là một bảo đảm để giảm nghèo, nhưng nó là điều cần thiết cho duy trì xóa đói giảm nghèo về lâu dài. • Can thiệp Công nghệ thông tin truyền thông trực tiếp xoá đói giảm nghèo nhờ liên kết những người nghèo đến các thị trường và thị trường thông tin. • Can thiệp như vậy có thể dưới hình thức các chương trình của chính phủ, phi chính phủ can thiệp",
+  "contextSha256": "26c57bf6160b42c84a05e4b3f51ed26447a452bd2596861ce9afead46f660e07",
+  "contextTokens": 229,
+  "status": "PREPARED"
+}

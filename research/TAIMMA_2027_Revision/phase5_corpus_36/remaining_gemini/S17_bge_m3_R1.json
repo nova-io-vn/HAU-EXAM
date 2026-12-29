@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nTrở thành nhân tố hàng đầu đưa cách mạng Việt Nam đến thắng lợi."
+  },
+  "contextTokens": 42,
+  "contextSha256": "a916d5c4b657d457e339cbbf03b1d2fa837dac3f38e2f5c96a377abc52d280e8",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 8,
+      "paragraph": 87
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:37:36.983758+00:00",
+  "jobId": "5d44d377-c6cb-40f3-baca-7b465855c4ff",
+  "result": [
+    {
+      "question": "Đặc điểm nào của Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) được đánh giá là phản ánh đúng quy luật khách quan của xã hội Việt Nam lúc bấy giờ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định giai cấp công nhân là lực lượng lãnh đạo duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Kết hợp đúng đắn vấn đề dân tộc và vấn đề giai cấp trong cách mạng."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào nhiệm vụ giải phóng giai cấp vô sản."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên phát triển kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên đã giải quyết đúng đắn mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, đây là sự phản ánh khách quan yêu cầu của xã hội Việt Nam thuộc địa, nơi nhiệm vụ giải phóng dân tộc là cấp bách nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên lại được coi là nhân tố hàng đầu đưa cách mạng Việt Nam đến những thắng lợi to lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó nhận được sự ủng hộ tuyệt đối của các đảng phái chính trị khác."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó vạch ra con đường cách mạng vô sản phù hợp với xu thế thời đại."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó tập trung vào việc kêu gọi viện trợ kinh tế từ nước ngoài."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó chỉ tập trung vào đấu tranh nghị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh đã xác định con đường cách mạng vô sản là con đường duy nhất để giải phóng dân tộc, phù hợp với xu thế của thời đại mới, tạo kim chỉ nam cho mọi hoạt động của Đảng và phong trào cách mạng Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Ý nghĩa lịch sử quan trọng nhất của Cương lĩnh chính trị đầu tiên đối với cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là văn kiện đầu tiên xác nhận Việt Nam đã hoàn toàn độc lập."
+        },
+        {
+          "label": "B",
+          "content": "Chấm dứt hoàn toàn sự khủng hoảng về đường lối cứu nước đầu thế kỷ XX."
+        },
+        {
+          "label": "C",
+          "content": "Là cơ sở để ký kết các hiệp định quốc tế lớn."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung chủ yếu vào việc cải cách giáo dục trong nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Trước khi có Đảng, các phong trào cứu nước Việt Nam đều rơi vào khủng hoảng về đường lối. Cương lĩnh chính trị đầu tiên ra đời đã chấm dứt sự khủng hoảng đó bằng một con đường cách mạng khoa học, đúng đắn và sáng tạo.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5d44d377-c6cb-40f3-baca-7b465855c4ff",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:37:37.115016Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

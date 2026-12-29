@@ -1,0 +1,20 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 26,
+      "page": 37
+    },
+    {
+      "id": 20,
+      "page": 36
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "mức khấu hao hàng năm như sau: - Tỷ lệ khấu hao hàng năm của tài sản cố định theo phương pháp khấu hao đường thẳng là 20%. - Tỷ lệ khấu hao nhanh theo phương pháp số dư giảm dần bằng 20% x 2 (hệ số điều chỉnh) = 40% - Mức trích khấu hao hàng năm của tài sản cố định trên được xác định cụ thể theo bảng dưới đây: Đơn vị tính: Đồng PTIT\n\ntài sản cố định T1 : Thời gian trích khấu hao của tài sản cố định xác định theo quy định tại Phụ lục 1 ban hành kèm theo Thông tư số 203/2009/TT-BTC. PTIT",
+  "contextSha256": "99d48c4e71270168f12ea1621d36d15abd9bf1d406d5f84595937466ac5704f8",
+  "contextTokens": 160,
+  "status": "PREPARED"
+}

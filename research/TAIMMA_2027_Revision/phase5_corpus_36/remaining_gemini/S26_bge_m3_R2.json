@@ -1,0 +1,136 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nDo vậy thời gian trễ rất lớn, đặc biệt khi số bit của mỗi số hạng tăng lên đủ lớn. Để khắc phục nhược điểm đó người ta dùng bộ cộng nhớ nhanh hay bộ cộng nhớ nhìn trước (Fast carry hay Carry look Ahead). 2.6.2. Mạch hiệu. 2.6.2.1. Mạch bán hiệu (HS-Half Subtract) Mạch bán hiệu có 2 đầu vào: a0 là bit có trọng số nhỏ nhất của số A."
+  },
+  "contextTokens": 256,
+  "contextSha256": "9ecda9b104617432b6701cac098ce38465d1d7b5af0d79988cd8b23e9b8b1472",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 11,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:01:11.095970+00:00",
+  "jobId": "2a95c4f8-8b4e-40c4-8b13-72a275c7a504",
+  "result": [
+    {
+      "question": "Sự khác biệt cơ bản giữa bộ bán cộng (Half Adder) và bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có 3 đầu vào, bộ cộng đầy đủ có 2 đầu vào."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng không xử lý được bit nhớ vào (carry-in), trong khi bộ cộng đầy đủ có thể xử lý bit nhớ từ hàng thấp hơn."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ chỉ thực hiện phép cộng các số nhị phân 1 bit, còn bộ bán cộng thực hiện phép cộng các số nhiều bit."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng có khả năng thực hiện phép cộng song song, còn bộ cộng đầy đủ thì không."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (Half Adder) chỉ thực hiện phép cộng hai bit đơn lẻ, trong khi bộ cộng đầy đủ (Full Adder) có thêm đầu vào bit nhớ (carry-in) để thực hiện phép cộng chính xác trong chuỗi cộng nhiều bit.",
+      "language": "VI"
+    },
+    {
+      "question": "Nhược điểm lớn nhất của bộ cộng song song (dạng nối tiếp các bộ cộng 1 bit) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khó thiết kế mạch logic."
+        },
+        {
+          "label": "B",
+          "content": "Không thể cộng được số nhị phân."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian trễ (propagation delay) rất lớn khi số bit của mỗi số hạng tăng lên."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí linh kiện cao hơn nhiều so với bộ cộng nhìn trước (Carry Look-Ahead)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Trong bộ cộng song song, bit nhớ phải được truyền tuần tự từ bit thấp đến bit cao, gây ra độ trễ tích lũy lớn khi số lượng bit cần cộng tăng lên.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao người ta lại sử dụng bộ cộng nhớ nhanh (Carry Look-Ahead Adder) trong các hệ thống tính toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để giảm bớt số lượng cổng logic cần sử dụng."
+        },
+        {
+          "label": "B",
+          "content": "Để thực hiện phép cộng các số nguyên âm chính xác hơn."
+        },
+        {
+          "label": "C",
+          "content": "Để khắc phục nhược điểm về thời gian trễ của bộ cộng song song thông thường."
+        },
+        {
+          "label": "D",
+          "content": "Để thay thế hoàn toàn vai trò của các bộ bán cộng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng nhớ nhanh (Carry Look-Ahead) được thiết kế để tính toán bit nhớ trước khi cộng, giúp giảm thiểu đáng kể thời gian trễ so với việc truyền bit nhớ tuần tự.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2a95c4f8-8b4e-40c4-8b13-72a275c7a504",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:01:12.936513Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:27:53.223384+00:00",
+  "jobId": "de75117e-185a-4ba4-bffa-42eac82c70b3",
+  "result": [
+    {
+      "question": "Trong giáo dục thể chất, đâu là sự khác biệt chính giữa khối lượng vận động và cường độ vận động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là mức độ căng thẳng sinh lý, còn cường độ vận động là độ dài thời gian tác động."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động là tổng thời gian hoặc số lần lặp lại, còn cường độ vận động là mức độ căng thẳng chức năng tại một thời điểm."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động chỉ được đo bằng nhịp tim, còn cường độ vận động chỉ được đo bằng quãng đường."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt giữa khối lượng vận động và cường độ vận động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Theo tài liệu, khối lượng vận động liên quan đến độ dài thời gian tác động, tổng số lần thực hiện bài tập. Ngược lại, cường độ vận động là mức độ căng thẳng của bài tập lên cơ thể tại mỗi thời điểm cụ thể, được xác định bởi tốc độ hoặc mức độ gắng sức.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa các chỉ số tối đa của khối lượng và cường độ vận động trong tập luyện thể thao là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chúng có mối quan hệ tỷ lệ thuận, khi cường độ tăng thì khối lượng cũng tăng."
+        },
+        {
+          "label": "B",
+          "content": "Chúng không có mối liên quan nào với nhau."
+        },
+        {
+          "label": "C",
+          "content": "Chúng có mối quan hệ tỷ lệ nghịch: cường độ càng cao thì khối lượng càng nhỏ và ngược lại."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động luôn cố định bất kể cường độ thay đổi như thế nào."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Tài liệu khẳng định các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau. Lượng vận động có cường độ tối đa chỉ có thể kéo dài trong thời gian ngắn, trong khi các bài tập có khối lượng tối đa phải thực hiện với cường độ thấp.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong thực tế huấn luyện, làm thế nào để xác định khối lượng vận động bên ngoài của một buổi tập?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa vào việc phân tích nồng độ axit lactic trong máu."
+        },
+        {
+          "label": "B",
+          "content": "Dựa vào các thông số đo lường như thời gian, độ dài cự ly, số lần lặp lại, trọng lượng vật thể."
+        },
+        {
+          "label": "C",
+          "content": "Dựa hoàn toàn vào cảm giác chủ quan của người tập về độ mệt mỏi."
+        },
+        {
+          "label": "D",
+          "content": "Dựa vào sự thay đổi lưu lượng tim và thông khí phổi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Lượng vận động bên ngoài được xác định bằng những thông số đo lường thực tế như thời gian, độ dài, trọng lượng, số lần lặp lại. Các phương pháp như phân tích máu hay nhịp tim thuộc về đánh giá lượng vận động bên trong (phản ứng sinh lý của cơ thể).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "de75117e-185a-4ba4-bffa-42eac82c70b3",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 211389,
+    "contextCharacters": 211389,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 211389
+      }
+    ],
+    "createdAt": "2026-12-29T10:27:54.021055Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

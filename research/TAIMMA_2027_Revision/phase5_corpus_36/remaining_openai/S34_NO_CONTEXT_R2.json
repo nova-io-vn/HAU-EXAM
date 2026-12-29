@@ -1,0 +1,115 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:34:11.150329+00:00",
+  "jobId": "ab9181a0-af60-4870-b3a0-787c018a2099",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản giữa thẻ tín dụng và thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả tiền sau, thẻ ghi nợ chỉ chi tiêu trong số tiền có trong tài khoản."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ ghi nợ có thể rút tiền mặt, thẻ tín dụng không thể."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng không có hạn mức, thẻ ghi nợ có hạn mức cố định."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ ghi nợ chỉ dùng để thanh toán online, thẻ tín dụng chỉ dùng để thanh toán trực tiếp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ tín dụng cho phép người dùng chi tiêu trước và thanh toán sau trong hạn mức được cấp, còn thẻ ghi nợ chỉ cho phép chi tiêu trong số tiền có sẵn trong tài khoản liên kết."
+    },
+    {
+      "question": "Khi sử dụng thẻ ghi nợ để thanh toán, tiền sẽ được trừ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiền sẽ được trừ ngay lập tức từ tài khoản ngân hàng liên kết."
+        },
+        {
+          "label": "B",
+          "content": "Tiền sẽ được thanh toán vào cuối tháng giống thẻ tín dụng."
+        },
+        {
+          "label": "C",
+          "content": "Ngân hàng sẽ cho vay trước rồi thu lại sau."
+        },
+        {
+          "label": "D",
+          "content": "Tiền sẽ được trừ sau 30 ngày kể từ ngày giao dịch."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ ghi nợ liên kết trực tiếp với tài khoản ngân hàng, nên khi thanh toán, số tiền sẽ được trừ ngay lập tức từ tài khoản đó."
+    },
+    {
+      "question": "Lợi ích chính của thẻ tín dụng so với thẻ ghi nợ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cho phép người dùng chi tiêu vượt số dư tài khoản và được hưởng thời gian miễn lãi."
+        },
+        {
+          "label": "B",
+          "content": "Không cần đăng ký tài khoản ngân hàng để sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Không bị giới hạn số tiền chi tiêu hàng ngày."
+        },
+        {
+          "label": "D",
+          "content": "Có thể rút tiền mặt miễn phí ở mọi cây ATM."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ tín dụng cho phép người dùng chi tiêu trước trong hạn mức được cấp và có thời gian miễn lãi nếu thanh toán đúng hạn, trong khi thẻ ghi nợ chỉ chi tiêu trong số dư tài khoản."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ab9181a0-af60-4870-b3a0-787c018a2099",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:34:35.451622Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

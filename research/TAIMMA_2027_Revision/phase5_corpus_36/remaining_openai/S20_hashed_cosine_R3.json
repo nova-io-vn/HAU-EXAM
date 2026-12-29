@@ -1,0 +1,130 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nBài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\n(GDP – Gross Domestic Product). · Sản phẩm quốc gia ròng (NNP – Net National Prodcut) · Sản phẩm quốc nội ròng (NDP – Net Domestic Product). ▪ Nhóm chỉ tiêu thu nhập gồm 3 chỉ tiêu: · Thu nhập quốc gia (NI – National Income)"
+  },
+  "contextTokens": 201,
+  "contextSha256": "b86e19af4a43135e66264568351499864a86f3606b173a218685d0085fe72afc",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 8,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:01:48.289198+00:00",
+  "jobId": "3ae87bf6-3332-412a-8478-87b4df11ccf3",
+  "result": [
+    {
+      "question": "Thu nhập cá nhân (Personal Income - PI) được hiểu là gì trong kinh tế vĩ mô?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập mà các cá nhân nhận được trước khi trừ thuế."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập còn lại sau khi trừ thuế thu nhập cá nhân."
+        },
+        {
+          "label": "C",
+          "content": "Tổng giá trị hàng hóa và dịch vụ cuối cùng được sản xuất trong nước."
+        },
+        {
+          "label": "D",
+          "content": "Thu nhập quốc gia trừ đi khấu hao tài sản cố định."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập cá nhân (PI) là tổng thu nhập mà các cá nhân nhận được từ mọi nguồn trước khi trừ thuế thu nhập cá nhân và các khoản đóng góp bắt buộc khác. Đây là cơ sở để tính thu nhập khả dụng."
+    },
+    {
+      "question": "Thu nhập khả dụng (Disposable Income - Yd) được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thu nhập quốc gia trừ đi thuế thu nhập cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập cá nhân trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc."
+        },
+        {
+          "label": "C",
+          "content": "Tổng sản phẩm quốc nội trừ đi khấu hao tài sản cố định."
+        },
+        {
+          "label": "D",
+          "content": "Tổng thu nhập của các hộ gia đình và doanh nghiệp trong nước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng là phần thu nhập cá nhân còn lại sau khi trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc khác, phản ánh khả năng chi tiêu và tiết kiệm thực tế của các cá nhân."
+    },
+    {
+      "question": "Trong các chỉ tiêu so sánh quốc tế, chỉ tiêu nào phản ánh chính xác nhất mức sống trung bình của người dân một quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP danh nghĩa."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập quốc gia (NI)."
+        },
+        {
+          "label": "C",
+          "content": "Thu nhập khả dụng bình quân đầu người."
+        },
+        {
+          "label": "D",
+          "content": "Sản phẩm quốc nội ròng (NDP)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thu nhập khả dụng bình quân đầu người phản ánh chính xác khả năng chi tiêu và mức sống trung bình của người dân, vì nó là thu nhập thực tế mà mỗi cá nhân có thể sử dụng sau khi trừ thuế và các khoản bắt buộc."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3ae87bf6-3332-412a-8478-87b4df11ccf3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 349134,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:01:50.266778Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

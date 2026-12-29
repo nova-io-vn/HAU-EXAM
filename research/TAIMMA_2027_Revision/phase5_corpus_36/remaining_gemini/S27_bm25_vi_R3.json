@@ -1,0 +1,136 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđức xã hội. Hành vi đạo đức kinh doanh đồng nhất với hành vi đạo đức xã hội. Đạo đức xả hội chính là đạo đức kinh doanh Việc phát triển và ứng dụng những kỹ thuật và phƣơng tiện sản xuất mới đã tạo tiền đề thuận lợi cho việc phát triển sản xuất lớn, công nghiệp, phức tạp, mang tính chuyên môn hóa và xã hội cao. Phƣơng thức sản xuất đã làm thay đổi về bản chất mối quan hệ con ngƣời trong kinh doanh. Mỗi con ng"
+  },
+  "contextTokens": 255,
+  "contextSha256": "a34b85d471348d2d045e574618ec851ce9a4df27c2744cc2a280bd0065e1c30d",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 31,
+      "page": 9
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:15:28.343361+00:00",
+  "jobId": "46973f7b-3634-4a66-9d13-c950c2c4a963",
+  "result": [
+    {
+      "question": "Trong bối cảnh kinh doanh hiện đại, việc tuân thủ các chuẩn mực đạo đức mang lại vai trò quan trọng nào đối với doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung tối đa hóa lợi nhuận trong ngắn hạn."
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường uy tín, xây dựng lòng tin với các đối tượng hữu quan và đảm bảo sự phát triển bền vững."
+        },
+        {
+          "label": "C",
+          "content": "Giảm bớt áp lực từ các cơ quan quản lý nhà nước mà không cần quan tâm đến chất lượng sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế hoàn toàn vai trò của các quy định pháp luật trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh giúp doanh nghiệp xây dựng hình ảnh thương hiệu tích cực, tạo niềm tin với khách hàng, đối tác và cộng đồng, từ đó đóng góp vào sự phát triển bền vững thay vì chỉ chạy theo lợi nhuận ngắn hạn.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo quan điểm về đạo đức kinh doanh, mối quan hệ giữa đạo đức xã hội và đạo đức kinh doanh được hiểu như thế nào là chính xác nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đạo đức kinh doanh hoàn toàn tách biệt với đạo đức xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Đạo đức kinh doanh là một bộ phận cấu thành và chịu ảnh hưởng bởi các giá trị của đạo đức xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Đạo đức kinh doanh và đạo đức xã hội không có bất kỳ mối liên hệ nào."
+        },
+        {
+          "label": "D",
+          "content": "Đạo đức xã hội chỉ mang tính hình thức, không áp dụng trong môi trường kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh không tồn tại biệt lập mà được xây dựng trên nền tảng các giá trị đạo đức xã hội, vì doanh nghiệp là một thực thể hoạt động trong lòng xã hội.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự thay đổi của phương thức sản xuất hiện đại (công nghiệp hóa, chuyên môn hóa cao) đã tác động như thế nào đến đạo đức kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm cho đạo đức kinh doanh trở nên ít quan trọng hơn do máy móc thay thế con người."
+        },
+        {
+          "label": "B",
+          "content": "Không làm thay đổi bản chất mối quan hệ giữa con người trong kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Làm thay đổi bản chất các mối quan hệ con người trong kinh doanh, đòi hỏi các tiêu chuẩn đạo đức phải phù hợp với tính chất phức tạp và xã hội hóa cao."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào tối ưu hóa công nghệ, bỏ qua các vấn đề về hành vi đạo đức."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Việc ứng dụng kỹ thuật và phương tiện sản xuất mới tạo ra tính chuyên môn hóa và xã hội hóa cao, điều này làm thay đổi bản chất các mối quan hệ trong kinh doanh, đòi hỏi doanh nghiệp phải cập nhật các chuẩn mực đạo đức để quản lý các mối quan hệ phức tạp đó.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "46973f7b-3634-4a66-9d13-c950c2c4a963",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:15:31.324277Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

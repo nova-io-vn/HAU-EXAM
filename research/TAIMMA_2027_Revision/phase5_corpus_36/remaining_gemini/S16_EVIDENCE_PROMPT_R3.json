@@ -1,0 +1,136 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nít sự lựa chọn, và nếu có, các kênh tiêu thụ. Nhƣng khách hàng chỉ có thể mua từ các kênh đã chấp nhận truyền thống, hoặc trung gian tất yếu sẽ không đảm nhận các sản phẩm của ngƣời quản lý. Do tính mong đợi của khách hàng và tính toàn vẹn của các sản phẩm công nghiệp, nên có sự nhấn mạnh tới việc bán hàng, dịch vụ và hỗ trợ kỹ thuật ở các kênh công nghiệp hơn là các kênh tiêu dùng. Mặc dù thực chất, ngƣời trung gian trong thị trƣờng tiêu dùng thì bền\n\n140 Hình 4.2: Cơ cấu của kênh tiêu thụ trong thị công nghiệp Hoa Kỳ Kênh phân phối Phần trăm đơn vị bán ra Nhà sản xuất – Nhà phân phối – Khách hàng 48,7% Nhà sản xuất – MR - Nhà phân phối – Khách hàng 16,8% Nhà sản xuất – Khách hàng 12,7% Nhà sản xuất – Chi nhánh bán hàng – Khách hàng 9,6% Nhà sản xuất – Chi nhánh bán hàng - Nhà phân"
+  },
+  "contextTokens": 256,
+  "contextSha256": "a6c3d9498eb653e0be1d3d4584c385cf958007603537e685d631c0275be41313",
+  "passages": [
+    {
+      "id": 24,
+      "page": 138
+    },
+    {
+      "id": 35,
+      "page": 140
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:55:50.434841+00:00",
+  "jobId": "5a7e0edd-468c-4ab4-bc04-46783f766854",
+  "result": [
+    {
+      "question": "Trong thị trường công nghiệp tại Hoa Kỳ, mô hình kênh phân phối nào chiếm tỷ trọng lớn nhất về đơn vị bán ra theo dữ liệu được cung cấp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất – Khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất – Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất – Chi nhánh bán hàng – Khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất – MR - Nhà phân phối – Khách hàng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Dựa trên số liệu thống kê trong Hình 4.2 của học liệu, mô hình 'Nhà sản xuất – Nhà phân phối – Khách hàng' chiếm tỷ lệ cao nhất với 48,7%. Trích dẫn: 'Nhà sản xuất – Nhà phân phối – Khách hàng 48,7%'. Mối liên hệ này cho thấy các trung gian thương mại (nhà phân phối) đóng vai trò then chốt trong kênh phân phối công nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao các kênh phân phối trong thị trường công nghiệp lại nhấn mạnh vào việc bán hàng, dịch vụ và hỗ trợ kỹ thuật nhiều hơn so với các kênh tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do khách hàng tiêu dùng đòi hỏi sự lựa chọn đa dạng hơn."
+        },
+        {
+          "label": "B",
+          "content": "Do các nhà trung gian trong thị trường công nghiệp không có khả năng bán hàng."
+        },
+        {
+          "label": "C",
+          "content": "Do tính mong đợi của khách hàng và tính toàn vẹn của các sản phẩm công nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Do chi phí vận chuyển sản phẩm công nghiệp cao hơn sản phẩm tiêu dùng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Học liệu chỉ rõ lý do tập trung vào dịch vụ kỹ thuật xuất phát từ đặc thù sản phẩm. Trích dẫn: 'Do tính mong đợi của khách hàng và tính toàn vẹn của các sản phẩm công nghiệp, nên có sự nhấn mạnh tới việc bán hàng, dịch vụ và hỗ trợ kỹ thuật ở các kênh công nghiệp hơn là các kênh tiêu dùng'. Điều này giải thích tại sao vai trò hỗ trợ sau bán hàng là bắt buộc trong môi trường công nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Mô hình kênh phân phối 'Nhà sản xuất – Khách hàng' (bán hàng trực tiếp) trong thị trường công nghiệp chiếm bao nhiêu phần trăm theo số liệu được cung cấp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "48,7%"
+        },
+        {
+          "label": "B",
+          "content": "16,8%"
+        },
+        {
+          "label": "C",
+          "content": "12,7%"
+        },
+        {
+          "label": "D",
+          "content": "9,6%"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Dựa vào bảng số liệu về cơ cấu kênh tiêu thụ trong thị trường công nghiệp Hoa Kỳ, kênh bán hàng trực tiếp (Nhà sản xuất – Khách hàng) chiếm 12,7%. Trích dẫn: 'Nhà sản xuất – Khách hàng 12,7%'. Kết quả này cho thấy dù quan trọng, nhưng kênh phân phối trực tiếp không chiếm ưu thế tuyệt đối bằng các kênh có sự tham gia của trung gian.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5a7e0edd-468c-4ab4-bc04-46783f766854",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:55:54.146211Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

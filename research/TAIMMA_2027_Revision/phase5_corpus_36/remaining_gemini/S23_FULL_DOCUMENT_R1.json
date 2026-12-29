@@ -1,0 +1,128 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:45:44.854826+00:00",
+  "jobId": "3cfc3701-9178-4720-874c-b96715051786",
+  "result": [
+    {
+      "question": "Dữ liệu (Data) và Thông tin (Information) khác nhau cơ bản ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu là kết quả đã qua xử lý, còn thông tin là những dữ kiện thô chưa được xử lý."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu là những sự kiện thô chưa qua xử lý, còn thông tin là dữ liệu đã được tổ chức có ý nghĩa để phục vụ ra quyết định."
+        },
+        {
+          "label": "C",
+          "content": "Dữ liệu và thông tin là hai khái niệm đồng nhất, không có sự khác biệt về giá trị sử dụng."
+        },
+        {
+          "label": "D",
+          "content": "Dữ liệu chỉ tồn tại ở dạng văn bản, còn thông tin chỉ tồn tại ở dạng số."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Theo tài liệu, Dữ liệu là các sự kiện hoặc quan sát thô. Khi các dữ liệu này được tổ chức, sắp xếp theo một cách có nghĩa thì chúng trở thành thông tin, có giá trị sử dụng cho việc ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Thành phần nào sau đây KHÔNG phải là một trong những bộ phận cấu thành cơ bản của một hệ thống thông tin?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu vào (Input)"
+        },
+        {
+          "label": "B",
+          "content": "Xử lý (Processing)"
+        },
+        {
+          "label": "C",
+          "content": "Đầu ra (Output)"
+        },
+        {
+          "label": "D",
+          "content": "Cơ sở hạ tầng phần cứng của đối thủ cạnh tranh"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Các yếu tố cấu thành một hệ thống thông tin bao gồm: Đầu vào, Xử lý, Đầu ra và Thông tin phản hồi. Cơ sở hạ tầng của đối thủ không phải là thành phần cấu thành nội bộ của một hệ thống thông tin.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ thống thông tin quản lý (MIS) được định nghĩa như thế nào trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là hệ thống chỉ bao gồm các thiết bị máy tính để thực hiện tính toán số liệu kế toán."
+        },
+        {
+          "label": "B",
+          "content": "Là hệ thống tích hợp con người, thủ tục, CSDL và thiết bị để cung cấp thông tin có ích cho nhà quản lý."
+        },
+        {
+          "label": "C",
+          "content": "Là hệ thống chỉ dành riêng cho bộ phận kỹ thuật để lập trình phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Là hệ thống chỉ dùng để lưu trữ dữ liệu lịch sử mà không cần xử lý."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Tài liệu xác định Hệ thống thông tin quản lý (MIS) là hệ thống tích hợp các yếu tố con người, các thủ tục, các CSDL và các thiết bị được sử dụng để cung cấp những thông tin có ích cho các nhà quản lý và ra quyết định.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3cfc3701-9178-4720-874c-b96715051786",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 403043,
+    "contextCharacters": 403043,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 403043
+      }
+    ],
+    "createdAt": "2026-12-29T04:45:46.443386Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

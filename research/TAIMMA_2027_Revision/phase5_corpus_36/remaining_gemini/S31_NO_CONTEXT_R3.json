@@ -1,0 +1,121 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:28:44.760280+00:00",
+  "jobId": "905b1808-7ab9-4daf-aa5a-9921391b3aa1",
+  "result": [
+    {
+      "question": "Trong huấn luyện thể thao, đâu là phát biểu chính xác nhất về mối quan hệ giữa khối lượng và cường độ vận động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là chỉ số đo lường độ khó hoặc sự căng thẳng của bài tập lên cơ thể."
+        },
+        {
+          "label": "B",
+          "content": "Cường độ vận động thể hiện quy mô tổng thể của công việc như thời gian, quãng đường hoặc số lần lặp lại."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động phản ánh tổng quy mô công việc, trong khi cường độ vận động phản ánh mức độ căng thẳng của công việc đó."
+        },
+        {
+          "label": "D",
+          "content": "Cường độ và khối lượng vận động luôn tỉ lệ thuận với nhau trong mọi giai đoạn của giáo án huấn luyện."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Khối lượng vận động (volume) liên quan đến tổng lượng công việc (ví dụ: tổng quãng đường chạy, tổng số hiệp), trong khi cường độ vận động (intensity) liên quan đến mức độ khó hoặc nhịp độ thực hiện (ví dụ: tốc độ chạy, % nhịp tim tối đa).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi muốn tăng cường độ vận động cho một vận động viên đang thực hiện bài tập chạy bền 5km, huấn luyện viên nên thực hiện hành động nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng quãng đường chạy lên 7km."
+        },
+        {
+          "label": "B",
+          "content": "Giảm thời gian hoàn thành quãng đường 5km đó."
+        },
+        {
+          "label": "C",
+          "content": "Tăng số lần lặp lại bài tập 5km trong một buổi tập."
+        },
+        {
+          "label": "D",
+          "content": "Kéo dài thời gian nghỉ giữa các hiệp tập."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Tăng cường độ có nghĩa là tăng mức độ nỗ lực hoặc tốc độ thực hiện. Giảm thời gian hoàn thành một quãng đường cố định buộc cơ thể phải làm việc với tốc độ nhanh hơn, tức là cường độ cao hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra đối với khối lượng vận động nếu một vận động viên nâng mức tạ từ 50kg lên 70kg nhưng vẫn giữ nguyên số lần lặp lại (reps) và số hiệp (sets)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động tăng lên."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động giảm xuống."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động không thay đổi, chỉ có cường độ tăng lên."
+        },
+        {
+          "label": "D",
+          "content": "Cả khối lượng và cường độ đều không thay đổi."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Trong thể hình/cử tạ, khối lượng vận động thường được tính bằng tổng trọng lượng nâng (sets x reps x weight). Khi tăng trọng lượng tạ (weight) mà giữ nguyên số hiệp và lần lặp, tổng khối lượng công việc (khối lượng vận động) thực tế đã tăng lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "905b1808-7ab9-4daf-aa5a-9921391b3aa1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:28:44.907418Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a495f318-6b40-4646-be3e-a877fd5c4f88",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChính lao động hao phí để tạo ra hàng hóa là cơ sở chung của việc trao đổi và nó tạo thành giá trị của hàng hóa. Như vậy, giá trị của hàng hóa là lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa. Còn giá trị trao đổi mà chúng ta đề cập ở trên, chẳng qua chỉ là hình thức biểu hiện ra bên ngoài của giá trị, giá trị là nội dung, là cơ sở của giá trị trao đổi. Đồng thời, giá trị biểu hiện mối quan hệ giữa những\n\nhay dịch vụ của giáo viên, bác sĩ và nghệ sĩ... Hàng hóa có hai thuộc tính: giá trị sử dụng và giá trị. a) Giá trị sử dụng của hàng hóa Giá trị sử dụng của hàng hóa là công dụng của hàng hóa thoả mãn nhu cầu nào đó của con người. Bất cứ hàng hóa nào cũng có một hay một số công dụng nhất định. Chính công dụng đó (tính có ích đó) làm cho hàng hóa có giá trị sử dụng. Ví dụ, công dụng của gạo là để ăn, vậy giá trị sử dụng"
+  },
+  "contextTokens": 231,
+  "contextSha256": "466d37543d1dbe623261aece991306e47b9e18abbfd6281435918ac4ac81a7ba",
+  "passages": [
+    {
+      "id": 24,
+      "page": 38
+    },
+    {
+      "id": 17,
+      "page": 37
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:50:42.337115+00:00",
+  "jobId": "85a7386c-bcdb-4a38-932f-20677da14b11",
+  "result": [
+    {
+      "question": "Theo quan điểm của kinh tế chính trị Mác - Lênin, yếu tố nào là cơ sở chung của việc trao đổi hàng hóa và tạo thành giá trị của hàng hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Công dụng của sản phẩm"
+        },
+        {
+          "label": "B",
+          "content": "Lao động hao phí của người sản xuất"
+        },
+        {
+          "label": "C",
+          "content": "Hình thức biểu hiện bên ngoài"
+        },
+        {
+          "label": "D",
+          "content": "Nhu cầu của người tiêu dùng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Theo học liệu, chính lao động hao phí để tạo ra hàng hóa là cơ sở chung của việc trao đổi và nó tạo thành giá trị của hàng hóa. Giá trị chính là lao động xã hội của người sản xuất kết tinh trong hàng hóa đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Thuộc tính nào dưới đây được định nghĩa là công dụng của hàng hóa nhằm thỏa mãn nhu cầu nhất định của con người?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giá trị"
+        },
+        {
+          "label": "B",
+          "content": "Giá trị trao đổi"
+        },
+        {
+          "label": "C",
+          "content": "Giá trị sử dụng"
+        },
+        {
+          "label": "D",
+          "content": "Giá cả thị trường"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Giá trị sử dụng của hàng hóa là công dụng của hàng hóa có khả năng thỏa mãn nhu cầu nào đó của con người, đây là tính có ích của hàng hóa.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa 'giá trị' và 'giá trị trao đổi' của hàng hóa được hiểu như thế nào là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giá trị trao đổi là nội dung, còn giá trị là hình thức biểu hiện"
+        },
+        {
+          "label": "B",
+          "content": "Giá trị là hình thức biểu hiện bên ngoài của giá trị trao đổi"
+        },
+        {
+          "label": "C",
+          "content": "Giá trị là nội dung, là cơ sở của giá trị trao đổi"
+        },
+        {
+          "label": "D",
+          "content": "Giá trị và giá trị trao đổi là hai khái niệm hoàn toàn độc lập"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Trong kinh tế chính trị, giá trị trao đổi chỉ là hình thức biểu hiện ra bên ngoài của giá trị. Giá trị đóng vai trò là nội dung và là cơ sở bên trong của giá trị trao đổi.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "85a7386c-bcdb-4a38-932f-20677da14b11",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 464960,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:50:44.544593Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -63,14 +63,42 @@ public class AiJobService {
 
     @Transactional
     public AiJob cancel(UUID id) {
-        var job = jobs.findById(id).orElseThrow(() -> new NotFoundException("AI job not found"));
+        var job = forAdmin(id);
         job.cancel(Instant.now(clock));
         return jobs.save(job);
     }
 
     @Transactional
+    public AiJob pause(UUID id) {
+        var job = forAdmin(id);
+        job.pause(Instant.now(clock));
+        return jobs.save(job);
+    }
+
+    @Transactional
+    public AiJob resume(UUID id, UUID correlation) {
+        var job = forAdmin(id);
+        job.resume(Instant.now(clock));
+        var saved = jobs.save(job);
+        events.requested(saved, correlation);
+        return saved;
+    }
+
+    @Transactional
+    public void delete(UUID id) {
+        var job = forAdmin(id);
+        if (!Set.of(JobStatus.PAUSED, JobStatus.CANCELLED, JobStatus.FAILED, JobStatus.RETRIED).contains(job.status()))
+            throw new InvalidJobTransitionException("Only paused, cancelled or unsuccessful jobs can be deleted");
+        jobs.delete(id);
+    }
+
+    private AiJob forAdmin(UUID id) {
+        return jobs.lockForAdmin(id).orElseThrow(() -> new NotFoundException("AI job not found"));
+    }
+
+    @Transactional
     public AiJob retry(UUID id, UUID correlation) {
-        var previous = jobs.findById(id).orElseThrow(() -> new NotFoundException("AI job not found"));
+        var previous = forAdmin(id);
         previous.markRetried(Instant.now(clock));
         jobs.save(previous);
         var retried = jobs.save(AiJob.pending(UUID.randomUUID(), previous.requestedBy(), previous.documentId(),

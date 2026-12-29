@@ -1,0 +1,128 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:24:54.021602+00:00",
+  "jobId": "8ec16cbe-6f51-4c5b-a171-91b7158db657",
+  "result": [
+    {
+      "question": "Trong mô hình bảo mật ứng dụng web, lớp bảo mật máy chủ (Host security) bao gồm những công việc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc quản lý quyền truy cập của người dùng trên trang web."
+        },
+        {
+          "label": "B",
+          "content": "Bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ trong hệ thống."
+        },
+        {
+          "label": "C",
+          "content": "Chủ yếu thiết lập tường lửa (Firewall) để ngăn chặn các cuộc tấn công từ bên ngoài mạng."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ thực hiện việc mã hóa toàn bộ dữ liệu lưu trữ trên đĩa cứng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo chương 1.2.2, lớp bảo mật máy chủ (Host) có nhiệm vụ đảm bảo an toàn cho các thành phần nền tảng trong hệ thống, bao gồm bảo mật hệ điều hành, bảo mật cơ sở dữ liệu và bảo mật các phần mềm, dịch vụ đang chạy trên máy chủ đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc kiểm tra dữ liệu đầu vào (Input validation) phải được thực hiện trên máy chủ (server-side) thay vì chỉ thực hiện trên máy khách (client-side)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì việc kiểm tra trên máy khách làm chậm tốc độ hiển thị trang web."
+        },
+        {
+          "label": "B",
+          "content": "Vì máy khách không đủ khả năng tính toán để xử lý các thuật toán kiểm tra phức tạp."
+        },
+        {
+          "label": "C",
+          "content": "Vì kẻ tấn công có thể vô hiệu hóa JavaScript trên trình duyệt hoặc gửi yêu cầu trực tiếp đến máy chủ, qua mặt các bộ lọc phía máy khách."
+        },
+        {
+          "label": "D",
+          "content": "Vì kiểm tra trên máy chủ giúp tiết kiệm băng thông mạng cho người dùng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo mục 1.4.1, việc chỉ kiểm tra dữ liệu đầu vào trên máy khách (như dùng JavaScript) không đảm bảo an toàn vì kẻ tấn công có thể tắt JavaScript hoặc dùng công cụ riêng để tạo yêu cầu, nên bắt buộc phải kiểm tra dữ liệu đầu vào trên máy chủ.",
+      "language": "VI"
+    },
+    {
+      "question": "Để bảo mật phiên làm việc (Session management) trong ứng dụng web, biện pháp nào sau đây là KHÔNG phù hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng token phiên (Session ID) được tạo ra ngẫu nhiên và có độ dài lớn."
+        },
+        {
+          "label": "B",
+          "content": "Đưa trực tiếp token phiên vào URL của trang web để máy chủ dễ dàng nhận diện."
+        },
+        {
+          "label": "C",
+          "content": "Mã hóa nội dung của các cookie dùng cho xác thực phiên làm việc."
+        },
+        {
+          "label": "D",
+          "content": "Cấu hình thời gian hết hạn (timeout) cho phiên làm việc sau một khoảng thời gian không có hoạt động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo mục 3.2.2.3, không nên đưa token phiên vào URL vì nó dễ bị đánh cắp qua log hoặc các kỹ thuật khác. Thay vào đó, cần dùng cookie hoặc các cơ chế bảo mật phiên chuyên dụng và đảm bảo truyền tải qua HTTPS.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8ec16cbe-6f51-4c5b-a171-91b7158db657",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 303003,
+    "contextCharacters": 303003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 303003
+      }
+    ],
+    "createdAt": "2026-12-29T08:24:55.461308Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,128 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:13:03.132366+00:00",
+  "jobId": "5e139694-a990-4bd6-80af-05f76be54b8c",
+  "result": [
+    {
+      "question": "Trong mô hình bảo mật ứng dụng web, lớp bảo mật nào chịu trách nhiệm trực tiếp về việc kiểm tra dữ liệu đầu vào và quản lý quyền truy cập của người dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lớp bảo mật mạng (Network Layer)"
+        },
+        {
+          "label": "B",
+          "content": "Lớp bảo mật ứng dụng (Application Layer)"
+        },
+        {
+          "label": "C",
+          "content": "Lớp bảo mật máy chủ (Host Layer)"
+        },
+        {
+          "label": "D",
+          "content": "Lớp bảo mật cơ sở dữ liệu (Database Layer)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo tài liệu, lớp bảo mật ứng dụng có trách nhiệm đảm bảo an toàn cho người dùng và dữ liệu thông qua các công việc như xác thực, trao quyền, kiểm tra dữ liệu đầu vào và quản lý phiên làm việc.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi triển khai ứng dụng web, đâu là một trong những biện pháp bảo mật quan trọng nhất tại lớp máy chủ web (Host security)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn sử dụng tài khoản quản trị mặc định để dễ quản lý."
+        },
+        {
+          "label": "B",
+          "content": "Cho phép liệt kê nội dung thư mục để người dùng dễ tìm kiếm file."
+        },
+        {
+          "label": "C",
+          "content": "Vô hiệu hóa các tính năng và các cổng dịch vụ không cần thiết."
+        },
+        {
+          "label": "D",
+          "content": "Cấp quyền thực hiện (execute) cho tất cả các thư mục lưu file tải lên."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Bảo mật máy chủ web yêu cầu việc gia cố (hardening) bằng cách loại bỏ các thành phần không cần thiết, đổi mật khẩu quản trị và vô hiệu hóa các tính năng dư thừa để giảm bề mặt tấn công.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc kiểm tra dữ liệu đầu vào chỉ thực hiện ở phía máy khách (Client-side) là chưa đủ an toàn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì máy khách có hiệu năng cao hơn máy chủ."
+        },
+        {
+          "label": "B",
+          "content": "Vì tin tặc có thể dễ dàng vô hiệu hóa hoặc bỏ qua các bộ kiểm tra trên trình duyệt."
+        },
+        {
+          "label": "C",
+          "content": "Vì kiểm tra ở máy khách làm giảm tốc độ truyền tải dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Vì máy chủ không có khả năng kiểm tra dữ liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Tài liệu nhấn mạnh việc chỉ kiểm tra dữ liệu đầu vào trên máy khách (như sử dụng JavaScript) không đảm bảo an toàn vì tin tặc có thể tắt JavaScript hoặc gửi dữ liệu trực tiếp đến máy chủ bằng các công cụ riêng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5e139694-a990-4bd6-80af-05f76be54b8c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 303003,
+    "contextCharacters": 303003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 303003
+      }
+    ],
+    "createdAt": "2026-12-29T05:13:04.495402Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,115 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:37:23.218666+00:00",
+  "jobId": "443fdca6-a8b5-480c-a558-dcb50d6599c6",
+  "result": [
+    {
+      "question": "Ảnh hưởng chính của việc tăng chiều dài cửa sổ trong phân tích phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng độ phân giải tần số, giúp phân biệt các thành phần phổ gần nhau rõ hơn."
+        },
+        {
+          "label": "B",
+          "content": "Giảm độ phân giải tần số, làm mất chi tiết phổ."
+        },
+        {
+          "label": "C",
+          "content": "Tăng độ phân giải thời gian, giúp theo dõi biến đổi nhanh của tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Không ảnh hưởng đến độ phân giải tần số hay thời gian."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tăng chiều dài cửa sổ, độ phân giải tần số được cải thiện do cửa sổ dài hơn cho phép phân tích phổ với bước tần số nhỏ hơn, giúp phân biệt các thành phần phổ gần nhau rõ ràng hơn. Tuy nhiên, điều này làm giảm độ phân giải thời gian."
+    },
+    {
+      "question": "Khi giảm chiều dài cửa sổ trong phân tích phổ tiếng nói, điều gì sẽ xảy ra với lược đồ phổ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số tăng, các đỉnh phổ rõ ràng hơn."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian tăng, nhưng độ phân giải tần số giảm."
+        },
+        {
+          "label": "C",
+          "content": "Cả độ phân giải tần số và thời gian đều tăng."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự thay đổi đáng kể nào."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Giảm chiều dài cửa sổ giúp tăng độ phân giải thời gian, tức là có thể theo dõi biến đổi nhanh của tín hiệu, nhưng đồng thời làm giảm độ phân giải tần số, khiến các đỉnh phổ trở nên kém rõ ràng hơn."
+    },
+    {
+      "question": "Tại sao việc lựa chọn chiều dài cửa sổ phù hợp lại quan trọng trong phân tích phổ tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để cân bằng giữa độ phân giải thời gian và tần số, phù hợp với đặc điểm tín hiệu."
+        },
+        {
+          "label": "B",
+          "content": "Để đảm bảo tín hiệu không bị méo dạng khi phân tích."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng cường biên độ của các thành phần phổ."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm thiểu nhiễu tạp trong tín hiệu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chiều dài cửa sổ ảnh hưởng trực tiếp đến độ phân giải thời gian và tần số trong phân tích phổ. Việc lựa chọn chiều dài cửa sổ phù hợp giúp cân bằng giữa hai yếu tố này, từ đó phân tích tín hiệu tiếng nói hiệu quả hơn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "443fdca6-a8b5-480c-a558-dcb50d6599c6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:37:23.064366Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

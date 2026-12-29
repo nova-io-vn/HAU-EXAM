@@ -1,0 +1,121 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:42:07.066359+00:00",
+  "jobId": "b873cefd-ae0f-4915-8e92-81ff0b44ba53",
+  "result": [
+    {
+      "question": "Trong kiến trúc kho dữ liệu, mô hình nào tập trung vào việc lưu trữ dữ liệu chi tiết cho từng bộ phận nghiệp vụ cụ thể (ví dụ: tài chính, nhân sự) thay vì toàn bộ doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mô hình kho dữ liệu tập trung (Enterprise Data Warehouse)"
+        },
+        {
+          "label": "B",
+          "content": "Mô hình Data Mart"
+        },
+        {
+          "label": "C",
+          "content": "Mô hình dữ liệu ảo (Virtual Data Warehouse)"
+        },
+        {
+          "label": "D",
+          "content": "Mô hình phân tán (Distributed Data Warehouse)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Data Mart là một tập hợp con của kho dữ liệu, được thiết kế cho các bộ phận hoặc nhu cầu nghiệp vụ cụ thể để hỗ trợ việc truy vấn và phân tích dữ liệu nhanh chóng hơn so với kho dữ liệu doanh nghiệp tổng quát.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò chính của hệ thống OLAP (Online Analytical Processing) trong kho dữ liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện các giao dịch ghi dữ liệu hàng ngày (nhập, xuất, sửa, xóa)"
+        },
+        {
+          "label": "B",
+          "content": "Lưu trữ dữ liệu thô từ các nguồn hệ thống vận hành"
+        },
+        {
+          "label": "C",
+          "content": "Hỗ trợ phân tích đa chiều để ra quyết định kinh doanh"
+        },
+        {
+          "label": "D",
+          "content": "Đóng vai trò là công cụ bảo mật dữ liệu cho người dùng cuối"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "OLAP được thiết kế để hỗ trợ việc phân tích dữ liệu phức tạp, cho phép người dùng thực hiện các thao tác như drill-down, slice-and-dice trên các khối dữ liệu đa chiều để rút ra thông tin hỗ trợ ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Mô hình kho dữ liệu ảo (Virtual Data Warehouse) khác biệt như thế nào so với mô hình kho dữ liệu vật lý truyền thống?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nó đòi hỏi dung lượng lưu trữ lớn hơn nhiều so với kho dữ liệu vật lý"
+        },
+        {
+          "label": "B",
+          "content": "Nó không lưu trữ dữ liệu tại chỗ mà truy vấn trực tiếp từ các hệ thống vận hành khi cần"
+        },
+        {
+          "label": "C",
+          "content": "Nó chỉ hỗ trợ phân tích dữ liệu lịch sử đã được làm sạch"
+        },
+        {
+          "label": "D",
+          "content": "Nó yêu cầu ETL (Extract, Transform, Load) phức tạp nhất trong các loại mô hình"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Kho dữ liệu ảo không tạo ra kho lưu trữ tập trung riêng biệt mà sử dụng các công nghệ trung gian để truy xuất dữ liệu trực tiếp từ các nguồn dữ liệu vận hành hiện có, giúp tiết kiệm dung lượng lưu trữ nhưng có thể làm chậm hiệu suất hệ thống nguồn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b873cefd-ae0f-4915-8e92-81ff0b44ba53",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:42:07.195842Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

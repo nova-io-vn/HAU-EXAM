@@ -1,0 +1,130 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nTrở thành nhân tố hàng đầu đưa cách mạng Việt Nam đến thắng lợi."
+  },
+  "contextTokens": 42,
+  "contextSha256": "a916d5c4b657d457e339cbbf03b1d2fa837dac3f38e2f5c96a377abc52d280e8",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 8,
+      "paragraph": 87
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:58:59.219247+00:00",
+  "jobId": "988a7414-0b10-4477-a27c-d6b3ca05e746",
+  "result": [
+    {
+      "question": "Ý nghĩa quan trọng nhất của Cương lĩnh chính trị đầu tiên trong cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ánh quy luật khách quan của xã hội Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra một hệ thống giáo dục mới."
+        },
+        {
+          "label": "C",
+          "content": "Thành lập chính phủ lâm thời."
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng quân đội chính quy."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên là lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh phản ánh đúng quy luật khách quan của xã hội, giúp định hướng rõ ràng cho phong trào cách mạng."
+    },
+    {
+      "question": "Cương lĩnh chính trị đầu tiên đã trở thành nhân tố hàng đầu trong việc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đưa cách mạng Việt Nam đến thắng lợi."
+        },
+        {
+          "label": "B",
+          "content": "Phát triển kinh tế thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Thiết lập quan hệ ngoại giao với các nước."
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng hệ thống pháp luật mới."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên trở thành nhân tố hàng đầu giúp cách mạng Việt Nam đạt được thắng lợi bằng cách xác định rõ mục tiêu và phương hướng cách mạng."
+    },
+    {
+      "question": "Điểm mới nổi bật của Cương lĩnh chính trị đầu tiên so với các văn kiện trước đó là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ánh quy luật khách quan của xã hội Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Đề xuất kế hoạch phát triển công nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Khẳng định vai trò của quân đội trong cách mạng."
+        },
+        {
+          "label": "D",
+          "content": "Xác định hình thức chính quyền mới."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên nổi bật ở chỗ lần đầu tiên phản ánh đúng quy luật khách quan của xã hội Việt Nam, tạo cơ sở khoa học cho cách mạng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "988a7414-0b10-4477-a27c-d6b3ca05e746",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:59:07.415825Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

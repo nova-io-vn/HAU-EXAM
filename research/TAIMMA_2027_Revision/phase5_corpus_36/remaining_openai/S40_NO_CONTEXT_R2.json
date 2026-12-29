@@ -1,0 +1,115 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:49:57.287386+00:00",
+  "jobId": "96afdccf-00ff-44dc-9f36-8f2d0b46e722",
+  "result": [
+    {
+      "question": "Phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing tập trung vào một nhóm khách hàng duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Marketing với các chiến lược khác nhau cho từng phân khúc thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Marketing không phân biệt đối tượng khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Marketing chỉ tập trung vào sản phẩm duy nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương thức marketing phân biệt là chiến lược doanh nghiệp áp dụng các chiến lược marketing khác nhau cho từng phân khúc thị trường nhằm đáp ứng nhu cầu đa dạng của khách hàng."
+    },
+    {
+      "question": "Ưu điểm chính của phương thức marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiết kiệm chi phí quảng cáo tối đa."
+        },
+        {
+          "label": "B",
+          "content": "Tăng khả năng đáp ứng nhu cầu đa dạng của khách hàng."
+        },
+        {
+          "label": "C",
+          "content": "Giảm thiểu rủi ro khi chỉ tập trung vào một thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Đơn giản hóa quy trình sản xuất và phân phối."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Marketing phân biệt giúp doanh nghiệp thiết kế sản phẩm và chiến lược phù hợp với từng nhóm khách hàng, từ đó tăng khả năng thỏa mãn nhu cầu đa dạng và nâng cao hiệu quả kinh doanh."
+    },
+    {
+      "question": "Trong phương thức marketing phân biệt, doanh nghiệp cần làm gì để thành công?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không cần nghiên cứu thị trường kỹ lưỡng."
+        },
+        {
+          "label": "B",
+          "content": "Phát triển sản phẩm giống nhau cho tất cả các phân khúc."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích và lựa chọn các phân khúc thị trường phù hợp để áp dụng chiến lược riêng biệt."
+        },
+        {
+          "label": "D",
+          "content": "Tập trung hoàn toàn vào một phân khúc duy nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Để áp dụng marketing phân biệt hiệu quả, doanh nghiệp cần phân tích kỹ các phân khúc thị trường và lựa chọn những phân khúc phù hợp để phát triển chiến lược riêng biệt, đáp ứng tốt nhu cầu từng nhóm khách hàng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "96afdccf-00ff-44dc-9f36-8f2d0b46e722",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:49:57.296529Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

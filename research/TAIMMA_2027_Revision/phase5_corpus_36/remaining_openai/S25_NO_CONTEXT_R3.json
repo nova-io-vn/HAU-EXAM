@@ -1,0 +1,115 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:09:38.060473+00:00",
+  "jobId": "f9c01d75-e456-4ab4-967a-9ad205b8155b",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại điện áp của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "A = -Rf / Rin"
+        },
+        {
+          "label": "B",
+          "content": "A = Rin / Rf"
+        },
+        {
+          "label": "C",
+          "content": "A = Rf + Rin"
+        },
+        {
+          "label": "D",
+          "content": "A = Rf - Rin"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong mạch khuếch đại đảo dùng hồi tiếp âm, hệ số khuếch đại điện áp được tính bằng tỉ số giữa điện trở hồi tiếp (Rf) và điện trở đầu vào (Rin) với dấu âm thể hiện sự đảo pha của tín hiệu đầu ra so với đầu vào."
+    },
+    {
+      "question": "Nếu tăng điện trở hồi tiếp Rf trong mạch khuếch đại đảo dùng hồi tiếp âm, điều gì sẽ xảy ra với hệ số khuếch đại điện áp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại giảm"
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại không đổi"
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại tăng"
+        },
+        {
+          "label": "D",
+          "content": "Hệ số khuếch đại bằng 0"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ số khuếch đại điện áp của mạch khuếch đại đảo là A = -Rf / Rin, do đó khi tăng Rf thì tỉ số này tăng lên, làm hệ số khuếch đại tăng theo."
+    },
+    {
+      "question": "Trong mạch khuếch đại đảo dùng hồi tiếp âm, nếu điện trở đầu vào Rin tăng lên thì hệ số khuếch đại điện áp sẽ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại tăng"
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại giảm"
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại không đổi"
+        },
+        {
+          "label": "D",
+          "content": "Hệ số khuếch đại trở thành dương"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Vì hệ số khuếch đại điện áp A = -Rf / Rin, khi Rin tăng thì tỉ số Rf / Rin giảm, dẫn đến hệ số khuếch đại giảm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f9c01d75-e456-4ab4-967a-9ad205b8155b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:11:59.281527Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

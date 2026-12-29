@@ -1,0 +1,20 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 17,
+      "page": 12
+    },
+    {
+      "id": 20,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có độ phức tạp là O(g(x) thì độ phức tạp của fn(x) là O(gn(x)). Trong đó: fn(x) = f(x).f(x)….f(x). //n lần f(x). gn(x) = g(x).g(x)…g(x).//n lần g(x) Chứng minh. Thật vậy theo giả thiết f(x) là O(g(x)) nên tồn tại hằng số C và k sao cho với mọi x>k thì\n\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo",
+  "contextSha256": "91b2e0c2b50f1327d6abce768263cc4e2b05bc55259381db782f81582689f0fa",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

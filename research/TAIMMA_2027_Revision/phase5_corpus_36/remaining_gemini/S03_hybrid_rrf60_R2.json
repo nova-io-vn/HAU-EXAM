@@ -1,0 +1,136 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây chúng ta sẽ nghiên cứu những đặc trƣng cơ bản của dao động và sóng. A. DAO ĐỘNG 1. 1. DAO ĐỘNG CƠ 1. 1. 1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ\n\n1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ lệch khỏi vị trí cân bằng của vật là hàm tuần hoàn (có dạng sin hay cosin) theo thời gian. Dƣới đây ta xét một con lắc lò xo gồm một quả cầu nhỏ m có thể trƣợt không ma sát trên một thanh ngang xuyên qua tâm, đầu kia của lò xo gắn cố định (hình 1-1) Kéo vật lệch khỏi vị trí cân bằng sau đó buông tay"
+  },
+  "contextTokens": 256,
+  "contextSha256": "af6444a733ea9e36880930369bf23e16c4ffc4a015264204112095e74575ddbe",
+  "passages": [
+    {
+      "id": 3,
+      "page": 13
+    },
+    {
+      "id": 4,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:32:47.808734+00:00",
+  "jobId": "985a54df-48af-4e2c-8f2e-b0bc81df9b3b",
+  "result": [
+    {
+      "question": "Phát biểu nào sau đây là định nghĩa đúng về dao động điều hòa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là dao động có chu kỳ không đổi theo thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Là dao động mà độ lệch khỏi vị trí cân bằng của vật là một hàm tuần hoàn dạng sin hoặc cosin theo thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Là dao động mà vận tốc của vật luôn tỉ lệ thuận với li độ."
+        },
+        {
+          "label": "D",
+          "content": "Là dao động mà biên độ luôn thay đổi theo thời gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Theo định nghĩa trong tài liệu, dao động điều hòa là dao động mà độ lệch khỏi vị trí cân bằng của vật được mô tả bằng một hàm tuần hoàn có dạng sin hoặc cosin theo thời gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong hệ dao động con lắc lò xo như mô tả trong tài liệu, nếu bỏ qua ma sát, đại lượng nào sau đây đặc trưng cho khoảng cách cực đại từ vật đến vị trí cân bằng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chu kỳ dao động."
+        },
+        {
+          "label": "B",
+          "content": "Tần số góc."
+        },
+        {
+          "label": "C",
+          "content": "Biên độ dao động."
+        },
+        {
+          "label": "D",
+          "content": "Tần số dao động."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Biên độ dao động (thường ký hiệu là A) là giá trị cực đại của li độ, hay chính là khoảng cách xa nhất mà vật đạt được so với vị trí cân bằng trong quá trình dao động.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa chu kỳ (T) và tần số (f) của một dao động điều hòa được xác định bởi công thức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "T = f"
+        },
+        {
+          "label": "B",
+          "content": "T = 1/f"
+        },
+        {
+          "label": "C",
+          "content": "T = 2πf"
+        },
+        {
+          "label": "D",
+          "content": "T = f^2"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Chu kỳ T là khoảng thời gian để vật thực hiện một dao động toàn phần, còn tần số f là số dao động thực hiện được trong một đơn vị thời gian. Do đó, chúng là hai đại lượng nghịch đảo của nhau: T = 1/f.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "985a54df-48af-4e2c-8f2e-b0bc81df9b3b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:32:50.393437Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

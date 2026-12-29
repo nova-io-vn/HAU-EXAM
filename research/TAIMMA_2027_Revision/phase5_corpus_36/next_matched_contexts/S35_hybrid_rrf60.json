@@ -1,0 +1,20 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 10,
+      "page": 45
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Chương 2. Thị trường tài chính 45 2.2 CẤU TRÚC THỊ TRƯỜNG TÀI CHÍNH 2.2.1 Căn cứ vào kỳ hạn của vốn lưu chuyển trên thị trường tài chính Thị trường tài chính được phân thành hai loại thị trường cơ bản sau: 2.2.1.1 Thị trường tiền tệ (Money market) Thị trường tiền tệ là thị trường mua bán các chứng khoán nợ ngắn hạn – short-term debt securities (có thời hạn đáo hạn từ một năm trở xuống). Những người đi vay/phát hành trên thị trường này là những người đang thiếu hụt tạm thời về tiền tệ để\n\nvà nhà nước. Có thể nói, thị trường tài chính đã đem lại cho các chủ thể kinh tế có nhu cầu sử dụng vốn trong nền kinh tế, đặc biệt là các doanh nghiệp, nhà nước, cơ hội huy động vốn với quy mô lớn cùng các kỳ hạn đa dạng, từ cực ngắn (1 đêm) tới rất dài (hơn 10 năm). Thị trường tài chính tạo điều kiện cho các bên dư thừa và thiếu hụt vốn gặp gỡ trực",
+  "contextSha256": "73baa8ed70c96752feaecb8ddb6f2afcdfa058a702486fd78859956926226a68",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

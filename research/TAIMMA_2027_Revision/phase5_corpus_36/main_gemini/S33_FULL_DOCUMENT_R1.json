@@ -1,0 +1,126 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "status": "COMPLETED",
+  "jobId": "1b6519e6-dd3b-4964-8558-3f3778315023",
+  "result": [
+    {
+      "question": "Trong thống kê, thang đo nào được sử dụng để đánh số các biểu hiện cùng loại của một tiêu thức mà giữa các con số đó không có quan hệ hơn, kém?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo định danh (hay đặt tên) chỉ dùng để định danh hoặc phân loại các đối tượng, các con số gán cho các biểu hiện không có ý nghĩa về thứ tự hay độ lớn, ví dụ như mã hóa giới tính (Nam = 1, Nữ = 2).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nghiên cứu trình độ văn hóa với các cấp bậc như: Cấp 1, Cấp 2, Cấp 3, loại thang đo nào đang được sử dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo thứ bậc được sử dụng khi các biểu hiện của tiêu thức có quan hệ thứ bậc (hơn, kém), ví dụ: trình độ học vấn, xếp hạng huân chương, mức độ hài lòng.",
+      "language": "VI"
+    },
+    {
+      "question": "Loại thang đo nào có đặc điểm là thang đo khoảng cách đều nhau và có điểm '0' tuyệt đối để có thể thực hiện mọi phép tính toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có điểm gốc '0' tuyệt đối, cho phép so sánh tỷ lệ giữa các trị số và thực hiện đầy đủ các phép tính toán (cộng, trừ, nhân, chia).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1b6519e6-dd3b-4964-8558-3f3778315023",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 364510,
+    "contextCharacters": 364510,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 364510
+      }
+    ],
+    "createdAt": "2026-12-28T17:57:57.848232Z"
+  },
+  "errorCode": null
+}

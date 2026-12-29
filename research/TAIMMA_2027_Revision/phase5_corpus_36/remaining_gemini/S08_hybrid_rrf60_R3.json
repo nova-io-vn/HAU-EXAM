@@ -1,0 +1,136 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến tính thuần nhất 2.4.1. Định nghĩa hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính được gọi là thuần nhất khi tất cả các hệ số tự do bằng 0, nghĩa là hệ có dạng 11 1 12 2 1n n 21 1 22 2 2n n m1 1 m2 2 mn n a x\n\nnhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình thuần nhất, ta chỉ có hai khả năng :  Hệ có duy nhất một nghiệm (nghiệm gồm toàn số 0) mà ta gọi là nghiệm tầm thường.  Hệ có ít nhất một nghiệm không tầm thường. Khi đó hệ có vô số nghiệm. Để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp"
+  },
+  "contextTokens": 256,
+  "contextSha256": "592f6201f28e8cd341457538ac1b16aa345d55441da28c38e708c0f7b87b9348",
+  "passages": [
+    {
+      "id": 11,
+      "page": 50
+    },
+    {
+      "id": 13,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:16:27.234650+00:00",
+  "jobId": "63419101-fccd-4300-9987-b55fe15e0f1c",
+  "result": [
+    {
+      "question": "Đối với một hệ phương trình tuyến tính thuần nhất có dạng AX = 0, trong đó A là ma trận vuông cấp n, điều kiện nào sau đây đảm bảo hệ có nghiệm không tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "det(A) khác 0"
+        },
+        {
+          "label": "B",
+          "content": "det(A) bằng 0"
+        },
+        {
+          "label": "C",
+          "content": "Hạng của ma trận A bằng n"
+        },
+        {
+          "label": "D",
+          "content": "Hệ chỉ có nghiệm duy nhất là nghiệm tầm thường"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất vuông có nghiệm không tầm thường khi và chỉ khi định thức của ma trận hệ số A bằng 0. Nếu det(A) khác 0, hệ chỉ có nghiệm tầm thường (nghiệm bằng 0).",
+      "language": "VI"
+    },
+    {
+      "question": "Cho hệ phương trình tuyến tính thuần nhất AX = 0 với A là ma trận cỡ m x n. Khẳng định nào sau đây là đúng về số nghiệm của hệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ luôn luôn có vô số nghiệm"
+        },
+        {
+          "label": "B",
+          "content": "Hệ có thể vô nghiệm"
+        },
+        {
+          "label": "C",
+          "content": "Hệ luôn có ít nhất một nghiệm là nghiệm tầm thường"
+        },
+        {
+          "label": "D",
+          "content": "Nếu m < n thì hệ luôn có nghiệm duy nhất"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất luôn có nghiệm tầm thường (tất cả các ẩn bằng 0). Vì vậy, hệ không bao giờ vô nghiệm. Hệ chỉ có thể có nghiệm duy nhất (tầm thường) hoặc vô số nghiệm (nếu có nghiệm không tầm thường).",
+      "language": "VI"
+    },
+    {
+      "question": "Xét hệ phương trình tuyến tính thuần nhất AX = 0 với A là ma trận vuông cấp 3. Nếu hạng của ma trận A là 2, thì hệ có bao nhiêu nghiệm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nghiệm duy nhất"
+        },
+        {
+          "label": "B",
+          "content": "Vô số nghiệm"
+        },
+        {
+          "label": "C",
+          "content": "Vô nghiệm"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có nghiệm tầm thường"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Đối với hệ phương trình tuyến tính thuần nhất vuông cấp n, nếu hạng của ma trận A nhỏ hơn n (ở đây rank(A) = 2 < 3), thì det(A) = 0. Khi đó, hệ phương trình sẽ có vô số nghiệm (bao gồm cả nghiệm không tầm thường).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "63419101-fccd-4300-9987-b55fe15e0f1c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:16:30.442214Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

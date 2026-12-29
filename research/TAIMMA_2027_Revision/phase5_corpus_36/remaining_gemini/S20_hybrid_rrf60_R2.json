@@ -1,0 +1,136 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nBài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\n(GDP – Gross Domestic Product). · Sản phẩm quốc gia ròng (NNP – Net National Prodcut) · Sản phẩm quốc nội ròng (NDP – Net Domestic Product). ▪ Nhóm chỉ tiêu thu nhập gồm 3 chỉ tiêu: · Thu nhập quốc gia (NI – National Income)"
+  },
+  "contextTokens": 201,
+  "contextSha256": "b86e19af4a43135e66264568351499864a86f3606b173a218685d0085fe72afc",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 8,
+      "page": 41
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:13:41.635644+00:00",
+  "jobId": "26302f4d-c26e-4322-983f-ad1421b730fc",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (Disposable Income - Yd) của một cá nhân hoặc hộ gia đình được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng thu nhập cá nhân trừ đi các khoản tiết kiệm."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng thu nhập cá nhân trừ đi các khoản thuế thu nhập cá nhân và các khoản phí bắt buộc khác."
+        },
+        {
+          "label": "C",
+          "content": "Là thu nhập quốc gia cộng với các khoản trợ cấp chính phủ."
+        },
+        {
+          "label": "D",
+          "content": "Là phần thu nhập còn lại sau khi đã chi tiêu cho tiêu dùng và tiết kiệm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng (Yd hay DI) là phần thu nhập thực tế mà cá nhân hoặc hộ gia đình có toàn quyền sử dụng sau khi đã thực hiện nghĩa vụ nộp thuế thu nhập cá nhân và các khoản phí bắt buộc cho chính phủ.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh trình độ phát triển kinh tế giữa các quốc gia, tại sao người ta thường quy đổi các chỉ tiêu tuyệt đối như GDP hoặc GNP sang đơn vị đô la Mỹ (USD)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì USD là đồng tiền có giá trị cao nhất thế giới."
+        },
+        {
+          "label": "B",
+          "content": "Vì các quốc gia đều sử dụng USD trong giao dịch nội địa."
+        },
+        {
+          "label": "C",
+          "content": "Để có một đơn vị tính chung, thống nhất giúp việc so sánh giữa các nền kinh tế trở nên khả thi và khách quan."
+        },
+        {
+          "label": "D",
+          "content": "Vì GDP và GNP chỉ được tính bằng USD theo quy định của Liên Hợp Quốc."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Việc sử dụng một đơn vị tiền tệ quy ước quốc tế (thường là đô la Mỹ) là cần thiết để chuẩn hóa dữ liệu, loại bỏ sự khác biệt về đồng nội tệ, từ đó cho phép so sánh thành tựu kinh tế giữa các quốc gia với nhau.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong hệ thống các chỉ tiêu đo lường thu nhập, Thu nhập quốc gia (National Income - NI) được hiểu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng giá trị hàng hóa và dịch vụ cuối cùng được sản xuất trong phạm vi lãnh thổ."
+        },
+        {
+          "label": "B",
+          "content": "Là tổng thu nhập mà các chủ thể kinh tế trong quốc gia thu được từ các yếu tố sản xuất (lao động, vốn, tài nguyên)."
+        },
+        {
+          "label": "C",
+          "content": "Là toàn bộ thu nhập từ tiền lương của người lao động trong một năm."
+        },
+        {
+          "label": "D",
+          "content": "Là tổng sản phẩm quốc gia trừ đi phần khấu hao tài sản cố định."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập quốc gia (NI) phản ánh tổng số tiền thu nhập mà các chủ sở hữu các yếu tố sản xuất (lao động, vốn, đất đai) nhận được từ việc đóng góp vào quá trình tạo ra sản phẩm của nền kinh tế.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "26302f4d-c26e-4322-983f-ad1421b730fc",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 349134,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:13:43.621475Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

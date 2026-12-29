@@ -1,0 +1,136 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\n67 Nếu Ci = 0 thì FA trở thành HA. 2.6.1.3. Bộ cộng song song 4 bit. Giả sử, có hai số nhị phân 4 bit A và B. Trong đó: 3 2 1 0 A A .A .A .A  3 2 1 0 B B .B .B .B  Hình 2. 45. Bộ cộng song song 4 bit. Với A0, B"
+  },
+  "contextTokens": 256,
+  "contextSha256": "460793fe7011161636d10c1f9579fa2e2a6bdd86592985482f9c74d65b26e519",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 8,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:14:11.688731+00:00",
+  "jobId": "39523c00-1012-4296-812a-197a1b82741e",
+  "result": [
+    {
+      "question": "Trong mạch logic, sự khác biệt cơ bản giữa bộ bán cộng (Half Adder - HA) và bộ cộng đầy đủ (Full Adder - FA) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ HA cộng được 3 bit còn bộ FA chỉ cộng được 2 bit."
+        },
+        {
+          "label": "B",
+          "content": "Bộ FA có thêm đầu vào nhớ (carry-in) từ bit thấp hơn, còn bộ HA thì không."
+        },
+        {
+          "label": "C",
+          "content": "Bộ HA phức tạp hơn bộ FA về số lượng cổng logic sử dụng."
+        },
+        {
+          "label": "D",
+          "content": "Bộ FA chỉ dùng để cộng các số âm, còn bộ HA dùng cho số dương."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (HA) chỉ thực hiện cộng 2 bit đầu vào. Bộ cộng đầy đủ (FA) thực hiện cộng 2 bit đầu vào cộng với 1 bit nhớ từ hàng thấp hơn gửi sang (carry-in), giúp thực hiện phép cộng nhiều bit.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng khi nói về mối quan hệ giữa bộ cộng đầy đủ (FA) và bộ bán cộng (HA)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ FA có thể được chuyển đổi thành HA bằng cách đặt đầu vào nhớ (carry-in) bằng 1."
+        },
+        {
+          "label": "B",
+          "content": "Bộ FA có thể được chuyển đổi thành HA bằng cách đặt đầu vào nhớ (carry-in) bằng 0."
+        },
+        {
+          "label": "C",
+          "content": "Hai bộ HA kết hợp lại sẽ tạo thành một bộ cộng song song 4 bit."
+        },
+        {
+          "label": "D",
+          "content": "Bộ HA có cấu trúc bao gồm hai bộ FA nối tiếp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Theo tài liệu, nếu đầu vào nhớ (Ci) bằng 0, bộ cộng đầy đủ (FA) sẽ thực hiện chức năng giống như bộ bán cộng (HA) vì nó chỉ còn cộng 2 bit đầu vào.",
+      "language": "VI"
+    },
+    {
+      "question": "Để thực hiện phép cộng hai số nhị phân 4 bit A và B, người ta thường sử dụng thiết kế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng duy nhất một bộ bán cộng (HA)."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng một bộ cộng đầy đủ (FA) duy nhất cho cả 4 bit."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng bộ cộng song song 4 bit bao gồm các bộ cộng 1 bit kết nối nối tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng 4 bộ bán cộng (HA) kết nối song song không có truyền nhớ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng song song 4 bit được xây dựng từ các bộ cộng 1 bit (thường là FA) nối tiếp nhau, trong đó bit nhớ truyền từ bộ cộng hàng thấp sang bộ cộng hàng cao hơn để thực hiện phép cộng nhị phân chính xác.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "39523c00-1012-4296-812a-197a1b82741e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:14:13.533525Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

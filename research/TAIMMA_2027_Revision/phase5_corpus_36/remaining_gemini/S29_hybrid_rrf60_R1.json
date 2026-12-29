@@ -1,0 +1,136 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nthức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác là khai báo cáo tác vụ có tính chất chu kỳ. Trong trường hợp này, bộ lập lịch sẽ đánh thức các tác vụ thức dậy trong mỗi khoảng thời gian mà không phụ thuộc vào thời gian chạy của tác vụ (VD cứ mỗi 4s lại gọi một tác vụ). Một tác vụ có tính chất chu kỳ gọi một hàm tương tự như WaitUntilNext(), hàm này sẽ chặn tác vụ đến thời điểm chạy tiếp theo. Lập lịch không theo chu kỳ: Khác"
+  },
+  "contextTokens": 246,
+  "contextSha256": "2044b36b858cc48e06cac90d30bd0cd86449e09eb75369e189abf993c0307c6d",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 11,
+      "page": 73
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:05:30.421983+00:00",
+  "jobId": "b0b54e88-8a1d-4e61-9412-6f25e721a2f9",
+  "result": [
+    {
+      "question": "Trong hệ điều hành nhúng, phương pháp lập lịch theo chu kỳ sử dụng hàm Delay() có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ tự động tính toán thời gian chạy chính xác để không bị trễ."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ thức dậy và hoạt động dựa trên khoảng thời gian trễ được thiết lập."
+        },
+        {
+          "label": "C",
+          "content": "Bộ lập lịch tự động bỏ qua thời gian chạy của tác vụ để đảm bảo tính chu kỳ."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ không bao giờ quay lại trạng thái ngủ sau khi thực thi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Theo tài liệu, đối với các tác vụ chu kỳ, hệ điều hành nhúng thường sử dụng hàm trễ Delay(), trong đó các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này.",
+      "language": "VI"
+    },
+    {
+      "question": "Ưu điểm chính của việc sử dụng hàm WaitUntilNext() so với hàm Delay() trong lập lịch tác vụ chu kỳ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàm WaitUntilNext() giúp tác vụ chạy nhanh hơn trong mọi trường hợp."
+        },
+        {
+          "label": "B",
+          "content": "Hàm WaitUntilNext() không yêu cầu khai báo thời gian trễ."
+        },
+        {
+          "label": "C",
+          "content": "Bộ lập lịch đánh thức tác vụ đúng mỗi khoảng thời gian định sẵn mà không phụ thuộc vào thời gian chạy của tác vụ."
+        },
+        {
+          "label": "D",
+          "content": "Hàm WaitUntilNext() cho phép tác vụ chạy liên tục mà không cần vào trạng thái ngủ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Khi sử dụng hàm WaitUntilNext(), bộ lập lịch sẽ đánh thức tác vụ theo chu kỳ cố định mà không phụ thuộc vào thời gian thực thi của tác vụ đó, đảm bảo tính chu kỳ chính xác hơn so với việc chỉ dùng Delay().",
+      "language": "VI"
+    },
+    {
+      "question": "Một tác vụ hệ thống cần kiểm tra các tính năng của hệ thống cứ mỗi 4 giây một lần. Đây được gọi là loại tác vụ gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ không chu kỳ."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ sự kiện."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ có tính chất chu kỳ."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ thời gian thực cứng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Tác vụ thực thi công việc lặp lại theo một khoảng thời gian nhất định (ví dụ cứ mỗi 4 giây) được định nghĩa là tác vụ có tính chất chu kỳ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b0b54e88-8a1d-4e61-9412-6f25e721a2f9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:08:43.542837Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

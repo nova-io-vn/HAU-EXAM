@@ -1,0 +1,121 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:47:51.404234+00:00",
+  "jobId": "d79414df-2403-4299-8ce9-89d23564f582",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (Op-amp) với hồi tiếp âm lý tưởng, công thức xác định hệ số khuếch đại điện áp (Av) được tính như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Av = R1 / Rf"
+        },
+        {
+          "label": "B",
+          "content": "Av = -Rf / R1"
+        },
+        {
+          "label": "C",
+          "content": "Av = 1 + (Rf / R1)"
+        },
+        {
+          "label": "D",
+          "content": "Av = -R1 / Rf"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Trong mạch khuếch đại đảo, điện trở hồi tiếp (Rf) được nối từ đầu ra về đầu vào đảo, và điện trở đầu vào (R1) nối từ nguồn tín hiệu vào đầu vào đảo. Hệ số khuếch đại được xác định bằng tỉ số -Rf/R1, dấu âm thể hiện sự đảo pha 180 độ của tín hiệu.",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một mạch khuếch đại đảo có điện trở đầu vào R1 = 10kΩ và điện trở hồi tiếp Rf = 100kΩ, hệ số khuếch đại điện áp của mạch là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "-10"
+        },
+        {
+          "label": "B",
+          "content": "10"
+        },
+        {
+          "label": "-C",
+          "content": "-100"
+        },
+        {
+          "label": "D",
+          "content": "11"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Áp dụng công thức Av = -Rf / R1, ta có Av = -100kΩ / 10kΩ = -10. Kết quả là -10, cho thấy biên độ tín hiệu tăng 10 lần và bị đảo pha.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra với hệ số khuếch đại của mạch khuếch đại đảo nếu tăng giá trị của điện trở hồi tiếp (Rf) trong khi giữ nguyên điện trở đầu vào (R1)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại giảm xuống."
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại không đổi."
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại tăng lên về giá trị tuyệt đối."
+        },
+        {
+          "label": "D",
+          "content": "Mạch sẽ không còn hoạt động."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Vì Av = -Rf / R1, khi giá trị Rf tăng lên và R1 giữ nguyên, tỉ số Rf/R1 sẽ tăng, dẫn đến giá trị tuyệt đối của hệ số khuếch đại tăng lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d79414df-2403-4299-8ce9-89d23564f582",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:47:51.425038Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

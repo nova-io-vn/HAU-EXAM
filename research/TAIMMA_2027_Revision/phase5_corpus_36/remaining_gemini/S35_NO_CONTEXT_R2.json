@@ -1,0 +1,121 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:33:07.807176+00:00",
+  "jobId": "a347cace-338e-4eb7-a607-41a8da47c78a",
+  "result": [
+    {
+      "question": "Thị trường tài chính được phân loại dựa trên kỳ hạn của vốn lưu chuyển bao gồm những loại hình nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường tiền tệ và thị trường vốn"
+        },
+        {
+          "label": "B",
+          "content": "Thị trường sơ cấp và thị trường thứ cấp"
+        },
+        {
+          "label": "C",
+          "content": "Thị trường tài chính tập trung và phi tập trung"
+        },
+        {
+          "label": "D",
+          "content": "Thị trường nợ và thị trường vốn cổ phần"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Dựa trên kỳ hạn của vốn lưu chuyển, thị trường tài chính được chia thành thị trường tiền tệ (cho các công cụ ngắn hạn dưới 1 năm) và thị trường vốn (cho các công cụ trung và dài hạn từ 1 năm trở lên).",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm chính của thị trường tiền tệ khi phân loại theo kỳ hạn của vốn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giao dịch các công cụ tài chính có thời hạn trên 5 năm"
+        },
+        {
+          "label": "B",
+          "content": "Giao dịch các công cụ tài chính có thời hạn ngắn, thường dưới 1 năm"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dành riêng cho việc phát hành cổ phiếu mới"
+        },
+        {
+          "label": "D",
+          "content": "Nơi thực hiện các giao dịch hoán đổi ngoại tệ dài hạn"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Thị trường tiền tệ là nơi huy động và cung ứng vốn ngắn hạn (dưới 1 năm), nhằm giải quyết nhu cầu thanh khoản tạm thời của các chủ thể trong nền kinh tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong phân loại thị trường tài chính theo kỳ hạn vốn, thị trường nào đóng vai trò cung cấp nguồn vốn trung và dài hạn cho đầu tư?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường tiền gửi tiết kiệm tại ngân hàng"
+        },
+        {
+          "label": "B",
+          "content": "Thị trường tiền tệ"
+        },
+        {
+          "label": "C",
+          "content": "Thị trường vốn"
+        },
+        {
+          "label": "D",
+          "content": "Thị trường ngoại hối"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+      "explanation": "Thị trường vốn là nơi huy động và cung ứng vốn trung và dài hạn (từ 1 năm trở lên) cho các dự án đầu tư phát triển thông qua các công cụ như cổ phiếu và trái phiếu.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a347cace-338e-4eb7-a607-41a8da47c78a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:33:07.901616Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

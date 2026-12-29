@@ -1,0 +1,115 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:50:45.761791+00:00",
+  "jobId": "69fbcb85-d10a-446a-bafd-56b1f18dbcfb",
+  "result": [
+    {
+      "question": "Phân tích định lượng trong kinh doanh giúp doanh nghiệp đạt được mục tiêu gì chính?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường trực giác và kinh nghiệm cá nhân trong quyết định."
+        },
+        {
+          "label": "B",
+          "content": "Đưa ra quyết định dựa trên dữ liệu và số liệu chính xác."
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí sản xuất mà không cần phân tích dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Tăng cường mối quan hệ cá nhân trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng sử dụng dữ liệu và số liệu để hỗ trợ doanh nghiệp đưa ra các quyết định chính xác và hiệu quả hơn, thay vì dựa vào cảm tính hay kinh nghiệm cá nhân."
+    },
+    {
+      "question": "Trong các vai trò sau, vai trò nào của phân tích định lượng giúp doanh nghiệp dự báo xu hướng thị trường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích dữ liệu lịch sử để dự đoán tương lai."
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường giao tiếp nội bộ."
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra các chiến dịch quảng cáo sáng tạo."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu chi phí nhân sự."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng giúp doanh nghiệp sử dụng dữ liệu lịch sử để dự báo các xu hướng tương lai, từ đó có chiến lược phù hợp với thị trường."
+    },
+    {
+      "question": "Phân tích định lượng hỗ trợ doanh nghiệp trong việc tối ưu hóa hoạt động kinh doanh như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bằng cách cung cấp các mô hình toán học để tối ưu hóa quy trình và nguồn lực."
+        },
+        {
+          "label": "B",
+          "content": "Bằng cách tăng cường đào tạo nhân viên về kỹ năng mềm."
+        },
+        {
+          "label": "C",
+          "content": "Bằng cách giảm thiểu sự cạnh tranh trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Bằng cách tăng cường quảng cáo truyền thống."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân tích định lượng sử dụng các mô hình toán học và kỹ thuật phân tích để giúp doanh nghiệp tối ưu hóa quy trình làm việc và sử dụng hiệu quả nguồn lực, từ đó nâng cao hiệu quả kinh doanh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "69fbcb85-d10a-446a-bafd-56b1f18dbcfb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:51:26.077396Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:26:01.648498+00:00",
+  "jobId": "a3d600f4-8883-4939-aa3b-86afa1263436",
+  "result": [
+    {
+      "question": "Khi tăng chiều dài cửa sổ (window length) trong quá trình phân tích phổ tiếng nói, điều gì sẽ xảy ra đối với độ phân giải tần số và độ phân giải thời gian?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số tăng, độ phân giải thời gian giảm."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải tần số giảm, độ phân giải thời gian tăng."
+        },
+        {
+          "label": "C",
+          "content": "Cả độ phân giải tần số và thời gian đều tăng."
+        },
+        {
+          "label": "D",
+          "content": "Cả độ phân giải tần số và thời gian đều giảm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo nguyên lý bất định trong xử lý tín hiệu, việc tăng chiều dài cửa sổ giúp phân tích phổ chi tiết hơn về tần số (độ phân giải tần số cao) nhưng lại làm mất đi khả năng xác định chính xác thời điểm xảy ra sự kiện (độ phân giải thời gian thấp).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong phân tích phổ của tín hiệu tiếng nói, việc chọn chiều dài cửa sổ quá ngắn sẽ dẫn đến hệ quả nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phổ bị nhòe về mặt tần số."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện hiện tượng rò rỉ phổ (spectral leakage) nghiêm trọng."
+        },
+        {
+          "label": "C",
+          "content": "Không thể quan sát được các đặc trưng tần số (các đỉnh formant) một cách rõ nét."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu bị biến dạng hoàn toàn do lỗi lấy mẫu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Khi cửa sổ quá ngắn, số lượng mẫu trong cửa sổ không đủ lớn để tạo ra độ phân giải tần số cần thiết, dẫn đến việc các đỉnh formant (đặc trưng quan trọng của tiếng nói) bị hòa lẫn vào nhau, khó phân biệt.",
+      "language": "VI"
+    },
+    {
+      "question": "Chiều dài cửa sổ trong lược đồ phổ (spectrogram) nên được chọn như thế nào để cân bằng giữa độ phân giải thời gian và tần số đối với tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn chọn chiều dài tối đa để đạt độ phân giải tần số tốt nhất."
+        },
+        {
+          "label": "B",
+          "content": "Luôn chọn chiều dài tối thiểu để đạt độ phân giải thời gian tốt nhất."
+        },
+        {
+          "label": "C",
+          "content": "Chọn chiều dài phù hợp với tính dừng của tín hiệu tiếng nói (thường từ 20-30ms)."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến chất lượng của lược đồ phổ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Tiếng nói là tín hiệu tựa dừng (quasi-stationary) trong khoảng 20-30ms. Do đó, chọn chiều dài cửa sổ trong khoảng này là sự đánh đổi tối ưu để vừa đảm bảo tính dừng trong cửa sổ, vừa đạt được độ phân giải tần số chấp nhận được để quan sát các formant.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a3d600f4-8883-4939-aa3b-86afa1263436",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:26:01.598598Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

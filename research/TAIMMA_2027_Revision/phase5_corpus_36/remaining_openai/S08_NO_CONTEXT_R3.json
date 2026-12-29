@@ -1,0 +1,115 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:44:25.157901+00:00",
+  "jobId": "42a2292e-0510-49ad-b90b-d27b3f203a04",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có nghiệm không tầm thường khi nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi định thức của ma trận hệ số khác 0."
+        },
+        {
+          "label": "B",
+          "content": "Khi định thức của ma trận hệ số bằng 0."
+        },
+        {
+          "label": "C",
+          "content": "Khi ma trận hệ số là ma trận đơn vị."
+        },
+        {
+          "label": "D",
+          "content": "Khi hệ phương trình có ít phương trình hơn số ẩn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất có nghiệm không tầm thường (nghiệm khác nghiệm 0) khi và chỉ khi định thức của ma trận hệ số bằng 0, tức là ma trận hệ số không khả nghịch."
+    },
+    {
+      "question": "Nếu hệ phương trình tuyến tính thuần nhất có ma trận hệ số A kích thước 3x3 với rank(A) = 2, thì số nghiệm không tầm thường của hệ là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có nghiệm tầm thường."
+        },
+        {
+          "label": "B",
+          "content": "Có vô số nghiệm không tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Có đúng một nghiệm không tầm thường."
+        },
+        {
+          "label": "D",
+          "content": "Không có nghiệm nào."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi rank(A) = 2 < 3 (số ẩn), hệ có vô số nghiệm không tầm thường vì số chiều không gian nghiệm là số ẩn trừ rank(A), tức 3 - 2 = 1 chiều tự do."
+    },
+    {
+      "question": "Phương pháp nào sau đây thường được sử dụng để tìm nghiệm của hệ phương trình tuyến tính thuần nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phương pháp thế."
+        },
+        {
+          "label": "B",
+          "content": "Phương pháp Gauss-Jordan."
+        },
+        {
+          "label": "C",
+          "content": "Phương pháp phân tích đa thức."
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp đạo hàm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phương pháp Gauss-Jordan được sử dụng để biến đổi ma trận hệ số về dạng bậc thang rút gọn, từ đó tìm nghiệm của hệ phương trình tuyến tính thuần nhất hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "42a2292e-0510-49ad-b90b-d27b3f203a04",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:45:07.617216Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

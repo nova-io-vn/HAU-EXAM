@@ -1,0 +1,115 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:29:19.359464+00:00",
+  "jobId": "b969da1b-ea38-4534-b35e-977cca1b0fed",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức trong kinh doanh có vai trò quan trọng nhất nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng lợi nhuận ngắn hạn cho doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Xây dựng niềm tin và uy tín với khách hàng và đối tác."
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Tạo ra sự cạnh tranh không lành mạnh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức giúp doanh nghiệp xây dựng niềm tin và uy tín với khách hàng và đối tác, từ đó tạo nền tảng bền vững cho sự phát triển lâu dài, thay vì chỉ tập trung vào lợi nhuận ngắn hạn hay các hành vi tiêu cực."
+    },
+    {
+      "question": "Một trong những chuẩn mực đạo đức cơ bản trong kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lợi dụng thông tin để trục lợi cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Trung thực và minh bạch trong giao dịch."
+        },
+        {
+          "label": "C",
+          "content": "Bỏ qua quyền lợi của khách hàng để tăng doanh số."
+        },
+        {
+          "label": "D",
+          "content": "Giữ bí mật thông tin để cạnh tranh không công bằng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trung thực và minh bạch là chuẩn mực đạo đức cơ bản giúp đảm bảo sự công bằng và tin cậy trong các giao dịch kinh doanh, góp phần duy trì mối quan hệ lâu dài giữa doanh nghiệp và khách hàng."
+    },
+    {
+      "question": "Tại sao doanh nghiệp cần tuân thủ chuẩn mực đạo đức trong kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tránh bị phạt hành chính và pháp lý."
+        },
+        {
+          "label": "B",
+          "content": "Để nâng cao hình ảnh và uy tín trên thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng doanh thu nhanh chóng bằng mọi cách."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm chi phí sản xuất bằng cách cắt giảm chất lượng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Tuân thủ chuẩn mực đạo đức giúp doanh nghiệp xây dựng và duy trì hình ảnh tích cực, uy tín trên thị trường, từ đó thu hút khách hàng và đối tác, tạo lợi thế cạnh tranh bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b969da1b-ea38-4534-b35e-977cca1b0fed",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:30:40.816863Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

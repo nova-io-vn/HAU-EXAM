@@ -1,0 +1,121 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:50:15.485538+00:00",
+  "jobId": "973925c2-a488-458d-8139-f73173afd61f",
+  "result": [
+    {
+      "question": "Giá trị sử dụng của hàng hóa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là công dụng của sản phẩm nhằm thỏa mãn một nhu cầu nào đó của con người."
+        },
+        {
+          "label": "B",
+          "content": "Là hao phí sức lao động của người sản xuất hàng hóa kết tinh trong hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Là thuộc tính chỉ có ở hàng hóa do tư bản chủ nghĩa sản xuất ra."
+        },
+        {
+          "label": "D",
+          "content": "Là lượng giá trị được trao đổi trên thị trường thông qua tiền tệ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Giá trị sử dụng là công dụng của sản phẩm, có khả năng thỏa mãn một nhu cầu nào đó của con người (nhu cầu tiêu dùng hoặc nhu cầu sản xuất).",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào quyết định giá trị của hàng hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự khan hiếm của hàng hóa trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Lao động trừu tượng của người sản xuất kết tinh trong hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Nhu cầu của người tiêu dùng đối với hàng hóa đó."
+        },
+        {
+          "label": "D",
+          "content": "Sự thỏa thuận giữa người mua và người bán trên thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Theo kinh tế chính trị Mác - Lênin, giá trị của hàng hóa là lao động xã hội của người sản xuất hàng hóa kết tinh trong hàng hóa đó. Lao động trừu tượng tạo ra giá trị của hàng hóa.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa giá trị sử dụng và giá trị của hàng hóa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chúng là hai mặt thống nhất của hàng hóa, không thể tách rời."
+        },
+        {
+          "label": "B",
+          "content": "Giá trị sử dụng quyết định giá trị của hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Giá trị là hình thức biểu hiện bên ngoài của giá trị sử dụng."
+        },
+        {
+          "label": "D",
+          "content": "Hàng hóa chỉ có giá trị mà không có giá trị sử dụng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+      "explanation": "Hàng hóa là một sự thống nhất giữa hai thuộc tính: giá trị sử dụng và giá trị. Người sản xuất quan tâm đến giá trị, còn người tiêu dùng quan tâm đến giá trị sử dụng, nhưng cả hai mặt này đều phải tồn tại trong một hàng hóa.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "973925c2-a488-458d-8139-f73173afd61f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:50:15.465049Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

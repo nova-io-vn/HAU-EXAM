@@ -1,0 +1,130 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ntốc độ trung bình. Ví dụ, tỉ lệ giữa kilômét chạy với tốc độ cần thiết trên tổng số kilômét đã vượt qua trong buổi tập. Các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn, ngược lại lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp. Vì cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những\n\nlượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận động càng lớn thì mức độ biến đổi sinh lý, sinh hoá trong cơ thể càng mạnh và ngược lại. Khi cơ thể ở những trạng thái khác nhau thì quan hệ giữa lượng vận động bên trong và lượng vận động bên ngoài cũng đổi khác. VD: Khi sử dụng một lượng vận động bên ngoài có hệ thống trong cơ thể đã diễn ra những biến đổi thích nghi khi có lượng vận động không còn gây nên những phản ứng mạnh mẽ"
+  },
+  "contextTokens": 235,
+  "contextSha256": "4cdaaf6da9574db16f2432cb14a9f6eb5dddf1bd29c806658726c63f8ca8811c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 14
+    },
+    {
+      "id": 17,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:19:49.614434+00:00",
+  "jobId": "bc1ec65c-b88e-4d7d-8a27-5b4c40f412f5",
+  "result": [
+    {
+      "question": "Khối lượng vận động và cường độ vận động khác nhau như thế nào về mối quan hệ giữa chúng trong quá trình tập luyện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động càng lớn thì cường độ vận động cũng càng lớn."
+        },
+        {
+          "label": "B",
+          "content": "Cường độ vận động càng cao thì khối lượng vận động càng nhỏ và ngược lại."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng và cường độ vận động không ảnh hưởng lẫn nhau."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động và cường độ vận động luôn giữ nguyên tỷ lệ bằng nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong quá trình tập luyện, cường độ bài tập càng cao thì khối lượng vận động càng nhỏ và ngược lại. Điều này do lượng vận động có cường độ tối đa chỉ có thể kéo dài trong thời gian ngắn, còn lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp."
+    },
+    {
+      "question": "Tại sao lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn trong khi lượng vận động có khối lượng tối đa lại có thể thực hiện lâu hơn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì cường độ vận động tối đa không ảnh hưởng đến thời gian tập."
+        },
+        {
+          "label": "B",
+          "content": "Do lượng vận động có cường độ tối đa gây biến đổi sinh lý mạnh nên chỉ kéo dài được thời gian ngắn."
+        },
+        {
+          "label": "C",
+          "content": "Vì khối lượng vận động không liên quan đến cường độ."
+        },
+        {
+          "label": "D",
+          "content": "Do cơ thể không thích nghi được với khối lượng vận động lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lượng vận động có cường độ tối đa gây ra những biến đổi sinh lý và sinh hóa mạnh trong cơ thể, do đó chỉ có thể duy trì trong thời gian ngắn (vài dây hoặc ít hơn). Ngược lại, lượng vận động có khối lượng tối đa thường có cường độ thấp nên có thể thực hiện lâu hơn."
+    },
+    {
+      "question": "Khi cơ thể đã thích nghi với một lượng vận động bên ngoài có hệ thống, điều gì xảy ra với phản ứng sinh lý khi tiếp tục tập luyện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ứng sinh lý sẽ mạnh hơn so với trước khi thích nghi."
+        },
+        {
+          "label": "B",
+          "content": "Phản ứng sinh lý giảm do cơ thể đã thích nghi với lượng vận động đó."
+        },
+        {
+          "label": "C",
+          "content": "Phản ứng sinh lý không thay đổi dù có thích nghi hay không."
+        },
+        {
+          "label": "D",
+          "content": "Phản ứng sinh lý biến mất hoàn toàn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi cơ thể đã thích nghi với một lượng vận động bên ngoài có hệ thống, các biến đổi sinh lý và sinh hóa không còn gây ra phản ứng mạnh mẽ như trước, do đó phản ứng sinh lý giảm đi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bc1ec65c-b88e-4d7d-8a27-5b4c40f412f5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:21:37.526843Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

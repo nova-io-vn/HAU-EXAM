@@ -1,0 +1,122 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a495f318-6b40-4646-be3e-a877fd5c4f88"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:59:14.698451+00:00",
+  "jobId": "ab34bcf8-d342-4953-b332-9af8e518075e",
+  "result": [
+    {
+      "question": "Giá trị sử dụng của hàng hóa được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là công dụng của hàng hóa thoả mãn nhu cầu nào đó của con người."
+        },
+        {
+          "label": "B",
+          "content": "Là lượng lao động xã hội cần thiết để sản xuất ra hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Là giá trị tiền tệ mà hàng hóa được bán trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Là sự kết tinh lao động trừu tượng trong hàng hóa."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá trị sử dụng của hàng hóa là công dụng của hàng hóa thoả mãn nhu cầu nào đó của con người. Đây là thuộc tính vật chất, hữu ích của hàng hóa, tồn tại trong mọi phương thức sản xuất."
+    },
+    {
+      "question": "Yếu tố nào quyết định lượng giá trị của một hàng hóa?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó."
+        },
+        {
+          "label": "B",
+          "content": "Giá trị sử dụng của hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Giá cả thị trường của hàng hóa."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí sản xuất cá biệt của người sản xuất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lượng giá trị của hàng hóa được đo bằng lượng lao động xã hội cần thiết, tính bằng thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó, chứ không phải dựa trên chi phí cá biệt hay giá cả thị trường."
+    },
+    {
+      "question": "Mối quan hệ giữa giá trị sử dụng và giá trị của hàng hóa được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hai thuộc tính này vừa thống nhất vừa mâu thuẫn, cùng tồn tại trong một hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Giá trị sử dụng là hình thức biểu hiện của giá trị."
+        },
+        {
+          "label": "C",
+          "content": "Giá trị và giá trị sử dụng là hai thuộc tính hoàn toàn độc lập."
+        },
+        {
+          "label": "D",
+          "content": "Giá trị sử dụng chỉ tồn tại khi giá trị được thực hiện trên thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá trị sử dụng và giá trị là hai thuộc tính của hàng hóa vừa thống nhất (cùng tồn tại trong một hàng hóa) vừa mâu thuẫn (về chất và quá trình thực hiện). Một vật phải có cả hai thuộc tính mới là hàng hóa."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ab34bcf8-d342-4953-b332-9af8e518075e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 464960,
+    "contextCharacters": 464960,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 464960
+      }
+    ],
+    "createdAt": "2026-12-28T19:59:51.249753Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ntốc độ trung bình. Ví dụ, tỉ lệ giữa kilômét chạy với tốc độ cần thiết trên tổng số kilômét đã vượt qua trong buổi tập. Các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn, ngược lại lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp. Vì cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những\n\nlượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận động càng lớn thì mức độ biến đổi sinh lý, sinh hoá trong cơ thể càng mạnh và ngược lại. Khi cơ thể ở những trạng thái khác nhau thì quan hệ giữa lượng vận động bên trong và lượng vận động bên ngoài cũng đổi khác. VD: Khi sử dụng một lượng vận động bên ngoài có hệ thống trong cơ thể đã diễn ra những biến đổi thích nghi khi có lượng vận động không còn gây nên những phản ứng mạnh mẽ"
+  },
+  "contextTokens": 235,
+  "contextSha256": "4cdaaf6da9574db16f2432cb14a9f6eb5dddf1bd29c806658726c63f8ca8811c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 14
+    },
+    {
+      "id": 17,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:11:58.334780+00:00",
+  "jobId": "aa69a1c7-401f-483e-bca1-05f82aa5edf6",
+  "result": [
+    {
+      "question": "Mối quan hệ giữa khối lượng vận động và cường độ vận động trong tập luyện thể thao được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỉ lệ thuận: Cường độ càng cao thì khối lượng càng lớn."
+        },
+        {
+          "label": "B",
+          "content": "Tỉ lệ nghịch: Cường độ càng cao thì khối lượng càng nhỏ."
+        },
+        {
+          "label": "C",
+          "content": "Không có mối liên quan giữa hai chỉ số này."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng luôn không đổi dù cường độ thay đổi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Theo nguyên lý sinh lý học thể thao, khối lượng và cường độ có mối quan hệ tỷ lệ nghịch. Khi vận động ở cường độ tối đa, cơ thể chỉ có thể duy trì trong thời gian ngắn (khối lượng nhỏ), ngược lại, để thực hiện khối lượng vận động lớn, cường độ phải ở mức thấp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi cường độ và khối lượng vận động tăng lên, mức độ biến đổi sinh lý, sinh hóa trong cơ thể sẽ diễn ra như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mức độ biến đổi giảm dần."
+        },
+        {
+          "label": "B",
+          "content": "Không gây ra bất kỳ biến đổi nào."
+        },
+        {
+          "label": "C",
+          "content": "Mức độ biến đổi diễn ra càng mạnh."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ làm biến đổi các yếu tố bên ngoài, không ảnh hưởng bên trong."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Cường độ và khối lượng vận động là các yếu tố tác động trực tiếp lên cơ thể. Khi các chỉ số này càng lớn, cơ thể phải huy động năng lượng và các phản ứng sinh học mạnh mẽ hơn để thích nghi, dẫn đến sự biến đổi sinh lý, sinh hóa mạnh hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Vì sao khi cơ thể đã đạt được trạng thái thích nghi, một lượng vận động nhất định không còn gây ra phản ứng mạnh mẽ như trước?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì cơ thể đã trở nên yếu đi sau quá trình tập luyện."
+        },
+        {
+          "label": "B",
+          "content": "Vì lượng vận động bên ngoài không còn phù hợp với cường độ cũ."
+        },
+        {
+          "label": "C",
+          "content": "Vì cơ thể đã xuất hiện sự biến đổi thích nghi, làm giảm phản ứng trước tác động quen thuộc."
+        },
+        {
+          "label": "D",
+          "content": "Vì cường độ vận động đã bị triệt tiêu hoàn toàn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+      "explanation": "Khi cơ thể đã trải qua quá trình tập luyện hệ thống, các biến đổi thích nghi đã diễn ra. Do đó, các bài tập cũ (lượng vận động quen thuộc) không còn gây ra những phản ứng mạnh mẽ như lúc mới bắt đầu, đòi hỏi phải thay đổi khối lượng hoặc cường độ để duy trì hiệu quả.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "aa69a1c7-401f-483e-bca1-05f82aa5edf6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:11:58.997351Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

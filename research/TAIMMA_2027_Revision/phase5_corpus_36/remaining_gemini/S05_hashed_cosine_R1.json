@@ -1,0 +1,136 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđã phát triển các chương trình máy tính sử dụng phân tích định lượng để phân tích dòng tiền và tỷ suất lợi nhuận cho bất động sản đầu tư. Ngoài việc phân tích định lượng, các yếu tố định tính cũng cần được xem xét. Thời tiết, luật pháp của đất nước, các công nghệ mới, kết quả của cuộc bầu cử… và tất cả cái đó có thể là những yếu tố khó phân tích. Do tầm quan trọng của các yếu tố định tính, vai trò của phân tích định lượng trong quá trình ra quyết định\n\n16 | P a g e Hình 1.2.2D 1.3. Vai trò của phân tích định lượng trong kinh doanh Con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng ngàn năm; tuy nhiên, nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX. Các kỹ thuật nghiên cứu ngày nay đã được áp dụng thành công cho nhiều vấn đề phức tạp trong kinh doanh, chính phủ, y"
+  },
+  "contextTokens": 237,
+  "contextSha256": "363813ebf804e5bcd5f0155b1fb9bb8185ad8f6a5afb272e18999573d63f21de",
+  "passages": [
+    {
+      "id": 17,
+      "page": 18
+    },
+    {
+      "id": 9,
+      "page": 17
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:31:57.241721+00:00",
+  "jobId": "7722dcc6-737c-4714-9a5b-c5c8ae76ed6f",
+  "result": [
+    {
+      "question": "Theo tài liệu, việc sử dụng các công cụ toán học để giải quyết vấn đề đã xuất hiện từ khi nào và việc áp dụng chính thức các kỹ thuật phân tích định lượng vào ra quyết định thực tế bắt đầu từ giai đoạn nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xuất hiện hàng ngàn năm trước; áp dụng chính thức từ thế kỷ XX."
+        },
+        {
+          "label": "B",
+          "content": "Xuất hiện từ thế kỷ XX; áp dụng chính thức từ thế kỷ XXI."
+        },
+        {
+          "label": "C",
+          "content": "Xuất hiện từ thế kỷ XVIII; áp dụng chính thức từ thế kỷ XIX."
+        },
+        {
+          "label": "D",
+          "content": "Xuất hiện hàng ngàn năm trước; áp dụng chính thức từ thế kỷ XIX."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu ghi rõ: 'Con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng ngàn năm; tuy nhiên, nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX'.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi phân tích một dự án bất động sản đầu tư, bên cạnh việc sử dụng phân tích định lượng để tính toán dòng tiền và tỷ suất lợi nhuận, tại sao chúng ta vẫn cần xem xét các yếu tố định tính?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì các yếu tố định tính luôn mang lại kết quả chính xác hơn phân tích định lượng."
+        },
+        {
+          "label": "B",
+          "content": "Vì phân tích định lượng không thể thực hiện được đối với các dự án bất động sản."
+        },
+        {
+          "label": "C",
+          "content": "Vì các yếu tố định tính như thời tiết, luật pháp, công nghệ... đóng vai trò quan trọng mà phân tích định lượng khó có thể bao quát hết."
+        },
+        {
+          "label": "D",
+          "content": "Vì các yếu tố định tính giúp thay thế hoàn toàn vai trò của các thuật toán máy tính trong kinh doanh."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu nhấn mạnh rằng ngoài phân tích định lượng, các yếu tố định tính như thời tiết, luật pháp, công nghệ mới... cần được xem xét vì chúng là những yếu tố khó phân tích nhưng có tầm quan trọng trong quá trình ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là ví dụ về các yếu tố khó phân tích bằng định lượng được đề cập trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tỷ suất lợi nhuận và dòng tiền hàng tháng."
+        },
+        {
+          "label": "B",
+          "content": "Các thuật toán máy tính và phần mềm kế toán."
+        },
+        {
+          "label": "C",
+          "content": "Các kỹ thuật nghiên cứu phức tạp trong chính phủ."
+        },
+        {
+          "label": "D",
+          "content": "Thời tiết, luật pháp của đất nước và kết quả các cuộc bầu cử."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu liệt kê trực tiếp: 'Thời tiết, luật pháp của đất nước, các công nghệ mới, kết quả của cuộc bầu cử… và tất cả cái đó có thể là những yếu tố khó phân tích'.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7722dcc6-737c-4714-9a5b-c5c8ae76ed6f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239666,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:32:20.017926Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\ndụng web trong tƣơng quan phân công chức năng giữa máy khách (Client) và máy chủ (Server). Ở bên trái, máy khách ―béo‖ (Rich Fat) đảm nhiệm nhiều chức năng, ví dụ gồm lớp trình diễn và lớp lô gic nghiệp vụ, trong khi đó máy chủ đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp truy nhập dữ liệu. Ngƣợc lại ở bên phải, máy khách ―gầy‖ (Thin) đảm nhiệm ít chức năng, ví dụ chỉ gồm lớp trình diễn, trong khi đó"
+  },
+  "contextTokens": 256,
+  "contextSha256": "898a0c5ab9411ca10b58d0e6a7654c4a4457de11a7c9bb6cad7e92d5e173b5f3",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 2,
+      "page": 22
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:44:26.556443+00:00",
+  "jobId": "65b7ba8b-aa13-4f58-925c-f7745f1d4ae8",
+  "result": [
+    {
+      "question": "Trong lớp bảo mật máy chủ, trách nhiệm chính là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện bảo vệ nền tảng máy chủ."
+        },
+        {
+          "label": "C",
+          "content": "Cung cấp hạ tầng mạng an toàn cho ứng dụng web."
+        },
+        {
+          "label": "D",
+          "content": "Đảm nhiệm chức năng trình diễn và lô gic nghiệp vụ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"lớp bảo mật máy chủ thực hiện bảo vệ nền tảng\", nghĩa là trách nhiệm chính của lớp này là bảo vệ máy chủ. Điều này khác với lớp bảo mật ứng dụng, vốn tập trung vào kiểm soát quyền truy nhập dữ liệu."
+    },
+    {
+      "question": "Lớp bảo mật ứng dụng trong mô hình bảo mật ứng dụng web có nhiệm vụ gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ nền tảng máy chủ khỏi các tấn công."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện kiểm soát quyền truy nhập để bảo vệ dữ liệu."
+        },
+        {
+          "label": "C",
+          "content": "Cung cấp hạ tầng mạng an toàn cho ứng dụng web."
+        },
+        {
+          "label": "D",
+          "content": "Đảm nhiệm chức năng trình diễn và lô gic nghiệp vụ trên máy khách."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi rõ: \"lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập\", cho thấy nhiệm vụ chính của lớp này là bảo vệ dữ liệu bằng cách kiểm soát ai được truy cập."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa lớp bảo mật máy chủ và lớp bảo mật ứng dụng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lớp máy chủ bảo vệ nền tảng, lớp ứng dụng kiểm soát quyền truy nhập dữ liệu."
+        },
+        {
+          "label": "B",
+          "content": "Lớp máy chủ cung cấp hạ tầng mạng, lớp ứng dụng bảo vệ máy chủ."
+        },
+        {
+          "label": "C",
+          "content": "Lớp máy chủ đảm nhiệm chức năng trình diễn, lớp ứng dụng đảm nhiệm chức năng lô gic nghiệp vụ."
+        },
+        {
+          "label": "D",
+          "content": "Lớp máy chủ kiểm soát quyền truy nhập, lớp ứng dụng bảo vệ nền tảng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập\". Đây là điểm khác biệt chính giữa hai lớp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "65b7ba8b-aa13-4f58-925c-f7745f1d4ae8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 303003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:44:28.093344Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

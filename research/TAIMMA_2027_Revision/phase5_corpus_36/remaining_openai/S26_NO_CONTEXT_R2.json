@@ -1,0 +1,115 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:21:13.179555+00:00",
+  "jobId": "0df89e74-d92b-4688-b3bc-1871988a3cd6",
+  "result": [
+    {
+      "question": "Bộ bán cộng khác bộ cộng đầy đủ ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng không có phép cộng với bit carry-in, còn bộ cộng đầy đủ có."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng có thể cộng hai số nhiều bit, còn bộ cộng đầy đủ chỉ cộng một bit."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng sử dụng phép nhân, còn bộ cộng đầy đủ chỉ dùng phép cộng."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng có thêm phép trừ, còn bộ cộng đầy đủ không có."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ bán cộng (half adder) chỉ thực hiện phép cộng hai bit mà không có bit carry-in, trong khi bộ cộng đầy đủ (full adder) có thể cộng hai bit cùng với một bit carry-in từ phép cộng trước đó."
+    },
+    {
+      "question": "Bộ cộng song song khác bộ cộng nối tiếp ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng song song thực hiện phép cộng đồng thời cho tất cả các bit, còn bộ cộng nối tiếp thực hiện từng bit một."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng song song chỉ cộng được số nguyên dương, còn bộ cộng nối tiếp cộng được số âm."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng song song sử dụng ít linh kiện hơn bộ cộng nối tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng song song không có bit carry, còn bộ cộng nối tiếp có."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng song song thực hiện phép cộng cho tất cả các bit cùng lúc nên nhanh hơn, trong khi bộ cộng nối tiếp thực hiện phép cộng từng bit một theo thứ tự, chậm hơn nhưng đơn giản hơn về mặt mạch."
+    },
+    {
+      "question": "Trong các bộ cộng, ưu điểm chính của bộ cộng đầy đủ so với bộ bán cộng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Có thể xử lý bit carry-in từ phép cộng trước đó."
+        },
+        {
+          "label": "B",
+          "content": "Tiết kiệm năng lượng hơn."
+        },
+        {
+          "label": "C",
+          "content": "Đơn giản hơn về mặt mạch điện."
+        },
+        {
+          "label": "D",
+          "content": "Có thể thực hiện phép trừ trực tiếp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bộ cộng đầy đủ có khả năng nhận bit carry-in từ phép cộng trước đó, giúp thực hiện phép cộng nhiều bit liên tiếp, trong khi bộ bán cộng không có tính năng này."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0df89e74-d92b-4688-b3bc-1871988a3cd6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:22:31.496688Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

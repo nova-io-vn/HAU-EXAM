@@ -1,0 +1,136 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthể thiết kế và chạy các trang web. Như vậy trường học trở thành một phần của Internet thông qua việc áp dụng những lợi ích của đa phương tiện đem lại. 1.3.2 Đa phương tiện trong kinh doanh Ứng dụng đa phương tiện trong kinh doanh bao gồm thuyết trình, đào tạo, tiếp thị, quảng cáo, trình diễn sản phẩm, mô phỏng, cơ sở dữ liệu, danh mục, tin nhắn nhanh và kết nối mạng\n\ntới cuộc sống của mọi người. 1.3.4 Đa phương tiện nơi công cộng Trong khách sạn, nhà ga, khu mua sắm, bảo tàng, thư viện, và các cửa hàng tạp hóa, đa phương tiện đã được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động, cung cấp thông tin và giúp đỡ cho các khách hàng. Đa phương tiện được truyền dữ liệu tới các thiết bị không dây như PDA và các thiết bị điện thoại di động, bởi tính ưu việt của nó đã làm giảm đi sự đòi hỏi của"
+  },
+  "contextTokens": 230,
+  "contextSha256": "65006708ce83e70b6d8643df8428daf513473c7f7912378ee7d1720e2e9def57",
+  "passages": [
+    {
+      "id": 20,
+      "page": 11
+    },
+    {
+      "id": 29,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:34:43.476184+00:00",
+  "jobId": "a00a31fa-e617-43e6-9d1c-5072d8d058a3",
+  "result": [
+    {
+      "question": "Ứng dụng nào sau đây KHÔNG thuộc lĩnh vực kinh doanh khi sử dụng đa phương tiện theo tài liệu đã nêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thuyết trình và đào tạo nhân viên"
+        },
+        {
+          "label": "B",
+          "content": "Tiếp thị và quảng cáo sản phẩm"
+        },
+        {
+          "label": "C",
+          "content": "Điều hành giao thông vận tải công cộng"
+        },
+        {
+          "label": "D",
+          "content": "Trình diễn sản phẩm và mô phỏng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Theo tài liệu, các ứng dụng đa phương tiện trong kinh doanh bao gồm thuyết trình, đào tạo, tiếp thị, quảng cáo, trình diễn sản phẩm, mô phỏng, cơ sở dữ liệu, danh mục, tin nhắn nhanh và kết nối mạng. Điều hành giao thông không nằm trong danh mục này.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại các địa điểm công cộng như nhà ga, bảo tàng hay thư viện, đa phương tiện thường được triển khai dưới hình thức nào để hỗ trợ khách hàng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các quầy máy tính tự động hoặc thiết bị đầu cuối"
+        },
+        {
+          "label": "B",
+          "content": "Hệ thống phát thanh truyền hình trực tiếp"
+        },
+        {
+          "label": "C",
+          "content": "Các buổi hội thảo đào tạo trực tiếp"
+        },
+        {
+          "label": "D",
+          "content": "Các bảng tin viết tay và hướng dẫn in ấn"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Tài liệu nêu rõ rằng tại các địa điểm như khách sạn, nhà ga, khu mua sắm, bảo tàng, thư viện, đa phương tiện được cài đặt sẵn tại các thiết bị đầu cuối hoặc các quầy máy tính tự động để cung cấp thông tin và giúp đỡ khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc truyền dữ liệu đa phương tiện tới các thiết bị di động và PDA mang lại lợi ích gì chủ yếu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng độ phân giải của hình ảnh trên thiết bị"
+        },
+        {
+          "label": "B",
+          "content": "Giảm sự đòi hỏi về cấu hình phần cứng"
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn vai trò của máy tính để bàn"
+        },
+        {
+          "label": "D",
+          "content": "Tự động hóa hoàn toàn các quy trình kinh doanh"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+      "explanation": "Theo tài liệu, tính ưu việt của việc truyền dữ liệu đa phương tiện tới các thiết bị không dây như PDA và điện thoại di động đã làm giảm đi sự đòi hỏi về các yêu cầu kỹ thuật/phần cứng cần thiết.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a00a31fa-e617-43e6-9d1c-5072d8d058a3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:34:44.407040Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

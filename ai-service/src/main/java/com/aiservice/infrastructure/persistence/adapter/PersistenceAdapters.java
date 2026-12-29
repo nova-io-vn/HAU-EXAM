@@ -45,6 +45,12 @@ public final class PersistenceAdapters {
         public Optional<DocumentMetadata> findById(UUID id) {
             return r.findById(id).map(m::toDomain);
         }
+
+        public Map<UUID, Long> sizes(Set<UUID> ids) {
+            if (ids.isEmpty()) return Map.of();
+            return r.findAllById(ids).stream().map(m::toDomain).collect(java.util.stream.Collectors.toMap(
+                    DocumentMetadata::id, DocumentMetadata::size));
+        }
     }
 
     @Component
@@ -67,6 +73,14 @@ public final class PersistenceAdapters {
             return new com.aiservice.application.model.WorkspacePage<>(p.getContent().stream().map(m::toDomain).toList(), page, size, p.getTotalElements(), p.getTotalPages());
         }
 
+        public com.aiservice.application.model.WorkspacePage<AiJob> findInProgress(int page, int size) {
+            var order = org.springframework.data.domain.Sort.by("createdAt").ascending().and(org.springframework.data.domain.Sort.by("id"));
+            var p = r.findByStatusIn(Set.of(JobStatus.PENDING, JobStatus.PROCESSING, JobStatus.PAUSED),
+                    org.springframework.data.domain.PageRequest.of(page, size, order));
+            return new com.aiservice.application.model.WorkspacePage<>(p.getContent().stream().map(m::toDomain).toList(),
+                    page, size, p.getTotalElements(), p.getTotalPages());
+        }
+
         public AiJob save(AiJob j) {
             var e = m.toEntity(j);
             r.findById(j.id()).ifPresent(old -> e.version = old.version);
@@ -76,6 +90,16 @@ public final class PersistenceAdapters {
         public Optional<AiJob> findById(UUID id) {
             return r.findById(id).map(m::toDomain);
         }
+
+        public Optional<AiJob> lockForWorker(UUID id) {
+            return r.lockWorker(id).flatMap(this::findById);
+        }
+
+        public Optional<AiJob> lockForAdmin(UUID id) {
+            return r.lockAdmin(id).flatMap(this::findById);
+        }
+
+        public void delete(UUID id) { r.deleteById(id); }
     }
 
     @Component

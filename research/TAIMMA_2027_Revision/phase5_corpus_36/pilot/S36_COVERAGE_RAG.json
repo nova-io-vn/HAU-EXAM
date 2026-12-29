@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "COVERAGE_RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "status": "COMPLETED",
+  "jobId": "5c03079a-b429-4603-bd6b-269157f2e8fc",
+  "trace": {
+    "jobId": "5c03079a-b429-4603-bd6b-269157f2e8fc",
+    "contextMode": "COVERAGE_RAG",
+    "retrievalMethod": "TFIDF_FACET_COVERAGE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 145,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 373626,
+    "contextCharacters": 4805,
+    "retrievedChunks": [
+      {
+        "index": 70,
+        "score": 0.118023,
+        "characters": 2347
+      },
+      {
+        "index": 16,
+        "score": 0.041208,
+        "characters": 2394
+      }
+    ],
+    "createdAt": "2026-12-28T17:21:25.815699Z"
+  },
+  "questions": [
+    {
+      "question": "Nguyên tắc LIFO trong ngăn xếp có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được đưa vào trước sẽ được lấy ra trước."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được đưa vào sau sẽ được lấy ra trước."
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được đưa vào sau sẽ được lấy ra sau."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được đưa vào trước sẽ được lấy ra sau cùng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc LIFO (Last In First Out) nghĩa là phần tử được đưa vào ngăn xếp sau cùng sẽ được lấy ra trước tiên. Đây là đặc trưng cơ bản của ngăn xếp, khác với hàng đợi."
+    },
+    {
+      "question": "Trong hàng đợi, nguyên tắc FIFO được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được đưa vào trước sẽ được lấy ra trước."
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được đưa vào sau sẽ được lấy ra trước."
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được đưa vào sau sẽ được lấy ra sau."
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được đưa vào trước sẽ được lấy ra sau cùng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc FIFO (First In First Out) của hàng đợi có nghĩa là phần tử được đưa vào trước sẽ được lấy ra trước, giống như xếp hàng chờ."
+    },
+    {
+      "question": "Giả sử bạn có một ngăn xếp và một hàng đợi chứa các phần tử theo thứ tự: 1, 2, 3 (đưa vào theo thứ tự này). Phần tử nào sẽ được lấy ra đầu tiên từ ngăn xếp và hàng đợi tương ứng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn xếp: 1; Hàng đợi: 1"
+        },
+        {
+          "label": "B",
+          "content": "Ngăn xếp: 3; Hàng đợi: 1"
+        },
+        {
+          "label": "C",
+          "content": "Ngăn xếp: 3; Hàng đợi: 3"
+        },
+        {
+          "label": "D",
+          "content": "Ngăn xếp: 1; Hàng đợi: 3"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp theo nguyên tắc LIFO nên phần tử được lấy ra đầu tiên là phần tử được đưa vào sau cùng, tức là 3. Hàng đợi theo nguyên tắc FIFO nên phần tử được lấy ra đầu tiên là phần tử được đưa vào trước nhất, tức là 1."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

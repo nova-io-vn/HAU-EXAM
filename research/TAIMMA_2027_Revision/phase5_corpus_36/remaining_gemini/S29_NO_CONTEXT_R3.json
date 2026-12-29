@@ -1,0 +1,121 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:22:35.601991+00:00",
+  "jobId": "3d85437b-c053-4c71-9104-3f229b3e97e0",
+  "result": [
+    {
+      "question": "Trong hệ thống thời gian thực, sự khác biệt cơ bản giữa lập lịch theo chu kỳ (Periodic Scheduling) và kích hoạt theo sự kiện (Event-driven) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lập lịch theo chu kỳ dựa trên thời gian (time-driven), trong khi kích hoạt theo sự kiện dựa trên ngắt."
+        },
+        {
+          "label": "B",
+          "content": "Lập lịch theo chu kỳ chỉ áp dụng cho phần cứng, còn kích hoạt theo sự kiện áp dụng cho phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Lập lịch theo chu kỳ có độ ưu tiên thấp hơn, còn kích hoạt theo sự kiện luôn có độ ưu tiên cao nhất."
+        },
+        {
+          "label": "D",
+          "content": "Lập lịch theo chu kỳ không yêu cầu đồng hồ hệ thống, trong khi kích hoạt theo sự kiện yêu cầu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Lập lịch theo chu kỳ (Periodic) thường sử dụng cơ chế dựa trên thời gian (time-triggered) để kích hoạt tác vụ tại các khoảng thời gian xác định, trong khi hệ thống dựa trên sự kiện (event-driven) phản ứng với các thay đổi hoặc yêu cầu từ ngoại vi thông qua cơ chế ngắt.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong thuật toán lập lịch Rate Monotonic (RMS), nguyên tắc gán độ ưu tiên cho các tác vụ định kỳ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ưu tiên cao nhất cho tác vụ có thời gian thực thi (execution time) dài nhất."
+        },
+        {
+          "label": "B",
+          "content": "Ưu tiên cao nhất cho tác vụ có chu kỳ (period) ngắn nhất."
+        },
+        {
+          "label": "C",
+          "content": "Ưu tiên được gán ngẫu nhiên dựa trên thứ tự xuất hiện."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên cao nhất cho tác vụ có thời hạn (deadline) xa nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Rate Monotonic Scheduling (RMS) là thuật toán lập lịch tĩnh dựa trên độ ưu tiên, trong đó tác vụ có chu kỳ ngắn nhất (tần số cao nhất) sẽ được gán độ ưu tiên cao nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Hiện tượng 'jitter' trong các tác vụ thời gian thực định kỳ được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tổng thời gian tác vụ bị treo do lỗi phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Là sự biến thiên về thời điểm bắt đầu hoặc kết thúc của tác vụ so với chu kỳ lý tưởng."
+        },
+        {
+          "label": "C",
+          "content": "Là số lần tác vụ bị ngắt quãng bởi các tác vụ có độ ưu tiên thấp hơn."
+        },
+        {
+          "label": "D",
+          "content": "Là khoảng thời gian chờ đợi để dữ liệu được truyền đi trong mạng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+      "explanation": "Jitter là thuật ngữ chỉ sự sai lệch (biến thiên) về thời gian giữa các lần thực thi liên tiếp của một tác vụ định kỳ so với chu kỳ lý tưởng mong muốn, thường do ảnh hưởng của tranh chấp tài nguyên hoặc lập lịch không hoàn hảo.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3d85437b-c053-4c71-9104-3f229b3e97e0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:22:35.719033Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

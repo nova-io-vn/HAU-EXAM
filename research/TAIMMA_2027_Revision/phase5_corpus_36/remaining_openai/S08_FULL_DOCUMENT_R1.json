@@ -1,0 +1,122 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:57:36.692528+00:00",
+  "jobId": "001eeee4-fa48-4086-bb54-ca5da0601743",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ phương trình có tất cả các hệ số tự do bằng 0."
+        },
+        {
+          "label": "B",
+          "content": "Hệ phương trình có ít nhất một hệ số tự do khác 0."
+        },
+        {
+          "label": "C",
+          "content": "Hệ phương trình có số phương trình lớn hơn số ẩn."
+        },
+        {
+          "label": "D",
+          "content": "Hệ phương trình có nghiệm duy nhất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa (2.9), hệ phương trình tuyến tính thuần nhất là hệ mà tất cả các hệ số tự do bằng 0."
+    },
+    {
+      "question": "Điều kiện nào sau đây đúng về nghiệm của hệ phương trình tuyến tính thuần nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ luôn có nghiệm duy nhất là nghiệm tầm thường (tất cả ẩn bằng 0)."
+        },
+        {
+          "label": "B",
+          "content": "Hệ có thể có vô số nghiệm hoặc chỉ nghiệm tầm thường."
+        },
+        {
+          "label": "C",
+          "content": "Hệ không có nghiệm nào."
+        },
+        {
+          "label": "D",
+          "content": "Hệ luôn có nghiệm không tầm thường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hệ phương trình thuần nhất luôn có nghiệm tầm thường (tất cả ẩn bằng 0). Nếu tồn tại nghiệm không tầm thường thì hệ có vô số nghiệm (mục 2.4.2)."
+    },
+    {
+      "question": "Cho hệ phương trình tuyến tính thuần nhất có ma trận hệ số A. Khi nào hệ có nghiệm không tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi định thức của ma trận A khác 0."
+        },
+        {
+          "label": "B",
+          "content": "Khi định thức của ma trận A bằng 0."
+        },
+        {
+          "label": "C",
+          "content": "Khi số phương trình lớn hơn số ẩn."
+        },
+        {
+          "label": "D",
+          "content": "Khi ma trận A là ma trận đơn vị."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo lý thuyết về hệ phương trình tuyến tính thuần nhất (2.4.2), hệ có nghiệm không tầm thường khi và chỉ khi định thức của ma trận hệ số bằng 0, tức là ma trận hệ số không khả nghịch."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "001eeee4-fa48-4086-bb54-ca5da0601743",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 307202,
+    "contextCharacters": 307202,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 307202
+      }
+    ],
+    "createdAt": "2026-12-28T18:57:52.025327Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

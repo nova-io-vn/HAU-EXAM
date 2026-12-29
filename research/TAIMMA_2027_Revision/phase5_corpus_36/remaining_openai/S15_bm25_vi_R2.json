@@ -1,0 +1,130 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nphần trong cuộc sống hàng ngày của chúng ta. Một lĩnh vực phổ biến và quen thuộc nhất của phƣơng tiện truyền thông xã hội chính là cộng đồng xã hội- nơi mà sự tham gia một cách tập thể xây dựng và duy trì một trang cộng đồng. Định nghĩa chính xác thế nào là một cộng đồng trực tuyến và đâu không phải là một cộng đồng đó là một nhiệm vụ khó khăn với các nhà nghiên cứu. Có nhiều cách tiếp cậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một\n\ncó thể thỏa mãn nhu cầu kết nối, thu hút nguồn lực, giải trí và thông tin. Dù là trực tuyến hay phi trực tuyến, các thành viên cộng đồng tham gia, thảo luận, chia sẻ và tƣơng tác với nhau cũng nhƣ thu hút thành viên mới. Các thành viên có thể rất đa dạng, biến động phụ thuộc vào mức độ tham gia, các mối quan hệ thành viên và “sức khỏe” của cộng đồng.  Trao đổi (conversiations): Các cộng đồng giúp phát triển hoạt động truyền thông giữa các thành viên. các phƣơng tiện truyền thông"
+  },
+  "contextTokens": 254,
+  "contextSha256": "6a0af47499e81cd339b49841b12e10f0c853afe00a7f5f3ed3e079eb532eaffb",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 31,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:06:05.954540+00:00",
+  "jobId": "7f59be34-3c5a-4687-a606-d760af1f77bd",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây KHÔNG phải là đặc điểm nhận biết của cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các thành viên tham gia, thảo luận và chia sẻ thông tin với nhau."
+        },
+        {
+          "label": "B",
+          "content": "Cộng đồng chỉ tồn tại khi có sự gặp mặt trực tiếp giữa các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Cộng đồng thu hút thành viên mới và duy trì sự tương tác liên tục."
+        },
+        {
+          "label": "D",
+          "content": "Các thành viên có thể rất đa dạng và biến động tùy theo mức độ tham gia."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến không yêu cầu sự gặp mặt trực tiếp giữa các thành viên mà hoạt động dựa trên nền tảng mạng internet, nơi các thành viên tương tác, thảo luận và chia sẻ thông tin một cách tập thể."
+    },
+    {
+      "question": "Vai trò chính của cộng đồng trực tuyến trong cuộc sống hàng ngày là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ để giải trí và không có mục đích kết nối."
+        },
+        {
+          "label": "B",
+          "content": "Thỏa mãn nhu cầu kết nối, thu hút nguồn lực, giải trí và cung cấp thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dành cho các chuyên gia trong một lĩnh vực nhất định."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự tương tác giữa các thành viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến giúp các thành viên kết nối với nhau, thu hút nguồn lực, giải trí và cung cấp thông tin, đáp ứng nhiều nhu cầu trong cuộc sống hàng ngày."
+    },
+    {
+      "question": "Yếu tố nào ảnh hưởng đến sự biến động và đa dạng của các thành viên trong cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mức độ tham gia và các mối quan hệ giữa các thành viên."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ số tuổi tác của các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng bài viết trên diễn đàn."
+        },
+        {
+          "label": "D",
+          "content": "Thời gian hoạt động của trang web."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Sự đa dạng và biến động của thành viên trong cộng đồng trực tuyến phụ thuộc vào mức độ tham gia của họ và các mối quan hệ giữa các thành viên, cũng như sức khỏe chung của cộng đồng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7f59be34-3c5a-4687-a606-d760af1f77bd",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 291594,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:06:19.330355Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

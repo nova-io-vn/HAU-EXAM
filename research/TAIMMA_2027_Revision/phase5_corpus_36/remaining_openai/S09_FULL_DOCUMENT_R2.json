@@ -1,0 +1,122 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:55:39.590290+00:00",
+  "jobId": "981c8e9e-9ccf-46d0-b77f-d79c55b94a17",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn (Big O) dùng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp không gian bộ nhớ của thuật toán."
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian thực hiện thuật toán theo kích thước dữ liệu đầu vào."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng phép toán chính xác mà thuật toán thực hiện."
+        },
+        {
+          "label": "D",
+          "content": "Tốc độ xử lý phần cứng của máy tính."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ký hiệu O lớn dùng để biểu diễn độ phức tạp thời gian thực hiện của thuật toán, tức là số lượng phép toán sơ cấp phụ thuộc vào kích thước dữ liệu đầu vào. Nó không biểu diễn độ phức tạp không gian hay số phép toán chính xác, và không liên quan đến tốc độ phần cứng."
+    },
+    {
+      "question": "Theo nguyên tắc tổng trong xác định độ phức tạp thuật toán, nếu f1(x) = O(g1(x)) và f2(x) = O(g2(x)), thì độ phức tạp của f1(x) + f2(x) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(g1(x) + g2(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(min(g1(x), g2(x)))"
+        },
+        {
+          "label": "C",
+          "content": "O(max(g1(x), g2(x)))"
+        },
+        {
+          "label": "D",
+          "content": "O(g1(x) * g2(x))"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc tổng cho biết độ phức tạp của tổng hai hàm là bậc lớn nhất trong hai độ phức tạp đó, tức là O(max(g1(x), g2(x))). Điều này dựa trên việc ước lượng số phép toán lớn nhất chi phối thời gian thực hiện."
+    },
+    {
+      "question": "Thuật toán có độ phức tạp O(log n) thường xuất hiện trong trường hợp nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi vòng lặp tăng chỉ một đơn vị mỗi lần."
+        },
+        {
+          "label": "B",
+          "content": "Khi vòng lặp nhân hoặc chia biến đếm cho một hằng số mỗi lần lặp."
+        },
+        {
+          "label": "C",
+          "content": "Khi vòng lặp lồng nhau chạy n lần."
+        },
+        {
+          "label": "D",
+          "content": "Khi thuật toán thực hiện tất cả các phép toán sơ cấp một lần."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ phức tạp O(log n) xuất hiện khi vòng lặp nhân hoặc chia biến đếm cho một hằng số mỗi lần lặp, ví dụ như trong thuật toán tìm kiếm nhị phân. Điều này làm giảm kích thước dữ liệu đầu vào theo cấp số nhân mỗi bước."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "981c8e9e-9ccf-46d0-b77f-d79c55b94a17",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 287566,
+    "contextCharacters": 287566,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 287566
+      }
+    ],
+    "createdAt": "2026-12-28T19:55:41.196879Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

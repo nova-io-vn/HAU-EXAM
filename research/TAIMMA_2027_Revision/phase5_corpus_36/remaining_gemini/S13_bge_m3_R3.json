@@ -1,0 +1,136 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4ba3e75b-625f-4980-b8cb-e396cff34cc0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\n92 Ba loại mô hình kho dữ liệu - Kho dữ liệu doanh nghiệp (Enterprise warehouse): Thu thập tất cả thông tin về chủ thể bao trùm toàn bộ tổ chức. - Kho dữ liệu con theo chủ đề (Data mart): Một tập hợp con dữ liệu của toàn doanh nghiệp có giá trị cho một nhóm ngƣời sử dụng cụ thể. Phạm vi của nó có giới hạn cho một nhóm ngƣời sử dụng đƣợc lựa chọn trƣớc, ví dụ nhƣ quảng cáo doanh nghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc"
+  },
+  "contextTokens": 255,
+  "contextSha256": "bb6c65ce331701c52b8d9f7da7d1602857d058797f5b143d705de00816fcf76c",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 10,
+      "page": 93
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:41:28.644651+00:00",
+  "jobId": "91f34136-35bf-4b15-822f-22516bdc2d54",
+  "result": [
+    {
+      "question": "Trong các mô hình kho dữ liệu, đâu là đặc điểm chính của 'Kho dữ liệu con theo chủ đề' (Data mart)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chứa tất cả thông tin về mọi chủ thể trong toàn bộ tổ chức."
+        },
+        {
+          "label": "B",
+          "content": "Là một tập hợp con dữ liệu có giá trị cho một nhóm người sử dụng cụ thể với phạm vi giới hạn."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ bao gồm các khung nhìn của cơ sở dữ liệu tác nghiệp mà không lưu trữ dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Luôn luôn là một hệ thống độc lập hoàn toàn với kho dữ liệu doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Kho dữ liệu con (Data mart) được định nghĩa là một tập hợp con dữ liệu của toàn doanh nghiệp, có giá trị cho một nhóm người sử dụng cụ thể và có phạm vi giới hạn.",
+      "language": "VI"
+    },
+    {
+      "question": "Mô hình 'Kho dữ liệu ảo' có đặc điểm kỹ thuật nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lưu trữ toàn bộ dữ liệu lịch sử của doanh nghiệp trong hệ quản trị cơ sở dữ liệu quan hệ."
+        },
+        {
+          "label": "B",
+          "content": "Bao gồm một tập hợp các khung nhìn (views) của cơ sở dữ liệu tác nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Là kho dữ liệu độc lập không phụ thuộc vào bất kỳ nguồn dữ liệu nào khác."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc lưu trữ các dữ liệu về quảng cáo của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Kho dữ liệu ảo được định nghĩa là kho dữ liệu bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp, trong đó chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao.",
+      "language": "VI"
+    },
+    {
+      "question": "Kiến trúc OLAP nào sử dụng hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng để lưu trữ dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ROLAP (Relational OLAP)"
+        },
+        {
+          "label": "B",
+          "content": "MOLAP (Multidimensional OLAP)"
+        },
+        {
+          "label": "C",
+          "content": "HOLAP (Hybrid OLAP)"
+        },
+        {
+          "label": "D",
+          "content": "DOLAP (Desktop OLAP)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "ROLAP (Relational OLAP) là kiến trúc máy chủ cho xử lý phân tích trực tuyến sử dụng hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng để lưu trữ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "91f34136-35bf-4b15-822f-22516bdc2d54",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 241887,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:41:30.548768Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

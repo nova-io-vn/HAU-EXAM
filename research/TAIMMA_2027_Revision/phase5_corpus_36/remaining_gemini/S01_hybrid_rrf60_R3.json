@@ -1,0 +1,136 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các\n\nrất kém. Cũng chính vì lý do này, nếu chiều dài cửa sổ phân tích mà ngắn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng rộng. Ngƣợc lại, nếu chiều dài cửa sổ phân tích lớn, thì lƣợc đồ spectrogram thu đƣợc gọi là l"
+  },
+  "contextTokens": 255,
+  "contextSha256": "3ad2dad1b44c850d834124678f6be78bc519a08ed7fd3fe96da8915622db005e",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    },
+    {
+      "id": 10,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:53:25.676392+00:00",
+  "jobId": "7505ef7c-8a46-4d10-aca5-d6ed39efc68a",
+  "result": [
+    {
+      "question": "Trong phân tích spectrogram, việc sử dụng cửa sổ phân tích có chiều dài ngắn (ví dụ: 10ms) sẽ dẫn đến kết quả gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạo ra lược đồ spectrogram băng hẹp."
+        },
+        {
+          "label": "B",
+          "content": "Tạo ra lược đồ spectrogram băng rộng."
+        },
+        {
+          "label": "C",
+          "content": "Làm tăng độ phân giải tần số nhưng giảm độ phân giải thời gian."
+        },
+        {
+          "label": "D",
+          "content": "Làm mờ các chi tiết về sự thay đổi theo thời gian của tín hiệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo học liệu, khi chiều dài cửa sổ phân tích ngắn, lược đồ spectrogram thu được được gọi là lược đồ spectrogram băng rộng, cho phép quan sát rõ các đặc tính biến đổi theo thời gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra đối với lược đồ spectrogram khi tăng chiều dài cửa sổ phân tích lên mức lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ thu được được gọi là spectrogram băng rộng."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian tăng lên đáng kể."
+        },
+        {
+          "label": "C",
+          "content": "Lược đồ thu được được gọi là spectrogram băng hẹp."
+        },
+        {
+          "label": "D",
+          "content": "Làm mất đi các thông tin về tần số của tín hiệu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Học liệu quy định rõ nếu chiều dài cửa sổ phân tích lớn, lược đồ spectrogram thu được được gọi là lược đồ spectrogram băng hẹp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi chiều dài cửa sổ phân tích xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng âm hữu thanh, điều gì xảy ra với lược đồ spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Spectrogram biểu hiện các đặc tính tần số rất tốt."
+        },
+        {
+          "label": "B",
+          "content": "Spectrogram biểu hiện các đặc tính tần số rất kém."
+        },
+        {
+          "label": "C",
+          "content": "Spectrogram không thay đổi gì so với cửa sổ dài."
+        },
+        {
+          "label": "D",
+          "content": "Spectrogram sẽ chuyển thành dạng sóng miền thời gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Dựa trên học liệu, với cửa sổ ngắn (10ms) xấp xỉ chu kỳ dạng sóng, kết quả trong các khoảng âm hữu thanh là spectrogram biểu hiện các đặc tính tần số rất kém.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7505ef7c-8a46-4d10-aca5-d6ed39efc68a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:53:27.652669Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

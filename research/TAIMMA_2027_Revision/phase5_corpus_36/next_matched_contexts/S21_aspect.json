@@ -1,0 +1,20 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 2,
+      "page": 42
+    },
+    {
+      "id": 15,
+      "page": 44
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Volume test: Volume test thực hiện kiểm thử phần mềm khi kích thước dữ liệu phần mềm lớn để kiểm tra hiệu năng của phần mềm. Thông thường, khi phát triển phần mềm và test chức năng, ta chỉ dùng một lượng dữ liệu nhỏ. Tuy nhiên, khi sử dụng phần mềm trong thực tế, dữ liệu sẽ được thêm dần và trở lên lớn hơn rất nhiều. Hiệu năng của phần mềm thường bị giảm trong tình huống này, đặc biệt là với các chức năng xuất báo cáo hay khi các file dữ liệu và bảng chính được\n\nthủ tục và qui ước. o Để phê chuẩn sản phẩm của phân tích hoặc thiết kế. Mục đích gián tiếp: o Nơi họp mặt không chính thức để trao đổi về những kiến thức chuyên môn. o Ghi lại những lỗi phân tích và thiết kế sẽ hỗ trợ một cơ sở cho những hoạt động sửa chữa lỗi trong tương lai. 3.2 Các hình thức rà soát 3.2.1 Rà soát chính thức Rà soát thiết kế chính thức(DRs-formal Design Reviews) là rà soát duy nhất cần thiết cho việc phê duyệt sản phẩm thiết kế Rà soát thiết",
+  "contextSha256": "cda6fbbc4c57addf3e0b76ceeda3a0d1d2eab0d514ccde34c3bcf464b1f7535e",
+  "contextTokens": 253,
+  "status": "PREPARED"
+}

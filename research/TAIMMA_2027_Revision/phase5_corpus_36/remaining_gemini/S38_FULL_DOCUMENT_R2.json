@@ -1,0 +1,128 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:42:01.703853+00:00",
+  "jobId": "1e40bc9b-e1d4-4f51-ae17-d57e1270bced",
+  "result": [
+    {
+      "question": "Quá trình kế hoạch hóa nguồn nhân lực trong tổ chức bao gồm những bước cơ bản nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích môi trường -> Dự báo cầu nhân lực -> Dự báo cung nhân lực -> Cân đối cung cầu và lập kế hoạch -> Kiểm tra, đánh giá."
+        },
+        {
+          "label": "B",
+          "content": "Tuyển dụng -> Đào tạo -> Đánh giá thực hiện công việc -> Trả công lao động."
+        },
+        {
+          "label": "C",
+          "content": "Phân tích công việc -> Tuyển mộ -> Tuyển chọn -> Bố trí nhân lực."
+        },
+        {
+          "label": "D",
+          "content": "Dự báo doanh thu -> Phân tích thị trường -> Tuyển dụng nhân sự -> Khen thưởng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Theo chương 3 của tài liệu, quá trình kế hoạch hóa nguồn nhân lực bao gồm: phân tích môi trường, dự báo nhu cầu nhân lực (cầu), dự báo cung nhân lực (cung), cân đối cung cầu và đề ra các chính sách, kế hoạch, chương trình thực hiện, cuối cùng là kiểm tra, đánh giá.",
+      "language": "VI"
+    },
+    {
+      "question": "Dự báo cầu nhân lực trong ngắn hạn thường được xác định dựa trên cơ sở nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa vào chỉ số tăng trưởng kinh tế của đất nước."
+        },
+        {
+          "label": "B",
+          "content": "Dựa vào thời gian lao động hao phí, năng suất lao động hoặc tiêu chuẩn định biên công việc."
+        },
+        {
+          "label": "C",
+          "content": "Dựa vào xu hướng thay đổi nhân khẩu học của dân cư."
+        },
+        {
+          "label": "D",
+          "content": "Dựa vào dự báo tình hình chính trị của khu vực."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Tài liệu chỉ rõ, dự báo nhu cầu nhân lực ngắn hạn thường áp dụng các phương pháp định lượng căn cứ vào thời gian lao động hao phí, năng suất lao động, hoặc tiêu chuẩn định biên để tính toán chính xác số lượng lao động cần thiết.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi kết quả cân đối cung - cầu nhân lực cho thấy cầu lớn hơn cung (thiếu nhân lực), tổ chức có thể thực hiện những giải pháp nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạm ngừng tuyển dụng và cho nhân viên nghỉ không lương."
+        },
+        {
+          "label": "B",
+          "content": "Giảm giờ làm việc và chia sẻ công việc giữa các nhân viên."
+        },
+        {
+          "label": "C",
+          "content": "Đào tạo lại, đề bạt từ nội bộ, tuyển dụng thêm từ bên ngoài hoặc ký hợp đồng gia công."
+        },
+        {
+          "label": "D",
+          "content": "Khuyến khích nhân viên về hưu sớm hoặc tự thôi việc."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Khi cầu lớn hơn cung (thiếu hụt), doanh nghiệp cần các biện pháp bổ sung nhân lực hoặc tăng năng suất như: đào tạo lại, đề bạt từ nội bộ, tuyển dụng mới, hoặc thuê gia công ngoài để đáp ứng mục tiêu sản xuất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1e40bc9b-e1d4-4f51-ae17-d57e1270bced",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 575780,
+    "contextCharacters": 575780,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 575780
+      }
+    ],
+    "createdAt": "2026-12-29T08:42:05.352409Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

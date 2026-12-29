@@ -1,0 +1,122 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:00:58.869779+00:00",
+  "jobId": "6da58df3-dcdd-4039-a3d0-4b5b99f5186e",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn (Big O) được sử dụng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp không gian của thuật toán."
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian tối đa của thuật toán khi kích thước đầu vào tăng."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng phép toán tối thiểu cần thực hiện."
+        },
+        {
+          "label": "D",
+          "content": "Số lượng bộ nhớ cần thiết để lưu trữ dữ liệu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ký hiệu O lớn dùng để biểu diễn độ phức tạp thời gian tối đa của thuật toán, tức là số lượng phép toán sơ cấp thuật toán thực hiện khi kích thước đầu vào tăng đến vô hạn. Nó giúp đánh giá tốc độ thực thi của thuật toán một cách xấp xỉ."
+    },
+    {
+      "question": "Cho hàm f(n) = 3n^2 + 5n + 7. Theo ký hiệu O lớn, độ phức tạp thời gian của hàm này là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n^2)"
+        },
+        {
+          "label": "C",
+          "content": "O(n^3)"
+        },
+        {
+          "label": "D",
+          "content": "O(1)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo quy tắc xác định độ phức tạp thuật toán, hàm đa thức được biểu diễn bằng bậc cao nhất của biến n. Ở đây, bậc cao nhất là 2 nên f(n) = O(n^2). Các hạng tử bậc thấp hơn và hằng số được bỏ qua."
+    },
+    {
+      "question": "Nguyên tắc cộng trong xác định độ phức tạp thuật toán phát biểu rằng nếu f1(n) = O(g1(n)) và f2(n) = O(g2(n)), thì độ phức tạp của f1(n) + f2(n) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(g1(n) + g2(n))"
+        },
+        {
+          "label": "B",
+          "content": "O(min(g1(n), g2(n)))"
+        },
+        {
+          "label": "C",
+          "content": "O(max(g1(n), g2(n)))"
+        },
+        {
+          "label": "D",
+          "content": "O(g1(n) * g2(n))"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyên tắc cộng cho biết độ phức tạp của tổng hai hàm là độ phức tạp lớn nhất trong hai hàm đó, tức là O(max(g1(n), g2(n))). Điều này giúp đơn giản hóa việc tính toán độ phức tạp khi có nhiều phần trong thuật toán."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6da58df3-dcdd-4039-a3d0-4b5b99f5186e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 287566,
+    "contextCharacters": 287566,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 287566
+      }
+    ],
+    "createdAt": "2026-12-28T19:01:00.026106Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

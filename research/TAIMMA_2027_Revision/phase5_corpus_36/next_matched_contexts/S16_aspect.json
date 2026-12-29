@@ -1,0 +1,20 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 24,
+      "page": 138
+    },
+    {
+      "id": 35,
+      "page": 140
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "ít sự lựa chọn, và nếu có, các kênh tiêu thụ. Nhƣng khách hàng chỉ có thể mua từ các kênh đã chấp nhận truyền thống, hoặc trung gian tất yếu sẽ không đảm nhận các sản phẩm của ngƣời quản lý. Do tính mong đợi của khách hàng và tính toàn vẹn của các sản phẩm công nghiệp, nên có sự nhấn mạnh tới việc bán hàng, dịch vụ và hỗ trợ kỹ thuật ở các kênh công nghiệp hơn là các kênh tiêu dùng. Mặc dù thực chất, ngƣời trung gian trong thị trƣờng tiêu dùng thì bền\n\n140 Hình 4.2: Cơ cấu của kênh tiêu thụ trong thị công nghiệp Hoa Kỳ Kênh phân phối Phần trăm đơn vị bán ra Nhà sản xuất – Nhà phân phối – Khách hàng 48,7% Nhà sản xuất – MR - Nhà phân phối – Khách hàng 16,8% Nhà sản xuất – Khách hàng 12,7% Nhà sản xuất – Chi nhánh bán hàng – Khách hàng 9,6% Nhà sản xuất – Chi nhánh bán hàng - Nhà phân",
+  "contextSha256": "a6c3d9498eb653e0be1d3d4584c385cf958007603537e685d631c0275be41313",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

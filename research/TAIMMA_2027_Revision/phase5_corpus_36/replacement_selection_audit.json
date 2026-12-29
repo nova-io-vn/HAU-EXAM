@@ -1,0 +1,83 @@
+{
+  "createdAtLocal": "2026-12-29",
+  "replacesExcludedSourceIds": [
+    2,
+    7,
+    19
+  ],
+  "selectedSourceIds": [
+    37,
+    38,
+    40
+  ],
+  "candidateSourceIds": [
+    37,
+    38,
+    39,
+    40
+  ],
+  "candidateEvidence": [
+    {
+      "sourceId": 37,
+      "filename": "Thiết kế hệ thống VLSI - 2014.pdf",
+      "bytes": 9219292,
+      "sha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+      "physicalPages": 170,
+      "extractablePages": 170,
+      "extractedCharacters": 280733,
+      "sourceFamily": "semiconductor_design",
+      "subjectCode": "RAG379-VLSI",
+      "productionDocumentId": "43842ede-1043-4fc8-b8fc-5bce998eda06",
+      "selectedForReplacement": true,
+      "screeningReason": "Complete 5-chapter VLSI lecture; all physical pages contain extractable text.",
+      "rightsStatus": "NOT_VERIFIED"
+    },
+    {
+      "sourceId": 38,
+      "filename": "Quản trị nhân lực - 2017.pdf",
+      "bytes": 3797010,
+      "sha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+      "physicalPages": 220,
+      "extractablePages": 220,
+      "extractedCharacters": 576031,
+      "sourceFamily": "human_resources",
+      "subjectCode": "RAG379-QTNL",
+      "productionDocumentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+      "selectedForReplacement": true,
+      "screeningReason": "Complete 10-chapter human-resource-management lecture; all physical pages contain extractable text.",
+      "rightsStatus": "NOT_VERIFIED"
+    },
+    {
+      "sourceId": 39,
+      "filename": "Quản trị kinh doanh quốc tế - 2016.pdf",
+      "bytes": 1494622,
+      "sha256": "5707b0a1c2d2f9628b9c1d8750772a27737f16edf37c6414a65150cb3be24ac8",
+      "physicalPages": 41,
+      "extractablePages": 41,
+      "extractedCharacters": 117844,
+      "sourceFamily": "international_business",
+      "subjectCode": "RAG379-KDQT",
+      "productionDocumentId": "afd0812d-4794-4256-b5c6-6561e52c6b08",
+      "selectedForReplacement": false,
+      "screeningReason": "Excluded: the 41-page file body ends at Chapter 2, printed page 35, while its contents reference later chapters beyond printed page 100.",
+      "rightsStatus": "NOT_VERIFIED"
+    },
+    {
+      "sourceId": 40,
+      "filename": "Quản trị marketing - 2017.pdf",
+      "bytes": 4916882,
+      "sha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+      "physicalPages": 306,
+      "extractablePages": 306,
+      "extractedCharacters": 762883,
+      "sourceFamily": "marketing_management",
+      "subjectCode": "RAG379-MKT",
+      "productionDocumentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+      "selectedForReplacement": true,
+      "screeningReason": "Complete 7-section marketing lecture; all physical pages contain extractable text.",
+      "rightsStatus": "NOT_VERIFIED"
+    }
+  ],
+  "currentGenerationStatus": "No generation requests submitted for replacement sources.",
+  "activeRunnerMatrix": "33 tasks ? 7 conditions ? 3 repetitions for GPT; not modified by replacement setup."
+}

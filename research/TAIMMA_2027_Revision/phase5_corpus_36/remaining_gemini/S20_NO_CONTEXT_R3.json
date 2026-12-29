@@ -1,0 +1,121 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:00:31.481810+00:00",
+  "jobId": "08569757-85bf-47a3-868f-711abf7dc2b4",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (disposable income) được xác định như thế nào trong kinh tế học?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng thu nhập cá nhân nhận được từ tiền lương và tiền lãi."
+        },
+        {
+          "label": "B",
+          "content": "Tổng thu nhập cá nhân trừ đi các khoản thuế thu nhập cá nhân."
+        },
+        {
+          "label": "C",
+          "content": "Tổng thu nhập cá nhân cộng với các khoản trợ cấp xã hội."
+        },
+        {
+          "label": "D",
+          "content": "Thu nhập sau khi đã trừ đi thuế thu nhập cá nhân và các khoản đóng góp bắt buộc khác."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng là phần thu nhập thực tế mà cá nhân có thể chi tiêu hoặc tiết kiệm sau khi đã hoàn thành các nghĩa vụ tài chính bắt buộc đối với nhà nước như thuế thu nhập và bảo hiểm xã hội.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh mức sống giữa các quốc gia, chỉ tiêu nào thường được sử dụng thay cho GDP bình quân đầu người để phản ánh chính xác hơn sức mua thực tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "GDP danh nghĩa theo tỷ giá hối đoái thị trường."
+        },
+        {
+          "label": "B",
+          "content": "GDP theo sức mua tương đương (PPP)."
+        },
+        {
+          "label": "C",
+          "content": "Tổng sản phẩm quốc gia (GNP)."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ số giá tiêu dùng (CPI)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "GDP theo sức mua tương đương (PPP) giúp loại bỏ sự khác biệt về mức giá cả giữa các quốc gia, từ đó cho thấy khả năng thực tế của người dân trong việc mua hàng hóa và dịch vụ tại quốc gia của họ.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây không được tính vào Thu nhập cá nhân (Personal Income) trong hệ thống tài khoản quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiền lương và tiền công nhận được."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhập từ tiền lãi và cổ tức."
+        },
+        {
+          "label": "C",
+          "content": "Thu nhập từ cho thuê bất động sản."
+        },
+        {
+          "label": "D",
+          "content": "Phần lợi nhuận của doanh nghiệp được giữ lại không chia."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập cá nhân bao gồm tất cả các khoản thu nhập thực tế mà hộ gia đình nhận được. Lợi nhuận giữ lại của doanh nghiệp là phần lợi nhuận không được phân phối cho các cổ đông dưới dạng cổ tức, do đó không được tính vào thu nhập cá nhân.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "08569757-85bf-47a3-868f-711abf7dc2b4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:00:31.574284Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

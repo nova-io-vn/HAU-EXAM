@@ -58,11 +58,20 @@ public class AiJobProcessor {
     }
 
     @Transactional
+    public void claim(UUID jobId, UUID correlation) {
+        var job = jobs.lockForWorker(jobId).orElse(null);
+        if (job == null || job.status() != JobStatus.PENDING) return;
+        job.start(Instant.now(clock));
+        jobs.save(job);
+        events.processing(job, correlation);
+    }
+
+    @Transactional
     public void process(UUID eventId, UUID jobId, UUID correlation) {
         if (inbox.exists(eventId)) { log.debug("Skipping duplicate AI event; eventId={} jobId={} correlationId={}", eventId, jobId, correlation); return; }
         log.info("AI job processing started; jobId={} eventId={} correlationId={}", jobId, eventId, correlation);
-        var job = jobs.findById(jobId).orElseThrow(() -> new NotFoundException("AI job not found"));
-        if (job.terminal()) {
+        var job = jobs.lockForWorker(jobId).orElseThrow(() -> new NotFoundException("AI job not found"));
+        if (job.terminal() || job.status() == JobStatus.PAUSED) {
             inbox.record(eventId, "AI_GENERATION_REQUESTED");
             return;
         }
@@ -151,8 +160,8 @@ public class AiJobProcessor {
     @Transactional
     public void failAfterRetries(UUID eventId, UUID jobId, UUID correlation, String message) {
         if (inbox.exists(eventId)) return;
-        var j = jobs.findById(jobId).orElseThrow(() -> new NotFoundException("AI job not found"));
-        if (!j.terminal())
+        var j = jobs.lockForWorker(jobId).orElse(null);
+        if (j != null && !j.terminal() && j.status() != JobStatus.PAUSED)
             fail(j, "PROVIDER_RETRY_EXHAUSTED", message, correlation);
         inbox.record(eventId, "AI_GENERATION_REQUESTED");
         log.error("AI job retries exhausted; jobId={} eventId={} correlationId={}", jobId, eventId, correlation);

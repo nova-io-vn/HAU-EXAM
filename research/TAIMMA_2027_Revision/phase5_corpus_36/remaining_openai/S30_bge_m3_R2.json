@@ -1,0 +1,130 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n45 - Lắng nghe để giải quyết các mâu thuẫn, xung đột Trong kinh doanh, có rất nhiều vấn đề mà thông tin truyền đi phải được đánh giá một cách chính xác. Nếu có sự sai lệch thì thiệt hại về lợi ích nhiều khi không lường trước được. Trong giao tiếp nội bộ cũng như giao tiếp với bên ngoài, lắng nghe mang lại rất nhiều lợi ích cho doanh nghiệp. Trong giao tiếp nội bộ: - Một thông tin từ cấp trên xuống cấp dưới, các quyết định, mệnh lệnh, chỉ thị đều phải được thu nhận\n\ncác xung đột không đáng có và giúp cho bầu không khí làm việc trong doanh nghiệp hiệu quả hơn. Trong giao tiếp với bên ngoài: - Một là, đối với các thông tin từ cơ quan quản lý Nhà nước. Lắng nghe giúp doanh nghiệp nắm bắt được xu hướng khuyến khích hay hạn chế một mặt hàng nào đó. Vì thế, sẽ quyết định mở rộng hay thu hẹp sản xuất kinh doanh. - Hai là, lắng nghe sẽ giúp doanh nghiệp thực thi đúng pháp luật, theo dõi được diễn biến thị trường. Từ đó, doanh nghiệp"
+  },
+  "contextTokens": 246,
+  "contextSha256": "499610ca42a9c8b025f7d52fe17011cca7008eca7181ba6cd3917cb77602156c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 46
+    },
+    {
+      "id": 18,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:29:05.858461+00:00",
+  "jobId": "c6b06d7e-3752-4d15-8fa4-47ed071f2029",
+  "result": [
+    {
+      "question": "Vai trò chính của việc lắng nghe trong giao tiếp nội bộ doanh nghiệp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp truyền đạt thông tin một chiều từ cấp trên xuống cấp dưới."
+        },
+        {
+          "label": "B",
+          "content": "Thu nhận chính xác các quyết định, mệnh lệnh và chỉ thị từ cấp trên."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường sự cạnh tranh giữa các phòng ban trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Giảm thiểu sự tham gia của nhân viên trong các cuộc họp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe trong giao tiếp nội bộ giúp thu nhận chính xác các quyết định, mệnh lệnh và chỉ thị từ cấp trên, từ đó hạn chế các xung đột không đáng có và cải thiện hiệu quả làm việc trong doanh nghiệp."
+    },
+    {
+      "question": "Lắng nghe trong giao tiếp với bên ngoài giúp doanh nghiệp nắm bắt được điều gì quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xu hướng khuyến khích hay hạn chế một mặt hàng từ cơ quan quản lý Nhà nước."
+        },
+        {
+          "label": "B",
+          "content": "Cách thức quảng cáo sản phẩm hiệu quả nhất."
+        },
+        {
+          "label": "C",
+          "content": "Chiến lược cạnh tranh của đối thủ trực tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Phương pháp tuyển dụng nhân sự mới."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp doanh nghiệp nắm bắt được xu hướng khuyến khích hay hạn chế một mặt hàng từ cơ quan quản lý Nhà nước, từ đó quyết định mở rộng hay thu hẹp sản xuất kinh doanh phù hợp."
+    },
+    {
+      "question": "Tại sao lắng nghe được xem là công cụ quan trọng trong việc giải quyết mâu thuẫn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì lắng nghe giúp doanh nghiệp thực thi đúng pháp luật và theo dõi diễn biến thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Vì lắng nghe giúp doanh nghiệp tăng doanh số bán hàng ngay lập tức."
+        },
+        {
+          "label": "C",
+          "content": "Vì lắng nghe làm giảm chi phí sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Vì lắng nghe giúp doanh nghiệp tuyển dụng nhân viên nhanh hơn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp doanh nghiệp thực thi đúng pháp luật và theo dõi diễn biến thị trường, từ đó giảm thiểu mâu thuẫn và xung đột không cần thiết trong kinh doanh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c6b06d7e-3752-4d15-8fa4-47ed071f2029",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 251937,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:30:05.297573Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

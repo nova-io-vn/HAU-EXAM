@@ -1,0 +1,136 @@
+{
+  "source": 5,
+  "sourceSha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+    "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+    "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của phân tích định lượng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n16 | P a g e Hình 1.2.2D 1.3. Vai trò của phân tích định lượng trong kinh doanh Con người đã và đang sử dụng các công cụ toán học để giúp giải quyết các vấn đề trong hàng ngàn năm; tuy nhiên, nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX. Các kỹ thuật nghiên cứu ngày nay đã được áp dụng thành công cho nhiều vấn đề phức tạp trong kinh doanh, chính phủ, y\n\nđã phát triển các chương trình máy tính sử dụng phân tích định lượng để phân tích dòng tiền và tỷ suất lợi nhuận cho bất động sản đầu tư. Ngoài việc phân tích định lượng, các yếu tố định tính cũng cần được xem xét. Thời tiết, luật pháp của đất nước, các công nghệ mới, kết quả của cuộc bầu cử… và tất cả cái đó có thể là những yếu tố khó phân tích. Do tầm quan trọng của các yếu tố định tính, vai trò của phân tích định lượng trong quá trình ra quyết định"
+  },
+  "contextTokens": 237,
+  "contextSha256": "400a45d505807e596c21a9bde3d87d18cc13cf9123daf059f0a139376787cc27",
+  "passages": [
+    {
+      "id": 9,
+      "page": 17
+    },
+    {
+      "id": 17,
+      "page": 18
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:31:57.360097+00:00",
+  "jobId": "f9128912-721d-4e37-836a-72eb319b8c78",
+  "result": [
+    {
+      "question": "Theo tài liệu, sự phát triển chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế chủ yếu bắt đầu từ thời điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Từ hàng ngàn năm trước cùng với sự ra đời của toán học sơ khai."
+        },
+        {
+          "label": "B",
+          "content": "Trong thế kỷ XX."
+        },
+        {
+          "label": "C",
+          "content": "Ngay khi máy tính cá nhân bắt đầu phổ biến toàn cầu."
+        },
+        {
+          "label": "D",
+          "content": "Từ cuối thế kỷ XIX."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu nêu rõ: 'nghiên cứu chính thức và áp dụng các kỹ thuật phân tích định lượng để đưa ra quyết định thực tế thì lại là một sản phẩm của thế kỷ XX'.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong kinh doanh, ngoài việc sử dụng phân tích định lượng, tại sao người quản lý vẫn cần xem xét các yếu tố định tính?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì các yếu tố định tính thường mang lại lợi nhuận cao hơn cho doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Vì các yếu tố định tính là bắt buộc trong báo cáo tài chính."
+        },
+        {
+          "label": "C",
+          "content": "Vì các yếu tố như thời tiết, luật pháp, công nghệ mới... là những yếu tố quan trọng nhưng khó phân tích bằng công cụ toán học đơn thuần."
+        },
+        {
+          "label": "D",
+          "content": "Vì phân tích định lượng không có độ chính xác cao bằng phân tích định tính."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu đề cập đến việc cần xem xét các yếu tố như thời tiết, luật pháp, công nghệ... và nhấn mạnh đây là các yếu tố khó phân tích, đòi hỏi sự kết hợp với định lượng.",
+      "language": "VI"
+    },
+    {
+      "question": "Các kỹ thuật phân tích định lượng hiện đại đã được áp dụng thành công cho các lĩnh vực nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ trong lĩnh vực kinh doanh bất động sản."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ trong lĩnh vực chính phủ và y tế."
+        },
+        {
+          "label": "C",
+          "content": "Trong nhiều vấn đề phức tạp của kinh doanh, chính phủ và y tế."
+        },
+        {
+          "label": "D",
+          "content": "Chủ yếu áp dụng cho các vấn đề lý thuyết thay vì thực tế."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18",
+      "explanation": "Tài liệu khẳng định: 'Các kỹ thuật nghiên cứu ngày nay đã được áp dụng thành công cho nhiều vấn đề phức tạp trong kinh doanh, chính phủ, y tế'.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f9128912-721d-4e37-836a-72eb319b8c78",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239666,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:32:23.957990Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

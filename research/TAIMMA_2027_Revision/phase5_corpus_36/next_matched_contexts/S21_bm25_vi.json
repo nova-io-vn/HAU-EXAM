@@ -1,0 +1,20 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 13,
+      "page": 44
+    },
+    {
+      "id": 9,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem\n\ndụng những loại kiểm thử nào. 2.3.5 Kiểm thử chấp nhận Kiểm thử chấp nhận là một cấp độ trong tiến trình kiểm thử phần mềm nhằm kiểm thử hệ thống về khả năng chấp nhận được. Mục tiêu của kiểm thử này là để đánh giá sự tuân thủ của hệ thống với các yêu cầu nghiệp vụ và thẩm định xem đã có thể chấp nhận để bàn giao chưa. Kiểm thử chấp nhận nhằm mục đích để chứng minh phần mềm thỏa mãn tất cả yêu cầu của khách hàng và khách hàng chấp",
+  "contextSha256": "23656ae3e2a002571f6cdcf5479c1eb62d74c356ba000c236f751138402b289b",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

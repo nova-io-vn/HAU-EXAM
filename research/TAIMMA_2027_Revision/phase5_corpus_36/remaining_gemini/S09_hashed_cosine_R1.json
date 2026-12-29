@@ -1,0 +1,136 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có độ phức tạp là O(g(x) thì độ phức tạp của fn(x) là O(gn(x)). Trong đó: fn(x) = f(x).f(x)….f(x). //n lần f(x). gn(x) = g(x).g(x)…g(x).//n lần g(x) Chứng minh. Thật vậy theo giả thiết f(x) là O(g(x)) nên tồn tại hằng số C và k sao cho với mọi x>k thì\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d3a66aa78660d2a9667af90d30321532cf295ab581379442933033f1b70cb517",
+  "passages": [
+    {
+      "id": 17,
+      "page": 12
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:14:12.250726+00:00",
+  "jobId": "e8380f1a-1432-4c3c-811c-b136c2e16650",
+  "result": [
+    {
+      "question": "Theo nguyên tắc cộng trong phân tích độ phức tạp thời gian, nếu thuật toán bao gồm các đoạn mã có độ phức tạp lần lượt là O(n) và O(n²), thì độ phức tạp tổng thể của thuật toán là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n²)"
+        },
+        {
+          "label": "C",
+          "content": "O(n³)"
+        },
+        {
+          "label": "D",
+          "content": "O(2n²)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo nguyên tắc cộng, nếu độ phức tạp của các thành phần lần lượt là O(g1(x)) và O(g2(x)), thì tổng độ phức tạp là O(max(g1(x), g2(x))). Trong trường hợp này, max(n, n²) = n², do đó kết quả là O(n²).",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một thuật toán có độ phức tạp là O(n), thì theo nguyên tắc nhân, độ phức tạp của thuật toán đó khi thực hiện lồng nhau hai lần (tức là n lần lặp của n) sẽ là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(2n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n²)"
+        },
+        {
+          "label": "D",
+          "content": "O(n + n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo nguyên tắc nhân, nếu f(x) có độ phức tạp O(g(x)), thì khi thực hiện lồng nhau (nhân) hai lần, độ phức tạp sẽ là O(g(x) * g(x)) = O(g²(x)). Với g(x) = n, ta có O(n * n) = O(n²).",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây đúng về nguyên tắc xác định độ phức tạp thời gian của các thuật toán phức hợp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp tổng thể luôn là tổng của tất cả các độ phức tạp thành phần."
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp tổng thể được quyết định bởi thành phần có tốc độ tăng trưởng lớn nhất (max)."
+        },
+        {
+          "label": "C",
+          "content": "Nguyên tắc nhân chỉ áp dụng cho các vòng lặp có số lần lặp là hằng số."
+        },
+        {
+          "label": "D",
+          "content": "Độ phức tạp O(n) cộng với O(n) sẽ cho kết quả là O(n²)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo nguyên lý cơ bản đã nêu, khi tính tổng độ phức tạp của các đoạn thuật toán, ta lấy giá trị lớn nhất trong các độ phức tạp thành phần: O(max(g1(x), g2(x), ..., gm(x))).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e8380f1a-1432-4c3c-811c-b136c2e16650",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:14:13.657370Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

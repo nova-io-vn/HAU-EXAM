@@ -1,0 +1,130 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nđộ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những bài tập có cường độ trung bình thì khối lượng vận động có thể đạt tới những trị số lớn. Người ta phân biệt lượng vận động bên trong và lượng vận động bên ngoài - Lượng vận động bên trong: Là mức độ biến đổi sinh lý sinh hoá trong cơ thể khi thực hện bài tập. Trong điều kiện nhất định thì lượng vận động bên ngoài và lượng vận động bên trong tương ứng với nhau. Cường độ và khối lượng vận\n\ntốc độ trung bình. Ví dụ, tỉ lệ giữa kilômét chạy với tốc độ cần thiết trên tổng số kilômét đã vượt qua trong buổi tập. Các chỉ số tối đa của khối lượng và cường độ có liên quan tỷ lệ nghịch với nhau lượng vận động có cường độ tối đa chỉ có thể kéo dài một số dây hoặc ít hơn, ngược lại lượng vận động có khối lượng tối đa chỉ có thể thực hiện với cường độ thấp. Vì cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại. Trong những"
+  },
+  "contextTokens": 239,
+  "contextSha256": "f8bcd3c424a0a4a6279fc81d4ff68524d6d98a23d9663d8a75e3136fbda091c7",
+  "passages": [
+    {
+      "id": 16,
+      "page": 14
+    },
+    {
+      "id": 15,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:30:27.382013+00:00",
+  "jobId": "ea3745a1-e435-44ed-85c9-d5d890defaf1",
+  "result": [
+    {
+      "question": "Điểm khác biệt chính giữa khối lượng vận động và cường độ vận động là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là mức độ biến đổi sinh lý, còn cường độ vận động là tổng thời gian tập luyện."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động là tổng lượng vận động thực hiện, còn cường độ vận động là mức độ nỗ lực hoặc tốc độ trong bài tập."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động chỉ áp dụng cho bài tập nhẹ, còn cường độ vận động chỉ áp dụng cho bài tập nặng."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động và cường độ vận động là hai khái niệm giống nhau và có thể thay thế cho nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động đề cập đến tổng lượng vận động thực hiện trong bài tập, còn cường độ vận động là mức độ nỗ lực hoặc tốc độ thực hiện bài tập. Hai yếu tố này có mối quan hệ tỷ lệ nghịch: khi cường độ cao thì khối lượng thường nhỏ và ngược lại."
+    },
+    {
+      "question": "Tại sao trong những bài tập có cường độ trung bình, khối lượng vận động có thể đạt giá trị lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì cường độ trung bình cho phép duy trì hoạt động lâu dài nên khối lượng vận động tăng lên."
+        },
+        {
+          "label": "B",
+          "content": "Vì cường độ trung bình làm giảm khả năng chịu đựng của cơ thể."
+        },
+        {
+          "label": "C",
+          "content": "Vì cường độ trung bình làm giảm lượng vận động bên trong."
+        },
+        {
+          "label": "D",
+          "content": "Vì cường độ trung bình làm tăng tốc độ tối đa trong bài tập."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi cường độ vận động ở mức trung bình, cơ thể có thể duy trì hoạt động trong thời gian dài hơn, do đó khối lượng vận động (tổng lượng vận động) có thể đạt giá trị lớn hơn so với khi cường độ quá cao hoặc quá thấp."
+    },
+    {
+      "question": "Mối quan hệ giữa cường độ vận động và khối lượng vận động được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cường độ và khối lượng vận động luôn tăng đồng thời."
+        },
+        {
+          "label": "B",
+          "content": "Cường độ và khối lượng vận động không liên quan đến nhau."
+        },
+        {
+          "label": "C",
+          "content": "Cường độ bài tập càng cao thì khối lượng càng nhỏ và ngược lại."
+        },
+        {
+          "label": "D",
+          "content": "Cường độ bài tập càng cao thì khối lượng cũng càng cao."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Cường độ và khối lượng vận động có mối quan hệ tỷ lệ nghịch: khi cường độ bài tập tăng cao thì khối lượng vận động phải giảm để cơ thể có thể chịu đựng được, và ngược lại."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ea3745a1-e435-44ed-85c9-d5d890defaf1",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 211389,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:30:28.021128Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

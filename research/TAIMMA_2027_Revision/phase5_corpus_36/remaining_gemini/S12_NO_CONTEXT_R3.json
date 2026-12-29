@@ -1,0 +1,121 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:40:25.237830+00:00",
+  "jobId": "2ee7d913-8c49-4491-9489-8395cb25ed18",
+  "result": [
+    {
+      "question": "Trong quá trình liệt kê và sàng lọc ý tưởng kinh doanh, bước nào giúp loại bỏ các ý tưởng không khả thi trước khi tiến hành phân tích chi tiết?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát triển sản phẩm mẫu"
+        },
+        {
+          "label": "B",
+          "content": "Sàng lọc sơ bộ dựa trên các tiêu chí loại trừ"
+        },
+        {
+          "label": "C",
+          "content": "Phân tích tài chính chuyên sâu"
+        },
+        {
+          "label": "D",
+          "content": "Thâm nhập thị trường"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Sàng lọc sơ bộ là bước quan trọng giúp doanh nhân loại bỏ nhanh chóng những ý tưởng không phù hợp với nguồn lực, mục tiêu hoặc không mang lại hiệu quả kinh tế để tránh lãng phí thời gian vào các phân tích chuyên sâu sau này.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá các ý tưởng kinh doanh, tiêu chí nào sau đây thường được coi là quan trọng nhất để xem xét tính khả thi của ý tưởng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sở thích cá nhân của người chủ"
+        },
+        {
+          "label": "B",
+          "content": "Sự phù hợp với xu hướng nhất thời trên mạng xã hội"
+        },
+        {
+          "label": "C",
+          "content": "Khả năng đáp ứng nhu cầu thực tế của thị trường"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng đối thủ cạnh tranh trên toàn thế giới"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Khả năng đáp ứng nhu cầu thị trường (tính thiết thực) là nền tảng của một mô hình kinh doanh bền vững. Nếu một ý tưởng không giải quyết được vấn đề của khách hàng hoặc thị trường không có nhu cầu, ý tưởng đó sẽ khó tồn tại.",
+      "language": "VI"
+    },
+    {
+      "question": "Công cụ nào thường được sử dụng để hỗ trợ việc liệt kê các ý tưởng kinh doanh một cách sáng tạo và không bị giới hạn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích điểm hòa vốn"
+        },
+        {
+          "label": "B",
+          "content": "Kỹ thuật Brainstorming (Động não)"
+        },
+        {
+          "label": "C",
+          "content": "Bảng cân đối kế toán"
+        },
+        {
+          "label": "D",
+          "content": "Quy trình kiểm toán"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Brainstorming là kỹ thuật khuyến khích mọi người đưa ra càng nhiều ý tưởng càng tốt trong một khoảng thời gian nhất định mà không phán xét, giúp tối đa hóa số lượng ý tưởng được liệt kê trước khi bước vào giai đoạn sàng lọc.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2ee7d913-8c49-4491-9489-8395cb25ed18",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:40:25.389805Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

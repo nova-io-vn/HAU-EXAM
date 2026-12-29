@@ -1,0 +1,136 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây chúng ta sẽ nghiên cứu những đặc trƣng cơ bản của dao động và sóng. A. DAO ĐỘNG 1. 1. DAO ĐỘNG CƠ 1. 1. 1. Dao động cơ điều hoà Dao động điều hoà là dao động mà độ\n\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - V"
+  },
+  "contextTokens": 256,
+  "contextSha256": "e42d1ffe678eb3d403c39882d5062a2aabe46135e595fe7e2bd3dcc25f0cabd6",
+  "passages": [
+    {
+      "id": 3,
+      "page": 13
+    },
+    {
+      "id": 7,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:58:36.572888+00:00",
+  "jobId": "b2c6481e-41b2-455f-a83f-bc8e762646b3",
+  "result": [
+    {
+      "question": "Trong dao động điều hòa, mối liên hệ giữa tần số góc (ω), chu kỳ (T) và tần số (ν) được biểu diễn bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ω = 2πT = 2πν"
+        },
+        {
+          "label": "B",
+          "content": "ω = 2π/T = 2πν"
+        },
+        {
+          "label": "C",
+          "content": "T = 2π/ω = 1/ν"
+        },
+        {
+          "label": "D",
+          "content": "ν = 2π/T = ω/(2π)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Theo định nghĩa về dao động điều hòa, tần số góc ω được tính bằng công thức ω = 2π/T, mà tần số ν = 1/T, do đó ta có ω = 2πν. Công thức ở phương án B là chính xác nhất.",
+      "language": "VI"
+    },
+    {
+      "question": "Một vật dao động điều hòa với chu kỳ T = 0,5 s. Tần số dao động của vật là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "2 Hz"
+        },
+        {
+          "label": "B",
+          "content": "0,5 Hz"
+        },
+        {
+          "label": "C",
+          "content": "1 Hz"
+        },
+        {
+          "label": "D",
+          "content": "4 Hz"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Tần số ν được tính bằng công thức ν = 1/T. Với T = 0,5 s, ta có ν = 1 / 0,5 = 2 Hz.",
+      "language": "VI"
+    },
+    {
+      "question": "Đại lượng nào trong phương trình dao động (ωt + φ) xác định trạng thái của dao động tại một thời điểm t nhất định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số góc (ω)"
+        },
+        {
+          "label": "B",
+          "content": "Pha ban đầu (φ)"
+        },
+        {
+          "label": "C",
+          "content": "Pha của dao động (ωt + φ)"
+        },
+        {
+          "label": "D",
+          "content": "Chu kỳ (T)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Trong phương trình dao động điều hòa, đại lượng (ωt + φ) được gọi là pha của dao động tại thời điểm t, nó cho biết trạng thái của vật tại thời điểm đó.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b2c6481e-41b2-455f-a83f-bc8e762646b3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:58:39.510815Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

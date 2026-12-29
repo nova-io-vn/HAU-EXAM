@@ -1,0 +1,136 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Tổng quan về khởi sự kinh doanh 39  Bước 1: Liệt kê các ý tưởng kinh doanh Ở cột thứ 2 bên trái, liệt kê các ý tƣởng kinh doanh theo mức độ bạn quan tâm. Sắp xếp các ý tƣởng theo thứ tự ƣu tiên. Đặt ý tƣởng bạn quan tâm nhất lên đầu, tiếp theo là các ý tƣởng ít quan tâm hơn.  Bước 2: Đánh giá các ý tưởng kinh doanh Ngƣời khởi sự có thể đánh giá bằng phƣơng pháp cho điểm từ 0 đến 6 theo từng tiêu chí đƣợc nêu\n\nlợi nhuận cao và có tiềm năng tăng trƣởng. 1.2.4.2. Các bước đánh giá và lựa chọn ý tưởng kinh doanh Bảng 1.4.giúp các nhà khởi sự kinh doanh đánh giá và lựa chọn ý tƣởng kinh doanh thích hợp. Các bƣớc cần tiến hành bao gồm: PTIT"
+  },
+  "contextTokens": 244,
+  "contextSha256": "ecdbd915e71838bdf332ce19902bde4637748a564590bad6afb308fbd2862be0",
+  "passages": [
+    {
+      "id": 17,
+      "page": 40
+    },
+    {
+      "id": 16,
+      "page": 39
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:18:39.676895+00:00",
+  "jobId": "9b62e45e-9a98-4bad-acfd-61fcfb500eb8",
+  "result": [
+    {
+      "question": "Trong bước liệt kê các ý tưởng kinh doanh theo quy trình khởi sự, thứ tự ưu tiên các ý tưởng được sắp xếp như thế nào là hợp lý nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sắp xếp theo thứ tự ngẫu nhiên để đảm bảo tính khách quan."
+        },
+        {
+          "label": "B",
+          "content": "Đặt ý tưởng có mức độ quan tâm cao nhất lên đầu, sau đó đến các ý tưởng ít quan tâm hơn."
+        },
+        {
+          "label": "C",
+          "content": "Sắp xếp theo thứ tự thời gian nảy sinh ý tưởng."
+        },
+        {
+          "label": "D",
+          "content": "Đặt ý tưởng có chi phí thực hiện thấp nhất lên đầu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo học liệu, bước đầu tiên trong việc liệt kê ý tưởng kinh doanh yêu cầu người khởi sự liệt kê các ý tưởng theo mức độ quan tâm và sắp xếp theo thứ tự ưu tiên, trong đó ý tưởng được quan tâm nhất phải đặt lên đầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện đánh giá các ý tưởng kinh doanh, phương pháp cho điểm thường được sử dụng dựa trên thang điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Từ 0 đến 10"
+        },
+        {
+          "label": "B",
+          "content": "Từ 1 đến 5"
+        },
+        {
+          "label": "C",
+          "content": "Từ 0 đến 6"
+        },
+        {
+          "label": "D",
+          "content": "Từ 1 đến 10"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Tài liệu hướng dẫn nêu rõ người khởi sự có thể đánh giá các ý tưởng kinh doanh bằng phương pháp cho điểm từ 0 đến 6 theo từng tiêu chí cụ thể.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục đích chính của việc sử dụng bảng đánh giá và lựa chọn ý tưởng kinh doanh (như Bảng 1.4 trong học liệu) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp người khởi sự ghi chép lại toàn bộ quá trình kinh doanh."
+        },
+        {
+          "label": "B",
+          "content": "Giúp nhà khởi sự đánh giá và lựa chọn ý tưởng kinh doanh thích hợp nhất."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường khả năng huy động vốn từ các nhà đầu tư."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế cho kế hoạch kinh doanh chi tiết trong giai đoạn khởi đầu."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Theo học liệu, các bảng đánh giá như Bảng 1.4 được thiết kế để hỗ trợ nhà khởi sự kinh doanh trong việc đánh giá và lựa chọn phương án kinh doanh khả thi và thích hợp nhất.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9b62e45e-9a98-4bad-acfd-61fcfb500eb8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 239910,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:18:41.434871Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

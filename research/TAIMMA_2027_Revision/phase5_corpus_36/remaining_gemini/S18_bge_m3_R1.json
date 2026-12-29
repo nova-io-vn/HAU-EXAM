@@ -1,0 +1,136 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nĐảng. Mở đầu Lời kêu gọi, Người viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”. Nội dung cơ bản của Cương lĩnh chính trị đầu tiên của Đảng Trong các văn kiện do lãnh tụ Nguyễn Ái Quốc soạn thảo, được thông qua tại Hội nghị thành lập Đảng, có hai văn kiện, đó là: Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng26 đã phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược\n\n5. Cử một Ban Trung ương lâm thời...”24. Hội nghị thảo luận, tán thành ý kiến chỉ đạo của Nguyễn Ái Quốc, thông qua các văn kiện quan trọng do lãnh tụ Nguyễn Ái Quốc soạn thảo: Chánh cương vắn tắt của Đảng, Sách lược vắn tắt của Đảng, Chương trình tóm tắt của Đảng, Điều lệ vắn tắt của Đảng Cộng sản Việt Nam. Hội nghị xác định rõ tôn chỉ mục đích của Đảng: “"
+  },
+  "contextTokens": 256,
+  "contextSha256": "7464c341e8d73439b623cb8c62924bcab2ce534570e3984b9eb650b25cb232d2",
+  "passages": [
+    {
+      "id": 19,
+      "page": 29
+    },
+    {
+      "id": 15,
+      "page": 29
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:38:53.359992+00:00",
+  "jobId": "74f7650b-a23f-4879-ac9b-64c705c087ec",
+  "result": [
+    {
+      "question": "Hội nghị thành lập Đảng Cộng sản Việt Nam đã thông qua những văn kiện quan trọng nào do lãnh tụ Nguyễn Ái Quốc soạn thảo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cương lĩnh chính trị, Điều lệ Đảng, Nghị quyết Trung ương."
+        },
+        {
+          "label": "B",
+          "content": "Chánh cương vắn tắt, Sách lược vắn tắt, Chương trình tóm tắt, Điều lệ vắn tắt."
+        },
+        {
+          "label": "C",
+          "content": "Chánh cương vắn tắt, Sách lược vắn tắt, Luận cương chính trị, Điều lệ Đảng."
+        },
+        {
+          "label": "D",
+          "content": "Chương trình tóm tắt, Sách lược vắn tắt, Nghị quyết đại hội, Điều lệ Đảng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Tại Hội nghị thành lập Đảng, các văn kiện được thông qua bao gồm: Chánh cương vắn tắt của Đảng, Sách lược vắn tắt của Đảng, Chương trình tóm tắt của Đảng và Điều lệ vắn tắt của Đảng Cộng sản Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Văn kiện nào sau đây được Hội nghị thành lập Đảng thông qua nhằm phản ánh đường hướng phát triển và các vấn đề cơ bản về chiến lược cách mạng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng."
+        },
+        {
+          "label": "B",
+          "content": "Điều lệ vắn tắt của Đảng và Chương trình tóm tắt của Đảng."
+        },
+        {
+          "label": "C",
+          "content": "Lời kêu gọi của Nguyễn Ái Quốc và Chánh cương vắn tắt của Đảng."
+        },
+        {
+          "label": "D",
+          "content": "Chương trình tóm tắt của Đảng và Nghị quyết Hội nghị Trung ương."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Theo tài liệu, Chánh cương vắn tắt của Đảng và Sách lược vắn tắt của Đảng là hai văn kiện phản ánh về đường hướng phát triển và những vấn đề cơ bản về chiến lược cách mạng.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong Lời kêu gọi của mình tại Hội nghị thành lập Đảng, lãnh tụ Nguyễn Ái Quốc đã khẳng định điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đã hoàn thành việc hợp nhất các tổ chức cộng sản trong nước."
+        },
+        {
+          "label": "B",
+          "content": "Đã hoàn thành nhiệm vụ nhận chỉ thị của Quốc tế Cộng sản để giải quyết vấn đề cách mạng nước ta."
+        },
+        {
+          "label": "C",
+          "content": "Đã soạn thảo xong bản Điều lệ Đảng hoàn chỉnh nhất."
+        },
+        {
+          "label": "D",
+          "content": "Đã nhận được sự ủng hộ tuyệt đối của giai cấp tư sản dân tộc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+      "explanation": "Trong Lời kêu gọi, Nguyễn Ái Quốc viết: “Nhận chỉ thị của Quốc tế Cộng sản giải quyết vấn đề cách mạng nước ta, tôi đã hoàn thành nhiệm vụ”.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "74f7650b-a23f-4879-ac9b-64c705c087ec",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 610270,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:38:55.215329Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

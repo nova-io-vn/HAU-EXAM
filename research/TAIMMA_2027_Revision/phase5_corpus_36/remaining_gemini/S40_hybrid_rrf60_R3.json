@@ -1,0 +1,136 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nhàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập"
+  },
+  "contextTokens": 256,
+  "contextSha256": "8a9829966d59303dcb44443f8458d2b5fa3d897d9252e2352189de8adad3c213",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 21,
+      "page": 102
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:47:29.174651+00:00",
+  "jobId": "908e8b7d-90de-48d2-948f-f20b6db69622",
+  "result": [
+    {
+      "question": "Đặc điểm cốt lõi của phương thức marketing không phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thiết lập các chiến lược marketing riêng biệt cho từng phân khúc khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Áp dụng một chiến lược marketing chung với các biện pháp đồng nhất trên toàn bộ thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung mọi nguồn lực vào một đoạn thị trường duy nhất có tiềm năng nhất."
+        },
+        {
+          "label": "D",
+          "content": "Thay đổi giá cả và hình thức quảng cáo liên tục theo từng nhóm khách hàng nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing không phân biệt dựa trên việc cung cấp một sản phẩm đồng nhất và áp dụng các hoạt động marketing giống nhau (giá, quảng cáo, khuyến mại) cho toàn bộ thị trường nhằm khai thác những đặc điểm chung của khách hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi áp dụng chiến lược marketing không phân biệt, doanh nghiệp thường hướng tới mục tiêu nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thỏa mãn tối đa nhu cầu riêng biệt của từng cá nhân khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Giảm thiểu chi phí sản xuất xuống mức thấp nhất bằng cách chuyên môn hóa."
+        },
+        {
+          "label": "C",
+          "content": "Khai thác những đặc điểm chung, đồng nhất của thị trường để thu hút số đông khách hàng."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào những khách hàng trung thành nhất của thương hiệu."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Chiến lược này nhằm mục đích khai thác các đặc điểm chung đồng nhất của thị trường để tiếp cận và thu hút số đông khách hàng, thay vì chia nhỏ thị trường theo từng nhóm đặc thù.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự khác biệt cơ bản giữa Marketing không phân biệt và Marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing phân biệt sử dụng nhiều hỗn hợp marketing cho nhiều đoạn thị trường, còn marketing không phân biệt sử dụng một hỗn hợp cho toàn thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Marketing phân biệt chỉ bán hàng cao cấp, còn marketing không phân biệt chỉ bán hàng giá rẻ."
+        },
+        {
+          "label": "C",
+          "content": "Marketing phân biệt không quảng cáo, còn marketing không phân biệt quảng cáo khắp nơi."
+        },
+        {
+          "label": "D",
+          "content": "Marketing không phân biệt dễ thực hiện hơn marketing phân biệt trong mọi trường hợp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Dựa trên mô hình các phương thức marketing, marketing phân biệt áp dụng các marketing-mix khác nhau cho từng đoạn thị trường (1, 2, 3), trong khi marketing không phân biệt sử dụng một chiến lược marketing-mix duy nhất cho cả thị trường.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "908e8b7d-90de-48d2-948f-f20b6db69622",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:47:34.167276Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

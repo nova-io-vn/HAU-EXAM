@@ -1,0 +1,2883 @@
+[
+  {
+    "source": 1,
+    "filename": "Xử lý tiếng nói - 2014.pdf",
+    "sha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+    "pages": 154,
+    "extractablePages": 154,
+    "characters": 257603,
+    "bookmarks": []
+  },
+  {
+    "source": 2,
+    "filename": "Xây dựng các hệ thống nhúng.pdf",
+    "sha256": "37cc395c0cb271990dde404873c1bf80823c386fbf3cdeb71162eaf640f18da9",
+    "pages": 334,
+    "extractablePages": 334,
+    "characters": 555161,
+    "bookmarks": []
+  },
+  {
+    "source": 3,
+    "filename": "Vật lý 3 và thí nghiệm - 2013.pdf",
+    "sha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+    "pages": 280,
+    "extractablePages": 279,
+    "characters": 526984,
+    "bookmarks": []
+  },
+  {
+    "source": 4,
+    "filename": "Ứng dụng đa phương tiện trong kinh doanh - 2014.pdf",
+    "sha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+    "pages": 94,
+    "extractablePages": 94,
+    "characters": 150263,
+    "bookmarks": [
+      {
+        "level": 1,
+        "title": "HỌC VIỆN CÔNG NGHỆ BƯU CHÍNH VIỄN THÔNG",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "BÀI GIẢNG",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "TÊN MÔN HỌC: ỨNG DỤNG ĐA PHƯƠNG TIỆN TRONG KINH DOANH",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "Biên soạn",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "Hà Nội, 9/2014",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "LỜI NÓI ĐẦU",
+        "physicalPage": 2
+      },
+      {
+        "level": 1,
+        "title": "MỤC LỤC",
+        "physicalPage": 3
+      },
+      {
+        "level": 1,
+        "title": "Chapter 1  CHƯƠNG 1: TỔNG QUAN VỀ ĐA PHƯƠNG TIỆN",
+        "physicalPage": 5
+      },
+      {
+        "level": 2,
+        "title": "1.1. Một số khái niệm về Đa phương tiện",
+        "physicalPage": 6
+      },
+      {
+        "level": 3,
+        "title": "1.1.1. Định nghĩa về đa phương tiện (Multimedia)",
+        "physicalPage": 6
+      },
+      {
+        "level": 3,
+        "title": "1.1.2 Các định nghĩa có liên quan:",
+        "physicalPage": 7
+      },
+      {
+        "level": 2,
+        "title": "1.2. Lịch sử phát triển của Đa phương tiện",
+        "physicalPage": 8
+      },
+      {
+        "level": 2,
+        "title": "1.3. Ứng dụng của Đa phương tiện",
+        "physicalPage": 11
+      },
+      {
+        "level": 3,
+        "title": "1.3.1 Đa phương tiện trong đào tạo",
+        "physicalPage": 11
+      },
+      {
+        "level": 3,
+        "title": "1.3.2 Đa phương tiện trong kinh doanh",
+        "physicalPage": 11
+      },
+      {
+        "level": 3,
+        "title": "1.3.3 Đa phương tiện trong gia đình",
+        "physicalPage": 13
+      },
+      {
+        "level": 3,
+        "title": "1.3.4 Đa phương tiện nơi công cộng",
+        "physicalPage": 13
+      },
+      {
+        "level": 2,
+        "title": "1.4 Các thành phần cơ bản trong đa phương tiện",
+        "physicalPage": 14
+      },
+      {
+        "level": 3,
+        "title": "1.4.1 Văn bản",
+        "physicalPage": 14
+      },
+      {
+        "level": 3,
+        "title": "1.4.2 Âm thanh",
+        "physicalPage": 19
+      },
+      {
+        "level": 3,
+        "title": "1.4.3 Hình ảnh tĩnh",
+        "physicalPage": 22
+      },
+      {
+        "level": 3,
+        "title": "1.4.4 Hình ảnh động",
+        "physicalPage": 25
+      },
+      {
+        "level": 3,
+        "title": "1.4.5 Video",
+        "physicalPage": 27
+      },
+      {
+        "level": 2,
+        "title": "1.5  Phân phối và trình chiếu sản phẩm đa phương tiện",
+        "physicalPage": 29
+      },
+      {
+        "level": 2,
+        "title": "1.6. Mô hình tổ chức sản xuất sản phẩm Đa phương tiện",
+        "physicalPage": 30
+      },
+      {
+        "level": 2,
+        "title": "1.7 Quy Trình Chung Sản Xuất Sản Phẩm Đa Phương Tiện",
+        "physicalPage": 35
+      },
+      {
+        "level": 3,
+        "title": "1.7.1 Kế hoạch và chi phí",
+        "physicalPage": 35
+      },
+      {
+        "level": 3,
+        "title": "1.7.2 Thiết kế và sản xuất",
+        "physicalPage": 36
+      },
+      {
+        "level": 3,
+        "title": "1.7.3 Kiểm tra",
+        "physicalPage": 40
+      },
+      {
+        "level": 3,
+        "title": "1.7.4 Quảng bá sản phẩm đa phương tiện",
+        "physicalPage": 40
+      },
+      {
+        "level": 1,
+        "title": "Quy trình thiết kế web:",
+        "physicalPage": 40
+      },
+      {
+        "level": 1,
+        "title": "Hình 25: Quy trình thiết kế game",
+        "physicalPage": 42
+      },
+      {
+        "level": 1,
+        "title": "Hình 26: Quy trình thiết kế hình ảnh",
+        "physicalPage": 44
+      },
+      {
+        "level": 1,
+        "title": "Hình 27: Vẽ phác thảo ý tưởng thiết kế",
+        "physicalPage": 45
+      },
+      {
+        "level": 1,
+        "title": "Hình 28: Hình ảnh minh họa giai đoạn thiết kế trên máy tính",
+        "physicalPage": 45
+      },
+      {
+        "level": 1,
+        "title": "Hình 29: Quy trình thiết kế ảnh động",
+        "physicalPage": 46
+      },
+      {
+        "level": 1,
+        "title": "Đây là bước xây dựng hình ảnh nhân vật 2d hoặc 3d dựa trên những ý tưởng đã có.",
+        "physicalPage": 47
+      },
+      {
+        "level": 1,
+        "title": "Hình 30: Phác họa thiết kế nhân vật",
+        "physicalPage": 47
+      },
+      {
+        "level": 1,
+        "title": "Hình 31: Vẽ phác họa trạng thái cảm xúc nhân vật",
+        "physicalPage": 47
+      },
+      {
+        "level": 1,
+        "title": "Hình 32: Storyboard",
+        "physicalPage": 48
+      },
+      {
+        "level": 1,
+        "title": "Hình 33: Các bước trong giai đoạn sản xuất hình động",
+        "physicalPage": 48
+      },
+      {
+        "level": 1,
+        "title": "Hình 34: Quy trình thiết kế video",
+        "physicalPage": 49
+      },
+      {
+        "level": 1,
+        "title": "CHƯƠNG 2: ỨNG DỤNG ĐA PHƯƠNG TIỆN CỦA MỘT SỐ HOẠT ĐỘNG KINH DOANH",
+        "physicalPage": 51
+      },
+      {
+        "level": 2,
+        "title": "2.1. Giới thiệu chung:",
+        "physicalPage": 51
+      },
+      {
+        "level": 2,
+        "title": "2.2. Ứng dụng Đa phương tiện trong Marketing:",
+        "physicalPage": 53
+      },
+      {
+        "level": 1,
+        "title": "Hình 37: Facebook",
+        "physicalPage": 55
+      },
+      {
+        "level": 1,
+        "title": "Hình 38: Flickr",
+        "physicalPage": 55
+      },
+      {
+        "level": 1,
+        "title": "Hình 39: Website Pink Cake Box",
+        "physicalPage": 56
+      },
+      {
+        "level": 1,
+        "title": "Hình 40: Youtube",
+        "physicalPage": 56
+      },
+      {
+        "level": 1,
+        "title": "Hình 41: Quảng cáo trên di động",
+        "physicalPage": 57
+      },
+      {
+        "level": 2,
+        "title": "2.3. Ứng dụng Đa phương tiện trong Quảng cáo :",
+        "physicalPage": 58
+      },
+      {
+        "level": 1,
+        "title": "Hình 42: Quảng cáo đa phương tiện trên máy tính bảng",
+        "physicalPage": 58
+      },
+      {
+        "level": 1,
+        "title": "Hình 45: Quảng cáo tương tác với màn hình cảm ứng, một xu hướng mới của xã hội",
+        "physicalPage": 60
+      },
+      {
+        "level": 1,
+        "title": "Hình 46: Ứng dụng 3D mapping trong quảng cáo",
+        "physicalPage": 60
+      },
+      {
+        "level": 2,
+        "title": "2.4. Ứng dụng Đa phương tiện trong Trình diễn sản phẩm :",
+        "physicalPage": 61
+      },
+      {
+        "level": 1,
+        "title": "Hình 47: Apple giới thiệu Iphone 6",
+        "physicalPage": 61
+      },
+      {
+        "level": 1,
+        "title": "Hình 48: Samsung giới thiệu Note 4",
+        "physicalPage": 62
+      },
+      {
+        "level": 1,
+        "title": "Hình 49: Mercedes-Benz C63 507 Couple trình diễn sản phẩm",
+        "physicalPage": 63
+      },
+      {
+        "level": 2,
+        "title": "2.5. Ứng dụng Đa phương tiện trong Đào tạo :",
+        "physicalPage": 63
+      },
+      {
+        "level": 2,
+        "title": "2.6. Ứng dụng Đa phương tiện trong Trình chiếu :",
+        "physicalPage": 68
+      },
+      {
+        "level": 1,
+        "title": "Hình 57: Powerpoint một những công cụ của đa phương tiện",
+        "physicalPage": 68
+      },
+      {
+        "level": 1,
+        "title": "Hình 58: Thêm video vào trong powerpoint",
+        "physicalPage": 69
+      },
+      {
+        "level": 1,
+        "title": "Hình 59: Tạo slide hoạt hình trên powerpoint",
+        "physicalPage": 69
+      },
+      {
+        "level": 1,
+        "title": "Hình 60: Tạo chuyển động trong powerpoint",
+        "physicalPage": 70
+      },
+      {
+        "level": 1,
+        "title": "Hình 61: Những thiết bị di động hỗ trợ tốt trong việc trình chiếu",
+        "physicalPage": 70
+      },
+      {
+        "level": 2,
+        "title": "2.7. Ứng dụng Đa phương tiện trong hoạt động khác :",
+        "physicalPage": 71
+      },
+      {
+        "level": 1,
+        "title": "Hình 63: Những tiện ích của Smart house đem lại",
+        "physicalPage": 71
+      },
+      {
+        "level": 1,
+        "title": "Hình 64: Những Kios điện tử sử dụng tại sân bay, tòa nhà tại những vị trí công cộng.",
+        "physicalPage": 72
+      },
+      {
+        "level": 1,
+        "title": "Hình 65: Bộ trò chơi Wii của Nintendo xác định chuyển động của tay",
+        "physicalPage": 74
+      },
+      {
+        "level": 1,
+        "title": "CHƯƠNG 3: MỘT SỐ CÔNG CỤ TÁC NGHIỆP HỖ TRỢ SẢN XUẤT CỦA ỨNG DỤNG ĐA PHƯƠNG TIỆN TRONG KINH DOANH",
+        "physicalPage": 76
+      },
+      {
+        "level": 2,
+        "title": "3.1. Nhóm công cụ tiền kỳ:",
+        "physicalPage": 76
+      },
+      {
+        "level": 3,
+        "title": "3.1.1. Các thiết bị thực hiện sản xuất :",
+        "physicalPage": 76
+      },
+      {
+        "level": 1,
+        "title": "Hình 67: Máy ảnh Canon 5D Mark III",
+        "physicalPage": 76
+      },
+      {
+        "level": 1,
+        "title": "Hình 68: Máy ảnh Nikon D3s",
+        "physicalPage": 77
+      },
+      {
+        "level": 1,
+        "title": "Hình 69: Máy quay Sony Nex - FS700PK",
+        "physicalPage": 78
+      },
+      {
+        "level": 1,
+        "title": "Hình 70: Máy quay handycam HDR-PJ340E",
+        "physicalPage": 78
+      },
+      {
+        "level": 1,
+        "title": "Hình 71: Mixer karoke DTECH D-3300K",
+        "physicalPage": 79
+      },
+      {
+        "level": 1,
+        "title": "Hình 72: Mixer thu nhạc Yamaha MG 166CX",
+        "physicalPage": 79
+      },
+      {
+        "level": 1,
+        "title": "Hình 73: Mixer biểu diễn Yamaha MG24/14 FX",
+        "physicalPage": 80
+      },
+      {
+        "level": 2,
+        "title": "3.1.2. Các thiết bị hỗ trợ thực hiện sản xuất:",
+        "physicalPage": 80
+      },
+      {
+        "level": 1,
+        "title": "Hình 74: Trigger PIXEL TF-361",
+        "physicalPage": 81
+      },
+      {
+        "level": 1,
+        "title": "Hình 75: Trigger Yonguo RF-603 II",
+        "physicalPage": 81
+      },
+      {
+        "level": 1,
+        "title": "Hình 76: Kino Flo BarFly 400D Fixture (100-240V AC)",
+        "physicalPage": 82
+      },
+      {
+        "level": 1,
+        "title": "Mục tiêu của ánh sáng chuẩn:",
+        "physicalPage": 82
+      },
+      {
+        "level": 1,
+        "title": "Hình 79: Đèn LED Bescor cung cấp nhiệt độ ánh sáng ban ngày mềm nhất",
+        "physicalPage": 86
+      },
+      {
+        "level": 1,
+        "title": "Hình 80: Boom mic Shotgun",
+        "physicalPage": 86
+      },
+      {
+        "level": 1,
+        "title": "Hình 81: Boom mic Senheiser MKH-416",
+        "physicalPage": 87
+      },
+      {
+        "level": 1,
+        "title": "Hình 82: Màng lọc (Filter) cho boom mic để giảm bớt tiếng gió",
+        "physicalPage": 87
+      },
+      {
+        "level": 1,
+        "title": "Hình 83: Boom mic Azden SGM-1X shotgun với filter",
+        "physicalPage": 88
+      },
+      {
+        "level": 1,
+        "title": "Hình 84: Kinect sử dụng cảm biến với thiết bị XBOX 360",
+        "physicalPage": 88
+      },
+      {
+        "level": 1,
+        "title": "Hình 85: Leap motion",
+        "physicalPage": 89
+      },
+      {
+        "level": 2,
+        "title": "3.2. Nhóm công cụ hậu kỳ:",
+        "physicalPage": 90
+      },
+      {
+        "level": 3,
+        "title": "3.2.1. Các thiết bị và phần mềm chỉnh sửa:",
+        "physicalPage": 90
+      },
+      {
+        "level": 1,
+        "title": "Hình 86: Giao diện của phần mềm AP phiên bản CS6",
+        "physicalPage": 90
+      },
+      {
+        "level": 1,
+        "title": "Hình 87: Giao diện của màn hình Multi Camera",
+        "physicalPage": 91
+      },
+      {
+        "level": 1,
+        "title": "Hình 88: Giao diện của Illustrator",
+        "physicalPage": 92
+      },
+      {
+        "level": 1,
+        "title": "Hình 89: Phần mềm Adode Photoshop",
+        "physicalPage": 92
+      },
+      {
+        "level": 2,
+        "title": "3.2.2. Các thiết bị và phần mềm hỗ trợ chỉnh sửa:",
+        "physicalPage": 93
+      },
+      {
+        "level": 1,
+        "title": "Hình 90: Một máy workstation có cấu hình cao",
+        "physicalPage": 93
+      },
+      {
+        "level": 1,
+        "title": "Hình 91: Bộ plug-in hỗ trợ cho phần mềm After Effect.",
+        "physicalPage": 93
+      },
+      {
+        "level": 1,
+        "title": "TÀI LIỆU THAM KHẢO",
+        "physicalPage": 94
+      }
+    ]
+  },
+  {
+    "source": 5,
+    "filename": "Ứng dụng công cụ phân tích dữ liệu - 2017.pdf",
+    "sha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+    "pages": 133,
+    "extractablePages": 133,
+    "characters": 239472,
+    "bookmarks": []
+  },
+  {
+    "source": 6,
+    "filename": "Truyền thông nội bộ trong tổ chức - 2017.pdf",
+    "sha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+    "pages": 132,
+    "extractablePages": 132,
+    "characters": 325568,
+    "bookmarks": []
+  },
+  {
+    "source": 7,
+    "filename": "Toán kỹ thuật - 2013.pdf",
+    "sha256": "52e701eb2b323cecb8354c8251576a110f87a8915fdf183aef2f9a18f3862c9f",
+    "pages": 274,
+    "extractablePages": 274,
+    "characters": 438352,
+    "bookmarks": []
+  },
+  {
+    "source": 8,
+    "filename": "Toán cao cấp .pdf",
+    "sha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+    "pages": 249,
+    "extractablePages": 249,
+    "characters": 312810,
+    "bookmarks": []
+  },
+  {
+    "source": 9,
+    "filename": "Thuật toán và ứng dụng.pdf",
+    "sha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+    "pages": 173,
+    "extractablePages": 173,
+    "characters": 287229,
+    "bookmarks": []
+  },
+  {
+    "source": 10,
+    "filename": "MỐI LIÊN HỆ GIỮA ỨNG DỤNG CÔNG NGHỆ THÔNG TIN VÀ SỰ.pdf",
+    "sha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+    "pages": 110,
+    "extractablePages": 110,
+    "characters": 210397,
+    "bookmarks": []
+  },
+  {
+    "source": 11,
+    "filename": "Kinh tế chính trị.pdf",
+    "sha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+    "pages": 198,
+    "extractablePages": 198,
+    "characters": 465067,
+    "bookmarks": [
+      {
+        "level": 1,
+        "title": "Phần mở đầu",
+        "physicalPage": 3
+      },
+      {
+        "level": 1,
+        "title": "Nhập môn kinh tế chính trị",
+        "physicalPage": 3
+      },
+      {
+        "level": 2,
+        "title": "Chương I",
+        "physicalPage": 3
+      },
+      {
+        "level": 2,
+        "title": "Đối tượng, phương pháp, chức năng của  kinh tế chính trị Mác",
+        "physicalPage": 3
+      },
+      {
+        "level": 3,
+        "title": "I- Lược sử hình thành và phát triển môn kinh tế - chính trị",
+        "physicalPage": 3
+      },
+      {
+        "level": 4,
+        "title": "1. Chủ nghĩa trọng thương",
+        "physicalPage": 3
+      },
+      {
+        "level": 4,
+        "title": "2. Chủ nghĩa trọng nông",
+        "physicalPage": 4
+      },
+      {
+        "level": 4,
+        "title": "3. Kinh tế chính trị tư sản cổ điển",
+        "physicalPage": 5
+      },
+      {
+        "level": 4,
+        "title": "4. Kinh tế chính trị Mác - Lênin",
+        "physicalPage": 6
+      },
+      {
+        "level": 3,
+        "title": "II- Đối tượng của kinh tế chính trị Mác - Lênin",
+        "physicalPage": 7
+      },
+      {
+        "level": 4,
+        "title": "1. Nền sản xuất xã hội",
+        "physicalPage": 7
+      },
+      {
+        "level": 5,
+        "title": "a\\) S?n xu?t c?a c?i v?t ch?t và vai tr",
+        "physicalPage": 7
+      },
+      {
+        "level": 5,
+        "title": "b\\) Các y?u t? co b?n c?a quá trình s?",
+        "physicalPage": 8
+      },
+      {
+        "level": 5,
+        "title": "c\\) S?n ph?m xã h?i",
+        "physicalPage": 10
+      },
+      {
+        "level": 5,
+        "title": "d) Hai m?t c?a n?n s?n xu?t",
+        "physicalPage": 10
+      },
+      {
+        "level": 4,
+        "title": "2. Đối tượng nghiên cứu của kinh tế chính trị",
+        "physicalPage": 12
+      },
+      {
+        "level": 3,
+        "title": "III- Phương pháp nghiên cứu của kinh tế chính trị",
+        "physicalPage": 13
+      },
+      {
+        "level": 4,
+        "title": "1. Phương pháp biện chứng duy vật",
+        "physicalPage": 13
+      },
+      {
+        "level": 4,
+        "title": "2. Phương pháp trừu tượng hoá khoa học",
+        "physicalPage": 14
+      },
+      {
+        "level": 3,
+        "title": "IV- Chức năng và ý nghĩa của việc nghiên cứu kinh tế chính t",
+        "physicalPage": 14
+      },
+      {
+        "level": 3,
+        "title": "Mác - Lênin",
+        "physicalPage": 14
+      },
+      {
+        "level": 4,
+        "title": "1. Chức năng của kinh tế chính trị",
+        "physicalPage": 14
+      },
+      {
+        "level": 5,
+        "title": "a) Ch?c nang nh?n th?c",
+        "physicalPage": 14
+      },
+      {
+        "level": 5,
+        "title": "b) Ch?c nang th?c ti?n",
+        "physicalPage": 14
+      },
+      {
+        "level": 5,
+        "title": "c\\) Ch?c nang phuong pháp lu?n",
+        "physicalPage": 15
+      },
+      {
+        "level": 5,
+        "title": "d) Ch?c nang tu tu?ng",
+        "physicalPage": 15
+      },
+      {
+        "level": 4,
+        "title": "2. Quan hệ giữa kinh tế chính trị với các khoa học kinh tế k",
+        "physicalPage": 15
+      },
+      {
+        "level": 4,
+        "title": "3. Sự cần thiết học tập môn kinh tế chính trị",
+        "physicalPage": 16
+      },
+      {
+        "level": 2,
+        "title": "Chương II",
+        "physicalPage": 18
+      },
+      {
+        "level": 2,
+        "title": "Tái sản xuất xã hội và tăng trưởng kinh tế",
+        "physicalPage": 18
+      },
+      {
+        "level": 3,
+        "title": "I- Tái sản xuất xã hội",
+        "physicalPage": 18
+      },
+      {
+        "level": 4,
+        "title": "1. Những khái niệm cơ bản về tái sản xuất xã hội",
+        "physicalPage": 18
+      },
+      {
+        "level": 5,
+        "title": "a\\) Tái s?n xu?t gi?n don",
+        "physicalPage": 18
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tái s?n xu?t m? r?ng",
+        "physicalPage": 18
+      },
+      {
+        "level": 4,
+        "title": "2. Các khâu của quá trình tái sản xuất xã hội",
+        "physicalPage": 20
+      },
+      {
+        "level": 4,
+        "title": "3. Nội dung chủ yếu của tái sản xuất xã hội",
+        "physicalPage": 21
+      },
+      {
+        "level": 5,
+        "title": "a\\) Tái s?n xu?t c?a c?i v?t ch?t",
+        "physicalPage": 21
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tái s?n xu?t s?c lao d?ng",
+        "physicalPage": 22
+      },
+      {
+        "level": 5,
+        "title": "c\\) Tái s?n xu?t quan h? s?n xu?t",
+        "physicalPage": 23
+      },
+      {
+        "level": 5,
+        "title": "d\\) Tái s?n xu?t môi tru?ng sinh thái",
+        "physicalPage": 23
+      },
+      {
+        "level": 4,
+        "title": "4. Hiệu quả của tái sản xuất xã hội",
+        "physicalPage": 23
+      },
+      {
+        "level": 4,
+        "title": "5. Xã hội hóa sản xuất",
+        "physicalPage": 24
+      },
+      {
+        "level": 3,
+        "title": "II- Tăng trưởng kinh tế, phát triển kinh tế và tiến bộ xã hộ",
+        "physicalPage": 25
+      },
+      {
+        "level": 4,
+        "title": "1. Tăng trưởng kinh tế",
+        "physicalPage": 25
+      },
+      {
+        "level": 5,
+        "title": "a\\) Khái ni?m",
+        "physicalPage": 25
+      },
+      {
+        "level": 5,
+        "title": "b\\) Vai trò c?a tang tru?ng kinh t?",
+        "physicalPage": 26
+      },
+      {
+        "level": 5,
+        "title": "c\\) Các nhân t? tang tru?ng kinh t?",
+        "physicalPage": 27
+      },
+      {
+        "level": 4,
+        "title": "2. Phát triển kinh tế",
+        "physicalPage": 29
+      },
+      {
+        "level": 5,
+        "title": "a\\) Khái ni?m",
+        "physicalPage": 29
+      },
+      {
+        "level": 5,
+        "title": "b\\) Các y?u t? ?nh hu?ng d?n s? phát tr",
+        "physicalPage": 29
+      },
+      {
+        "level": 4,
+        "title": "3. Quan hệ giữa phát triển kinh tế và tiến bộ xã hội",
+        "physicalPage": 30
+      },
+      {
+        "level": 5,
+        "title": "a\\) Ti?n b? xã h?i",
+        "physicalPage": 30
+      },
+      {
+        "level": 5,
+        "title": "b\\) Quan h? gi?a phát tri?n kinh t? v?i",
+        "physicalPage": 31
+      },
+      {
+        "level": 4,
+        "title": "4. Phát triển bền vững",
+        "physicalPage": 32
+      },
+      {
+        "level": 1,
+        "title": "Phần thứ nhất",
+        "physicalPage": 34
+      },
+      {
+        "level": 1,
+        "title": "Những vấn đề kinh tế chính trị của phương thức sản xuất  tư ",
+        "physicalPage": 34
+      },
+      {
+        "level": 2,
+        "title": "Chương III",
+        "physicalPage": 34
+      },
+      {
+        "level": 2,
+        "title": "Sản xuất hàng hóa và các quy luậtkinh tế của sản xuất hàng h",
+        "physicalPage": 34
+      },
+      {
+        "level": 3,
+        "title": "I- Điều kiện ra đời, tồn tại, đặc trưng và ưu thế của sản xu",
+        "physicalPage": 34
+      },
+      {
+        "level": 4,
+        "title": "1. Điều kiện ra đời, tồn tại của sản xuất hàng hóa",
+        "physicalPage": 34
+      },
+      {
+        "level": 4,
+        "title": "2. Đặc trưng và ưu thế của sản xuất hàng hóa",
+        "physicalPage": 35
+      },
+      {
+        "level": 5,
+        "title": "a\\) Ð?c trung c?a s?n xu?t hàng hóa",
+        "physicalPage": 35
+      },
+      {
+        "level": 5,
+        "title": "b\\) Uu th? c?a s?n xu?t hàng hóa",
+        "physicalPage": 36
+      },
+      {
+        "level": 3,
+        "title": "II- Hàng hóa",
+        "physicalPage": 37
+      },
+      {
+        "level": 4,
+        "title": "1. Hàng hóa và hai thuộc tính của nó",
+        "physicalPage": 37
+      },
+      {
+        "level": 5,
+        "title": "a\\) Giá tr? s? d?ng c?a hàng hóa",
+        "physicalPage": 37
+      },
+      {
+        "level": 5,
+        "title": "b\\) Giá tr? c?a hàng hóa",
+        "physicalPage": 38
+      },
+      {
+        "level": 5,
+        "title": "c\\) M?i quan h? gi?a hai thu?c tính c?a",
+        "physicalPage": 38
+      },
+      {
+        "level": 4,
+        "title": "2. Tính chất hai mặt của lao động sản xuất hàng hóa",
+        "physicalPage": 39
+      },
+      {
+        "level": 5,
+        "title": "a) Lao d?ng c? th?",
+        "physicalPage": 39
+      },
+      {
+        "level": 5,
+        "title": "b) Lao d?ng tr?u tu?ng",
+        "physicalPage": 39
+      },
+      {
+        "level": 4,
+        "title": "3. Lượng giá trị của hàng hóa và các yếu tố ảnh hưởng tới nó",
+        "physicalPage": 40
+      },
+      {
+        "level": 5,
+        "title": "a\\) Th?i gian lao d?ng xã h?i c?n thi?t",
+        "physicalPage": 40
+      },
+      {
+        "level": 5,
+        "title": "b\\) Nh?ng y?u t? ?nh hu?ng d?n lu?ng gi\u001c",
+        "physicalPage": 41
+      },
+      {
+        "level": 3,
+        "title": "III- Tiền tệ",
+        "physicalPage": 43
+      },
+      {
+        "level": 4,
+        "title": "1. Nguồn gốc và bản chất của tiền",
+        "physicalPage": 43
+      },
+      {
+        "level": 5,
+        "title": "a\\) Hình thái gi?n don hay ng?u nhiên ",
+        "physicalPage": 43
+      },
+      {
+        "level": 5,
+        "title": "b\\) Hình thái d?y d? hay m? r?ng c?a gi",
+        "physicalPage": 43
+      },
+      {
+        "level": 5,
+        "title": "c\\) Hình thái chung c?a giá tr?",
+        "physicalPage": 44
+      },
+      {
+        "level": 5,
+        "title": "d\\) Hình thái ti?n",
+        "physicalPage": 44
+      },
+      {
+        "level": 4,
+        "title": "2. Các chức năng của tiền",
+        "physicalPage": 45
+      },
+      {
+        "level": 5,
+        "title": "a\\) Thu?c do giá tr?",
+        "physicalPage": 45
+      },
+      {
+        "level": 5,
+        "title": "b\\) Phuong ti?n luu thông",
+        "physicalPage": 45
+      },
+      {
+        "level": 5,
+        "title": "c) Phuong ti?n c?t tr?",
+        "physicalPage": 46
+      },
+      {
+        "level": 5,
+        "title": "d\\) Phuong ti?n thanh toán",
+        "physicalPage": 46
+      },
+      {
+        "level": 5,
+        "title": "e) Ti?n th? gi?i",
+        "physicalPage": 47
+      },
+      {
+        "level": 3,
+        "title": "IV- các quy luật của sản xuất hàng hóa",
+        "physicalPage": 47
+      },
+      {
+        "level": 4,
+        "title": "1. Quy luật giá trị",
+        "physicalPage": 47
+      },
+      {
+        "level": 5,
+        "title": "a\\) N?i dung và yêu c?u c?a quy lu?t gi",
+        "physicalPage": 47
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tác d?ng c?a quy lu?t giá tr?",
+        "physicalPage": 48
+      },
+      {
+        "level": 4,
+        "title": "2. Quy luật cạnh tranh",
+        "physicalPage": 49
+      },
+      {
+        "level": 4,
+        "title": "3. Quy luật cung cầu",
+        "physicalPage": 50
+      },
+      {
+        "level": 4,
+        "title": "4. Quy luật lưu thông tiền tệ và lạm phát",
+        "physicalPage": 51
+      },
+      {
+        "level": 3,
+        "title": "V- Thị trường",
+        "physicalPage": 53
+      },
+      {
+        "level": 4,
+        "title": "1. Thị trường và chức năng của thị trường",
+        "physicalPage": 53
+      },
+      {
+        "level": 4,
+        "title": "2. Giá cả thị trường",
+        "physicalPage": 55
+      },
+      {
+        "level": 2,
+        "title": "Chương IV",
+        "physicalPage": 56
+      },
+      {
+        "level": 2,
+        "title": "Sản xuất giá trị thặng dư - quy luật kinh tế cơ bản của chủ ",
+        "physicalPage": 56
+      },
+      {
+        "level": 3,
+        "title": "I- Sự chuyển hóa tiền thành tư  bản",
+        "physicalPage": 56
+      },
+      {
+        "level": 4,
+        "title": "1. Công thức chung của tư bản",
+        "physicalPage": 56
+      },
+      {
+        "level": 5,
+        "title": "a\\) So sánh hai công th?c:",
+        "physicalPage": 56
+      },
+      {
+        "level": 5,
+        "title": "b\\) Mâu thu?n c?a công th?c chung c?a t",
+        "physicalPage": 56
+      },
+      {
+        "level": 4,
+        "title": "2. Hàng hóa sức lao động",
+        "physicalPage": 57
+      },
+      {
+        "level": 5,
+        "title": "a\\) S?c lao d?ng, s? chuy?n hóa s?c lao",
+        "physicalPage": 57
+      },
+      {
+        "level": 5,
+        "title": "b\\) Hai thu?c tính c?a hàng hóa s?c la",
+        "physicalPage": 58
+      },
+      {
+        "level": 3,
+        "title": "II- Sản xuất giá trị thặng dư",
+        "physicalPage": 58
+      },
+      {
+        "level": 4,
+        "title": "1. Quá trình sản xuất giá trị thặng dư",
+        "physicalPage": 58
+      },
+      {
+        "level": 4,
+        "title": "2. Tư bản bất biến và tư bản khả biến",
+        "physicalPage": 60
+      },
+      {
+        "level": 4,
+        "title": "3. Tỷ suất và khối lượng giá trị thặng dư",
+        "physicalPage": 60
+      },
+      {
+        "level": 4,
+        "title": "4. Giá trị thặng dư tuyệt đối, tương đối và siêu ngạch",
+        "physicalPage": 61
+      },
+      {
+        "level": 4,
+        "title": "5. Sản xuất giá trị thặng dư - quy luật kinh tế cơ bản của c",
+        "physicalPage": 62
+      },
+      {
+        "level": 3,
+        "title": "III- Tiền công trong chủ nghĩa tư bản",
+        "physicalPage": 63
+      },
+      {
+        "level": 4,
+        "title": "1. Bản chất của tiền công",
+        "physicalPage": 63
+      },
+      {
+        "level": 4,
+        "title": "2. Các hình thức tiền công cơ bản",
+        "physicalPage": 64
+      },
+      {
+        "level": 4,
+        "title": "3. Tiền công danh nghĩa và tiền công thực tế",
+        "physicalPage": 64
+      },
+      {
+        "level": 3,
+        "title": "IV- Tích luỹ tư  bản chủ nghĩa",
+        "physicalPage": 64
+      },
+      {
+        "level": 4,
+        "title": "1. Thực chất của tích luỹ tư bản và các nhân tố quyết định q",
+        "physicalPage": 64
+      },
+      {
+        "level": 5,
+        "title": "a\\) Giá tr? th?ng du - ngu?n g?c c?a tí",
+        "physicalPage": 64
+      },
+      {
+        "level": 5,
+        "title": "b\\) Nh?ng nhân t? ?nh hu?ng d?n quy mô ",
+        "physicalPage": 65
+      },
+      {
+        "level": 4,
+        "title": "2. Quy luật chung của tích luỹ tư bản chủ nghĩa",
+        "physicalPage": 66
+      },
+      {
+        "level": 5,
+        "title": "a\\) Quá trình tích lu? tu b?n là quá ",
+        "physicalPage": 66
+      },
+      {
+        "level": 5,
+        "title": "b\\) Quá trình tích lu? tu b?n là quá ",
+        "physicalPage": 67
+      },
+      {
+        "level": 5,
+        "title": "c\\) Quá trình tích lu? tu b?n là quá ",
+        "physicalPage": 67
+      },
+      {
+        "level": 2,
+        "title": "Chương V",
+        "physicalPage": 69
+      },
+      {
+        "level": 2,
+        "title": "Vận động của tư bản cá biệt và tái sản xuất tư bản xã hội",
+        "physicalPage": 69
+      },
+      {
+        "level": 3,
+        "title": "I -Vận động của tư bản cá biệt",
+        "physicalPage": 69
+      },
+      {
+        "level": 4,
+        "title": "1. Tuần hoàn của tư bản",
+        "physicalPage": 69
+      },
+      {
+        "level": 5,
+        "title": "a) Giai do?n th? nh?t",
+        "physicalPage": 69
+      },
+      {
+        "level": 5,
+        "title": "b) Giai do?n th? hai",
+        "physicalPage": 69
+      },
+      {
+        "level": 5,
+        "title": "c) Giai do?n th? ba:",
+        "physicalPage": 70
+      },
+      {
+        "level": 4,
+        "title": "2. Chu chuyển của tư bản",
+        "physicalPage": 71
+      },
+      {
+        "level": 5,
+        "title": "a) Th?i gian chu chuy?n c?a tu b?n",
+        "physicalPage": 71
+      },
+      {
+        "level": 5,
+        "title": "b) T?c d? chu chuy?n c?a tu b?n",
+        "physicalPage": 72
+      },
+      {
+        "level": 4,
+        "title": "3. Tư bản cố định và tư bản lưu động",
+        "physicalPage": 72
+      },
+      {
+        "level": 3,
+        "title": "II- Tái sản xuất tư bản xã hội và khủng hoảng kinh tế",
+        "physicalPage": 74
+      },
+      {
+        "level": 4,
+        "title": "1. Tái sản xuất tư bản xã hội",
+        "physicalPage": 74
+      },
+      {
+        "level": 4,
+        "title": "2. Điều kiện thực hiện sản phẩm trong tái sản xuất tư bản xã",
+        "physicalPage": 74
+      },
+      {
+        "level": 5,
+        "title": "a\\) Ði?u ki?n th?c hi?n s?n ph?m xã h?i",
+        "physicalPage": 74
+      },
+      {
+        "level": 5,
+        "title": "b\\) Ði?u ki?n th?c hi?n s?n ph?m xã h?i",
+        "physicalPage": 75
+      },
+      {
+        "level": 4,
+        "title": "3. Khủng hoảng kinh tế",
+        "physicalPage": 76
+      },
+      {
+        "level": 5,
+        "title": "a\\) Mâu thu?n gi?a tính có t? ch?c, có",
+        "physicalPage": 77
+      },
+      {
+        "level": 5,
+        "title": "b\\) Mâu thu?n gi?a xu hu?ng m? r?ng s?n",
+        "physicalPage": 77
+      },
+      {
+        "level": 5,
+        "title": "c\\) Mâu thu?n d?i kháng gi?a tu b?n và",
+        "physicalPage": 77
+      },
+      {
+        "level": 2,
+        "title": "Chương VI",
+        "physicalPage": 80
+      },
+      {
+        "level": 2,
+        "title": "Các hình thái tư  bản  và các hình thức biểu hiện của giá tr",
+        "physicalPage": 80
+      },
+      {
+        "level": 3,
+        "title": "I- Lợi nhuận bình quân và giá cả sản xuất",
+        "physicalPage": 80
+      },
+      {
+        "level": 4,
+        "title": "1. Lợi nhuận và tỷ suất lợi nhuận",
+        "physicalPage": 80
+      },
+      {
+        "level": 5,
+        "title": "a\\) Chi phí s?n xu?t tu b?n ch? nghia",
+        "physicalPage": 80
+      },
+      {
+        "level": 5,
+        "title": "b) L?i nhu?n",
+        "physicalPage": 80
+      },
+      {
+        "level": 5,
+        "title": "c) T? su?t l?i nhu?n",
+        "physicalPage": 81
+      },
+      {
+        "level": 4,
+        "title": "2. Sự hình thành tỷ suất lợi nhuận bình quân và giá cả sản x",
+        "physicalPage": 82
+      },
+      {
+        "level": 5,
+        "title": "a\\) C?nh tranh trong n?i b? ngành và s?",
+        "physicalPage": 82
+      },
+      {
+        "level": 5,
+        "title": "b\\) C?nh tranh gi?a các ngành và s? hì",
+        "physicalPage": 82
+      },
+      {
+        "level": 5,
+        "title": "c\\) S? hình thành giá c? s?n xu?t",
+        "physicalPage": 83
+      },
+      {
+        "level": 3,
+        "title": "II- Các hình thái tư bản và lợi nhuận của chúng",
+        "physicalPage": 84
+      },
+      {
+        "level": 4,
+        "title": "1. Tư bản thương nghiệp và lợi nhuận thương nghiệp",
+        "physicalPage": 84
+      },
+      {
+        "level": 5,
+        "title": "a) Ngu?n g?c tu b?n thuong nghi?p",
+        "physicalPage": 84
+      },
+      {
+        "level": 5,
+        "title": "b) L?i nhu?n thuong nghi?p",
+        "physicalPage": 84
+      },
+      {
+        "level": 4,
+        "title": "2 . Tư bản cho vay và lợi tức cho vay",
+        "physicalPage": 85
+      },
+      {
+        "level": 5,
+        "title": "a\\) S? hình thành tu b?n cho vay",
+        "physicalPage": 85
+      },
+      {
+        "level": 5,
+        "title": "b\\) L?i t?c và t? su?t l?i t?c",
+        "physicalPage": 86
+      },
+      {
+        "level": 4,
+        "title": "3. Công ty cổ phần, tư bản giả và thị trường chứng khoán",
+        "physicalPage": 86
+      },
+      {
+        "level": 5,
+        "title": "a\\) Công ty c? ph?n",
+        "physicalPage": 86
+      },
+      {
+        "level": 5,
+        "title": "b) Tu b?n gi?",
+        "physicalPage": 87
+      },
+      {
+        "level": 5,
+        "title": "c\\) Th? tru?ng  ch?ng khoán",
+        "physicalPage": 88
+      },
+      {
+        "level": 4,
+        "title": "4. Tư bản kinh doanh nông nghiệp và địa tô tư bản chủ nghĩa",
+        "physicalPage": 88
+      },
+      {
+        "level": 5,
+        "title": "a\\) Tu b?n kinh doanh  nông nghi?p",
+        "physicalPage": 88
+      },
+      {
+        "level": 5,
+        "title": "b\\) B?n ch?t c?a d?a tô tu b?n ch? nghi",
+        "physicalPage": 88
+      },
+      {
+        "level": 5,
+        "title": "c\\) Các hình th?c d?a tô tu  b?n ch? n",
+        "physicalPage": 88
+      },
+      {
+        "level": 5,
+        "title": "d\\) Giá c? ru?ng d?t",
+        "physicalPage": 91
+      },
+      {
+        "level": 2,
+        "title": "Chương VII",
+        "physicalPage": 93
+      },
+      {
+        "level": 2,
+        "title": "Chủ nghĩa tư bản độc quyền và chủ nghĩa tư bản độc quyền nhà",
+        "physicalPage": 93
+      },
+      {
+        "level": 3,
+        "title": "I- Chủ nghĩa tư bản độc quyền",
+        "physicalPage": 93
+      },
+      {
+        "level": 4,
+        "title": "1. Nguyên nhân hình thành tư bản độc quyền và bản chất của c",
+        "physicalPage": 93
+      },
+      {
+        "level": 5,
+        "title": "a\\) Nguyên nhân hình thành tu b?n d?c ",
+        "physicalPage": 93
+      },
+      {
+        "level": 5,
+        "title": "b) B?n ch?t c?a ch? nghia tu b?n d?c quy?n",
+        "physicalPage": 94
+      },
+      {
+        "level": 4,
+        "title": "2. Đặc điểm kinh tế cơ bản của chủ nghĩa tư bản độc quyền",
+        "physicalPage": 94
+      },
+      {
+        "level": 5,
+        "title": "a\\) S? t?p trung s?n xu?t và s? th?ng t",
+        "physicalPage": 94
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tu b?n tài chính và b?n d?u s? tài",
+        "physicalPage": 95
+      },
+      {
+        "level": 5,
+        "title": "c) Xu?t kh?u tu b?n",
+        "physicalPage": 96
+      },
+      {
+        "level": 5,
+        "title": "d\\) S? phân chia th? gi?i v? m?t kinh t",
+        "physicalPage": 97
+      },
+      {
+        "level": 5,
+        "title": "e\\) S? phân chia th? gi?i v? m?t lãnh t",
+        "physicalPage": 97
+      },
+      {
+        "level": 3,
+        "title": "II- Chủ nghĩa tư bản độc quyền Nhà nước",
+        "physicalPage": 98
+      },
+      {
+        "level": 4,
+        "title": "1. Nguyên nhân ra đời và bản chất của chủ nghĩa tư bản độc q",
+        "physicalPage": 98
+      },
+      {
+        "level": 5,
+        "title": "a\\) Nguyên nhân ra d?i c?a ch? nghia tu",
+        "physicalPage": 98
+      },
+      {
+        "level": 5,
+        "title": "b\\) B?n ch?t c?a ch? nghia tu b?n d?c qu",
+        "physicalPage": 99
+      },
+      {
+        "level": 4,
+        "title": "2. Những biểu hiện chủ yếu của chủ nghĩa tư bản độc quyền nh",
+        "physicalPage": 99
+      },
+      {
+        "level": 5,
+        "title": "a\\) S? k?t h?p v? nhân s? gi?a các t? c",
+        "physicalPage": 99
+      },
+      {
+        "level": 5,
+        "title": "b\\) S? hình thành và phát tri?n c?a s?",
+        "physicalPage": 100
+      },
+      {
+        "level": 5,
+        "title": "c\\) S? di?u ti?t kinh t? c?a nhà nu?c t",
+        "physicalPage": 100
+      },
+      {
+        "level": 3,
+        "title": "III- Những biểu hiện mới của chủ nghĩa tư bản trong giai đoạ",
+        "physicalPage": 101
+      },
+      {
+        "level": 4,
+        "title": "1. Những biểu hiện mới trong năm đặc điểm của chủ nghĩa tư b",
+        "physicalPage": 101
+      },
+      {
+        "level": 5,
+        "title": "a\\) S? t?p trung s?n xu?t và s? th?ng t",
+        "physicalPage": 101
+      },
+      {
+        "level": 5,
+        "title": "b\\) S? thay d?i trong các hình th?c t? ",
+        "physicalPage": 101
+      },
+      {
+        "level": 5,
+        "title": "c\\) Xu?t kh?u tu b?n v?n là co s? c?a t",
+        "physicalPage": 102
+      },
+      {
+        "level": 5,
+        "title": "d\\) S? phân chia th? gi?i gi?a các liê",
+        "physicalPage": 103
+      },
+      {
+        "level": 5,
+        "title": "e\\) S? phân chia th? gi?i gi?a các cu?n",
+        "physicalPage": 103
+      },
+      {
+        "level": 4,
+        "title": "2. Những biểu hiện mới trong cơ chế điều tiết kinh tế của ch",
+        "physicalPage": 104
+      },
+      {
+        "level": 3,
+        "title": "IV- Những thành tựu, giới hạn và xu hướng vận động của chủ n",
+        "physicalPage": 105
+      },
+      {
+        "level": 4,
+        "title": "1. Những thành tựu chủ nghĩa tư bản đạt được trong sự vận độ",
+        "physicalPage": 105
+      },
+      {
+        "level": 4,
+        "title": "2. Giới hạn và hậu quả chủ nghĩa tư bản gây ra",
+        "physicalPage": 106
+      },
+      {
+        "level": 4,
+        "title": "3. Xu hướng vận động của chủ nghĩa tư bản",
+        "physicalPage": 107
+      },
+      {
+        "level": 1,
+        "title": "Phần thứ hai",
+        "physicalPage": 108
+      },
+      {
+        "level": 1,
+        "title": "Những vấn đề kinh tế chính trị Của thời kỳ quá độ lên chủ ng",
+        "physicalPage": 108
+      },
+      {
+        "level": 2,
+        "title": "Chương VIII",
+        "physicalPage": 108
+      },
+      {
+        "level": 2,
+        "title": "Quá độ lên chủ nghĩa xã hội và cơ cấu kinh tế nhiều thành ph",
+        "physicalPage": 108
+      },
+      {
+        "level": 3,
+        "title": "I- Thời  kỳ quá độ và quá độ lên chủ nghĩa xã hội ở Việt Nam",
+        "physicalPage": 108
+      },
+      {
+        "level": 4,
+        "title": "1. Quan điểm của chủ nghĩa Mác - Lênin về thời kỳ quá độ lên",
+        "physicalPage": 108
+      },
+      {
+        "level": 5,
+        "title": "a\\) Th?i k? quá d? lên ch? nghia xã h?",
+        "physicalPage": 109
+      },
+      {
+        "level": 5,
+        "title": "b\\) Ð?c di?m kinh t? co b?n nh?t c?a th",
+        "physicalPage": 109
+      },
+      {
+        "level": 5,
+        "title": "c\\) Kh? nang quá d? lên ch? nghia xã h",
+        "physicalPage": 110
+      },
+      {
+        "level": 4,
+        "title": "2. Tính tất yếu và đặc điểm của thời kỳ quá độ lên chủ nghĩa",
+        "physicalPage": 111
+      },
+      {
+        "level": 4,
+        "title": "3. Nhiệm vụ kinh tế cơ bản trong thời kỳ quá độ lên chủ nghĩ",
+        "physicalPage": 114
+      },
+      {
+        "level": 5,
+        "title": "a\\) Phát tri?n l?c lu?ng s?n xu?t, coi ",
+        "physicalPage": 115
+      },
+      {
+        "level": 5,
+        "title": "b\\) Xây d?ng t?ng bu?c quan h? s?n xu?t",
+        "physicalPage": 115
+      },
+      {
+        "level": 5,
+        "title": "c\\) M? r?ng và nâng cao hi?u qu? c?a qu",
+        "physicalPage": 116
+      },
+      {
+        "level": 3,
+        "title": "II- Sở hữu về tư liệu sản xuất và nền kinh tế nhiều thành ph",
+        "physicalPage": 117
+      },
+      {
+        "level": 4,
+        "title": "1. Sở hữu tư liệu sản xuất trong thời kỳ quá độ lên chủ nghĩ",
+        "physicalPage": 117
+      },
+      {
+        "level": 4,
+        "title": "2. Nền kinh tế nhiều thành phần trong thời kỳ quá độ lên chủ",
+        "physicalPage": 118
+      },
+      {
+        "level": 5,
+        "title": "a\\) Tính t?t y?u khách quan và vai trò",
+        "physicalPage": 118
+      },
+      {
+        "level": 5,
+        "title": "b\\) Co c?u các thành ph?n kinh t? trong",
+        "physicalPage": 120
+      },
+      {
+        "level": 5,
+        "title": "c\\) M?i quan h? gi?a các thành ph?n kin",
+        "physicalPage": 124
+      },
+      {
+        "level": 2,
+        "title": "Chương IX",
+        "physicalPage": 126
+      },
+      {
+        "level": 2,
+        "title": "Công nghiệp hóa, hiện đại hóa nền kinh tế trong thời kỳ quá ",
+        "physicalPage": 126
+      },
+      {
+        "level": 3,
+        "title": "I- Tính tất yếu và tác dụng của công nghiệp hóa, hiện đại hó",
+        "physicalPage": 126
+      },
+      {
+        "level": 4,
+        "title": "1. Tính tất yếu của công nghiệp hóa, hiện đại hóa nền kinh t",
+        "physicalPage": 126
+      },
+      {
+        "level": 5,
+        "title": "a\\) Khái ni?m công nghi?p hóa, hi?n d?",
+        "physicalPage": 126
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tính t?t y?u c?a công nghi?p hóa, ",
+        "physicalPage": 127
+      },
+      {
+        "level": 4,
+        "title": "2. Tác dụng của công nghiệp hóa, hiện đại hóa",
+        "physicalPage": 128
+      },
+      {
+        "level": 3,
+        "title": "II- Cách mạng khoa học và công nghệ hiện đại và nền kinh tế ",
+        "physicalPage": 129
+      },
+      {
+        "level": 4,
+        "title": "1. Đặc điểm của cuộc cách mạng khoa học và công nghệ hiện đạ",
+        "physicalPage": 129
+      },
+      {
+        "level": 4,
+        "title": "2. Sự hình thành và những đặc điểm chủ yếu của nền kinh tế t",
+        "physicalPage": 130
+      },
+      {
+        "level": 3,
+        "title": "III- Mục tiêu, quan điểm của công nghiệp hóa, hiện đại hóa ở",
+        "physicalPage": 131
+      },
+      {
+        "level": 4,
+        "title": "1. Mục tiêu công nghiệp hóa, hiện đại hóa ở nước ta",
+        "physicalPage": 131
+      },
+      {
+        "level": 4,
+        "title": "2. Quan điểm về công nghiệp hóa, hiện đại hóa ở nước ta",
+        "physicalPage": 132
+      },
+      {
+        "level": 3,
+        "title": "IV- Nội dung của công nghiệp hoá, hiện đại hoá ở Việt Nam",
+        "physicalPage": 132
+      },
+      {
+        "level": 4,
+        "title": "1. Những nội dung cơ bản của công nghiệp hóa, hiện đại hóa t",
+        "physicalPage": 132
+      },
+      {
+        "level": 5,
+        "title": "a\\) Th?c hi?n cu?c cách m?ng khoa h?c -",
+        "physicalPage": 132
+      },
+      {
+        "level": 5,
+        "title": "b\\) Xây d?ng co c?u kinh t? h?p lý và ",
+        "physicalPage": 133
+      },
+      {
+        "level": 4,
+        "title": "2. Những nội dung cụ thể của công nghiệp hoá, hiện đại hoá ở",
+        "physicalPage": 135
+      },
+      {
+        "level": 5,
+        "title": "a\\) Ð?y m?nh công nghi?p hoá, hi?n d?i",
+        "physicalPage": 135
+      },
+      {
+        "level": 5,
+        "title": "b\\) Phát tri?n nhanh hon công nghi?p, x",
+        "physicalPage": 135
+      },
+      {
+        "level": 5,
+        "title": "c\\) Phát tri?n kinh t? vùng",
+        "physicalPage": 135
+      },
+      {
+        "level": 5,
+        "title": "d\\) Phát tri?n kinh t? bi?n",
+        "physicalPage": 136
+      },
+      {
+        "level": 3,
+        "title": "V- Những tiền đề để đẩy mạnh sự nghiệp công nghiệp hóa, hiện",
+        "physicalPage": 136
+      },
+      {
+        "level": 4,
+        "title": "1. Tạo vốn cho công nghiệp hóa, hiện đại hóa",
+        "physicalPage": 136
+      },
+      {
+        "level": 4,
+        "title": "2. Đào tạo nguồn nhân lực cho công nghiệp hóa, hiện đại hóa",
+        "physicalPage": 136
+      },
+      {
+        "level": 4,
+        "title": "3. Xây dựng tiềm lực khoa học, công nghệ theo yêu cầu của cô",
+        "physicalPage": 137
+      },
+      {
+        "level": 4,
+        "title": "4. Mở rộng quan hệ kinh tế đối ngoại",
+        "physicalPage": 138
+      },
+      {
+        "level": 4,
+        "title": "5. Tăng cường sự lãnh đạo của Đảng và sự quản lý của Nhà nướ",
+        "physicalPage": 138
+      },
+      {
+        "level": 2,
+        "title": "Chương X",
+        "physicalPage": 139
+      },
+      {
+        "level": 2,
+        "title": "Kinh tế nông thôn trong thời kỳ quá độ lên chủ nghĩa xã hội ",
+        "physicalPage": 139
+      },
+      {
+        "level": 3,
+        "title": "I- Kinh tế nông thôn và vai trò của nó trong thời kỳ quá độ ",
+        "physicalPage": 139
+      },
+      {
+        "level": 4,
+        "title": "1. Kinh tế nông thôn",
+        "physicalPage": 139
+      },
+      {
+        "level": 5,
+        "title": "a\\) Co c?u ngành ngh? kinh t? nông thô",
+        "physicalPage": 139
+      },
+      {
+        "level": 5,
+        "title": "b\\) Co c?u thành ph?n kinh t? nông thô",
+        "physicalPage": 140
+      },
+      {
+        "level": 5,
+        "title": "c\\) V? trình d? công ngh? kinh t? nông",
+        "physicalPage": 141
+      },
+      {
+        "level": 5,
+        "title": "d\\) V? co c?u xã h?i - giai c?p",
+        "physicalPage": 141
+      },
+      {
+        "level": 4,
+        "title": "2. Vai trò của kinh tế nông thôn trong thời kỳ quá độ lên ch",
+        "physicalPage": 141
+      },
+      {
+        "level": 5,
+        "title": "a\\) S? phát tri?n c?a kinh t? nông thô",
+        "physicalPage": 141
+      },
+      {
+        "level": 5,
+        "title": "b\\) S? phát tri?n c?a kinh t? nông thô",
+        "physicalPage": 141
+      },
+      {
+        "level": 5,
+        "title": "c\\) S? phát tri?n c?a kinh t? nông thô",
+        "physicalPage": 142
+      },
+      {
+        "level": 5,
+        "title": "d\\) S? phát tri?n c?a kinh t? nông thô",
+        "physicalPage": 142
+      },
+      {
+        "level": 5,
+        "title": "d\\) S? phát tri?n c?a kinh t? nông thô",
+        "physicalPage": 142
+      },
+      {
+        "level": 3,
+        "title": "II- Phát triển kinh tế nông thôn trong thời kỳ quá độ lên ch",
+        "physicalPage": 142
+      },
+      {
+        "level": 4,
+        "title": "1. Công nghiệp hóa, hiện đại hóa nông nghiệp, nông thôn",
+        "physicalPage": 142
+      },
+      {
+        "level": 5,
+        "title": "a\\) Khái ni?m công nghi?p hóa, hi?n d?",
+        "physicalPage": 142
+      },
+      {
+        "level": 5,
+        "title": "b\\) Tính t?t y?u khách quan c?a công n",
+        "physicalPage": 143
+      },
+      {
+        "level": 5,
+        "title": "c\\) Quan di?m, m?c tiêu c?a công nghi?p",
+        "physicalPage": 143
+      },
+      {
+        "level": 4,
+        "title": "2. Phát triển kinh tế hàng hóa ở nông thôn với cơ cấu kinh t",
+        "physicalPage": 146
+      },
+      {
+        "level": 4,
+        "title": "3. Ngăn chặn sự xung đột lợi ích trong nội bộ nông thôn, giữ",
+        "physicalPage": 148
+      },
+      {
+        "level": 2,
+        "title": "Chương XI",
+        "physicalPage": 149
+      },
+      {
+        "level": 2,
+        "title": "Kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam",
+        "physicalPage": 149
+      },
+      {
+        "level": 3,
+        "title": "I- Sự cần thiết khách quan phát triển nền kinh tế thị trường",
+        "physicalPage": 149
+      },
+      {
+        "level": 4,
+        "title": "1. Sự tồn tại khách quan và lợi ích của việc phát triển kinh",
+        "physicalPage": 149
+      },
+      {
+        "level": 4,
+        "title": "2. Đặc điểm kinh tế thị trường trong thời kỳ quá độ ở Việt N",
+        "physicalPage": 151
+      },
+      {
+        "level": 5,
+        "title": "a\\) N?n kinh t? th? tru?ng dang hình th",
+        "physicalPage": 151
+      },
+      {
+        "level": 5,
+        "title": "b\\) N?n kinh t? th? tru?ng v?i nhi?u th\u001c",
+        "physicalPage": 152
+      },
+      {
+        "level": 5,
+        "title": "c\\) N?n kinh t? th? tru?ng phát tri?n t",
+        "physicalPage": 152
+      },
+      {
+        "level": 5,
+        "title": "d\\) N?n kinh t? th? tru?ng phát tri?n t",
+        "physicalPage": 153
+      },
+      {
+        "level": 4,
+        "title": "3. Đặc trưng chủ yếu của kinh tế thị trường định hướng xã hộ",
+        "physicalPage": 153
+      },
+      {
+        "level": 4,
+        "title": "4. Những giải pháp chủ yếu để phát triển kinh tế thị trường ",
+        "physicalPage": 154
+      },
+      {
+        "level": 5,
+        "title": "a\\) Th?c hi?n nh?t quán chính sách kin",
+        "physicalPage": 154
+      },
+      {
+        "level": 5,
+        "title": "b\\) M? r?ng phân công lao d?ng xã h?i,",
+        "physicalPage": 154
+      },
+      {
+        "level": 5,
+        "title": "c\\) Ð?y m?nh công tác nghiên c?u, ?ng ",
+        "physicalPage": 155
+      },
+      {
+        "level": 5,
+        "title": "d\\) Gi? v?ng ?n d?nh chính tr?, hoàn th",
+        "physicalPage": 155
+      },
+      {
+        "level": 5,
+        "title": "e\\) Xây d?ng và hoàn thi?n h? th?ng di",
+        "physicalPage": 156
+      },
+      {
+        "level": 5,
+        "title": "h\\) Th?c hi?n chính sách d?i ngo?i có ",
+        "physicalPage": 156
+      },
+      {
+        "level": 3,
+        "title": "II- Vai trò của nhà nước và các công cụ quản lý vĩ mô đối vớ",
+        "physicalPage": 157
+      },
+      {
+        "level": 4,
+        "title": "1. Vai trò của Nhà nước trong nền kinh tế thị trường định hư",
+        "physicalPage": 157
+      },
+      {
+        "level": 5,
+        "title": "a\\) Nhà nu?c xã h?i ch? nghia có vai t",
+        "physicalPage": 157
+      },
+      {
+        "level": 5,
+        "title": "b\\) Ch?c nang qu?n lý kinh t? c?a nhà n",
+        "physicalPage": 157
+      },
+      {
+        "level": 4,
+        "title": "2. Các công cụ quản lý vĩ mô nền kinh tế thị trường định hướ",
+        "physicalPage": 159
+      },
+      {
+        "level": 5,
+        "title": "a\\) H? th?ng pháp lu?t",
+        "physicalPage": 159
+      },
+      {
+        "level": 5,
+        "title": "b\\) K? ho?ch và th? tru?ng",
+        "physicalPage": 159
+      },
+      {
+        "level": 5,
+        "title": "c\\) Xây d?ng kinh t? nhà nu?c và kinh ",
+        "physicalPage": 160
+      },
+      {
+        "level": 5,
+        "title": "d\\) Tài chính",
+        "physicalPage": 160
+      },
+      {
+        "level": 5,
+        "title": "e\\) Tín d?ng",
+        "physicalPage": 163
+      },
+      {
+        "level": 5,
+        "title": "g\\) Ngân hàng:",
+        "physicalPage": 165
+      },
+      {
+        "level": 5,
+        "title": "h\\) Các công c? di?u ti?t kinh t? d?i n",
+        "physicalPage": 168
+      },
+      {
+        "level": 2,
+        "title": "Chương XII",
+        "physicalPage": 170
+      },
+      {
+        "level": 2,
+        "title": "Lợi ích kinh tế và phân phối thu nhập trong thời kỳ quá độ l",
+        "physicalPage": 170
+      },
+      {
+        "level": 3,
+        "title": "I- Lợi ích kinh tế",
+        "physicalPage": 170
+      },
+      {
+        "level": 4,
+        "title": "1. Bản chất, hệ thống và vai trò của lợi ích kinh tế",
+        "physicalPage": 170
+      },
+      {
+        "level": 5,
+        "title": "a\\) B?n ch?t và h? th?ng l?i ích kinh t",
+        "physicalPage": 170
+      },
+      {
+        "level": 5,
+        "title": "b\\) Vai trò c?a l?i ích kinh t?",
+        "physicalPage": 171
+      },
+      {
+        "level": 4,
+        "title": "2. Hệ thống lợi ích kinh tế: cá nhân, tập thể và xã hội",
+        "physicalPage": 172
+      },
+      {
+        "level": 3,
+        "title": "II- Phân phối thu nhập trong thời kỳ quá độ lên chủ nghĩa xã",
+        "physicalPage": 174
+      },
+      {
+        "level": 4,
+        "title": "1. Vị trí của vấn đề phân phối thu nhập",
+        "physicalPage": 174
+      },
+      {
+        "level": 4,
+        "title": "2. Tính tất yếu khách quan của nhiều hình thức phân phối thu",
+        "physicalPage": 175
+      },
+      {
+        "level": 4,
+        "title": "3. Các hình thức phân phối thu nhập cơ bản trong thời kỳ quá",
+        "physicalPage": 176
+      },
+      {
+        "level": 5,
+        "title": "a\\) Phân ph?i theo lao d?ng",
+        "physicalPage": 176
+      },
+      {
+        "level": 5,
+        "title": "b\\) Phân ph?i theo v?n, theo giá c? s?c",
+        "physicalPage": 177
+      },
+      {
+        "level": 5,
+        "title": "c\\) Phân ph?i thông qua phúc l?i t?p t",
+        "physicalPage": 178
+      },
+      {
+        "level": 3,
+        "title": "III- Các hình thức thu nhập. Từng bước thực hiện công bằng x",
+        "physicalPage": 180
+      },
+      {
+        "level": 4,
+        "title": "1. Các hình thức thu nhập",
+        "physicalPage": 180
+      },
+      {
+        "level": 5,
+        "title": "a\\) Ti?n luong, ti?n công",
+        "physicalPage": 180
+      },
+      {
+        "level": 5,
+        "title": "b) L?i nhu?n, l?i t?c, l?i t?c c? ph?n",
+        "physicalPage": 180
+      },
+      {
+        "level": 5,
+        "title": "c\\) Thu nh?p t? các qu? tiêu dùng công",
+        "physicalPage": 181
+      },
+      {
+        "level": 4,
+        "title": "2. Từng bước thực hiện công bằng xã hội trong phân phối thu ",
+        "physicalPage": 181
+      }
+    ]
+  },
+  {
+    "source": 12,
+    "filename": "Khởi sự kinh doanh - 2014.pdf",
+    "sha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+    "pages": 108,
+    "extractablePages": 108,
+    "characters": 240582,
+    "bookmarks": []
+  },
+  {
+    "source": 13,
+    "filename": "Kho dữ liệu và khai phá dữ liệu - 2014.pdf",
+    "sha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+    "pages": 175,
+    "extractablePages": 175,
+    "characters": 243454,
+    "bookmarks": []
+  },
+  {
+    "source": 14,
+    "filename": "Kế toán tài chính 2 - 2017.pdf",
+    "sha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+    "pages": 233,
+    "extractablePages": 233,
+    "characters": 468530,
+    "bookmarks": []
+  },
+  {
+    "source": 15,
+    "filename": "Marketing qua phương tiện truyền thông xã hội - 2016.pdf",
+    "sha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+    "pages": 107,
+    "extractablePages": 107,
+    "characters": 291699,
+    "bookmarks": []
+  },
+  {
+    "source": 16,
+    "filename": "Marketing công nghiệp - 2015.pdf",
+    "sha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+    "pages": 198,
+    "extractablePages": 198,
+    "characters": 517883,
+    "bookmarks": []
+  },
+  {
+    "source": 17,
+    "filename": "Lịch sử đảng.docx",
+    "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+    "characters": 17962
+  },
+  {
+    "source": 18,
+    "filename": "lịch sử đảng việt nam .pdf",
+    "sha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+    "pages": 219,
+    "extractablePages": 219,
+    "characters": 609686,
+    "bookmarks": [
+      {
+        "level": 1,
+        "title": "MỤC TIÊU",
+        "physicalPage": 61
+      },
+      {
+        "level": 1,
+        "title": "Ba đột phá chiến lược: Hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa, trọng tâm là tạo lập môi trường cạnh tranh bình đẳng và cải cách hành chính. Phát triển nhanh nguồn nhân lực, nhất là nguồn nhân lực chất lượng cao, tập trung vào việc đổi mới căn bản và toàn diện nền giáo dục quốc dân; gắn kết chặt chẽ phát triển nguồn nhân lực với phát triển và ứng dụng khoa học, công nghệ. Xây dựng hệ thống kết cấu hạ tầng đồng bộ, với một số công trình hiện đại, tập trung vào hệ thống giao thông và hạ tầng đô thị lớn.",
+        "physicalPage": 175
+      }
+    ]
+  },
+  {
+    "source": 19,
+    "filename": "Kỹ thuật công trình.pdf",
+    "sha256": "dcd784a5f533c25767978794a9c9ae8822e7681be59716fc541eda0577fb31c7",
+    "pages": 253,
+    "extractablePages": 0,
+    "characters": 0,
+    "bookmarks": [
+      {
+        "level": 1,
+        "title": "GIAO TRINH KY THUAT THI CONG",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "MUC LUC",
+        "physicalPage": 245
+      },
+      {
+        "level": 1,
+        "title": "I. CONG TAC DAT VA GIA CO NEN MONG",
+        "physicalPage": 5
+      },
+      {
+        "level": 1,
+        "title": "II. CONG TAC XAY",
+        "physicalPage": 79
+      },
+      {
+        "level": 1,
+        "title": "III. CONG TAC BETONG VA BETONG COT THEP",
+        "physicalPage": 102
+      },
+      {
+        "level": 1,
+        "title": "IV. CONG TAC LAP GHEP",
+        "physicalPage": 186
+      },
+      {
+        "level": 1,
+        "title": "V. CONG TAC HOAN THIEN",
+        "physicalPage": 220
+      },
+      {
+        "level": 1,
+        "title": "TAI LIEU THAM KHAO",
+        "physicalPage": 244
+      }
+    ]
+  },
+  {
+    "source": 20,
+    "filename": "Kinh tế vĩ mô .pdf",
+    "sha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+    "pages": 260,
+    "extractablePages": 260,
+    "characters": 351164,
+    "bookmarks": []
+  },
+  {
+    "source": 21,
+    "filename": "Đảm bảo chất lượng phần mềm.pdf",
+    "sha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+    "pages": 197,
+    "extractablePages": 197,
+    "characters": 318401,
+    "bookmarks": []
+  },
+  {
+    "source": 22,
+    "filename": "Công nghệ phát thanh truyền hình số - 2014.pdf",
+    "sha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+    "pages": 191,
+    "extractablePages": 191,
+    "characters": 373930,
+    "bookmarks": []
+  },
+  {
+    "source": 23,
+    "filename": "Hệ thống thông tin quản lý.pdf",
+    "sha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+    "pages": 185,
+    "extractablePages": 185,
+    "characters": 402778,
+    "bookmarks": []
+  },
+  {
+    "source": 24,
+    "filename": "Giải tích II.pdf",
+    "sha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+    "pages": 173,
+    "extractablePages": 173,
+    "characters": 148137,
+    "bookmarks": [
+      {
+        "level": 1,
+        "title": "Mục lục",
+        "physicalPage": 1
+      },
+      {
+        "level": 1,
+        "title": "Các ứng dụng của phép tính vi phân trong hình học",
+        "physicalPage": 7
+      },
+      {
+        "level": 2,
+        "title": "Các ứng dụng của phép tính vi phân trong hình học phẳng",
+        "physicalPage": 7
+      },
+      {
+        "level": 3,
+        "title": "Đường cong trong mặt phẳng R2.",
+        "physicalPage": 7
+      },
+      {
+        "level": 3,
+        "title": "Độ cong của đường cong.",
+        "physicalPage": 10
+      },
+      {
+        "level": 3,
+        "title": "Hình bao của họ đường cong phụ thuộc một tham số",
+        "physicalPage": 11
+      },
+      {
+        "level": 2,
+        "title": "Các ứng dụng của phép tính vi phân trong hình học không gian",
+        "physicalPage": 15
+      },
+      {
+        "level": 3,
+        "title": "Hàm véctơ",
+        "physicalPage": 15
+      },
+      {
+        "level": 3,
+        "title": "Đường cong trong không gian R3",
+        "physicalPage": 15
+      },
+      {
+        "level": 3,
+        "title": "Độ cong của đường cong",
+        "physicalPage": 16
+      },
+      {
+        "level": 3,
+        "title": "Mặt cong trong không gian R3",
+        "physicalPage": 17
+      },
+      {
+        "level": 3,
+        "title": "Đường cong cho dưới dạng giao của hai mặt cong",
+        "physicalPage": 20
+      },
+      {
+        "level": 1,
+        "title": "Tích phân bội",
+        "physicalPage": 25
+      },
+      {
+        "level": 2,
+        "title": "Tích phân kép",
+        "physicalPage": 25
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa",
+        "physicalPage": 25
+      },
+      {
+        "level": 3,
+        "title": "Tính tích phân kép trong hệ toạ độ Descartes",
+        "physicalPage": 30
+      },
+      {
+        "level": 3,
+        "title": "Phép đổi biến số trong tích phân kép",
+        "physicalPage": 41
+      },
+      {
+        "level": 3,
+        "title": "Bài tập ôn tập",
+        "physicalPage": 53
+      },
+      {
+        "level": 2,
+        "title": "Tích phân bội ba",
+        "physicalPage": 56
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa và tính chất",
+        "physicalPage": 56
+      },
+      {
+        "level": 3,
+        "title": "Tính tích phân bội ba trong hệ toạ độ Descartes",
+        "physicalPage": 56
+      },
+      {
+        "level": 3,
+        "title": "Đổi biến số trong tích phân bội ba",
+        "physicalPage": 60
+      },
+      {
+        "level": 3,
+        "title": "Bài tập ôn tập",
+        "physicalPage": 75
+      },
+      {
+        "level": 2,
+        "title": "Các ứng dụng của tích phân bội",
+        "physicalPage": 78
+      },
+      {
+        "level": 3,
+        "title": "Tính diện tích hình phẳng",
+        "physicalPage": 78
+      },
+      {
+        "level": 3,
+        "title": "Tính thể tích vật thể",
+        "physicalPage": 84
+      },
+      {
+        "level": 3,
+        "title": "Tính diện tích mặt cong",
+        "physicalPage": 91
+      },
+      {
+        "level": 3,
+        "title": "Bài tập ôn tập",
+        "physicalPage": 91
+      },
+      {
+        "level": 1,
+        "title": "Tích phân phụ thuộc tham số.",
+        "physicalPage": 93
+      },
+      {
+        "level": 2,
+        "title": "Tích phân xác định phụ thuộc tham số.",
+        "physicalPage": 93
+      },
+      {
+        "level": 3,
+        "title": "Giới thiệu",
+        "physicalPage": 93
+      },
+      {
+        "level": 3,
+        "title": "Các tính chất của tích phân xác định phụ thuộc tham số.",
+        "physicalPage": 93
+      },
+      {
+        "level": 3,
+        "title": "Các tính chất của tích phân phụ thuộc tham số với cận biến đổi.",
+        "physicalPage": 96
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 97
+      },
+      {
+        "level": 2,
+        "title": "Tích phân suy rộng phụ thuộc tham số.",
+        "physicalPage": 100
+      },
+      {
+        "level": 3,
+        "title": "Các tính chất của tích phân suy rộng phụ thuộc tham số.",
+        "physicalPage": 100
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 109
+      },
+      {
+        "level": 3,
+        "title": "Một số tích phân quan trọng",
+        "physicalPage": 113
+      },
+      {
+        "level": 3,
+        "title": "Bài tập ôn tập",
+        "physicalPage": 114
+      },
+      {
+        "level": 2,
+        "title": "Tích phân Euler",
+        "physicalPage": 118
+      },
+      {
+        "level": 3,
+        "title": "Hàm Gamma",
+        "physicalPage": 118
+      },
+      {
+        "level": 3,
+        "title": "Hàm Beta",
+        "physicalPage": 119
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 122
+      },
+      {
+        "level": 1,
+        "title": "Tích phân đường",
+        "physicalPage": 125
+      },
+      {
+        "level": 2,
+        "title": "Tích phân đường loại I",
+        "physicalPage": 125
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa",
+        "physicalPage": 125
+      },
+      {
+        "level": 3,
+        "title": "Các công thức tính tích phân đường loại I",
+        "physicalPage": 125
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 126
+      },
+      {
+        "level": 3,
+        "title": "Bài tập ôn tập",
+        "physicalPage": 128
+      },
+      {
+        "level": 2,
+        "title": "Tích phân đường loại II",
+        "physicalPage": 130
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa",
+        "physicalPage": 130
+      },
+      {
+        "level": 3,
+        "title": "Các công thức tính tích phân đường loại II",
+        "physicalPage": 130
+      },
+      {
+        "level": 3,
+        "title": "Công thức Green.",
+        "physicalPage": 133
+      },
+      {
+        "level": 3,
+        "title": "Ứng dụng của tích phân đường loại II",
+        "physicalPage": 139
+      },
+      {
+        "level": 3,
+        "title": "Điều kiện để tích phân đường không phụ thuộc đường lấy tích phân.",
+        "physicalPage": 141
+      },
+      {
+        "level": 1,
+        "title": "Tích phân mặt",
+        "physicalPage": 145
+      },
+      {
+        "level": 2,
+        "title": "Tích phân mặt loại I",
+        "physicalPage": 145
+      },
+      {
+        "level": 3,
+        "title": "Diện tích mặt cong",
+        "physicalPage": 145
+      },
+      {
+        "level": 3,
+        "title": "Bài toán dẫn đến tích phân mặt loại I",
+        "physicalPage": 147
+      },
+      {
+        "level": 3,
+        "title": "Các công thức tính tích phân mặt loại I",
+        "physicalPage": 148
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 149
+      },
+      {
+        "level": 2,
+        "title": "Tích phân mặt loại II",
+        "physicalPage": 152
+      },
+      {
+        "level": 3,
+        "title": "Định hướng mặt cong",
+        "physicalPage": 152
+      },
+      {
+        "level": 3,
+        "title": "Bài toán dẫn đến tích phân mặt loại II",
+        "physicalPage": 153
+      },
+      {
+        "level": 3,
+        "title": "Các công thức tính tích phân mặt loại II",
+        "physicalPage": 154
+      },
+      {
+        "level": 3,
+        "title": "Công thức Ostrogradsky",
+        "physicalPage": 159
+      },
+      {
+        "level": 3,
+        "title": "Công thức Stokes",
+        "physicalPage": 162
+      },
+      {
+        "level": 3,
+        "title": "Công thức liên hệ giữa tích phân mặt loại I và loại II",
+        "physicalPage": 163
+      },
+      {
+        "level": 1,
+        "title": "Lý thuyết trường",
+        "physicalPage": 167
+      },
+      {
+        "level": 2,
+        "title": "Trường vô hướng",
+        "physicalPage": 167
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa",
+        "physicalPage": 167
+      },
+      {
+        "level": 3,
+        "title": "Đạo hàm theo hướng",
+        "physicalPage": 167
+      },
+      {
+        "level": 3,
+        "title": "Gradient",
+        "physicalPage": 168
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 169
+      },
+      {
+        "level": 2,
+        "title": "Trường véctơ",
+        "physicalPage": 171
+      },
+      {
+        "level": 3,
+        "title": "Định nghĩa",
+        "physicalPage": 171
+      },
+      {
+        "level": 3,
+        "title": "Thông lượng, dive, trường ống",
+        "physicalPage": 171
+      },
+      {
+        "level": 3,
+        "title": "Hoàn lưu, véctơ xoáy",
+        "physicalPage": 171
+      },
+      {
+        "level": 3,
+        "title": "Trường thế - hàm thế vị",
+        "physicalPage": 171
+      },
+      {
+        "level": 3,
+        "title": "Bài tập",
+        "physicalPage": 172
+      }
+    ]
+  },
+  {
+    "source": 25,
+    "filename": "Điện tử tương tự - 2013.pdf",
+    "sha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+    "pages": 145,
+    "extractablePages": 145,
+    "characters": 211123,
+    "bookmarks": []
+  },
+  {
+    "source": 26,
+    "filename": "Điện tử số - 2013.pdf",
+    "sha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+    "pages": 218,
+    "extractablePages": 218,
+    "characters": 291110,
+    "bookmarks": []
+  },
+  {
+    "source": 27,
+    "filename": "Đạo đức kinh doanh và văn hóa doanh nghiệp - 2014.pdf",
+    "sha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+    "pages": 170,
+    "extractablePages": 170,
+    "characters": 533940,
+    "bookmarks": []
+  },
+  {
+    "source": 28,
+    "filename": "An toàn hệ điều hành - 2017.pdf",
+    "sha256": "edb3875179fe9f692846c4ec10154c619d290ba5f2cc470ff35eada8e255f065",
+    "pages": 100,
+    "extractablePages": 100,
+    "characters": 214309,
+    "bookmarks": []
+  },
+  {
+    "source": 29,
+    "filename": "Bài giảng Hệ thống nhúng - 2019.pdf",
+    "sha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+    "pages": 276,
+    "extractablePages": 276,
+    "characters": 401349,
+    "bookmarks": []
+  },
+  {
+    "source": 30,
+    "filename": "Bài giảng Giao tiếp trong kinh doanh - 2020.pdf",
+    "sha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+    "pages": 112,
+    "extractablePages": 112,
+    "characters": 251422,
+    "bookmarks": []
+  },
+  {
+    "source": 31,
+    "filename": "Bài giảng Giáo dục thể chất 1 - 2019.pdf",
+    "sha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+    "pages": 111,
+    "extractablePages": 111,
+    "characters": 210849,
+    "bookmarks": []
+  },
+  {
+    "source": 32,
+    "filename": "An toàn ứng dụng web và cơ sở dữ liệu - 2017.pdf",
+    "sha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+    "pages": 160,
+    "extractablePages": 160,
+    "characters": 302293,
+    "bookmarks": []
+  },
+  {
+    "source": 33,
+    "filename": "Bài giảng Thống kê doanh nghiệp - 2019.pdf",
+    "sha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+    "pages": 194,
+    "extractablePages": 194,
+    "characters": 364694,
+    "bookmarks": []
+  },
+  {
+    "source": 34,
+    "filename": "Bài giảng Thanh toán điện tử - 2019.pdf",
+    "sha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+    "pages": 108,
+    "extractablePages": 108,
+    "characters": 257916,
+    "bookmarks": []
+  },
+  {
+    "source": 35,
+    "filename": "Bài giảng Tài chính tiền tệ - 2019.pdf",
+    "sha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+    "pages": 217,
+    "extractablePages": 217,
+    "characters": 610312,
+    "bookmarks": []
+  },
+  {
+    "source": 36,
+    "filename": "BG Cấu trúc dữ liệu và giải thuật - 2016.pdf",
+    "sha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+    "pages": 228,
+    "extractablePages": 228,
+    "characters": 378847,
+    "bookmarks": []
+  }
+]

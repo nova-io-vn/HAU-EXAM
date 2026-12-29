@@ -1,0 +1,132 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)"
+  },
+  "contextTokens": 170,
+  "contextSha256": "b80a5865d64f24d7d5e5f831496ed7f4fe69bd7bbbe9abcb246a225c5aa75e57",
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:46:35.895741+00:00",
+  "jobId": "7553afb0-07ac-4b4d-8e51-1169ca94d7bd",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng có phương trình y = f(x). Công thức nào sau đây được sử dụng để tính độ cong C(M) tại điểm M thuộc đường cong?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |y''| / (1 + y'^2)^2"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |y''| / (1 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = y'' / (1 + y'^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |y'| / (1 + y''^2)^(3/2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo tài liệu, công thức tính độ cong cho đường cong dạng y=f(x) là C(M) = |y''| / (1 + y'^2)^(3/2). Trích dẫn: 'Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| / (1 + y′2)^3/2'. Công thức này phản ánh mối liên hệ giữa đạo hàm cấp một, cấp hai và độ cong tại một điểm trên đường cong.",
+      "language": "VI"
+    },
+    {
+      "question": "Đối với đường cong cho bởi phương trình tham số x = x(t), y = y(t), công thức tính độ cong C(M) phụ thuộc vào các đạo hàm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ đạo hàm cấp một x'(t) và y'(t)"
+        },
+        {
+          "label": "B",
+          "content": "Đạo hàm cấp một x', y' và đạo hàm cấp hai x'', y''"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ đạo hàm cấp hai x''(t) và y''(t)"
+        },
+        {
+          "label": "D",
+          "content": "Tổng bình phương đạo hàm cấp một và đạo hàm cấp hai"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Dựa trên công thức C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2), ta thấy cần cả đạo hàm cấp một và cấp hai. Trích dẫn: 'Nếu đường cong cho bởi phương trình tham số {x = x(t), y = y(t)} thì: C (M) = |x′y′′ - y′x′′| / (x′2 + y′2)^3/2'. Công thức này chứng minh sự kết hợp của các bậc đạo hàm khác nhau để xác định độ uốn cong tại điểm M.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục đích chính của việc xây dựng các công thức tính độ cong C(M) trong hình học phẳng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tính diện tích hình phẳng giới hạn bởi đường cong"
+        },
+        {
+          "label": "B",
+          "content": "Để xác định độ dốc của tiếp tuyến tại một điểm"
+        },
+        {
+          "label": "C",
+          "content": "Để đo mức độ thay đổi hướng của đường cong tại một điểm"
+        },
+        {
+          "label": "D",
+          "content": "Để tìm tọa độ tâm của đường cong"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Độ cong biểu thị mức độ 'uốn' hay thay đổi hướng của đường cong tại một điểm cụ thể. Trích dẫn: 'Các công thức tính độ cong của đường cong tại một điểm'. Điều này thể hiện ứng dụng của phép tính vi phân trong việc định lượng hình học của đường cong phẳng, nơi đạo hàm cấp hai đóng vai trò then chốt trong việc xác định độ cong.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "7553afb0-07ac-4b4d-8e51-1169ca94d7bd",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:46:37.794093Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

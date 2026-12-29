@@ -1,0 +1,136 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\n67 Nếu Ci = 0 thì FA trở thành HA. 2.6.1.3. Bộ cộng song song 4 bit. Giả sử, có hai số nhị phân 4 bit A và B. Trong đó: 3 2 1 0 A A .A .A .A  3 2 1 0 B B .B .B .B  Hình 2. 45. Bộ cộng song song 4 bit. Với A0, B"
+  },
+  "contextTokens": 256,
+  "contextSha256": "460793fe7011161636d10c1f9579fa2e2a6bdd86592985482f9c74d65b26e519",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 8,
+      "page": 76
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:13:58.977982+00:00",
+  "jobId": "1b6f67de-d7cf-4136-8c88-d775ca3992c3",
+  "result": [
+    {
+      "question": "Trong mạch logic, bộ cộng đầy đủ (Full Adder - FA) khác với bộ bán cộng (Half Adder - HA) ở điểm cơ bản nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng đầy đủ có khả năng thực hiện phép cộng với ba đầu vào (gồm cả bit nhớ vào)."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng đầy đủ chỉ thực hiện phép cộng trên các số nhị phân có giá trị lớn hơn 1."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ không bao giờ tạo ra bit nhớ ra (Carry out)."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng phức tạp hơn bộ cộng đầy đủ về cấu trúc mạch."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (HA) chỉ cộng hai bit dữ liệu, trong khi bộ cộng đầy đủ (FA) cộng hai bit dữ liệu cùng với một bit nhớ từ hàng đơn vị thấp hơn chuyển sang (bit nhớ vào), giúp thực hiện phép cộng nhiều bit chính xác.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều kiện nào sau đây khiến một bộ cộng đầy đủ (FA) hoạt động tương đương với một bộ bán cộng (HA)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi bit nhớ vào (Ci) bằng 1."
+        },
+        {
+          "label": "B",
+          "content": "Khi bit nhớ vào (Ci) bằng 0."
+        },
+        {
+          "label": "C",
+          "content": "Khi cả hai số đầu vào đều bằng 0."
+        },
+        {
+          "label": "D",
+          "content": "Khi bit tổng bằng 1."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Khi bit nhớ vào (Ci) bằng 0, công thức cộng của bộ FA trở thành phép cộng hai số nhị phân đơn thuần, giống hệt với logic của bộ bán cộng (HA).",
+      "language": "VI"
+    },
+    {
+      "question": "Để thực hiện phép cộng hai số nhị phân 4 bit A và B, người ta thường sử dụng loại mạch nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Một bộ cộng đầy đủ duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Một bộ bán cộng 4 bit."
+        },
+        {
+          "label": "C",
+          "content": "Mạch bộ cộng song song 4 bit gồm các bộ cộng đầy đủ ghép nối."
+        },
+        {
+          "label": "D",
+          "content": "Một mạch giải mã (Decoder) 4 bit."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng song song 4 bit được xây dựng bằng cách kết nối liên tiếp các bộ cộng đầy đủ, trong đó bit nhớ ra của bộ cộng trước được đưa vào làm bit nhớ vào của bộ cộng tiếp theo.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1b6f67de-d7cf-4136-8c88-d775ca3992c3",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:14:01.602214Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

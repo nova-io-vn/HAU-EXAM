@@ -1,0 +1,130 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n73 Lập lịch theo chu kỳ: Nhiều tác vụ thường cần thức dậy theo chu kỳ và thực thi công việc, sau đó, tác vụ quay lại trạng thái ngủ. Đối với các tác tụ này, việc lập lịch được tính theo chu kỳ. VD: Cứ đến một thời điểm nhất định, tác vụ phải kiểm tra một số tính năng của hệ thống. Để thực thi, trong các hệ điều hành nhúng thường có hàm trễ Delay(), các tác vụ được quản lý để thức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác\n\nthức dậy và hoạt động trong khoảng thời gian trễ này. Một phương pháp khác là khai báo cáo tác vụ có tính chất chu kỳ. Trong trường hợp này, bộ lập lịch sẽ đánh thức các tác vụ thức dậy trong mỗi khoảng thời gian mà không phụ thuộc vào thời gian chạy của tác vụ (VD cứ mỗi 4s lại gọi một tác vụ). Một tác vụ có tính chất chu kỳ gọi một hàm tương tự như WaitUntilNext(), hàm này sẽ chặn tác vụ đến thời điểm chạy tiếp theo. Lập lịch không theo chu kỳ: Khác"
+  },
+  "contextTokens": 246,
+  "contextSha256": "2044b36b858cc48e06cac90d30bd0cd86449e09eb75369e189abf993c0307c6d",
+  "passages": [
+    {
+      "id": 10,
+      "page": 73
+    },
+    {
+      "id": 11,
+      "page": 73
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:32:41.301386+00:00",
+  "jobId": "47f1f929-de87-491f-ad49-ec9beaeb063c",
+  "result": [
+    {
+      "question": "Trong lập lịch theo chu kỳ, hàm nào thường được sử dụng để chặn tác vụ đến thời điểm chạy tiếp theo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Delay()"
+        },
+        {
+          "label": "B",
+          "content": "WaitUntilNext()"
+        },
+        {
+          "label": "C",
+          "content": "Sleep()"
+        },
+        {
+          "label": "D",
+          "content": "Yield()"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàm WaitUntilNext() được sử dụng trong lập lịch theo chu kỳ để chặn tác vụ cho đến thời điểm chạy tiếp theo, giúp tác vụ thức dậy đúng chu kỳ mà không phụ thuộc vào thời gian chạy của tác vụ."
+    },
+    {
+      "question": "Đặc điểm nào sau đây đúng với lập lịch theo chu kỳ trong hệ điều hành nhúng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ được đánh thức theo thời gian trễ không cố định."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ được đánh thức theo chu kỳ cố định, không phụ thuộc thời gian chạy."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ chỉ chạy một lần sau khi được kích hoạt."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ không thể bị chặn trong quá trình chạy."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lập lịch theo chu kỳ đánh thức tác vụ theo khoảng thời gian cố định (ví dụ mỗi 4 giây), không phụ thuộc vào thời gian chạy của tác vụ, giúp thực thi các công việc định kỳ."
+    },
+    {
+      "question": "Trong lập lịch theo chu kỳ, nếu một tác vụ cần kiểm tra tính năng hệ thống mỗi 4 giây, phương pháp nào sau đây phù hợp nhất để quản lý tác vụ này?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng hàm Delay() với thời gian 4 giây trong tác vụ."
+        },
+        {
+          "label": "B",
+          "content": "Khai báo tác vụ có tính chất chu kỳ với chu kỳ 4 giây."
+        },
+        {
+          "label": "C",
+          "content": "Chạy tác vụ liên tục không nghỉ."
+        },
+        {
+          "label": "D",
+          "content": "Kích hoạt tác vụ theo sự kiện không định kỳ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khai báo tác vụ có tính chất chu kỳ với chu kỳ 4 giây giúp bộ lập lịch tự động đánh thức tác vụ đúng thời điểm, đảm bảo kiểm tra tính năng hệ thống định kỳ mà không phụ thuộc vào thời gian chạy."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "47f1f929-de87-491f-ad49-ec9beaeb063c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 400014,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:32:43.217938Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,126 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be"
+  },
+  "status": "COMPLETED",
+  "jobId": "4e278c80-6eb9-43b9-b04d-20a49d0b0df3",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng được xác định bởi phương trình y = f(x) (f khả vi cấp hai). Công thức nào sau đây dùng để tính độ cong C của đường cong tại điểm M(x, y)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |y''| / (1 + (y')^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |y'| / (1 + (y'')^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |y''| / (1 + (y')^2)^2"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |y'| / (1 + (y'')^2)^(1/2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo công thức đã nêu trong bài giảng, đối với đường cong phẳng cho bởi phương trình y = f(x), độ cong tại một điểm M được tính bằng công thức C(M) = |y''| / (1 + (y')^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong phẳng cho bởi phương trình tham số {x = x(t), y = y(t)}. Công thức tính độ cong C của đường cong là:",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(1/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |x''y' - y''x'| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = (x'y'' - y'x'') / (x'^2 + y'^2)^(3/2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Với đường cong cho bởi phương trình tham số, độ cong được tính bằng công thức: C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2). Tử số chính là giá trị tuyệt đối của định thức cấp hai của các đạo hàm.",
+      "language": "VI"
+    },
+    {
+      "question": "Tính độ cong của đường cong y = -x^3 tại điểm có hoành độ x = 1/2.",
+      "options": [
+        {
+          "label": "A",
+          "content": "125/192"
+        },
+        {
+          "label": "B",
+          "content": "192/125"
+        },
+        {
+          "label": "C",
+          "content": "64/125"
+        },
+        {
+          "label": "D",
+          "content": "125/64"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Ta có y' = -3x^2, tại x = 1/2 thì y' = -3/4. y'' = -6x, tại x = 1/2 thì y'' = -3. Độ cong C = |-3| / (1 + (-3/4)^2)^(3/2) = 3 / (1 + 9/16)^(3/2) = 3 / (25/16)^(3/2) = 3 / (125/64) = 192/125.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4e278c80-6eb9-43b9-b04d-20a49d0b0df3",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 149998,
+    "contextCharacters": 149998,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 149998
+      }
+    ],
+    "createdAt": "2026-12-28T18:12:01.258212Z"
+  },
+  "errorCode": null
+}

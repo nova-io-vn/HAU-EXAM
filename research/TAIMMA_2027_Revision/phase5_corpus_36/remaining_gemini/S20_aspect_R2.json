@@ -1,0 +1,136 @@
+{
+  "source": 20,
+  "sourceSha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+    "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+    "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nBài giảng Kinh tế Vĩ mô Chương 2: Đo lường sản lượng quốc gia 41 · Thu nhập cá nhân (PI – Personal Income) · Thu nhập khả dụng (Yd hay DI – Dispossable Income). 4. Chỉ tiêu so sánh quốc tế Để đánh giá thành tựu kinh tế của một quốc gia so với kinh tế thế giới, ngoài việc sử dụng các chỉ tiêu tuyệt đối thông dụng như: GDP, GNP, NDP... với đơn vị tính theo quy ước quốc tế là đôla Mỹ. Các nhà nghiên cứu còn thường sử dụng các thông số sau: Tốc độ\n\nmột thước đo chung là giá trị, tức dùng tiền tệ để đo lường. Thứ hai, chúng ta cần phân biệt hàng hóa và dịch vụ cuối cùng và hàng hóa và dịch vụ trung gian. Hàng hóa và dịch vụ cuối cùng là những loại hàng hóa và dịch vụ mà bản thân nó không được dùng để sản xuất ra hàng hóa khác mà chỉ dùng để bán cho người tiêu dùng cuối cùng mà thôi. Trong khi đó, hàng hóa và dịch vụ trung gian là những loại hàng hóa và dịch vụ được dùng làm đầu"
+  },
+  "contextTokens": 248,
+  "contextSha256": "a0e32baf95d2a3ed51efaf02bcae83d822ff81cfed26745e888a0cc600525427",
+  "passages": [
+    {
+      "id": 9,
+      "page": 42
+    },
+    {
+      "id": 15,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:15:19.897925+00:00",
+  "jobId": "37f217d6-bb09-449e-b259-b22519a5a97d",
+  "result": [
+    {
+      "question": "Thu nhập khả dụng (Disposable Income - Yd) được xác định bằng công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Yd = Thu nhập cá nhân (PI) + Thuế thu nhập cá nhân"
+        },
+        {
+          "label": "B",
+          "content": "Yd = Thu nhập cá nhân (PI) - Thuế thu nhập cá nhân"
+        },
+        {
+          "label": "C",
+          "content": "Yd = GDP - Khấu hao"
+        },
+        {
+          "label": "D",
+          "content": "Yd = GNP - Thuế gián thu"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Thu nhập khả dụng (Yd hay DI) là phần thu nhập thực tế mà hộ gia đình có quyền sử dụng sau khi đã nộp thuế thu nhập cá nhân, được tính bằng Thu nhập cá nhân (PI) trừ đi các khoản thuế thu nhập cá nhân.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao khi so sánh thành tựu kinh tế giữa các quốc gia, các nhà nghiên cứu thường quy đổi các chỉ tiêu tuyệt đối (GDP, GNP) về đơn vị đôla Mỹ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để loại bỏ tác động của lạm phát trong nước."
+        },
+        {
+          "label": "B",
+          "content": "Để tạo ra một thước đo chung bằng tiền tệ giúp việc so sánh quốc tế trở nên thống nhất và dễ dàng hơn."
+        },
+        {
+          "label": "C",
+          "content": "Vì GDP và GNP chỉ được tính toán bằng đồng đôla Mỹ theo quy định quốc tế."
+        },
+        {
+          "label": "D",
+          "content": "Để đảm bảo rằng giá trị hàng hóa trung gian không bị tính trùng trong GDP."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Việc sử dụng đôla Mỹ làm đơn vị tính quy ước quốc tế cho các chỉ tiêu như GDP, GNP giúp thiết lập một thước đo chung bằng giá trị tiền tệ, cho phép so sánh hiệu quả kinh tế giữa các nền kinh tế khác nhau trên thế giới.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong việc đo lường sản lượng quốc gia, đâu là sự khác biệt chính giữa 'hàng hóa cuối cùng' và 'hàng hóa trung gian'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng hóa cuối cùng có giá trị cao hơn hàng hóa trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Hàng hóa trung gian được dùng để bán cho người tiêu dùng cuối cùng."
+        },
+        {
+          "label": "C",
+          "content": "Hàng hóa cuối cùng không được dùng để sản xuất ra các loại hàng hóa khác, còn hàng hóa trung gian thì có."
+        },
+        {
+          "label": "D",
+          "content": "Hàng hóa cuối cùng chỉ bao gồm dịch vụ, trong khi hàng hóa trung gian chỉ bao gồm hàng hóa vật chất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355",
+      "explanation": "Theo khái niệm kinh tế, hàng hóa cuối cùng là hàng hóa bán cho người tiêu dùng cuối cùng và không dùng để sản xuất hàng hóa khác. Hàng hóa trung gian là những đầu vào dùng để sản xuất tiếp các loại hàng hóa khác.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "37f217d6-bb09-449e-b259-b22519a5a97d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 349134,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:15:22.453361Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

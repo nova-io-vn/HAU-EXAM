@@ -1,0 +1,113 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "replicate": 1,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:29:11.872921+00:00",
+  "jobId": "eaba4a8b-f89e-4247-b3d1-417ada4587e9",
+  "result": [
+    {
+      "question": "Độ cong của một đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là độ dài của đoạn tiếp tuyến tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là tỉ số giữa góc quay của tiếp tuyến và độ dài cung nhỏ quanh điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là khoảng cách từ điểm đó đến tâm đường tròn ngoại tiếp."
+        },
+        {
+          "label": "D",
+          "content": "Là góc giữa tiếp tuyến và trục hoành tại điểm đó."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng được định nghĩa là giới hạn của tỉ số góc quay của tiếp tuyến trên độ dài cung nhỏ quanh điểm đó khi độ dài cung tiến về 0."
+    },
+    {
+      "question": "Độ cong của đường tròn có bán kính R là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "R"
+        },
+        {
+          "label": "B",
+          "content": "1/R"
+        },
+        {
+          "label": "C",
+          "content": "R^2"
+        },
+        {
+          "label": "D",
+          "content": "0"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong của đường tròn là nghịch đảo của bán kính, tức là 1 chia cho R."
+    },
+    {
+      "question": "Khi độ cong của một đường cong phẳng tại một điểm bằng 0, điều đó có nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đường cong tại điểm đó là một đường thẳng."
+        },
+        {
+          "label": "B",
+          "content": "Đường cong tại điểm đó có bán kính vô hạn."
+        },
+        {
+          "label": "C",
+          "content": "Đường cong tại điểm đó có tiếp tuyến không xác định."
+        },
+        {
+          "label": "D",
+          "content": "Cả A và B đều đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi độ cong bằng 0, đường cong tại điểm đó là đường thẳng, tương đương với bán kính cong vô hạn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "eaba4a8b-f89e-4247-b3d1-417ada4587e9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:29:24.824595Z"
+  },
+  "errorCode": null
+}

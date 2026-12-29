@@ -1,0 +1,20 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 8,
+      "page": 92
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "nghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\nmô hình sau đây: o Mô hình thác nƣớc (Waterfall): trong đó việc phân tích cấu trúc và hệ thống đƣợc thực hiện từng bƣớc một trƣớc khi tiến hành bƣớc kế tiếp. o Mô hình xoắn ốc (Spiral): xây dựng thêm các chức năng một cách nhanh chóng, sửa đổi nhanh, thích ứng kịp thời với thiết kế và công nghệ mới. - Tiến trình thiết kế kho dữ liệu điển hình o Chọn một tiến trình kinh doanh (business process) hoặc một công",
+  "contextSha256": "d3e3c2b0b52bcf68acbe2e64bdf4151f0f6218b43ca8b4feca089c1dcfab0f61",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

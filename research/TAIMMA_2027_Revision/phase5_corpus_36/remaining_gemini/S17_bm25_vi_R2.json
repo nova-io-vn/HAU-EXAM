@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nÝ nghĩa lịch sử:"
+  },
+  "contextTokens": 31,
+  "contextSha256": "91978f688833b66324b206b809b3014963768d931ba27efa1c3aa290093adf46",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 4,
+      "paragraph": 83
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:04:48.628782+00:00",
+  "jobId": "c0f2c8bf-eb11-4605-8cc0-95f53493e8f6",
+  "result": [
+    {
+      "question": "Điểm mới nổi bật nhất trong Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) so với các phong trào yêu nước trước đó là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sử dụng bạo lực cách mạng để giành chính quyền."
+        },
+        {
+          "label": "B",
+          "content": "Phản ánh đúng quy luật khách quan của xã hội Việt Nam và xu thế thời đại."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào mục tiêu giành độc lập dân tộc."
+        },
+        {
+          "label": "D",
+          "content": "Tập hợp tất cả các giai cấp trong xã hội để chống thực dân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên được đánh giá là bản cương lĩnh phản ánh đúng quy luật khách quan của xã hội, kết hợp hài hòa giữa vấn đề dân tộc và giai cấp, định hướng đúng đắn cho sự phát triển của cách mạng Việt Nam.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên của Đảng được coi là văn kiện có ý nghĩa lịch sử trọng đại đối với cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó chấm dứt sự khủng hoảng về giai cấp lãnh đạo trong cách mạng Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó đã huy động được toàn bộ sự hỗ trợ từ các nước đồng minh."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó định ra con đường cách mạng là làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó giúp Đảng Cộng sản Việt Nam trở thành đảng duy nhất trong hệ thống chính trị."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh xác định rõ mục tiêu chiến lược: làm tư sản dân quyền cách mạng và thổ địa cách mạng để tiến lên xã hội cộng sản, đây là con đường khách quan mà lịch sử Việt Nam đòi hỏi.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc Cương lĩnh chính trị đầu tiên khẳng định cách mạng Việt Nam là một bộ phận của cách mạng thế giới mang ý nghĩa gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khẳng định sự cô lập của cách mạng Việt Nam đối với thế giới."
+        },
+        {
+          "label": "B",
+          "content": "Tạo điều kiện để cách mạng Việt Nam nhận được viện trợ quân sự trực tiếp."
+        },
+        {
+          "label": "C",
+          "content": "Nhấn mạnh tinh thần đoàn kết quốc tế và sự gắn kết giữa phong trào giải phóng dân tộc với phong trào cách mạng vô sản thế giới."
+        },
+        {
+          "label": "D",
+          "content": "Cho thấy cách mạng Việt Nam phải phụ thuộc hoàn toàn vào đường lối của quốc tế."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Khẳng định cách mạng Việt Nam là một bộ phận của cách mạng thế giới giúp gắn kết cuộc đấu tranh tại Việt Nam với xu thế của thời đại, tạo nên sức mạnh tổng hợp cho phong trào giải phóng dân tộc.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c0f2c8bf-eb11-4605-8cc0-95f53493e8f6",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:07:58.998925Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

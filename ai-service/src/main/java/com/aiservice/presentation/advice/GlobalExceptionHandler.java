@@ -46,6 +46,12 @@ public ResponseEntity<ApiResponse<Void>> responseStatus(ResponseStatusException 
         return err("INVALID_JOB_TRANSITION", e.getMessage());
     }
 
+    @ExceptionHandler(org.springframework.dao.PessimisticLockingFailureException.class)
+    @ResponseStatus(HttpStatus.CONFLICT)
+    ApiResponse<Void> busyJob() {
+        return err("AI_JOB_BUSY", "Tác vụ đang được xử lý. Hãy cập nhật trạng thái rồi thử lại.");
+    }
+
     @ExceptionHandler(ProviderException.class)
     @ResponseStatus(HttpStatus.BAD_GATEWAY)
     ApiResponse<Void> provider(ProviderException e) {

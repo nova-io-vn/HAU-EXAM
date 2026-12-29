@@ -1,0 +1,136 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nrất kém. Cũng chính vì lý do này, nếu chiều dài cửa sổ phân tích mà ngắn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng rộng. Ngƣợc lại, nếu chiều dài cửa sổ phân tích lớn, thì lƣợc đồ spectrogram thu đƣợc gọi là lƣợc đồ spectrogram băng hẹp. Lƣợc đồ spectrogram băng hẹp có độ phân giải theo tần số cao nhƣng theo thời gian thì nhỏ. Minh họa phía dƣới hình 2.5 là kết quả của việc sử dụng cửa sổ phân tích có độ dài 401 mẫu, tƣơng ứng với 40ms, bằng khoảng\n\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d8438e007dfdecd584018d9039b8aaae8b557f69775b7c5bd2adf3b0543af999",
+  "passages": [
+    {
+      "id": 10,
+      "page": 50
+    },
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:26:02.274833+00:00",
+  "jobId": "59af6f5f-5716-48b6-a584-be5aace24458",
+  "result": [
+    {
+      "question": "Trong phân tích tín hiệu tiếng nói, khi chiều dài cửa sổ phân tích được chọn là ngắn, lược đồ spectrogram thu được được gọi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ spectrogram băng hẹp"
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ spectrogram băng rộng"
+        },
+        {
+          "label": "C",
+          "content": "Lược đồ spectrogram phân giải cao"
+        },
+        {
+          "label": "D",
+          "content": "Lược đồ spectrogram thời gian thực"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo tài liệu, khi chiều dài cửa sổ phân tích ngắn, lược đồ spectrogram thu được gọi là spectrogram băng rộng (wide-band spectrogram).",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm chính của lược đồ spectrogram băng hẹp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải theo thời gian cao nhưng theo tần số thấp."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải theo cả thời gian và tần số đều thấp."
+        },
+        {
+          "label": "C",
+          "content": "Độ phân giải theo tần số cao nhưng theo thời gian thấp."
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải theo cả thời gian và tần số đều cao."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Lược đồ spectrogram băng hẹp (thu được khi cửa sổ phân tích lớn) cho phép đạt độ phân giải tần số tốt hơn nhưng lại làm giảm độ phân giải theo thời gian.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra với lược đồ spectrogram khi tăng chiều dài cửa sổ phân tích?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chuyển từ băng hẹp sang băng rộng."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải theo thời gian tăng lên đáng kể."
+        },
+        {
+          "label": "C",
+          "content": "Chuyển từ băng rộng sang băng hẹp."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự thay đổi nào về băng thông."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc tăng chiều dài cửa sổ phân tích làm tăng độ phân giải tần số, do đó biến đổi lược đồ từ dạng băng rộng (cửa sổ ngắn) sang dạng băng hẹp (cửa sổ lớn).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "59af6f5f-5716-48b6-a584-be5aace24458",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:27:24.652925Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

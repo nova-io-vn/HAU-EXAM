@@ -1,0 +1,136 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "bge_m3",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một kênh có độ dài này có thể đƣợc coi là ngắn. Khi ngƣời trung gian đƣợc sử dụng ở thị trƣờng công nghiệp, họ khác với những ngƣời trung gian ở thị trƣờng tiêu dùng. Hai dạng trung gian thống trị trong thị trƣờng công\n\n140 Hình 4.2: Cơ cấu của kênh tiêu thụ trong thị công nghiệp Hoa Kỳ Kênh phân phối Phần trăm đơn vị bán ra Nhà sản xuất – Nhà phân phối – Khách hàng 48,7% Nhà sản xuất – MR - Nhà phân phối – Khách hàng 16,8% Nhà sản xuất – Khách hàng 12,7"
+  },
+  "contextTokens": 256,
+  "contextSha256": "10c0c93e0f3cb54356bb04d52bc61ee9ff9187f658e6c65b7ce434e83d329cd1",
+  "passages": [
+    {
+      "id": 19,
+      "page": 138
+    },
+    {
+      "id": 35,
+      "page": 140
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:01:23.986036+00:00",
+  "jobId": "6e07d53f-e17f-45cd-a603-7d44e37c2b6b",
+  "result": [
+    {
+      "question": "Trong thị trường công nghiệp, kênh phân phối nào chiếm tỷ trọng bán ra lớn nhất theo dữ liệu tại Hình 4.2?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất – Khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất – Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất – MR – Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất – Đại diện nhà sản xuất – Khách hàng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Theo dữ liệu được cung cấp từ Hình 4.2, kênh 'Nhà sản xuất – Nhà phân phối – Khách hàng' chiếm 48,7% thị phần, là kênh chiếm tỷ trọng lớn nhất trong các lựa chọn được liệt kê.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao một kênh phân phối được coi là 'ngắn' ở thị trường tiêu dùng nhưng lại có thể coi là 'dài' ở thị trường công nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do thị trường công nghiệp không sử dụng trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Do sự khác biệt về số lượng và vai trò của các trung gian giữa hai loại thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Do nhà sản xuất công nghiệp luôn bán hàng trực tiếp cho người tiêu dùng cuối cùng."
+        },
+        {
+          "label": "D",
+          "content": "Do kênh phân phối trong thị trường tiêu dùng luôn dài hơn kênh phân phối công nghiệp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Tài liệu chỉ rõ rằng khi sử dụng trung gian ở thị trường công nghiệp, họ khác biệt so với thị trường tiêu dùng, và việc đánh giá độ dài của kênh phân phối phụ thuộc vào đặc thù của từng loại thị trường.",
+      "language": "VI"
+    },
+    {
+      "question": "Dựa trên Hình 4.2, kênh phân phối trực tiếp (không qua trung gian) trong thị trường công nghiệp chiếm bao nhiêu phần trăm đơn vị bán ra?",
+      "options": [
+        {
+          "label": "A",
+          "content": "48,7%"
+        },
+        {
+          "label": "B",
+          "content": "16,8%"
+        },
+        {
+          "label": "C",
+          "content": "12,7%"
+        },
+        {
+          "label": "D",
+          "content": "Không có kênh trực tiếp nào được liệt kê."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Theo dữ liệu của Hình 4.2, kênh 'Nhà sản xuất – Khách hàng' (kênh phân phối trực tiếp) chiếm 12,7% đơn vị bán ra.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6e07d53f-e17f-45cd-a603-7d44e37c2b6b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:01:27.721943Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 18,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "chung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nxử phù hợp với các chuẩn mực đạo đức đó. Mặt khác, dựa vào dƣ luận xã hội, họ tự điều chỉnh hành vi và điều chỉnh ngay cả những chuẩn mực đạo đức cá nhân khi nhận thấy nó sai lệch với chuẩn mực xã hội. Giá trị đạo đức trong trƣờng hợp này đƣợc xác định phụ thuộc vào sự nhạy cảm, sự cầu thị của chủ thể trong việc tu dƣỡng, rèn luyện đạo đức cho phù hợp với tƣ tƣởng,",
+  "contextSha256": "c5b21fdcd72c5a9382824b592dd2b3534acd4155e7f5c750aecdfdc8c33a8132",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

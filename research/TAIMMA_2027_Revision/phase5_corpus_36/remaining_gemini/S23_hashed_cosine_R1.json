@@ -1,0 +1,136 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+    "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+    "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n2 CHƯƠNG 1: TỔNG QUAN VỀ HỆ THỐNG THÔNG TIN QUẢN LÝ Mục đích của chương: Sau khi học xong chương này, người học cần đạt được những yêu cầu sau đây: 1. Có hiểu biết cơ bản về các khái niệm: thông tin, dữ liệu, hệ thống thông tin quản lý, các bộ phận cấu thành hệ thống thông tin nói chung và hệ thống thông tin quản lý nói riêng. 2. Có kiến thức về các mức quản lý trong một tổ chức và nhu cầu thông tin hỗ trợ quá trình ra quyết định của mỗi mức.\n\nnghiệp tồn tại, phát triển bền vững và tạo được lợi thế cạnh tranh trên thị trường. Hệ thống thông tin quản lý là một công cụ đắc lực giúp các doanh nghiệp trong các nghiệp vụ, hoạt động kinh doanh, hỗ trợ việc ra quyết định của doanh nghiệp và hỗ trợ cải thiện khả năng cạnh tranh cho doanh nghiệp. Với tầm quan trọng của nó, việc trang bị những kiến thức cơ bản và toàn diện về hệ thống thông tin quản lý cho sinh viên ngành Quản trị kinh doanh trường Đại học Kinh tế -"
+  },
+  "contextTokens": 252,
+  "contextSha256": "bef36a7d99bd8c6caccd2a63f272d9c2d104f2dbee64d3db9fa6854cdc3e9c04",
+  "passages": [
+    {
+      "id": 9,
+      "page": 12
+    },
+    {
+      "id": 4,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:45:06.545738+00:00",
+  "jobId": "ab1039cb-f917-4f86-9375-e31756354839",
+  "result": [
+    {
+      "question": "Trong bối cảnh quản lý doanh nghiệp, phát biểu nào sau đây phân biệt đúng nhất giữa 'dữ liệu' và 'thông tin'?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dữ liệu là kết quả đã qua xử lý, còn thông tin là các sự kiện thô chưa được tổ chức."
+        },
+        {
+          "label": "B",
+          "content": "Dữ liệu là các con số hoặc sự kiện thô, còn thông tin là dữ liệu đã được xử lý để có ý nghĩa trong một ngữ cảnh cụ thể."
+        },
+        {
+          "label": "C",
+          "content": "Dữ liệu và thông tin là hai khái niệm đồng nhất, có thể thay thế cho nhau trong mọi trường hợp."
+        },
+        {
+          "label": "D",
+          "content": "Thông tin chỉ bao gồm các báo cáo tài chính, còn dữ liệu chỉ bao gồm các con số thống kê."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Dữ liệu (data) là các sự kiện hoặc con số thô, chưa có ý nghĩa cụ thể. Khi dữ liệu được xử lý, sắp xếp và đặt trong một ngữ cảnh nhất định, nó trở thành thông tin (information) giúp người quản lý đưa ra quyết định.",
+      "language": "VI"
+    },
+    {
+      "question": "Vai trò chính của hệ thống thông tin quản lý (MIS) đối với doanh nghiệp là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ dùng để lưu trữ dữ liệu kế toán của doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Thay thế hoàn toàn bộ máy quản lý nhân sự trong doanh nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Hỗ trợ các nghiệp vụ, hoạt động kinh doanh và hỗ trợ ra quyết định để tăng cường khả năng cạnh tranh."
+        },
+        {
+          "label": "D",
+          "content": "Tự động hóa toàn bộ quy trình sản xuất mà không cần sự can thiệp của con người."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Hệ thống thông tin quản lý được định nghĩa là công cụ đắc lực hỗ trợ các nghiệp vụ kinh doanh, giúp các nhà quản lý ra quyết định hiệu quả và tạo lợi thế cạnh tranh cho doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc hiểu các mức quản lý trong tổ chức lại quan trọng đối với việc xây dựng hệ thống thông tin quản lý?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì mỗi mức quản lý có nhu cầu thông tin hỗ trợ quá trình ra quyết định khác nhau."
+        },
+        {
+          "label": "B",
+          "content": "Vì hệ thống thông tin chỉ cần phục vụ cho ban lãnh đạo cao nhất."
+        },
+        {
+          "label": "C",
+          "content": "Vì hệ thống thông tin không liên quan đến cấu trúc phân cấp của doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Vì quy định bắt buộc doanh nghiệp phải phân loại thông tin theo chức danh nhân viên."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16",
+      "explanation": "Nhu cầu thông tin của các cấp quản lý (chiến lược, chiến thuật, tác nghiệp) là khác nhau. Một hệ thống thông tin quản lý hiệu quả phải cung cấp đúng loại thông tin cần thiết cho từng cấp để phục vụ việc ra quyết định tương ứng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ab1039cb-f917-4f86-9375-e31756354839",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 403043,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:45:08.104280Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

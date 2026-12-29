@@ -1,0 +1,130 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđộng nhận thức và trong hành vi của mỗi chủ thể đạo đức. Thông qua sự lựa chọn, đánh giá của các chủ thể đạo đức về những tƣ tƣởng, chuẩn mực đạo đức, trong bản thân họ hình thành niềm tin, lý tƣơng đạo đức và các nguyên tắc, chuẩn mực đạo đức trong quan hệ ứng xử của chính họ. Hoạt động nhận thức đạo đức cũng bao gồm hai trình độ: tình cảm và tƣ tƣởng đạo đức, kinh nghiệm và"
+  },
+  "contextTokens": 256,
+  "contextSha256": "f6574f97f0289fdfb1e692c83fdb63146c210b074021a851e74134939cf46fee",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 20,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:13:52.473740+00:00",
+  "jobId": "70e352db-5aaf-4883-8c45-fedf3b161e3d",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức trong kinh doanh có vai trò quan trọng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Định hướng hành vi và quyết định của doanh nghiệp theo các giá trị xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Tăng lợi nhuận ngắn hạn mà không cần quan tâm đến hậu quả."
+        },
+        {
+          "label": "C",
+          "content": "Giảm thiểu sự minh bạch trong các hoạt động kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Khuyến khích cạnh tranh không lành mạnh giữa các doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức kinh doanh giúp định hướng hành vi và quyết định của doanh nghiệp dựa trên các giá trị xã hội, từ đó xây dựng niềm tin và uy tín lâu dài, đồng thời góp phần phát triển bền vững."
+    },
+    {
+      "question": "Nguyên tắc nào sau đây là một trong các chuẩn mực đạo đức kinh doanh cơ bản?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lợi dụng thông tin để trục lợi cá nhân."
+        },
+        {
+          "label": "B",
+          "content": "Trung thực và minh bạch trong giao dịch."
+        },
+        {
+          "label": "C",
+          "content": "Bỏ qua trách nhiệm xã hội để tối đa hóa lợi nhuận."
+        },
+        {
+          "label": "D",
+          "content": "Phân biệt đối xử với khách hàng và đối tác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trung thực và minh bạch là nguyên tắc cơ bản trong đạo đức kinh doanh, giúp xây dựng sự tin tưởng giữa doanh nghiệp với khách hàng, đối tác và xã hội."
+    },
+    {
+      "question": "Trách nhiệm xã hội của doanh nghiệp trong chuẩn mực đạo đức kinh doanh được hiểu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào lợi ích của cổ đông mà bỏ qua các bên liên quan khác."
+        },
+        {
+          "label": "B",
+          "content": "Thực hiện các hoạt động kinh doanh có lợi cho cộng đồng và môi trường."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường cạnh tranh bằng mọi giá, kể cả vi phạm pháp luật."
+        },
+        {
+          "label": "D",
+          "content": "Giảm chi phí bằng cách sử dụng lao động không hợp pháp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trách nhiệm xã hội của doanh nghiệp là thực hiện các hoạt động kinh doanh không chỉ nhằm lợi nhuận mà còn có lợi cho cộng đồng và bảo vệ môi trường, góp phần phát triển bền vững."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "70e352db-5aaf-4883-8c45-fedf3b161e3d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:14:06.464563Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

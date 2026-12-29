@@ -1,0 +1,115 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:33:00.703279+00:00",
+  "jobId": "dc5eaf92-796e-4692-ba72-f54dbaa94eb4",
+  "result": [
+    {
+      "question": "Quá trình kế hoạch hóa nguồn nhân lực bao gồm bước nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích nhu cầu nhân lực và dự báo nguồn cung nhân lực"
+        },
+        {
+          "label": "B",
+          "content": "Tuyển dụng và đào tạo nhân viên mới"
+        },
+        {
+          "label": "C",
+          "content": "Đánh giá hiệu suất làm việc của nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng chính sách lương thưởng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Quá trình kế hoạch hóa nguồn nhân lực bắt đầu bằng việc phân tích nhu cầu nhân lực hiện tại và dự báo nguồn cung nhân lực trong tương lai để đảm bảo tổ chức có đủ nhân lực phù hợp."
+    },
+    {
+      "question": "Mục đích chính của kế hoạch hóa nguồn nhân lực là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng doanh thu công ty trong ngắn hạn"
+        },
+        {
+          "label": "B",
+          "content": "Đảm bảo tổ chức có đủ nhân lực với kỹ năng phù hợp vào đúng thời điểm"
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí đào tạo nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Tăng số lượng nhân viên trong mọi phòng ban"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kế hoạch hóa nguồn nhân lực nhằm đảm bảo tổ chức có đủ nhân lực với kỹ năng và số lượng phù hợp vào đúng thời điểm để đáp ứng mục tiêu kinh doanh."
+    },
+    {
+      "question": "Yếu tố nào sau đây KHÔNG phải là yếu tố ảnh hưởng đến kế hoạch hóa nguồn nhân lực?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tình hình kinh tế và thị trường lao động"
+        },
+        {
+          "label": "B",
+          "content": "Chiến lược phát triển của tổ chức"
+        },
+        {
+          "label": "C",
+          "content": "Sở thích cá nhân của nhân viên"
+        },
+        {
+          "label": "D",
+          "content": "Công nghệ và đổi mới trong sản xuất"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Sở thích cá nhân của nhân viên không ảnh hưởng trực tiếp đến kế hoạch hóa nguồn nhân lực, trong khi các yếu tố như kinh tế, chiến lược tổ chức và công nghệ có tác động lớn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dc5eaf92-796e-4692-ba72-f54dbaa94eb4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:33:00.724854Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

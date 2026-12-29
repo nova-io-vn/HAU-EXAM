@@ -1,0 +1,136 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem\n\ndụng những loại kiểm thử nào. 2.3.5 Kiểm thử chấp nhận Kiểm thử chấp nhận là một cấp độ trong tiến trình kiểm thử phần mềm nhằm kiểm thử hệ thống về khả năng chấp nhận được. Mục tiêu của kiểm thử này là để đánh giá sự tuân thủ của hệ thống với các yêu cầu nghiệp vụ và thẩm định xem đã có thể chấp nhận để bàn giao chưa. Kiểm thử chấp nhận nhằm mục đích để chứng minh phần mềm thỏa mãn tất cả yêu cầu của khách hàng và khách hàng chấp"
+  },
+  "contextTokens": 256,
+  "contextSha256": "23656ae3e2a002571f6cdcf5479c1eb62d74c356ba000c236f751138402b289b",
+  "passages": [
+    {
+      "id": 13,
+      "page": 44
+    },
+    {
+      "id": 9,
+      "page": 43
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:30:55.812930+00:00",
+  "jobId": "c0745ae8-783d-49ff-a3d7-ac916218c939",
+  "result": [
+    {
+      "question": "Theo định nghĩa của IEEE (1990), mục đích chính của quá trình rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để thực hiện kiểm thử tự động nhằm tìm ra các lỗi kỹ thuật trong mã nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Để trình bày sản phẩm công việc nhằm lấy ý kiến phê bình và phê chuẩn từ các bên liên quan."
+        },
+        {
+          "label": "C",
+          "content": "Để đánh giá sự tuân thủ của hệ thống với các yêu cầu nghiệp vụ sau khi đã bàn giao."
+        },
+        {
+          "label": "D",
+          "content": "Để thay thế vai trò của kiểm thử chấp nhận trong tiến trình phát triển phần mềm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Dựa trên định nghĩa của IEEE (1990), rà soát là một quá trình hoặc cuộc họp để trình bày sản phẩm công việc cho các cá nhân liên quan nhằm thu thập ý kiến phản hồi (phê bình) và sự chấp thuận (phê chuẩn).",
+      "language": "VI"
+    },
+    {
+      "question": "Những đối tượng nào sau đây được đề cập là cần tham gia vào quá trình rà soát phần mềm theo chuẩn IEEE?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ bao gồm các lập trình viên và kiểm thử viên trong dự án."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ bao gồm khách hàng và người dùng cuối của sản phẩm."
+        },
+        {
+          "label": "C",
+          "content": "Các cá nhân tham gia dự án, giám đốc, người dùng, khách hàng và các bên quan tâm."
+        },
+        {
+          "label": "D",
+          "content": "Các chuyên gia bảo mật độc lập từ bên ngoài dự án."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Định nghĩa của IEEE chỉ rõ rằng quá trình rà soát cần có sự tham gia của toàn thể cá nhân trong dự án, các giám đốc, người dùng, khách hàng và các bên liên quan để đảm bảo tính khách quan và toàn diện.",
+      "language": "VI"
+    },
+    {
+      "question": "Mục tiêu chính của kiểm thử chấp nhận (Acceptance Testing) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tìm kiếm các lỗi cú pháp trong mã nguồn phần mềm."
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá sự tuân thủ của hệ thống với yêu cầu nghiệp vụ và thẩm định khả năng bàn giao."
+        },
+        {
+          "label": "C",
+          "content": "Kiểm tra hiệu năng của hệ thống dưới tải trọng cao."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ nhằm mục đích sửa lỗi cho người dùng cuối."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Kiểm thử chấp nhận nhằm đánh giá xem hệ thống có tuân thủ đúng yêu cầu nghiệp vụ hay không và xác định xem phần mềm đó đã đủ điều kiện để bàn giao cho khách hàng hay chưa.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c0745ae8-783d-49ff-a3d7-ac916218c939",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 319082,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:30:57.952990Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

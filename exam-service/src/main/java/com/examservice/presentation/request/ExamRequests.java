@@ -15,6 +15,10 @@ public final class ExamRequests {
                               @NotNull Difficulty difficulty, @Min(0) int questionCount) { }
     public record TemplateRequest(@NotBlank String name, @NotNull UUID matrixId, String header,
                                   String instructions) { }
+    public record UpdateExamRequest(@NotBlank @Size(max = 255) String name,
+                                    @Min(1) @Max(600) int durationMinutes) { }
+    public record ReplaceQuestionRequest(UUID questionId) { }
+
     public record GenerateRequest(@NotBlank String name, @NotBlank @Size(max = 50) String examCode,
                                   @Min(1) @Max(600) int durationMinutes, @NotNull UUID matrixId,
                                   UUID templateId, @Min(1) Integer startCode, @Min(1) Integer endCode,

@@ -1,0 +1,121 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:10:29.131034+00:00",
+  "jobId": "c0350974-44fa-4ffd-85c4-1f5e023ee402",
+  "result": [
+    {
+      "question": "Trong giải quyết mâu thuẫn kinh doanh, kỹ năng lắng nghe chủ động đóng vai trò quan trọng nhất là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để thu thập bằng chứng nhằm phản bác ý kiến đối phương."
+        },
+        {
+          "label": "B",
+          "content": "Để thấu hiểu quan điểm, cảm xúc và nhu cầu thực sự của đối phương."
+        },
+        {
+          "label": "C",
+          "content": "Để tạo khoảng trống cho đối phương nói trong khi mình chuẩn bị đáp trả."
+        },
+        {
+          "label": "D",
+          "content": "Để thể hiện quyền lực và sự áp đảo trong cuộc đàm phán."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Lắng nghe chủ động giúp người giải quyết mâu thuẫn nhận diện được các yếu tố cốt lõi đằng sau sự xung đột, từ đó tìm ra giải pháp đôi bên cùng có lợi thay vì chỉ tập trung vào việc thắng thua.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lắng nghe không đầy đủ trong quá trình xử lý mâu thuẫn kinh doanh thường dẫn đến hệ quả nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gia tăng sự tin tưởng giữa các bên đối tác."
+        },
+        {
+          "label": "B",
+          "content": "Giải quyết mâu thuẫn nhanh chóng và triệt để hơn."
+        },
+        {
+          "label": "C",
+          "content": "Hiểu sai vấn đề, làm trầm trọng thêm mâu thuẫn và mất cơ hội hợp tác."
+        },
+        {
+          "label": "D",
+          "content": "Giúp tiết kiệm thời gian đàm phán."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Khi không lắng nghe kỹ, các bên dễ đưa ra những kết luận vội vàng dựa trên giả định sai lầm, điều này không những không giải quyết được mâu thuẫn mà còn có thể phá vỡ mối quan hệ kinh doanh.",
+      "language": "VI"
+    },
+    {
+      "question": "Biểu hiện nào dưới đây chứng tỏ bạn đang thực hiện kỹ năng lắng nghe hiệu quả khi giải quyết mâu thuẫn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngắt lời đối phương để đính chính ngay lập tức các thông tin sai."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ tập trung ghi chép lại các con số tài chính mà không quan tâm đến thái độ người nói."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng các câu hỏi phản hồi để xác nhận lại thông tin đã nghe trước khi đưa ra ý kiến."
+        },
+        {
+          "label": "D",
+          "content": "Nhìn ra hướng khác hoặc kiểm tra điện thoại để giữ bình tĩnh."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+      "explanation": "Việc xác nhận lại thông tin (phản hồi) giúp đảm bảo sự thấu hiểu đồng nhất giữa hai bên, ngăn ngừa sự hiểu lầm và cho thấy sự tôn trọng, từ đó tạo nền tảng cho việc giải quyết mâu thuẫn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c0350974-44fa-4ffd-85c4-1f5e023ee402",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:10:29.112298Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

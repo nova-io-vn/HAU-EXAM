@@ -1,0 +1,136 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "3e08b769-74f5-440f-99b3-f31590622244",
+    "chapterId": "854520b0-8dc0-48ca-b325-8f76b35ec9e3",
+    "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phương thức marketing phân biệt. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "66f5f339-25b8-4a3a-b8d9-9cdd8b671cc7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng và vì vậy không phải doanh nghiệp nào cũng thực hiện đƣợc. Hình 3.2. Các phƣơng thức marketing A. Marketing không phân biệt Marketing – mix Các đoạn thị trƣờng B. Marketing phân biệt Marketing – mix 1 Đoạn thị trƣờng 1 Marketing – mix 2 Đoạn thị trƣờng 2 Marketing – mix 3 Đoạn thị trƣờng 3 C. Marketing tập trung Marketing – mix Đoạn thị trƣờng 1 Đoạn thị trƣờng 2 Đoạn thị trƣờng 3 PTIT\n\n1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣ"
+  },
+  "contextTokens": 256,
+  "contextSha256": "5fa4622d020d687cb1051efaa894321e71e667813b3eb41bbc778d97d2b6f138",
+  "passages": [
+    {
+      "id": 21,
+      "page": 102
+    },
+    {
+      "id": 10,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:47:42.029775+00:00",
+  "jobId": "c7be30a9-4437-4e2f-a090-ae0e02909973",
+  "result": [
+    {
+      "question": "Đặc điểm cơ bản nhất của phương thức Marketing phân biệt là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Doanh nghiệp chỉ tập trung nguồn lực vào một đoạn thị trường duy nhất với một chiến lược marketing hỗn hợp."
+        },
+        {
+          "label": "B",
+          "content": "Doanh nghiệp cung cấp một sản phẩm đồng nhất cho toàn bộ thị trường với các hoạt động marketing giống nhau."
+        },
+        {
+          "label": "C",
+          "content": "Doanh nghiệp xây dựng các chiến lược marketing hỗn hợp khác nhau cho từng đoạn thị trường mục tiêu đã chọn."
+        },
+        {
+          "label": "D",
+          "content": "Doanh nghiệp bỏ qua các khác biệt của đoạn thị trường và thực hiện một chiến lược marketing chung."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Theo tài liệu, Marketing phân biệt được mô tả qua sơ đồ có nhiều 'Marketing-mix' tương ứng với nhiều 'Đoạn thị trường' khác nhau. Do đó, đặc điểm của phương thức này là áp dụng chiến lược riêng biệt cho từng đoạn thị trường cụ thể.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh giữa Marketing không phân biệt và Marketing phân biệt, điểm khác biệt then chốt về mặt chiến lược là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Marketing không phân biệt nhắm đến nhiều đoạn thị trường, còn Marketing phân biệt chỉ nhắm đến một đoạn duy nhất."
+        },
+        {
+          "label": "B",
+          "content": "Marketing không phân biệt sử dụng một chiến lược cho toàn thị trường, trong khi Marketing phân biệt thiết kế chiến lược riêng cho từng đoạn thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Marketing phân biệt luôn tốn ít chi phí hơn so với Marketing không phân biệt do tính tập trung."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt về chiến lược, chỉ khác biệt về ngân sách quảng cáo."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Marketing không phân biệt (Mass Marketing) sử dụng một chiến lược chung duy nhất, trong khi Marketing phân biệt (Differentiated Marketing) thiết kế các hỗn hợp marketing (marketing-mix) riêng biệt cho từng phân khúc khách hàng khác nhau.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn áp dụng phương thức Marketing phân biệt đòi hỏi doanh nghiệp phải có điều kiện gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phải có nguồn lực dồi dào vì phải thực hiện nhiều chiến lược marketing khác nhau cho nhiều đoạn thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Phải giới hạn thị trường chỉ trong một phạm vi địa lý nhỏ hẹp."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào việc giảm giá thành sản phẩm xuống mức thấp nhất có thể."
+        },
+        {
+          "label": "D",
+          "content": "Không cần quan tâm đến đặc điểm của các đoạn thị trường mà chỉ cần tập trung vào đối thủ cạnh tranh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b9ddfada-6b72-4110-a611-52eb85940793",
+      "explanation": "Tài liệu chỉ rõ rằng Marketing phân biệt đi kèm với nhiều marketing-mix cho nhiều đoạn thị trường khác nhau, điều này đòi hỏi sự đầu tư lớn về nguồn lực, do đó không phải doanh nghiệp nào cũng có khả năng thực hiện.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c7be30a9-4437-4e2f-a090-ae0e02909973",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 761819,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:47:46.923721Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

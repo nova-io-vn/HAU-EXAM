@@ -1,0 +1,121 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:13:07.897647+00:00",
+  "jobId": "146277e6-2719-4a28-bdcf-96866005ecd5",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (Op-Amp) lý tưởng với điện trở hồi tiếp R2 và điện trở đầu vào R1, công thức tính hệ số khuếch đại điện áp (Av) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Av = 1 + (R2/R1)"
+        },
+        {
+          "label": "B",
+          "content": "Av = -R2/R1"
+        },
+        {
+          "label": "C",
+          "content": "Av = -R1/R2"
+        },
+        {
+          "label": "D",
+          "content": "Av = R2/R1"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Trong mạch khuếch đại đảo, tín hiệu đầu vào được đưa vào cực đảo (-), hệ số khuếch đại được xác định bằng tỉ số âm của điện trở hồi tiếp (R2) chia cho điện trở đầu vào (R1).",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một mạch khuếch đại đảo có R1 = 10kΩ và R2 = 100kΩ, hệ số khuếch đại điện áp của mạch là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "-10"
+        },
+        {
+          "label": "B",
+          "content": "10"
+        },
+        {
+          "label": "C",
+          "content": "-0.1"
+        },
+        {
+          "label": "D",
+          "content": "11"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Áp dụng công thức Av = -R2/R1 = -100kΩ / 10kΩ = -10. Dấu âm thể hiện pha của tín hiệu đầu ra ngược với tín hiệu đầu vào.",
+      "language": "VI"
+    },
+    {
+      "question": "Điều gì xảy ra với hệ số khuếch đại của mạch khuếch đại đảo nếu tăng giá trị điện trở hồi tiếp R2 trong khi giữ nguyên giá trị điện trở R1?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ số khuếch đại giảm."
+        },
+        {
+          "label": "B",
+          "content": "Hệ số khuếch đại không đổi."
+        },
+        {
+          "label": "C",
+          "content": "Hệ số khuếch đại tăng (về trị tuyệt đối)."
+        },
+        {
+          "label": "D",
+          "content": "Mạch sẽ trở thành mạch khuếch đại không đảo."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Vì công thức Av = -R2/R1, nếu R2 tăng và R1 giữ nguyên, trị tuyệt đối của hệ số khuếch đại |Av| sẽ tăng lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "146277e6-2719-4a28-bdcf-96866005ecd5",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:13:08.000304Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

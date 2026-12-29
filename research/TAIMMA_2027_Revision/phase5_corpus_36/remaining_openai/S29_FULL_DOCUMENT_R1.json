@@ -1,0 +1,122 @@
+{
+  "source": 29,
+  "sourceSha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+    "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+    "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:32:41.503459+00:00",
+  "jobId": "0a7ac6ff-9e7f-437d-8679-838a97fa795f",
+  "result": [
+    {
+      "question": "Lập lịch theo chu kỳ trong hệ điều hành thời gian thực có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ được thực thi ngẫu nhiên không theo thời gian định trước."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ được thức dậy và thực thi theo một khoảng thời gian định kỳ cố định."
+        },
+        {
+          "label": "C",
+          "content": "Tác vụ chỉ được thực thi khi có sự kiện ngắt phần cứng xảy ra."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ được thực thi theo thứ tự ưu tiên không liên quan đến thời gian."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lập lịch theo chu kỳ là phương pháp trong đó các tác vụ được thức dậy và thực thi theo một khoảng thời gian định kỳ cố định, ví dụ như cứ mỗi 4 giây lại gọi một tác vụ. Điều này giúp hệ thống đáp ứng các yêu cầu thời gian thực định kỳ một cách chính xác."
+    },
+    {
+      "question": "Trong hệ điều hành thời gian thực, khi một tác vụ có mức ưu tiên cao hơn trở nên sẵn sàng, điều gì sẽ xảy ra trong cơ chế lập lịch chiếm quyền (preemption)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tác vụ đang chạy tiếp tục thực hiện cho đến khi hoàn thành."
+        },
+        {
+          "label": "B",
+          "content": "Tác vụ có mức ưu tiên thấp hơn bị tạm dừng và tác vụ ưu tiên cao hơn được chạy ngay."
+        },
+        {
+          "label": "C",
+          "content": "Tất cả các tác vụ đều bị tạm dừng để chờ tác vụ ưu tiên cao hơn hoàn thành."
+        },
+        {
+          "label": "D",
+          "content": "Tác vụ ưu tiên cao hơn phải đợi cho đến khi tác vụ hiện tại kết thúc vòng lặp."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Trong cơ chế lập lịch chiếm quyền, khi một tác vụ có mức ưu tiên cao hơn trở nên sẵn sàng, nó sẽ chiếm quyền thực thi CPU ngay lập tức, làm tạm dừng tác vụ có mức ưu tiên thấp hơn. Điều này giúp hệ thống thời gian thực đảm bảo các tác vụ quan trọng được xử lý kịp thời."
+    },
+    {
+      "question": "Trong lập lịch theo chu kỳ, hàm vTaskDelayUntil() có vai trò gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tạo trễ tương đối bắt đầu từ thời điểm gọi hàm."
+        },
+        {
+          "label": "B",
+          "content": "Tạo trễ trong một khoảng thời gian xác định, giúp tác vụ thức dậy đúng chu kỳ."
+        },
+        {
+          "label": "C",
+          "content": "Kích hoạt ngắt phần cứng để đánh thức tác vụ."
+        },
+        {
+          "label": "D",
+          "content": "Dừng hoàn toàn tác vụ cho đến khi được kích hoạt lại thủ công."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàm vTaskDelayUntil() tạo trễ cho tác vụ trong một khoảng thời gian xác định, giúp tác vụ thức dậy đúng chu kỳ đã định trước, không phụ thuộc vào thời gian chạy của tác vụ. Điều này rất quan trọng trong lập lịch theo chu kỳ để duy trì tính định kỳ chính xác."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0a7ac6ff-9e7f-437d-8679-838a97fa795f",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 400014,
+    "contextCharacters": 400014,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 400014
+      }
+    ],
+    "createdAt": "2026-12-28T19:33:17.352572Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

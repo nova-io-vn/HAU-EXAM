@@ -1,0 +1,80 @@
+{
+  "version": "36-source-8-condition-v1",
+  "recordedAt": "2026-12-29",
+  "status": "DESIGN_RECONCILED; GENERATION_IN_PROGRESS",
+  "sourceCorpus": {
+    "eligibleTaskCount": 36,
+    "originalEligibleTaskCount": 33,
+    "replacementTaskSourceIds": [37, 38, 40],
+    "excludedSourceIds": [2, 7, 19],
+    "replacementCandidatesConsidered": [37, 38, 39, 40],
+    "candidate39ExcludedAsIncomplete": true
+  },
+  "conditions": [
+    { "id": "NO_CONTEXT", "type": "context-control" },
+    { "id": "FULL_DOCUMENT", "type": "context-control" },
+    { "id": "HASHED_COSINE", "type": "sparse-retrieval" },
+    { "id": "BM25_VI", "type": "sparse-retrieval", "tokenization": "underthesea" },
+    { "id": "ASPECT_AWARE", "type": "retrieval" },
+    { "id": "EVIDENCE_PROMPT", "type": "prompt-plus-context", "contextSource": "ASPECT_AWARE", "note": "Adds a request to quote a short source sentence in the explanation; it is not an independent retrieval algorithm." },
+    { "id": "BGE_M3", "type": "dense-retrieval", "model": "BAAI/bge-m3" },
+    { "id": "HYBRID_RRF60", "type": "hybrid-retrieval", "rrfConstant": 60 }
+  ],
+  "models": ["gpt-4.1-mini", "gemini-3.1-flash-lite"],
+  "repetitionsPerCell": 3,
+  "questionsRequestedPerCell": 3,
+  "fullDesign": {
+    "cells": 1728,
+    "questionRequests": 5184,
+    "formula": "36 sources x 8 conditions x 2 models x 3 repetitions; 3 questions per cell"
+  },
+  "existingRun": {
+    "activeProcessId": 66344,
+    "activeBlock": "GPT-4.1 mini, 33 tasks x 7 conditions x 3 repetitions",
+    "activeTargetCells": 693,
+    "activeConditions": ["NO_CONTEXT", "FULL_DOCUMENT", "HASHED_COSINE", "BM25_VI", "ASPECT_AWARE", "BGE_M3", "HYBRID_RRF60"],
+    "sourceQueueRecords": 32,
+    "eligibleQueueRecords": 30,
+    "queueRecordsExcludedByStructureStatus": [
+      { "sourceId": 7, "status": "HTTP_500" },
+      { "sourceId": 2, "status": "HTTP_500" }
+    ],
+    "previouslyCompletedPilotTasks": [24, 33, 36],
+    "doNotModifyActiveQueue": true
+  },
+  "geminiRecordedAtSnapshot": {
+    "attemptedCells": 105,
+    "completedCells": 101,
+    "failedCells": 4,
+    "failedBreakdown": {
+      "INVALID_AI_OUTPUT": 3,
+      "PROVIDER_FAILURE": 1
+    },
+    "unattemptedCellsInOriginal33x7x3Block": 588
+  },
+  "additionalDesignAfterCurrentGptBlock": {
+    "replacementSourcesSevenConditionsBothModelsThreeRepetitions": 126,
+    "evidencePromptAll36SourcesBothModelsThreeRepetitions": 216,
+    "newUniqueCells": 342,
+    "geminiOriginalBlockCellsNotYetAttempted": 588,
+    "knownGeminiProviderRetryCells": 1,
+    "knownAdditionalApiAttemptsAtSnapshot": 931,
+    "note": "Counts are a plan based on the recorded snapshot. Reconcile against output files before dispatch; retain invalid-output records and never overwrite them."
+  },
+  "replacementEvidence": {
+    "selectedSourceIds": [37, 38, 40],
+    "verifiedContextsPrepared": 15,
+    "retrievalMethods": ["HASHED_COSINE", "BM25_VI", "ASPECT_AWARE", "BGE_M3", "HYBRID_RRF60"],
+    "contextTokenCap": 256,
+    "generationSubmitted": false,
+    "rightsStatus": "NOT_VERIFIED"
+  },
+  "cost": {
+    "approvedOpenAiCapUsd": 50,
+    "currentBaseProjectionUsd": 16.0218,
+    "currentProjectionStatus": "ESTIMATE_NOT_BILLING",
+    "additionalProjectionFile": "final_budget_projection.json",
+    "combinedOpenAiProjectionUsd": 18.7838,
+    "requiresRateCheckAtDispatch": true
+  }
+}

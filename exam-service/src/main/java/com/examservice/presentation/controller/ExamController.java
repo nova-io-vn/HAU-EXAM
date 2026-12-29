@@ -14,6 +14,23 @@ import com.examservice.application.service.*;import com.examservice.domain.model
  @PostMapping("/exams/generate")@ResponseStatus(HttpStatus.CREATED)public ApiResponse<ExamView>generate(@AuthenticationPrincipal Jwt j,@Valid@RequestBody GenerateRequest r){var command=new ExamGenerationService.GenerateCommand(r.name(),r.examCode(),r.durationMinutes(),r.matrixId(),r.templateId(),r.resolvedStartCode(),r.resolvedEndCode(),r.shuffleQuestions(),r.shuffleAnswers(),r.allowQuestionReplacement());return ApiResponse.ok(ExamView.from(exams.generate(command,actors.from(j))));}
  @GetMapping("/exams")public ApiResponse<List<ExamView>>listExams(@AuthenticationPrincipal Jwt j){return ApiResponse.ok(exams.list(actors.from(j)).stream().map(ExamView::from).toList());}
  @GetMapping("/exams/{id}")public ApiResponse<ExamView>getExam(@PathVariable UUID id,@AuthenticationPrincipal Jwt j){return ApiResponse.ok(ExamView.from(exams.get(id,actors.from(j))));}
+ @PutMapping("/exams/{id}")
+ public ApiResponse<ExamView> updateExam(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt,
+                                         @Valid @RequestBody UpdateExamRequest request) {
+     return ApiResponse.ok(ExamView.from(exams.update(id, request.name(), request.durationMinutes(), actors.from(jwt))));
+ }
+ @DeleteMapping("/exams/{id}")
+ public ApiResponse<Void> deleteExam(@PathVariable UUID id, @AuthenticationPrincipal Jwt jwt) {
+     exams.delete(id, actors.from(jwt));
+     return ApiResponse.ok(null);
+ }
+ @PutMapping("/exams/{id}/versions/{versionCode}/questions/{referenceId}")
+ public ApiResponse<ExamView> replaceQuestion(@PathVariable UUID id, @PathVariable int versionCode,
+                                              @PathVariable UUID referenceId, @AuthenticationPrincipal Jwt jwt,
+                                              @RequestBody ReplaceQuestionRequest request) {
+     return ApiResponse.ok(ExamView.from(exams.replaceQuestion(id, versionCode, referenceId,
+             request.questionId(), actors.from(jwt))));
+ }
  @PostMapping("/exams/{id}/versions")@ResponseStatus(HttpStatus.CREATED)public ApiResponse<ExamView>regenerate(@PathVariable UUID id,@AuthenticationPrincipal Jwt j){return ApiResponse.ok(ExamView.from(exams.regenerate(id,actors.from(j))));}
  @GetMapping("/exams/{id}/pdf")public ResponseEntity<byte[]>exportPdf(@PathVariable UUID id,@RequestParam(defaultValue="1")int version,@RequestParam(defaultValue="STUDENT_EXAM")ExamPdfService.ExportType type,@RequestParam(required=false)String deanTitle,@RequestParam(required=false)String deanName,@AuthenticationPrincipal Jwt j){var actor=actors.from(j);var result=pdf.export(exams.get(id,actor),version,type,actor.bearerToken(),new ExamPdfService.Signer(deanTitle,deanName));return ResponseEntity.ok().contentType(MediaType.APPLICATION_PDF).header(HttpHeaders.CONTENT_DISPOSITION,"attachment; filename=\""+result.filename()+"\"").body(result.bytes());}
  @GetMapping("/exams/{id}/pdf/all")public ResponseEntity<byte[]>exportAll(@PathVariable UUID id,@RequestParam(defaultValue="STUDENT_EXAM")ExamPdfService.ExportType type,@RequestParam(required=false)String deanTitle,@RequestParam(required=false)String deanName,@AuthenticationPrincipal Jwt j){var actor=actors.from(j);var result=pdf.exportAll(exams.get(id,actor),type,actor.bearerToken(),new ExamPdfService.Signer(deanTitle,deanName));return ResponseEntity.ok().contentType(MediaType.parseMediaType("application/zip")).header(HttpHeaders.CONTENT_DISPOSITION,"attachment; filename=\""+result.filename()+"\"").body(result.bytes());}

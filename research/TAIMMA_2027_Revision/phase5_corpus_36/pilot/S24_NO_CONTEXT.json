@@ -1,0 +1,115 @@
+{
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Độ cong của đường cong phẳng",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "status": "COMPLETED",
+  "jobId": "287b72c7-7ac6-468e-b485-140e38195498",
+  "trace": {
+    "jobId": "287b72c7-7ac6-468e-b485-140e38195498",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:18:26.398559Z"
+  },
+  "questions": [
+    {
+      "question": "Độ cong của một đường cong phẳng tại một điểm được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là tỉ số giữa chiều dài cung và độ dài dây cung tại điểm đó."
+        },
+        {
+          "label": "B",
+          "content": "Là tốc độ thay đổi của góc tiếp tuyến theo chiều dài cung tại điểm đó."
+        },
+        {
+          "label": "C",
+          "content": "Là độ dài của đoạn thẳng nối hai điểm gần nhau trên đường cong."
+        },
+        {
+          "label": "D",
+          "content": "Là góc tạo bởi tiếp tuyến và trục hoành tại điểm đó."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ cong tại một điểm trên đường cong phẳng được định nghĩa là tốc độ thay đổi của góc tiếp tuyến theo chiều dài cung tại điểm đó, tức là k = dθ/ds."
+    },
+    {
+      "question": "Công thức tính độ cong k của đường cong phẳng biểu diễn dưới dạng tham số (x(t), y(t)) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "k = (x'(t)y''(t) - y'(t)x''(t)) / ((x'(t))^2 + (y'(t))^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "k = (x''(t) + y''(t)) / (x'(t) + y'(t))"
+        },
+        {
+          "label": "C",
+          "content": "k = (x'(t)y'(t)) / (x''(t)y''(t))"
+        },
+        {
+          "label": "D",
+          "content": "k = (x'(t)^2 - y'(t)^2) / (x''(t)^2 + y''(t)^2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công thức này cho phép tính độ cong của đường cong phẳng khi biết tọa độ tham số và các đạo hàm bậc nhất, bậc hai của chúng."
+    },
+    {
+      "question": "Độ cong của đường tròn bán kính R là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "0"
+        },
+        {
+          "label": "B",
+          "content": "1/R"
+        },
+        {
+          "label": "C",
+          "content": "R"
+        },
+        {
+          "label": "D",
+          "content": "R^2"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Đường tròn có độ cong không đổi tại mọi điểm, bằng nghịch đảo của bán kính, tức là k = 1/R."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

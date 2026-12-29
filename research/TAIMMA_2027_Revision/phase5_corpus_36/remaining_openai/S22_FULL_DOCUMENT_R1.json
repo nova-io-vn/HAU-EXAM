@@ -1,0 +1,122 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:22:22.664874+00:00",
+  "jobId": "195ce7fa-badd-4ea7-8c17-4842bd6d8c98",
+  "result": [
+    {
+      "question": "Tại sao tần số lấy mẫu phải thỏa mãn điều kiện fs ≥ 2fmax trong quá trình số hóa tín hiệu video?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo tín hiệu số không bị chồng phổ (aliasing)."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm dung lượng bộ nhớ lưu trữ ảnh số."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng tốc độ truyền dữ liệu qua kênh truyền."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm sai số lượng tử trong quá trình lượng tử hóa."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Điều kiện fs ≥ 2fmax là định lý lấy mẫu Nyquist, nhằm tránh hiện tượng chồng phổ (aliasing) khi tín hiệu được lấy mẫu. Nếu tần số lấy mẫu nhỏ hơn 2 lần tần số tối đa của tín hiệu, các thành phần tần số sẽ bị chồng lên nhau gây méo tín hiệu khi tái tạo."
+    },
+    {
+      "question": "Trong số hóa tín hiệu video thành phần theo chuẩn 4:2:2, tần số lấy mẫu của tín hiệu chói Y và tín hiệu màu R-Y, B-Y thường được chọn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "fs(Y) = 13,5 MHz; fs(R-Y) = fs(B-Y) = 6,75 MHz."
+        },
+        {
+          "label": "B",
+          "content": "fs(Y) = 6,75 MHz; fs(R-Y) = fs(B-Y) = 13,5 MHz."
+        },
+        {
+          "label": "C",
+          "content": "fs(Y) = fs(R-Y) = fs(B-Y) = 13,5 MHz."
+        },
+        {
+          "label": "D",
+          "content": "fs(Y) = 4fsc; fs(R-Y) = fs(B-Y) = 4fsc."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo chuẩn CCIR 601, tần số lấy mẫu của tín hiệu chói Y là 13,5 MHz, còn tín hiệu hiệu số màu R-Y và B-Y được lấy mẫu ở tần số 6,75 MHz. Điều này tận dụng đặc điểm mắt người kém nhạy với màu sắc để giảm tốc độ bit mà vẫn giữ chất lượng hình ảnh."
+    },
+    {
+      "question": "Hậu quả của việc chọn tần số lấy mẫu thấp hơn 2 lần tần số tối đa của tín hiệu video là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xuất hiện hiện tượng chồng phổ (aliasing) gây méo tín hiệu và làm nhòe biên ảnh."
+        },
+        {
+          "label": "B",
+          "content": "Tăng dung lượng dữ liệu số và làm chậm quá trình xử lý."
+        },
+        {
+          "label": "C",
+          "content": "Giảm sai số lượng tử và tăng chất lượng ảnh."
+        },
+        {
+          "label": "D",
+          "content": "Tăng độ phân giải của ảnh số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi tần số lấy mẫu thấp hơn 2 lần tần số tối đa của tín hiệu, hiện tượng chồng phổ xảy ra, làm xuất hiện các thành phần giả (alias components) trong phổ tín hiệu, gây méo tín hiệu, hiệu ứng lưới trên màn hình và làm nhòe biên ảnh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "195ce7fa-badd-4ea7-8c17-4842bd6d8c98",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 372352,
+    "contextCharacters": 372352,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 372352
+      }
+    ],
+    "createdAt": "2026-12-28T19:23:51.198682Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

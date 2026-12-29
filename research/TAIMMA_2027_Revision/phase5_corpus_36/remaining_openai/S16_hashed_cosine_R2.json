@@ -1,0 +1,130 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp Kiểm tra kênh tiêu thụ (Channel Control) Các kênh đƣợc kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ Thƣờng đƣợc kiểm tra bởi nhà sản xuất, mặc dù một số nhà phân phối đôi khi kiểm tra thêm Độ dài kênh Thƣờng dài, qua nhiều cấp của các trung gian độc lập Thƣờng ngắn và trực tiếp nếu không dùng trung gian, ngay cả có ngƣời trung gian. Trung gian, môi giới Dùng các dạng nhƣ: bán thƣơng mại lẻ, ngƣời giao hàng, môi giới đại lý… Có hai dạng thƣờng dùng nhất: nhà\n\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một k"
+  },
+  "contextTokens": 256,
+  "contextSha256": "63b06975c999f94c8f328f3d338b73be34333e4d6c2b2af2453156d6fb5b69cb",
+  "passages": [
+    {
+      "id": 31,
+      "page": 139
+    },
+    {
+      "id": 19,
+      "page": 138
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:07:30.070055+00:00",
+  "jobId": "30181ddd-5087-4b63-b91a-d1c6f7be75ab",
+  "result": [
+    {
+      "question": "Kênh phân phối có trung gian thường có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh phân phối thường ngắn và trực tiếp."
+        },
+        {
+          "label": "B",
+          "content": "Kênh phân phối thường dài, qua nhiều cấp trung gian độc lập."
+        },
+        {
+          "label": "C",
+          "content": "Không sử dụng các dạng trung gian như đại lý hay môi giới."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có nhà sản xuất kiểm soát kênh phân phối."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kênh phân phối có trung gian thường dài hơn vì sản phẩm phải đi qua nhiều cấp trung gian độc lập như đại lý, nhà bán lẻ, môi giới trước khi đến tay người tiêu dùng."
+    },
+    {
+      "question": "Kênh phân phối không có trung gian thường có đặc điểm nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kênh phân phối thường dài và phức tạp."
+        },
+        {
+          "label": "B",
+          "content": "Kênh phân phối thường ngắn và trực tiếp từ nhà sản xuất đến người tiêu dùng."
+        },
+        {
+          "label": "C",
+          "content": "Luôn sử dụng đại lý và môi giới để phân phối sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Không thể kiểm soát bởi nhà sản xuất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Kênh phân phối không có trung gian thường là kênh ngắn, trực tiếp, giúp nhà sản xuất kiểm soát tốt hơn và giảm chi phí trung gian."
+    },
+    {
+      "question": "Vai trò của người trung gian trong kênh phân phối là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp nhà sản xuất kiểm soát toàn bộ kênh phân phối."
+        },
+        {
+          "label": "B",
+          "content": "Tăng chiều dài kênh phân phối và làm phức tạp quá trình phân phối."
+        },
+        {
+          "label": "C",
+          "content": "Hỗ trợ kết nối giữa nhà sản xuất và người tiêu dùng, giúp phân phối sản phẩm hiệu quả hơn."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn sự cần thiết của nhà sản xuất trong kênh phân phối."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Người trung gian như đại lý, môi giới giúp kết nối nhà sản xuất với người tiêu dùng, làm cho việc phân phối sản phẩm trở nên hiệu quả và thuận tiện hơn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "30181ddd-5087-4b63-b91a-d1c6f7be75ab",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:08:36.347355Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

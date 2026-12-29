@@ -1,0 +1,136 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhội. Tuy nhiên, bất bình đẳng xã hội và kinh tế đã tạo ra một tình huống mà đa số trẻ em trên thế giới không được thực hiện quyền cơ bản này. Đối với các"
+  },
+  "contextTokens": 151,
+  "contextSha256": "3acac0861143d22cbd43acb03193f8ca5cf3260c76634d15750f2f10ba3e8390",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 15,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:23:17.593996+00:00",
+  "jobId": "c83b606e-356a-4f01-a9ed-cf3c1492a2d8",
+  "result": [
+    {
+      "question": "Theo tài liệu, mối liên hệ giữa đầu tư vào công nghệ thông tin truyền thông (ICT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có bằng chứng rõ ràng về mối quan hệ này."
+        },
+        {
+          "label": "B",
+          "content": "Có bằng chứng cho thấy sự kết nối trực tiếp giữa hai yếu tố này."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào ICT chỉ làm tăng chi phí mà không tác động đến năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Mối liên hệ chỉ tồn tại ở các tập đoàn lớn, không áp dụng cho doanh nghiệp vừa và nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu khẳng định rõ ràng rằng có đủ bằng chứng cho thấy sự kết nối trực tiếp giữa việc đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc sử dụng công nghệ thông tin truyền thông giúp các doanh nghiệp vừa và nhỏ cải tiến thực tiễn kinh doanh thông qua việc nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm chi phí giao dịch và thông tin liên lạc."
+        },
+        {
+          "label": "B",
+          "content": "Tăng quy mô nhân sự một cách tự động."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn vai trò của quản lý con người."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ nhu cầu tiếp cận thị trường toàn cầu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Theo tài liệu, ICT hỗ trợ doanh nghiệp vừa và nhỏ giảm chi phí giao dịch, chi phí liên lạc, hỗ trợ quản lý hàng tồn kho và tiếp cận thị trường toàn cầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc ứng dụng công nghệ thông tin lại góp phần tăng năng suất cho các doanh nghiệp vừa và nhỏ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó giúp doanh nghiệp tự động hóa 100% các quy trình."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó cung cấp quyền truy cập vào các thị trường toàn cầu và hỗ trợ quản lý hàng tồn kho."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó làm giảm đáng kể mức lương phải trả cho nhân viên."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó giúp doanh nghiệp né tránh các nghĩa vụ thuế quốc tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Tài liệu nêu rõ việc ứng dụng ICT hỗ trợ quản lý hàng tồn kho và cung cấp truy cập vào các thị trường toàn cầu, từ đó giúp tăng năng suất cho doanh nghiệp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c83b606e-356a-4f01-a9ed-cf3c1492a2d8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:23:18.711367Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

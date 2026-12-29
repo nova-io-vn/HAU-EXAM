@@ -1,0 +1,115 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:52:02.356906+00:00",
+  "jobId": "9615a6bf-d87d-4238-8b5a-0fa8cb1c0d76",
+  "result": [
+    {
+      "question": "Khi công ty muốn gửi thông tin quan trọng và chính thức đến toàn bộ nhân viên, kênh truyền thông nào là phù hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Email nội bộ công ty"
+        },
+        {
+          "label": "B",
+          "content": "Họp trực tiếp toàn công ty"
+        },
+        {
+          "label": "C",
+          "content": "Tin nhắn SMS cá nhân"
+        },
+        {
+          "label": "D",
+          "content": "Mạng xã hội công ty"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Email nội bộ là kênh truyền thông chính thức, nhanh chóng và có thể lưu trữ lại, phù hợp để gửi thông tin quan trọng đến toàn bộ nhân viên. Họp trực tiếp có thể không khả thi với số lượng lớn nhân viên, tin nhắn SMS không chính thức và mạng xã hội có thể không đảm bảo tính bảo mật."
+    },
+    {
+      "question": "Trong trường hợp cần truyền đạt thông tin nhạy cảm và yêu cầu phản hồi nhanh từ cấp trên, kênh truyền thông nào nên được lựa chọn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Email"
+        },
+        {
+          "label": "B",
+          "content": "Cuộc gọi điện thoại trực tiếp"
+        },
+        {
+          "label": "C",
+          "content": "Thông báo trên bảng tin công ty"
+        },
+        {
+          "label": "D",
+          "content": "Tin nhắn qua ứng dụng chat nhóm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cuộc gọi điện thoại trực tiếp giúp truyền đạt thông tin nhạy cảm một cách nhanh chóng và rõ ràng, đồng thời tạo điều kiện cho phản hồi ngay lập tức từ cấp trên. Email hay tin nhắn có thể chậm hoặc thiếu sự tương tác trực tiếp cần thiết."
+    },
+    {
+      "question": "Khi muốn thu thập ý kiến đóng góp từ nhân viên về một dự án mới, kênh truyền thông nào là hiệu quả nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Họp nhóm trực tiếp"
+        },
+        {
+          "label": "B",
+          "content": "Email gửi khảo sát"
+        },
+        {
+          "label": "C",
+          "content": "Thông báo trên bảng tin"
+        },
+        {
+          "label": "D",
+          "content": "Cuộc gọi điện thoại cá nhân"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Email gửi khảo sát giúp thu thập ý kiến một cách có hệ thống, dễ dàng tổng hợp và phân tích. Họp nhóm trực tiếp có thể không đảm bảo tất cả nhân viên đều có cơ hội tham gia, trong khi thông báo trên bảng tin và cuộc gọi cá nhân không phù hợp để thu thập ý kiến rộng rãi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9615a6bf-d87d-4238-8b5a-0fa8cb1c0d76",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:53:03.885201Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,115 @@
+{
+  "source": 11,
+  "sourceSha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+    "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+    "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Giá trị sử dụng và giá trị của hàng hóa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:04:11.515765+00:00",
+  "jobId": "4a77c622-0329-4f93-82bd-2a8a0a4a84cf",
+  "result": [
+    {
+      "question": "Giá trị sử dụng của hàng hóa được hiểu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng thỏa mãn nhu cầu của con người khi sử dụng hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Giá cả mà người mua phải trả để sở hữu hàng hóa."
+        },
+        {
+          "label": "C",
+          "content": "Số lượng hàng hóa được sản xuất trong một thời gian nhất định."
+        },
+        {
+          "label": "D",
+          "content": "Giá trị tiền tệ của hàng hóa trên thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá trị sử dụng của hàng hóa là khả năng thỏa mãn nhu cầu của con người khi sử dụng hàng hóa đó, không phụ thuộc vào giá cả hay số lượng sản xuất."
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa giá trị sử dụng và giá trị của hàng hóa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giá trị sử dụng là tính hữu ích, còn giá trị là tính trao đổi của hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Giá trị sử dụng là giá cả thị trường, còn giá trị là chi phí sản xuất."
+        },
+        {
+          "label": "C",
+          "content": "Giá trị sử dụng chỉ áp dụng cho hàng hóa tiêu dùng, còn giá trị áp dụng cho hàng hóa sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Giá trị sử dụng và giá trị của hàng hóa là hai khái niệm giống nhau."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Giá trị sử dụng phản ánh tính hữu ích của hàng hóa, trong khi giá trị của hàng hóa thể hiện khả năng trao đổi của nó trên thị trường."
+    },
+    {
+      "question": "Tại sao một số hàng hóa có giá trị sử dụng cao nhưng giá trị thị trường lại thấp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do hàng hóa đó không phổ biến hoặc khó trao đổi trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Do hàng hóa đó có chi phí sản xuất cao."
+        },
+        {
+          "label": "C",
+          "content": "Do hàng hóa đó có tính thẩm mỹ cao."
+        },
+        {
+          "label": "D",
+          "content": "Do hàng hóa đó được sản xuất hàng loạt."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Một số hàng hóa có giá trị sử dụng cao nhưng giá trị thị trường thấp vì chúng không phổ biến hoặc khó trao đổi, dẫn đến giá cả trên thị trường thấp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4a77c622-0329-4f93-82bd-2a8a0a4a84cf",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:04:11.398082Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

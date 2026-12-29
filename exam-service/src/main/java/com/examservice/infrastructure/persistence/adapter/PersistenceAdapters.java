@@ -103,6 +103,14 @@ public final class PersistenceAdapters {
             return repository.findAllByFacultyIdOrderByUpdatedAtDesc(facultyId).stream().map(this::toDomain).toList();
         }
 
+        public Optional<Exam> findForChange(UUID id, String facultyId) {
+            return repository.lockScopedId(id, facultyId).flatMap(this::findById);
+        }
+
+        public void delete(UUID id) {
+            repository.deleteById(id);
+        }
+
         private ExamEntity toEntity(Exam exam) {
             ExamEntity entity = new ExamEntity();
             entity.id = exam.id(); entity.name = exam.name(); entity.examCode = exam.examCode();

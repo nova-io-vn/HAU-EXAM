@@ -1,0 +1,122 @@
+{
+  "source": 30,
+  "sourceSha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+    "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+    "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:29:05.747390+00:00",
+  "jobId": "15d563e2-4e29-44bf-8bfa-78aea0f1c3b1",
+  "result": [
+    {
+      "question": "Vai trò chính của kỹ năng lắng nghe trong việc giải quyết mâu thuẫn kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp thu thập thông tin chính xác và hiểu rõ nguyên nhân mâu thuẫn."
+        },
+        {
+          "label": "B",
+          "content": "Tăng tốc độ ra quyết định mà không cần tham khảo ý kiến."
+        },
+        {
+          "label": "C",
+          "content": "Giúp người nói tránh phải trình bày ý kiến của mình."
+        },
+        {
+          "label": "D",
+          "content": "Giúp giảm chi phí trong quá trình kinh doanh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe giúp thu thập thông tin chính xác và hiểu rõ nguyên nhân mâu thuẫn, từ đó hỗ trợ giải quyết các xung đột một cách hiệu quả trong kinh doanh."
+    },
+    {
+      "question": "Trong giao tiếp kinh doanh, lắng nghe hiệu quả giúp cải thiện mối quan hệ giữa các bên như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường sự hiểu biết và giảm thiểu xung đột không đáng có."
+        },
+        {
+          "label": "B",
+          "content": "Giúp các bên tránh trao đổi thông tin để giảm thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra sự áp đặt ý kiến của bên mạnh hơn."
+        },
+        {
+          "label": "D",
+          "content": "Giúp các bên không cần phản hồi lại thông tin."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lắng nghe hiệu quả giúp các bên hiểu nhau hơn, từ đó giảm thiểu các xung đột không cần thiết và xây dựng mối quan hệ hợp tác tốt đẹp trong kinh doanh."
+    },
+    {
+      "question": "Yếu tố nào dưới đây KHÔNG phải là lợi ích của kỹ năng lắng nghe trong giải quyết mâu thuẫn kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp người nghe hiểu đúng thông điệp và phản hồi phù hợp."
+        },
+        {
+          "label": "B",
+          "content": "Tăng khả năng phát hiện và xử lý các vấn đề phát sinh kịp thời."
+        },
+        {
+          "label": "C",
+          "content": "Giúp người nói tránh phải chịu trách nhiệm về ý kiến của mình."
+        },
+        {
+          "label": "D",
+          "content": "Hỗ trợ xây dựng môi trường làm việc tích cực và hiệu quả."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Kỹ năng lắng nghe không giúp người nói tránh trách nhiệm mà ngược lại, giúp các bên hiểu và xử lý mâu thuẫn một cách hiệu quả, góp phần xây dựng môi trường làm việc tích cực."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "15d563e2-4e29-44bf-8bfa-78aea0f1c3b1",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 251937,
+    "contextCharacters": 251937,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 251937
+      }
+    ],
+    "createdAt": "2026-12-28T20:29:49.799415Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

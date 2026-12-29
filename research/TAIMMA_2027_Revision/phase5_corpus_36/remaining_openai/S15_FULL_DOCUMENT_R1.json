@@ -1,0 +1,122 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:11:58.542110+00:00",
+  "jobId": "a5e7bc52-a0e6-4cef-9e75-5e67d79a97ff",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây KHÔNG phải là đặc trưng của cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các thành viên có sự đồng nhất về mối quan tâm hoặc lịch sử chung."
+        },
+        {
+          "label": "B",
+          "content": "Các thành viên tham gia vào các hoạt động giao tiếp ảo với mục đích hỗ trợ và xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Các thành viên chỉ tương tác qua các cuộc gặp mặt trực tiếp mà không sử dụng Internet."
+        },
+        {
+          "label": "D",
+          "content": "Cộng đồng được định hướng bởi những chính sách chung và sử dụng Internet để giao tiếp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến là nhóm người tham gia với mục đích cụ thể, giao tiếp ảo qua Internet và được định hướng bởi các chính sách chung. Việc chỉ tương tác qua gặp mặt trực tiếp không phải đặc trưng của cộng đồng trực tuyến."
+    },
+    {
+      "question": "Theo lý thuyết kết nối xã hội, yếu tố nào là nền tảng để xây dựng cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự phát triển của phần mềm độc quyền."
+        },
+        {
+          "label": "B",
+          "content": "Mạng lưới kết nối xã hội dựa trên các nút xã hội và mối quan hệ giữa các thành viên."
+        },
+        {
+          "label": "C",
+          "content": "Việc kiểm soát chặt chẽ nội dung bởi một nhóm nhỏ."
+        },
+        {
+          "label": "D",
+          "content": "Sự phân quyền tuyệt đối không có sự kiểm soát."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Lý thuyết kết nối xã hội cho rằng cộng đồng trực tuyến được xây dựng dựa trên mạng lưới các nút xã hội (thành viên) và các mối quan hệ giữa họ, dựa trên sự đồng cảm, chia sẻ kinh nghiệm và mối quan tâm chung."
+    },
+    {
+      "question": "Trong cộng đồng trực tuyến, \"chuẩn mực hành vi\" có vai trò gì quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là các quy tắc công khai bắt buộc mọi thành viên phải tuân thủ nghiêm ngặt."
+        },
+        {
+          "label": "B",
+          "content": "Là những nguyên tắc và quy tắc ngầm điều khiển hành vi để duy trì trật tự và vận hành cộng đồng."
+        },
+        {
+          "label": "C",
+          "content": "Là các quy định pháp lý do nhà nước ban hành áp dụng cho cộng đồng."
+        },
+        {
+          "label": "D",
+          "content": "Là các quy tắc do các thành viên tự do tùy ý thay đổi mà không cần sự đồng thuận."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực hành vi trong cộng đồng trực tuyến là những nguyên tắc và quy tắc ngầm giúp điều khiển hành vi của thành viên, duy trì trật tự và sự vận hành ổn định của cộng đồng, dù không phải lúc nào cũng được công khai."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a5e7bc52-a0e6-4cef-9e75-5e67d79a97ff",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 291594,
+    "contextCharacters": 291594,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 291594
+      }
+    ],
+    "createdAt": "2026-12-28T19:12:49.406166Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:09:27.586591+00:00",
+  "jobId": "c60adcb1-848d-4680-9f36-5402d0dc6ce7",
+  "result": [
+    {
+      "question": "Ý nghĩa quan trọng nhất của Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chấm dứt sự khủng hoảng, bế tắc về đường lối cứu nước."
+        },
+        {
+          "label": "B",
+          "content": "Thành lập Hội Việt Nam Cách mạng Thanh niên."
+        },
+        {
+          "label": "C",
+          "content": "Khởi xướng phong trào công nhân và phong trào yêu nước."
+        },
+        {
+          "label": "D",
+          "content": "Tuyên bố độc lập dân tộc và chủ nghĩa xã hội."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên của Đảng đã chấm dứt tình trạng khủng hoảng, bế tắc về đường lối cứu nước, giúp cách mạng Việt Nam trở thành một bộ phận khăng khít của cách mạng thế giới, tạo nền tảng cho sự phát triển tiếp theo của phong trào cách mạng."
+    },
+    {
+      "question": "Cương lĩnh chính trị đầu tiên của Đảng Cộng sản Việt Nam là sản phẩm kết hợp của những yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân, phong trào yêu nước."
+        },
+        {
+          "label": "B",
+          "content": "Chủ nghĩa tư sản, phong trào công nhân và phong trào nông dân."
+        },
+        {
+          "label": "C",
+          "content": "Tư tưởng Hồ Chí Minh, phong trào phong kiến và cách mạng dân chủ tư sản."
+        },
+        {
+          "label": "D",
+          "content": "Phong trào yêu nước, phong trào công nhân và phong trào phong kiến."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên là sự kết hợp giữa chủ nghĩa Mác – Lênin, tư tưởng Hồ Chí Minh và phong trào công nhân cùng phong trào yêu nước, tạo nên nền tảng lý luận và thực tiễn cho cách mạng Việt Nam."
+    },
+    {
+      "question": "Ý nghĩa lịch sử của việc lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ánh quy luật khách quan của xã hội và trở thành nhân tố hàng đầu đưa cách mạng Việt Nam đến thắng lợi."
+        },
+        {
+          "label": "B",
+          "content": "Thành lập các tổ chức cộng sản phân tán trên cả nước."
+        },
+        {
+          "label": "C",
+          "content": "Khởi xướng phong trào đấu tranh vũ trang ở nông thôn."
+        },
+        {
+          "label": "D",
+          "content": "Mở rộng mặt trận dân tộc thống nhất và củng cố Việt Minh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bản cương lĩnh chính trị đầu tiên phản ánh quy luật khách quan của xã hội, đánh dấu bước phát triển về mặt lý luận và tổ chức, trở thành nhân tố hàng đầu đưa cách mạng Việt Nam đến thắng lợi."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c60adcb1-848d-4680-9f36-5402d0dc6ce7",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 18209,
+    "contextCharacters": 18209,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 18209
+      }
+    ],
+    "createdAt": "2026-12-28T20:09:46.320838Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

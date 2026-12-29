@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "BM25_RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "status": "COMPLETED",
+  "jobId": "c1c89dfa-4c41-4db1-b105-9bcdc44e6b92",
+  "trace": {
+    "jobId": "c1c89dfa-4c41-4db1-b105-9bcdc44e6b92",
+    "contextMode": "BM25_RAG",
+    "retrievalMethod": "BM25_K1_1_2_B_0_75_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 182,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 364510,
+    "contextCharacters": 4429,
+    "retrievedChunks": [
+      {
+        "index": 13,
+        "score": 25.778812,
+        "characters": 2208
+      },
+      {
+        "index": 14,
+        "score": 24.367913,
+        "characters": 2155
+      }
+    ],
+    "createdAt": "2026-12-28T17:19:59.925200Z"
+  },
+  "questions": [
+    {
+      "question": "Thang đo nào sau đây chỉ đơn giản là đánh số các biểu hiện cùng loại của một tiêu thức mà không có quan hệ hơn kém giữa các số?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh (hay thang đo đặt tên) chỉ dùng để đánh số các biểu hiện cùng loại của một tiêu thức mà không có quan hệ hơn kém giữa các số. Ví dụ như giới tính được đánh số 1 là nam, 2 là nữ, các số này không thể so sánh hơn kém."
+    },
+    {
+      "question": "Điểm khác biệt chính của thang đo thứ bậc so với thang đo định danh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc có các khoảng cách đều nhau giữa các biểu hiện."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc thể hiện quan hệ hơn kém, thứ bậc giữa các biểu hiện tiêu thức."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc có điểm gốc tuyệt đối (0)."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo thứ bậc không thể dùng để đếm tần số."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc cũng là thang đo định danh nhưng có quan hệ thứ bậc hơn kém giữa các biểu hiện tiêu thức, ví dụ như hạng huân chương một hơn hạng hai, hạng hai hơn hạng ba. Tuy nhiên, khoảng cách giữa các biểu hiện không nhất thiết phải đều nhau."
+    },
+    {
+      "question": "Thang đo nào cho phép thực hiện các phép tính cộng, trừ và có điểm gốc tuyệt đối để so sánh tỷ lệ giữa các trị số đo?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có điểm gốc tuyệt đối (0) nên có thể so sánh tỷ lệ giữa các trị số đo và thực hiện tất cả các phép tính số học như cộng, trừ, nhân, chia. Ví dụ các đơn vị đo lường vật lý như kg, m."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

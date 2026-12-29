@@ -1,0 +1,121 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:42:05.153600+00:00",
+  "jobId": "077cb4f9-893b-41c4-b26c-db2dfc8d180d",
+  "result": [
+    {
+      "question": "Mục tiêu chính của quá trình rà soát phần mềm (Software Review) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng tốc độ viết mã nguồn cho lập trình viên"
+        },
+        {
+          "label": "B",
+          "content": "Phát hiện sớm các lỗi, khiếm khuyết trong tài liệu hoặc mã nguồn"
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn quá trình kiểm thử phần mềm (Testing)"
+        },
+        {
+          "label": "D",
+          "content": "Đánh giá hiệu suất làm việc cá nhân của lập trình viên"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát phần mềm là kỹ thuật tĩnh giúp tìm kiếm lỗi, sai sót logic hoặc sự không nhất quán trong các sản phẩm trung gian của quy trình phát triển (như tài liệu thiết kế, mã nguồn) trước khi phần mềm được chạy, từ đó giảm chi phí sửa lỗi sau này.",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây mô tả đúng nhất về đặc điểm của rà soát phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Rà soát chỉ được thực hiện trên mã nguồn đã biên dịch"
+        },
+        {
+          "label": "B",
+          "content": "Rà soát là quy trình động yêu cầu phải chạy phần mềm trên môi trường thử nghiệm"
+        },
+        {
+          "label": "C",
+          "content": "Rà soát là hoạt động kiểm tra tĩnh, có thể áp dụng cho tài liệu yêu cầu, thiết kế và mã nguồn"
+        },
+        {
+          "label": "D",
+          "content": "Rà soát luôn được thực hiện tự động bởi các phần mềm phân tích mã"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát phần mềm mang tính chất 'tĩnh' (không cần thực thi chương trình). Nó không chỉ dành riêng cho mã nguồn mà còn là công cụ quan trọng để đánh giá tính đúng đắn của tài liệu yêu cầu, thiết kế hệ thống và các tài liệu kỹ thuật khác.",
+      "language": "VI"
+    },
+    {
+      "question": "Lợi ích nào sau đây không phải là mục tiêu trực tiếp của hoạt động rà soát phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cải thiện chất lượng sản phẩm phần mềm"
+        },
+        {
+          "label": "B",
+          "content": "Giảm thiểu chi phí và thời gian sửa lỗi trong các giai đoạn sau"
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường sự hiểu biết và chia sẻ kiến thức trong nhóm dự án"
+        },
+        {
+          "label": "D",
+          "content": "Tự động tạo ra các trường hợp kiểm thử (Test cases) từ mã nguồn"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Việc tự động tạo test cases thuộc về các kỹ thuật kiểm thử (Testing) hoặc các công cụ hỗ trợ phát triển chuyên biệt, không phải là mục tiêu cốt lõi của quá trình rà soát (Review). Rà soát tập trung vào việc thảo luận, kiểm tra và tìm lỗi thủ công/trực quan.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "077cb4f9-893b-41c4-b26c-db2dfc8d180d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:42:05.178385Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

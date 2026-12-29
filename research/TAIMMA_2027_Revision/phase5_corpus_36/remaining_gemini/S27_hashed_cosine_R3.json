@@ -1,0 +1,136 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđộng nhận thức và trong hành vi của mỗi chủ thể đạo đức. Thông qua sự lựa chọn, đánh giá của các chủ thể đạo đức về những tƣ tƣởng, chuẩn mực đạo đức, trong bản thân họ hình thành niềm tin, lý tƣơng đạo đức và các nguyên tắc, chuẩn mực đạo đức trong quan hệ ứng xử của chính họ. Hoạt động nhận thức đạo đức cũng bao gồm hai trình độ: tình cảm và tƣ tƣởng đạo đức, kinh nghiệm và"
+  },
+  "contextTokens": 256,
+  "contextSha256": "f6574f97f0289fdfb1e692c83fdb63146c210b074021a851e74134939cf46fee",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 20,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:15:41.400378+00:00",
+  "jobId": "144a0f13-ff27-457f-8122-377f83b4a40f",
+  "result": [
+    {
+      "question": "Trong bối cảnh kinh doanh, đâu là vai trò cốt lõi của các chuẩn mực đạo đức đối với doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường tối đa lợi nhuận ngắn hạn bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Tạo dựng niềm tin và uy tín bền vững với các đối tượng hữu quan."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn các quy định pháp luật trong quản lý doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Hạn chế sự cạnh tranh của các doanh nghiệp đối thủ trên thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Chuẩn mực đạo đức kinh doanh không chỉ là những quy tắc ứng xử mà còn là nền tảng để xây dựng lòng tin, sự trung thành từ khách hàng, đối tác và nhân viên, từ đó tạo nên uy tín lâu dài cho doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Quá trình hình thành niềm tin và lý tưởng đạo đức của một chủ thể kinh doanh diễn ra như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thông qua việc tuân thủ nghiêm ngặt các mệnh lệnh từ cấp trên."
+        },
+        {
+          "label": "B",
+          "content": "Thông qua sự lựa chọn và đánh giá các chuẩn mực đạo đức trong các mối quan hệ ứng xử."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa trên các kinh nghiệm thực tế trong quá trình làm việc."
+        },
+        {
+          "label": "D",
+          "content": "Thông qua việc sao chép hành vi đạo đức từ các doanh nghiệp lớn khác."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Niềm tin và lý tưởng đạo đức được hình thành từ sự nhận thức, lựa chọn và đánh giá của chính chủ thể về các chuẩn mực đạo đức trong các tình huống ứng xử thực tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo quan điểm về xây dựng đạo đức kinh doanh, hoạt động nhận thức đạo đức bao gồm hai trình độ cơ bản nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kỹ năng chuyên môn và thái độ làm việc."
+        },
+        {
+          "label": "B",
+          "content": "Lý thuyết đạo đức và quy định pháp luật."
+        },
+        {
+          "label": "C",
+          "content": "Tình cảm đạo đức và tư tưởng đạo đức."
+        },
+        {
+          "label": "D",
+          "content": "Lợi ích kinh tế và trách nhiệm xã hội."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Dựa trên học liệu cung cấp, hoạt động nhận thức đạo đức bao gồm hai trình độ là tình cảm đạo đức và tư tưởng đạo đức, kết hợp với kinh nghiệm cá nhân.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "144a0f13-ff27-457f-8122-377f83b4a40f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:15:44.419530Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

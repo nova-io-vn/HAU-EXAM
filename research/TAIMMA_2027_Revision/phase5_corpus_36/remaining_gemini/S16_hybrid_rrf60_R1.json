@@ -1,0 +1,136 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "hybrid_rrf60",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n138 gian. Khi sử dụng trung gian, các kênh này vẫn tƣơng đối ngắn. Hình 4.2 minh họa cơ cấu của các kênh bỏ qua hai ngƣời trung gian (đại diện nhà sản xuất và nhà phân phối công nghiệp) là một kênh dài ở thị trƣờng công nghiệp. Ở thị trƣờng tiêu dùng, một kênh có độ dài này có thể đƣợc coi là ngắn. Khi ngƣời trung gian đƣợc sử dụng ở thị trƣờng công nghiệp, họ khác với những ngƣời trung gian ở thị trƣờng tiêu dùng. Hai dạng trung gian thống trị trong thị trƣờng công\n\nnghiệp Kiểm tra kênh tiêu thụ (Channel Control) Các kênh đƣợc kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ Thƣờng đƣợc kiểm tra bởi nhà sản xuất, mặc dù một số nhà phân phối đôi khi kiểm tra thêm Độ dài kênh Thƣờng dài, qua nhiều cấp của các trung"
+  },
+  "contextTokens": 256,
+  "contextSha256": "f5daca091678c445d3f453e5c2fcdff0491760cbcf1c1aa0cba7c8c58d8f76fc",
+  "passages": [
+    {
+      "id": 19,
+      "page": 138
+    },
+    {
+      "id": 31,
+      "page": 139
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:28:31.847949+00:00",
+  "jobId": "dd659f86-ba6f-4ee7-a613-aa23e0b3e312",
+  "result": [
+    {
+      "question": "Trong bối cảnh thị trường công nghiệp, khi một kênh phân phối sử dụng các trung gian, độ dài của kênh thường được đánh giá như thế nào so với thị trường tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn dài hơn so với thị trường tiêu dùng"
+        },
+        {
+          "label": "B",
+          "content": "Vẫn được coi là tương đối ngắn"
+        },
+        {
+          "label": "C",
+          "content": "Luôn là kênh trực tiếp không qua trung gian"
+        },
+        {
+          "label": "D",
+          "content": "Luôn dài hơn và phức tạp hơn thị trường tiêu dùng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Theo tài liệu, ngay cả khi sử dụng trung gian trong thị trường công nghiệp, các kênh phân phối thường vẫn được coi là tương đối ngắn, đặc biệt khi so sánh với cấu trúc kênh của thị trường tiêu dùng.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây mô tả đúng về sự khác biệt của trung gian trong thị trường công nghiệp so với thị trường tiêu dùng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Trung gian trong thị trường công nghiệp không có vai trò quan trọng bằng"
+        },
+        {
+          "label": "B",
+          "content": "Trung gian công nghiệp và tiêu dùng hoàn toàn giống nhau về chức năng"
+        },
+        {
+          "label": "C",
+          "content": "Trung gian trong thị trường công nghiệp có tính chất và vai trò khác biệt với thị trường tiêu dùng"
+        },
+        {
+          "label": "D",
+          "content": "Thị trường công nghiệp không bao giờ sử dụng trung gian"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Tài liệu chỉ rõ rằng khi người trung gian được sử dụng ở thị trường công nghiệp, họ khác biệt với những người trung gian trong thị trường tiêu dùng do đặc thù riêng của phân khúc này.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, ai thường là đối tượng kiểm tra các kênh phân phối trong quản trị kênh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có các nhà phân phối trung gian"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất hoặc các tổ chức bán lẻ"
+        },
+        {
+          "label": "C",
+          "content": "Người tiêu dùng cuối cùng"
+        },
+        {
+          "label": "D",
+          "content": "Chính phủ và các cơ quan quản lý"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Tài liệu nêu rõ các kênh phân phối thường được kiểm tra bởi các nhà sản xuất hoặc các tổ chức bán lẻ, trong đó nhà sản xuất đóng vai trò chủ đạo.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "dd659f86-ba6f-4ee7-a613-aa23e0b3e312",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517235,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:28:35.538785Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

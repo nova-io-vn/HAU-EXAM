@@ -1,0 +1,137 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "bge_m3",
+  "replicate": 2,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 74 CHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT Như đã trình bày trong Chương 1, một kiểu dữ liệu trừu tượng (ADTs) được xác định khi ta xây dựng đầy đủ hai phần: cấu trúc dữ liệu cùng các phép toán trên cấu trúc dữ liệu đó. Nội dung của chương này trình bày ba kiểu dữ liệu trừu tượng quan trọng đó là danh sách liên kết, ngăn xếp và hàng đợi. Mỗi kiểu dữ liệu trừu tượng được xây dựng giải quyết\n\nCHƯƠNG 4. NGĂN XẾP, HÀNG ĐỢI, DANH SÁCH LIÊN KẾT NGUYỄN DUY PHƯƠNG 76 void search(); //tìm kiếm node trên DSLKĐ void update(); //sửa đổi thông tin của node trên DSLKĐ void reverse(); //đ"
+  },
+  "contextSha256": "79d7a3104fbd320c9ae4f75371796a5e644a78c7eab66f2ced817eb2edc00858",
+  "contextTokens": 256,
+  "passages": [
+    {
+      "id": 6,
+      "page": 77
+    },
+    {
+      "id": 16,
+      "page": 79
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:53:36.228622+00:00",
+  "jobId": "ea2dc3b6-fb6f-419f-80af-cb4c259c36a7",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO) - Vào trước ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO) - Vào sau ra trước"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO) - Vào trước ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO) - Vào sau ra sau"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được đưa vào cuối cùng sẽ được lấy ra trước tiên. Đây là đặc điểm cơ bản của ngăn xếp, khác với hàng đợi."
+    },
+    {
+      "question": "Trong hàng đợi (queue), phần tử nào sẽ được lấy ra đầu tiên theo nguyên tắc FIFO?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử được thêm vào cuối cùng"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử được thêm vào đầu tiên"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử ở giữa hàng đợi"
+        },
+        {
+          "label": "D",
+          "content": "Phần tử được thêm vào gần cuối cùng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out), tức là phần tử được thêm vào đầu tiên sẽ được lấy ra đầu tiên, giống như xếp hàng chờ."
+    },
+    {
+      "question": "Khi áp dụng nguyên tắc LIFO cho ngăn xếp, thao tác nào sau đây đúng khi thêm và lấy phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thêm phần tử vào đáy ngăn xếp và lấy phần tử từ đáy ngăn xếp"
+        },
+        {
+          "label": "B",
+          "content": "Thêm phần tử vào đỉnh ngăn xếp và lấy phần tử từ đáy ngăn xếp"
+        },
+        {
+          "label": "C",
+          "content": "Thêm phần tử vào đỉnh ngăn xếp và lấy phần tử từ đỉnh ngăn xếp"
+        },
+        {
+          "label": "D",
+          "content": "Thêm phần tử vào đáy ngăn xếp và lấy phần tử từ đỉnh ngăn xếp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp theo nguyên tắc LIFO, phần tử mới được thêm vào đỉnh ngăn xếp và cũng được lấy ra từ đỉnh ngăn xếp, đảm bảo phần tử vào sau được lấy ra trước."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ea2dc3b6-fb6f-419f-80af-cb4c259c36a7",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 373626,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:53:51.430343Z"
+  },
+  "errorCode": null,
+  "failedAttempts": [
+    {
+      "jobId": "ee2ab6c8-4928-4d32-af72-0efc55ef6c6f",
+      "status": "FAILED",
+      "errorCode": "PROVIDER_FAILURE",
+      "submittedAt": "2026-12-28T17:41:58.465104+00:00"
+    }
+  ]
+}

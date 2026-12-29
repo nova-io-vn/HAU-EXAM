@@ -1,0 +1,132 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:54:03.791221+00:00",
+  "jobId": "cc696bd2-714b-427d-bbd5-4cd47ad25f60",
+  "result": [
+    {
+      "question": "Khi sử dụng cửa sổ phân tích có chiều dài ngắn (ví dụ: 10ms) trong việc xây dựng lược đồ spectrogram, kết quả thu được đối với tín hiệu âm hữu thanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải tần số cao và độ phân giải thời gian thấp"
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian cao và độ phân giải tần số thấp"
+        },
+        {
+          "label": "C",
+          "content": "Tín hiệu bị triệt tiêu hoàn toàn trên spectrogram"
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải cả thời gian và tần số đều không thay đổi"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo học liệu, chiều dài cửa sổ 101 mẫu tương ứng với 10ms giúp nắm bắt tốt sự thay đổi theo thời gian của tín hiệu (độ phân giải thời gian cao) nhưng làm giảm độ phân giải tần số. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh.' Việc chọn chiều dài cửa sổ ngắn cho phép quan sát chi tiết các biến đổi thời gian của dạng sóng.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa chiều dài cửa sổ phân tích và chu kỳ dạng sóng ảnh hưởng thế nào đến lược đồ spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ lớn hơn chu kỳ giúp lược đồ hiển thị rõ các hài bậc cao"
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ nhỏ hơn chu kỳ làm cho phổ bị nhiễu"
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ xấp xỉ chu kỳ dạng sóng giúp làm rõ các đặc điểm trong âm hữu thanh"
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến chất lượng lược đồ"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Học liệu chỉ ra rằng việc chọn độ dài cửa sổ phù hợp với chu kỳ tín hiệu giúp hiển thị rõ các thành phần của âm hữu thanh. Trích dẫn: 'Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh.' Điều này cho phép spectrogram phản ánh chính xác tính chất tuần hoàn của tín hiệu tại các khoảng đó.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao spectrogram lại thay đổi khi thay đổi chiều dài của hàm cửa sổ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do sự đánh đổi giữa độ phân giải thời gian và độ phân giải tần số"
+        },
+        {
+          "label": "B",
+          "content": "Do thay đổi cường độ âm thanh của tín hiệu đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Do thay đổi thuật toán tính toán FFT"
+        },
+        {
+          "label": "D",
+          "content": "Do sự thay đổi trong cách thu âm tín hiệu gốc"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc sử dụng các hàm cửa sổ có độ dài khác nhau dẫn đến sự thay đổi cách biểu diễn phổ vì độ dài cửa sổ quyết định độ phân giải của phân tích tín hiệu. Trích dẫn: 'Hai lược đồ spectrogram được xây dựng với các hàm cửa sổ có độ dài khác nhau.' Sự khác biệt về độ dài cửa sổ trực tiếp thay đổi khả năng quan sát chi tiết thời gian hoặc độ chính xác tần số trên lược đồ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "cc696bd2-714b-427d-bbd5-4cd47ad25f60",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:54:06.136943Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

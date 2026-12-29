@@ -1,0 +1,128 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:08:51.450574+00:00",
+  "jobId": "3a8406f8-1656-4e37-97c5-c95f3ed3034d",
+  "result": [
+    {
+      "question": "Trong không gian vectơ ³, hệ phương trình tuyến tính thuần nhất nào sau đây có nghiệm tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ có số ẩn lớn hơn số phương trình."
+        },
+        {
+          "label": "B",
+          "content": "Mọi hệ phương trình tuyến tính thuần nhất."
+        },
+        {
+          "label": "C",
+          "content": "Hệ có định thức của ma trận hệ số bằng 0."
+        },
+        {
+          "label": "D",
+          "content": "Hệ chỉ có nghiệm duy nhất khi số phương trình nhỏ hơn số ẩn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất luôn có nghiệm tầm thường là (0, 0, ..., 0). Đây là một tính chất cơ bản của mọi hệ phương trình tuyến tính thuần nhất bất kể số phương trình hay số ẩn.",
+      "language": "VI"
+    },
+    {
+      "question": "Cho hệ phương trình tuyến tính thuần nhất AX = 0, với A là ma trận cấp 3x3. Điều kiện cần và đủ để hệ có nghiệm không tầm thường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hạng của ma trận A bằng 3."
+        },
+        {
+          "label": "B",
+          "content": "Định thức của ma trận A khác 0."
+        },
+        {
+          "label": "C",
+          "content": "Định thức của ma trận A bằng 0."
+        },
+        {
+          "label": "D",
+          "content": "Hệ có nghiệm duy nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Theo lý thuyết hệ phương trình tuyến tính, hệ thuần nhất AX = 0 có nghiệm không tầm thường khi và chỉ khi hệ có vô số nghiệm, điều này xảy ra khi định thức của ma trận hệ số A bằng 0 (hoặc hạng của ma trận A nhỏ hơn số ẩn).",
+      "language": "VI"
+    },
+    {
+      "question": "Tập hợp nghiệm của một hệ phương trình tuyến tính thuần nhất n ẩn số có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là một không gian vectơ con của ⁿ."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ bao gồm phần tử 0."
+        },
+        {
+          "label": "C",
+          "content": "Luôn là một tập hợp hữu hạn."
+        },
+        {
+          "label": "D",
+          "content": "Không chứa vectơ không."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Tập hợp các nghiệm của hệ phương trình tuyến tính thuần nhất n ẩn số luôn tạo thành một không gian vectơ con của ⁿ vì nó thỏa mãn tính chất đóng đối với phép cộng và phép nhân với một số thực.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3a8406f8-1656-4e37-97c5-c95f3ed3034d",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 307202,
+    "contextCharacters": 307202,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 307202
+      }
+    ],
+    "createdAt": "2026-12-29T09:08:54.461823Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

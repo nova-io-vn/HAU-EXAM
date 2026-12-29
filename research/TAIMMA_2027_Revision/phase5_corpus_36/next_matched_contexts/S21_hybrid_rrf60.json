@@ -1,0 +1,20 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 13,
+      "page": 44
+    },
+    {
+      "id": 15,
+      "page": 44
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem\n\nthủ tục và qui ước. o Để phê chuẩn sản phẩm của phân tích hoặc thiết kế. Mục đích gián tiếp: o Nơi họp mặt không chính thức để trao đổi về những kiến thức chuyên môn. o Ghi lại những lỗi phân tích và thiết kế sẽ hỗ trợ một cơ sở cho những hoạt động sửa chữa lỗi trong tương lai. 3.2 Các hình thức rà soát 3.2.1 Rà soát chính thức Rà soát thiết kế chính thức(DRs-formal Design Reviews) là rà soát duy nhất cần",
+  "contextSha256": "bd01c5b43b66ae20feb00909cbb849debff619edf6db77ebbda1a80f9b932dee",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

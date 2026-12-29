@@ -1,0 +1,115 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:41:23.248919+00:00",
+  "jobId": "865c5e9d-7878-4527-b3f7-a3e9a3fe7826",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian tồn tại của các công cụ tài chính trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Loại tài sản được giao dịch trên thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Quy mô vốn hóa của thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Số lượng nhà đầu tư tham gia thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên thời gian tồn tại của các công cụ tài chính, tức là kỳ hạn ngắn hạn hay dài hạn của các khoản vốn được giao dịch."
+    },
+    {
+      "question": "Thị trường vốn lưu chuyển ngắn hạn thường bao gồm những loại công cụ tài chính nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Trái phiếu dài hạn và cổ phiếu."
+        },
+        {
+          "label": "B",
+          "content": "Tiền gửi tiết kiệm và chứng chỉ tiền gửi."
+        },
+        {
+          "label": "C",
+          "content": "Các công cụ nợ ngắn hạn như tín phiếu kho bạc và thương phiếu."
+        },
+        {
+          "label": "D",
+          "content": "Các hợp đồng tương lai và quyền chọn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường vốn lưu chuyển ngắn hạn chủ yếu giao dịch các công cụ nợ có kỳ hạn dưới một năm như tín phiếu kho bạc, thương phiếu, giúp doanh nghiệp và chính phủ huy động vốn ngắn hạn."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thị trường vốn lưu chuyển dài hạn và ngắn hạn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường dài hạn chỉ dành cho các nhà đầu tư tổ chức."
+        },
+        {
+          "label": "B",
+          "content": "Thời gian đáo hạn của các công cụ tài chính được giao dịch."
+        },
+        {
+          "label": "C",
+          "content": "Loại tiền tệ được sử dụng trong giao dịch."
+        },
+        {
+          "label": "D",
+          "content": "Phương thức thanh toán giữa các bên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Điểm khác biệt chính là thời gian đáo hạn của các công cụ tài chính: thị trường vốn lưu chuyển dài hạn giao dịch các công cụ có kỳ hạn trên một năm, trong khi thị trường ngắn hạn giao dịch các công cụ có kỳ hạn dưới một năm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "865c5e9d-7878-4527-b3f7-a3e9a3fe7826",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:42:50.076679Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

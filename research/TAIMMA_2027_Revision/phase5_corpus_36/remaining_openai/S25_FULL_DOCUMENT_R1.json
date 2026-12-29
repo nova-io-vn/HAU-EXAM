@@ -1,0 +1,122 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:26:09.195760+00:00",
+  "jobId": "8b7fe06e-960a-4972-9b10-1ae7b5817c06",
+  "result": [
+    {
+      "question": "Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm được xác định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K' = K + Kht"
+        },
+        {
+          "label": "B",
+          "content": "K' = K / (1 + K * Kht)"
+        },
+        {
+          "label": "C",
+          "content": "K' = K * Kht"
+        },
+        {
+          "label": "D",
+          "content": "K' = K - Kht"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo biểu thức (1-10) và (1-11), hệ số khuếch đại của mạch khuếch đại có hồi tiếp âm được tính bằng K' = K / (1 + K * Kht), trong đó K là hệ số khuếch đại không có hồi tiếp, Kht là hệ số hồi tiếp. Hồi tiếp âm làm giảm hệ số khuếch đại gấp bội theo độ sâu hồi tiếp g = 1 + K * Kht."
+    },
+    {
+      "question": "Ảnh hưởng của hồi tiếp âm đến trở kháng vào của mạch khuếch đại đảo là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hồi tiếp âm nối tiếp làm giảm trở kháng vào g lần"
+        },
+        {
+          "label": "B",
+          "content": "Hồi tiếp âm song song làm tăng trở kháng vào g lần"
+        },
+        {
+          "label": "C",
+          "content": "Hồi tiếp âm nối tiếp làm tăng trở kháng vào g lần"
+        },
+        {
+          "label": "D",
+          "content": "Hồi tiếp âm không ảnh hưởng đến trở kháng vào"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hồi tiếp âm nối tiếp làm tăng trở kháng vào của tầng khuếch đại có hồi tiếp g lần, trong khi hồi tiếp âm song song làm giảm trở kháng vào g lần. Mạch khuếch đại đảo thường dùng hồi tiếp âm nối tiếp điện áp nên trở kháng vào được tăng lên."
+    },
+    {
+      "question": "Khi hệ số khuếch đại vòng K * Kht rất lớn, hệ số khuếch đại của mạch khuếch đại đảo có hồi tiếp âm sẽ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phụ thuộc nhiều vào đặc tính transistor"
+        },
+        {
+          "label": "B",
+          "content": "Phụ thuộc vào mạch hồi tiếp và gần bằng 1/Kht"
+        },
+        {
+          "label": "C",
+          "content": "Bằng hệ số khuếch đại không hồi tiếp K"
+        },
+        {
+          "label": "D",
+          "content": "Bằng tổng K + Kht"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi |K * Kht| >> 1, theo biểu thức (1-11), hệ số khuếch đại của mạch có hồi tiếp gần bằng 1/Kht, tức phụ thuộc chủ yếu vào mạch hồi tiếp, không phụ thuộc nhiều vào đặc tính transistor hay mạch khuếch đại không hồi tiếp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8b7fe06e-960a-4972-9b10-1ae7b5817c06",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 207604,
+    "contextCharacters": 207604,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 207604
+      }
+    ],
+    "createdAt": "2026-12-28T19:26:30.064028Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

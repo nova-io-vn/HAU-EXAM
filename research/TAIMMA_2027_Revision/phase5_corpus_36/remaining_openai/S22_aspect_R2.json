@@ -1,0 +1,130 @@
+{
+  "source": 22,
+  "sourceSha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+    "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+    "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Vai trò của tần số lấy mẫu trong số hóa tín hiệu video. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhiệu số. Do tín hiệu video số mang đầy đủ những khuyết điểm của video tương tự nên người ta thường ít sử dụng phương pháp số hoá tín hiệu tổng hợp. b. Tần số lấy mẫu tín hiệu Video thành phần (Component Video Signal) : -Yêu cầu: Trong trường hợp lấy mẫu tín hiệu video thành phần, việc chọn tần số lấy mẫu không chịu ảnh hưởng của sóng mang phụ, nhưng cũng cần lưu ý định lý lấy mẫu: - Tần số lấy mẫu của tín hiệu chói saY 2maxY -Tần số lấy mẫu các tín hiệu màu\n\ntự sang dạng số từ Camera truyền hình, máy phát hình, kênh truyền đến máy thu hình. Tuy nhiên, việc số hóa hệ thống truyền hình hiện nay vẫn theo nguyên tắc giữ mối quan hệ với các hệ thống truyền hình tương tự (NTSC, PAL, SECAM). Việc số hóa tín hiệu truyền hình bao gồm:  Số hóa tín hiệu video  Số hóa tín hiệu Audio. 2.1.4 Bộ nhớ ảnh số Bộ nhớ ảnh số trong khâu xử lý tín hiệu số, cho phép tạo được nhiều hiệu ứng đặc biệt. Nếu số"
+  },
+  "contextTokens": 256,
+  "contextSha256": "da461e26c3bb81a7fea8c4250760a73912d599bc6fca049d9f7edb56879a7049",
+  "passages": [
+    {
+      "id": 16,
+      "page": 56
+    },
+    {
+      "id": 2,
+      "page": 54
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:15:57.480308+00:00",
+  "jobId": "6111efe6-0233-4eea-a558-3dd34c0d00a0",
+  "result": [
+    {
+      "question": "Tại sao tần số lấy mẫu trong số hóa tín hiệu video thành phần cần tuân theo định lý lấy mẫu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo tín hiệu số không bị mất thông tin và tránh hiện tượng aliasing."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm kích thước dữ liệu video số."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng tốc độ truyền tín hiệu video."
+        },
+        {
+          "label": "D",
+          "content": "Để đồng bộ hóa tín hiệu âm thanh và hình ảnh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định lý lấy mẫu, tần số lấy mẫu phải lớn hơn hoặc bằng hai lần tần số tối đa của tín hiệu để tránh hiện tượng aliasing, giúp tín hiệu số giữ được đầy đủ thông tin của tín hiệu tương tự ban đầu."
+    },
+    {
+      "question": "Trong số hóa tín hiệu video thành phần, tần số lấy mẫu của tín hiệu chói (Y) phải thỏa mãn điều kiện nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "f_saY ≥ 2 × f_maxY"
+        },
+        {
+          "label": "B",
+          "content": "f_saY ≤ f_maxY / 2"
+        },
+        {
+          "label": "C",
+          "content": "f_saY = f_maxY"
+        },
+        {
+          "label": "D",
+          "content": "f_saY không liên quan đến f_maxY"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Tần số lấy mẫu của tín hiệu chói phải lớn hơn hoặc bằng hai lần tần số tối đa của tín hiệu chói để đảm bảo tín hiệu số không bị mất thông tin và tránh hiện tượng aliasing."
+    },
+    {
+      "question": "Vai trò chính của việc chọn tần số lấy mẫu phù hợp trong số hóa tín hiệu video là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giữ nguyên đặc tính tín hiệu tương tự và tránh sai số khi chuyển đổi sang tín hiệu số."
+        },
+        {
+          "label": "B",
+          "content": "Giảm chi phí lưu trữ dữ liệu video số."
+        },
+        {
+          "label": "C",
+          "content": "Tăng độ sáng của hình ảnh video."
+        },
+        {
+          "label": "D",
+          "content": "Tăng tốc độ xử lý tín hiệu âm thanh."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc chọn tần số lấy mẫu phù hợp giúp giữ nguyên đặc tính của tín hiệu tương tự khi chuyển sang dạng số, tránh các khuyết điểm như mất thông tin hoặc sai lệch tín hiệu do lấy mẫu không đủ tần số."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6111efe6-0233-4eea-a558-3dd34c0d00a0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 372352,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:16:58.527122Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

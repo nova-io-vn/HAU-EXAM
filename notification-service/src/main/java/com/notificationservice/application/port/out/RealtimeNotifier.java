@@ -1,1 +1,1 @@
-package com.notificationservice.application.port.out;import com.notificationservice.domain.model.Notification;public interface RealtimeNotifier{void send(Notification notification);}
+package com.notificationservice.application.port.out;import com.notificationservice.domain.model.Notification;public interface RealtimeNotifier{void send(Notification notification); default void aiJob(java.util.UUID userId, String type, String jobId) {}}

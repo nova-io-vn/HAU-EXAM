@@ -1,0 +1,121 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:17:35.972801+00:00",
+  "jobId": "e63dd98d-38dc-4b8e-89b8-65876e3ff0c9",
+  "result": [
+    {
+      "question": "Mục tiêu chính của quá trình rà soát phần mềm (software review) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Loại bỏ hoàn toàn tất cả các lỗi lập trình trong mã nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Phát hiện sớm các lỗi, thiếu sót và cải thiện chất lượng sản phẩm phần mềm."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn quy trình kiểm thử (testing) của đội ngũ QA."
+        },
+        {
+          "label": "D",
+          "content": "Đánh giá hiệu suất làm việc của từng lập trình viên trong dự án."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát phần mềm tập trung vào việc kiểm tra các tài liệu hoặc mã nguồn để tìm ra sai sót sớm nhất có thể trong vòng đời phát triển, từ đó giảm chi phí khắc phục lỗi và nâng cao chất lượng tổng thể của phần mềm.",
+      "language": "VI"
+    },
+    {
+      "question": "Loại hình rà soát nào sau đây được coi là hình thức rà soát chính thức (formal review) nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Peer desk check (Kiểm tra tại bàn)."
+        },
+        {
+          "label": "B",
+          "content": "Walkthrough (Hướng dẫn/Dạo qua)."
+        },
+        {
+          "label": "C",
+          "content": "Inspection (Thanh tra)."
+        },
+        {
+          "label": "D",
+          "content": "Technical review (Rà soát kỹ thuật)."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Inspection (Thanh tra) là hình thức rà soát chính thức nhất, tuân thủ các quy trình nghiêm ngặt, có phân công vai trò cụ thể cho các thành viên và dựa trên danh sách kiểm tra (checklist) để phát hiện khiếm khuyết.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao việc thực hiện rà soát tài liệu thiết kế phần mềm lại quan trọng trước khi bắt đầu lập trình?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó giúp lập trình viên không cần phải viết tài liệu kỹ thuật sau này."
+        },
+        {
+          "label": "B",
+          "content": "Vì giúp phát hiện các mâu thuẫn trong logic yêu cầu ngay từ đầu, tránh lãng phí công sức lập trình sai hướng."
+        },
+        {
+          "label": "C",
+          "content": "Vì khách hàng bắt buộc phải kiểm tra mã nguồn trước khi biên dịch."
+        },
+        {
+          "label": "D",
+          "content": "Vì giúp tăng tốc độ viết mã nguồn lên gấp đôi."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Chi phí để sửa một lỗi thiết kế ở giai đoạn tài liệu thấp hơn rất nhiều so với việc sửa lỗi đó sau khi đã triển khai mã nguồn. Rà soát thiết kế đảm bảo các yêu cầu đã được hiểu đúng và logic hệ thống là nhất quán.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "e63dd98d-38dc-4b8e-89b8-65876e3ff0c9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:17:35.988448Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

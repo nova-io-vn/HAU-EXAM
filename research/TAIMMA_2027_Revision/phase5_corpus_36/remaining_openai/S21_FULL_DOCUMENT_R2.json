@@ -1,0 +1,122 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:14:22.890671+00:00",
+  "jobId": "2ca2cf90-d644-47ea-81b7-c0b7c0233d35",
+  "result": [
+    {
+      "question": "Rà soát phần mềm được định nghĩa theo IEEE (1990) như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Một quá trình hoặc cuộc họp để đánh giá sản phẩm công việc hoặc tập các sản phẩm công việc với sự tham gia của các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "B",
+          "content": "Quá trình kiểm thử phần mềm nhằm phát hiện lỗi trong mã nguồn."
+        },
+        {
+          "label": "C",
+          "content": "Hoạt động lập kế hoạch và thực hiện các ca kiểm thử phần mềm."
+        },
+        {
+          "label": "D",
+          "content": "Quá trình phát triển tài liệu thiết kế và đặc tả phần mềm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa của IEEE (1990), rà soát là một quá trình hoặc cuộc họp mà trong đó sản phẩm công việc được đưa ra cho các cá nhân tham gia dự án, khách hàng và các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn. Các phương án khác không đúng với định nghĩa này."
+    },
+    {
+      "question": "Mục tiêu trực tiếp của hoạt động rà soát phần mềm bao gồm những gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát hiện lỗi phân tích và thiết kế, xác định rủi ro mới, xác định sai lệch so với mẫu và phê chuẩn sản phẩm phân tích hoặc thiết kế."
+        },
+        {
+          "label": "B",
+          "content": "Lập kế hoạch kiểm thử và thực hiện các ca kiểm thử."
+        },
+        {
+          "label": "C",
+          "content": "Viết tài liệu hướng dẫn sử dụng phần mềm cho người dùng cuối."
+        },
+        {
+          "label": "D",
+          "content": "Phát triển mã nguồn và kiểm thử đơn vị."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu trực tiếp của rà soát là phát hiện lỗi phân tích và thiết kế, xác định các rủi ro mới, xác định sự sai lệch so với mẫu và phê chuẩn sản phẩm phân tích hoặc thiết kế. Các lựa chọn khác không phản ánh đúng mục tiêu trực tiếp của hoạt động rà soát."
+    },
+    {
+      "question": "Trong hoạt động rà soát chính thức (Formal Design Reviews), vai trò của Review Leader là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Người có kiến thức và kinh nghiệm trong dự án, có vị trí bên ngoài đội dự án, lập lịch các phiên review và phân chia tài liệu cho các thành viên."
+        },
+        {
+          "label": "B",
+          "content": "Người lập trình viên chính thực hiện việc sửa lỗi sau rà soát."
+        },
+        {
+          "label": "C",
+          "content": "Người dùng cuối tham gia đánh giá sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Người quản lý dự án quyết định phê duyệt sản phẩm cuối cùng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Review Leader là người có kiến thức và kinh nghiệm phù hợp, có vị trí bên ngoài đội dự án, chịu trách nhiệm lập lịch các phiên review, phân chia tài liệu cho các thành viên và điều phối phiên rà soát. Các lựa chọn khác không đúng vai trò của Review Leader trong rà soát chính thức."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2ca2cf90-d644-47ea-81b7-c0b7c0233d35",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 319082,
+    "contextCharacters": 319082,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 319082
+      }
+    ],
+    "createdAt": "2026-12-28T20:14:52.598476Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,122 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:57:00.097586+00:00",
+  "jobId": "89064415-e98d-4e67-8438-69f7cec8f716",
+  "result": [
+    {
+      "question": "Cấu trúc kênh phân phối trong marketing công nghiệp có thể bao gồm những thành phần nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ có kênh trực tiếp từ nhà sản xuất đến khách hàng."
+        },
+        {
+          "label": "B",
+          "content": "Kênh trực tiếp, nhà phân phối công nghiệp và đại diện nhà sản xuất."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ có nhà phân phối công nghiệp và đại diện nhà sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có đại diện nhà sản xuất và kênh bán lẻ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, cấu trúc kênh phân phối công nghiệp bao gồm kênh trực tiếp, nhà phân phối công nghiệp và đại diện nhà sản xuất. Đây là ba thành phần chính tạo nên các kênh phân phối phổ biến trong thị trường công nghiệp."
+    },
+    {
+      "question": "Trong trường hợp nào việc sử dụng nhà phân phối công nghiệp được xem là phù hợp nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi nhà sản xuất muốn kiểm soát chặt chẽ toàn bộ kênh phân phối."
+        },
+        {
+          "label": "B",
+          "content": "Khi chi phí bán hàng trực tiếp quá cao và cần mở rộng phạm vi tiếp cận thị trường."
+        },
+        {
+          "label": "C",
+          "content": "Khi sản phẩm có tính chất đơn giản, không cần hỗ trợ kỹ thuật."
+        },
+        {
+          "label": "D",
+          "content": "Khi khách hàng chỉ mua số lượng rất nhỏ, không ổn định."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Nhà phân phối công nghiệp thường được sử dụng khi chi phí bán hàng trực tiếp cao, giúp giảm chi phí và mở rộng phạm vi tiếp cận thị trường. Họ cũng cung cấp dịch vụ kho bãi, vận chuyển và hỗ trợ kỹ thuật, phù hợp với các sản phẩm công nghiệp phức tạp."
+    },
+    {
+      "question": "Đại diện nhà sản xuất (MR) trong kênh phân phối công nghiệp có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là nhân viên chính thức của nhà sản xuất và sở hữu hàng hóa."
+        },
+        {
+          "label": "B",
+          "content": "Là người bán hàng độc lập, không sở hữu hàng hóa và được trả hoa hồng."
+        },
+        {
+          "label": "C",
+          "content": "Là nhà phân phối chuyên môn hóa với kho hàng lớn."
+        },
+        {
+          "label": "D",
+          "content": "Là người mua hàng đại diện cho khách hàng tổ chức."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Đại diện nhà sản xuất (MR) là người bán hàng độc lập, không sở hữu hàng hóa mà đại diện cho nhà sản xuất trên nguyên tắc hưởng hoa hồng. Họ thường đại diện cho nhiều nhà sản xuất và không có quyền định giá hay sở hữu sản phẩm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "89064415-e98d-4e67-8438-69f7cec8f716",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 517235,
+    "contextCharacters": 517235,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 517235
+      }
+    ],
+    "createdAt": "2026-12-28T20:58:25.606883Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

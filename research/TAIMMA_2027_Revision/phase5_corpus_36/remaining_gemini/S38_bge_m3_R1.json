@@ -1,0 +1,136 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nTrên cơ sở đó xác định số lƣợng lao động thừa thiếu, từ đó có kế hoạch tuyển dụng hoặc thực hiện các biện pháp nhằm cắt giảm nhân lực. 3.2. Quá trình kế hoạch hoá nguồn nhân lực Quá trình kế hoạch hóa nguồn nhân lực cần đƣợc thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lƣợc và chính sách kinh doanh của doanh nghiệp. Thông thƣờng, quá trình lập kế hoạch nhân lực đƣợc thực hiện theo các bƣớc sau đây: 1. Phân tích môi trƣờng và các\n\nkế hoạch, chƣơng trình quản trị nguồn nhân lực đã đề ra trong bƣớc 4 6. Kiểm tra đánh giá tình hình thực hiện Quá trình kế hoạch hóa nguồn nhân lực đƣợc thể hiện trong hình 3.1. Hình 3.1: Quá trình kế hoạch hóa nguồn nhân lực Phân tích môi trƣờng và các nhân tố ảnh hƣởng Dự báo khối lƣợng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "cb5cc55eefa6cc8528bd4ccba5488168911c6cf0f1e8911d84cb75bd7a423d89",
+  "passages": [
+    {
+      "id": 18,
+      "page": 50
+    },
+    {
+      "id": 20,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:24:01.324386+00:00",
+  "jobId": "315b2247-4cea-4018-94fc-cd1c221dc909",
+  "result": [
+    {
+      "question": "Trong quy trình kế hoạch hóa nguồn nhân lực, bước nào đóng vai trò quan trọng trong việc xác định các biện pháp như tuyển dụng thêm hoặc cắt giảm nhân sự?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phân tích môi trường và các nhân tố ảnh hưởng"
+        },
+        {
+          "label": "B",
+          "content": "Dự báo khối lượng công việc"
+        },
+        {
+          "label": "C",
+          "content": "Xác định số lượng lao động thừa thiếu"
+        },
+        {
+          "label": "D",
+          "content": "Kiểm tra, đánh giá tình hình thực hiện"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Dựa trên dữ liệu, việc xác định số lượng lao động thừa thiếu là cơ sở trực tiếp để doanh nghiệp lập kế hoạch tuyển dụng hoặc thực hiện các biện pháp cắt giảm nhân lực.",
+      "language": "VI"
+    },
+    {
+      "question": "Quá trình kế hoạch hóa nguồn nhân lực cần được thực hiện như thế nào để đảm bảo tính hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độc lập hoàn toàn với các chiến lược kinh doanh của doanh nghiệp"
+        },
+        {
+          "label": "B",
+          "content": "Trong mối liên hệ mật thiết với việc xây dựng và thực hiện các chiến lược, chính sách kinh doanh"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa trên các báo cáo tài chính hằng năm"
+        },
+        {
+          "label": "D",
+          "content": "Tập trung duy nhất vào công tác tuyển dụng nhân sự mới"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Theo học liệu, quá trình kế hoạch hóa nguồn nhân lực phải được thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lược, chính sách kinh doanh của doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Bước cuối cùng trong quy trình kế hoạch hóa nguồn nhân lực được đề cập trong tài liệu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dự báo khối lượng công việc"
+        },
+        {
+          "label": "B",
+          "content": "Phân tích môi trường và các nhân tố ảnh hưởng"
+        },
+        {
+          "label": "C",
+          "content": "Thực hiện các chính sách quản trị nguồn nhân lực"
+        },
+        {
+          "label": "D",
+          "content": "Kiểm tra, đánh giá tình hình thực hiện"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Dựa trên các bước được liệt kê trong tài liệu, bước sau cùng của quá trình kế hoạch hóa nguồn nhân lực là kiểm tra và đánh giá tình hình thực hiện kế hoạch đã đề ra.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "315b2247-4cea-4018-94fc-cd1c221dc909",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 575780,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:24:04.442594Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

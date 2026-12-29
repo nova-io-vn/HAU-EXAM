@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nÝ nghĩa lịch sử:"
+  },
+  "contextTokens": 31,
+  "contextSha256": "91978f688833b66324b206b809b3014963768d931ba27efa1c3aa290093adf46",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 4,
+      "paragraph": 83
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:37:49.762149+00:00",
+  "jobId": "1fe36afb-f1c3-4374-8ef9-bcd327c6207d",
+  "result": [
+    {
+      "question": "Cương lĩnh chính trị đầu tiên của Đảng (2/1930) có ý nghĩa như thế nào đối với sự phát triển của cách mạng Việt Nam?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là văn kiện đầu tiên vạch ra đường lối giải phóng dân tộc hoàn toàn."
+        },
+        {
+          "label": "B",
+          "content": "Là sự phản ánh quy luật khách quan của xã hội Việt Nam lúc bấy giờ."
+        },
+        {
+          "label": "C",
+          "content": "Là cơ sở để hợp nhất các tổ chức cộng sản trong cả nước."
+        },
+        {
+          "label": "D",
+          "content": "Là văn kiện xác định vai trò lãnh đạo duy nhất của giai cấp nông dân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên là bước ngoặt quan trọng vì nó định hướng đúng đắn con đường cách mạng dựa trên thực tiễn. Học liệu khẳng định: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội'. Điều này cho thấy Cương lĩnh không áp đặt chủ quan mà xuất phát từ thực tiễn khách quan của xã hội Việt Nam thời thuộc địa.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao nói Cương lĩnh chính trị đầu tiên của Đảng là văn kiện có tính khoa học và cách mạng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó đề cao quyền lợi của giai cấp công nhân lên trên hết."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó xác định nhiệm vụ duy nhất là đánh đổ thực dân Pháp."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó nhận diện đúng đắn bản chất và xu thế vận động của xã hội Việt Nam."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó được sự ủng hộ hoàn toàn từ Quốc tế Cộng sản ngay khi ra đời."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Tính khoa học của Cương lĩnh thể hiện ở chỗ nó nắm bắt được quy luật phát triển xã hội. Theo học liệu: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội'. Việc phản ánh đúng quy luật giúp Đảng đề ra chiến lược phù hợp với tình hình thực tế, đảm bảo sự thành công của cách mạng.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc Đảng có bản Cương lĩnh chính trị đầu tiên mang ý nghĩa lịch sử sâu sắc nào đối với công cuộc giải phóng dân tộc?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khẳng định sự chấm dứt hoàn toàn của các khuynh hướng tư sản."
+        },
+        {
+          "label": "B",
+          "content": "Trở thành ngọn cờ tập hợp và đoàn kết toàn thể dân tộc Việt Nam."
+        },
+        {
+          "label": "C",
+          "content": "Đánh dấu sự phát triển của xã hội Việt Nam theo con đường tư bản chủ nghĩa."
+        },
+        {
+          "label": "D",
+          "content": "Là văn kiện duy nhất quyết định sự ra đời của nước Việt Nam Dân chủ Cộng hòa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh là kim chỉ nam, tạo tiền đề cho sự đoàn kết. Học liệu nêu rõ: 'Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội'. Ý nghĩa lịch sử của việc nắm bắt quy luật này là giúp tập hợp lực lượng cách mạng một cách có tổ chức, dẫn dắt dân tộc đi đến thắng lợi cuối cùng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "1fe36afb-f1c3-4374-8ef9-bcd327c6207d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:37:49.820167Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

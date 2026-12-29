@@ -1,0 +1,51 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "attempt": 2,
+  "originalJobId": "789b47f2-4f00-4c22-b862-c083017fa90c",
+  "status": "FAILED",
+  "submittedAt": "2026-12-29T07:08:24.416006+00:00",
+  "jobId": "75685fcd-bcd3-43cd-98a3-e9bdbbf96c81",
+  "result": null,
+  "generationTrace": {
+    "jobId": "75685fcd-bcd3-43cd-98a3-e9bdbbf96c81",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 364510,
+    "contextCharacters": 364510,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 364510
+      }
+    ],
+    "createdAt": "2026-12-29T07:08:26.032672Z"
+  },
+  "errorCode": "PROVIDER_FAILURE",
+  "actualModel": "gemini-3.1-flash-lite"
+}

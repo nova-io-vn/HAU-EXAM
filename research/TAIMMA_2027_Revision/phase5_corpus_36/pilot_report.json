@@ -1,0 +1,136 @@
+{
+  "requested": 45,
+  "statuses": {
+    "COMPLETED": 15
+  },
+  "returned": 45,
+  "methods": {
+    "BM25_K1_1_2_B_0_75_V1": 3,
+    "TFIDF_FACET_COVERAGE_V1": 3,
+    "FULL_DOCUMENT": 3,
+    "NONE": 3,
+    "LOCAL_HASH_COSINE_V1": 3
+  },
+  "byCondition": [
+    {
+      "source": 24,
+      "mode": "BM25_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 3769
+    },
+    {
+      "source": 24,
+      "mode": "COVERAGE_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 2065
+    },
+    {
+      "source": 24,
+      "mode": "FULL_DOCUMENT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 149998
+    },
+    {
+      "source": 24,
+      "mode": "NO_CONTEXT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 0
+    },
+    {
+      "source": 24,
+      "mode": "RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 3343
+    },
+    {
+      "source": 33,
+      "mode": "BM25_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 4429
+    },
+    {
+      "source": 33,
+      "mode": "COVERAGE_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 2239
+    },
+    {
+      "source": 33,
+      "mode": "FULL_DOCUMENT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 364510
+    },
+    {
+      "source": 33,
+      "mode": "NO_CONTEXT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 0
+    },
+    {
+      "source": 33,
+      "mode": "RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 4496
+    },
+    {
+      "source": 36,
+      "mode": "BM25_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 4778
+    },
+    {
+      "source": 36,
+      "mode": "COVERAGE_RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 4805
+    },
+    {
+      "source": 36,
+      "mode": "FULL_DOCUMENT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 373626
+    },
+    {
+      "source": 36,
+      "mode": "NO_CONTEXT",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 0
+    },
+    {
+      "source": 36,
+      "mode": "RAG",
+      "status": "COMPLETED",
+      "model": "gpt-4.1-mini",
+      "returned": 3,
+      "contextCharacters": 4718
+    }
+  ]
+}

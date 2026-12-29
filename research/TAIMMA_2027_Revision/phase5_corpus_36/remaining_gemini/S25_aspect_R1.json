@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "aspect",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R "
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bef602358c5d63674b063e6ba2ca46f721cbb168d6adbd62862da01fbc00e6f",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 7,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:48:04.110497+00:00",
+  "jobId": "56e1e05f-1aa6-49cc-8525-882c4ca6acad",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (Op-Amp) lý tưởng, hệ số khuếch đại điện áp (K) được xác định bởi công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = R_ht / R_1"
+        },
+        {
+          "label": "B",
+          "content": "K = - (R_ht / R_1)"
+        },
+        {
+          "label": "C",
+          "content": "K = R_1 / R_ht"
+        },
+        {
+          "label": "D",
+          "content": "K = - (R_1 / R_ht)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa trên phương trình nút tại điểm N (đảo) của mạch khuếch đại đảo: I1 + Iht = 0, suy ra (U_v / R1) + (U_r / R_ht) = 0. Từ đó, hệ số khuếch đại K = U_r / U_v = - (R_ht / R_1).",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ số nén đồng pha (G) được định nghĩa như thế nào trong bộ khuếch đại thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G = K_dp / K"
+        },
+        {
+          "label": "B",
+          "content": "G = K * K_dp"
+        },
+        {
+          "label": "C",
+          "content": "G = K / K_dp"
+        },
+        {
+          "label": "D",
+          "content": "G = 1 / (K * K_dp)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo tài liệu, hệ số nén đồng pha được tính bằng tỉ số giữa hệ số khuếch đại điện áp (K) và hệ số khuếch đại đồng pha (K_dp). Công thức là G = K / K_dp.",
+      "language": "VI"
+    },
+    {
+      "question": "Giá trị của hệ số nén đồng pha (G) trong bộ khuếch đại thuật toán thực tế thường nằm trong khoảng nào để đảm bảo tính gần lý tưởng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "10 đến 100"
+        },
+        {
+          "label": "B",
+          "content": "10^1 đến 10^2"
+        },
+        {
+          "label": "C",
+          "content": "10^3 đến 10^5"
+        },
+        {
+          "label": "D",
+          "content": "10^6 đến 10^8"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo học liệu, giá trị hệ số nén đồng pha G càng lớn thì bộ khuếch đại thuật toán càng gần với lý tưởng, giá trị thông thường nằm trong khoảng từ 10^3 đến 10^5.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "56e1e05f-1aa6-49cc-8525-882c4ca6acad",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:48:05.659143Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

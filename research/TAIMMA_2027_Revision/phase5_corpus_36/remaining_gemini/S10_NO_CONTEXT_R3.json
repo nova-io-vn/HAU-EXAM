@@ -1,0 +1,121 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:23:44.486794+00:00",
+  "jobId": "70dbbf56-8397-45fe-82a5-d1ce9c7d557c",
+  "result": [
+    {
+      "question": "Việc ứng dụng công nghệ thông tin (CNTT) vào quản lý chuỗi cung ứng mang lại lợi ích trực tiếp nào đối với năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Làm tăng số lượng nhân viên hành chính trong doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Giảm thời gian chờ đợi và tối ưu hóa chi phí vận hành."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn vai trò của con người trong sản xuất."
+        },
+        {
+          "label": "D",
+          "content": "Tăng giá thành sản phẩm để bù đắp chi phí đầu tư công nghệ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Ứng dụng CNTT trong chuỗi cung ứng giúp dữ liệu được cập nhật theo thời gian thực, giúp doanh nghiệp quản lý tồn kho hiệu quả, giảm lãng phí thời gian và nguồn lực, từ đó trực tiếp nâng cao năng suất kinh tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Cơ chế chính mà chuyển đổi số tác động đến năng suất lao động trong các doanh nghiệp hiện nay là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng áp lực làm việc cho nhân viên."
+        },
+        {
+          "label": "B",
+          "content": "Tự động hóa các quy trình lặp lại, cho phép nhân viên tập trung vào các nhiệm vụ sáng tạo."
+        },
+        {
+          "label": "C",
+          "content": "Giới hạn sự tương tác giữa các bộ phận trong công ty."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ tập trung vào việc thay thế hoàn toàn máy móc cũ bằng máy móc mới."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Chuyển đổi số giúp giải phóng con người khỏi các tác vụ tay chân, lặp đi lặp lại nhờ tự động hóa, giúp tối ưu hóa hiệu suất làm việc và tạo ra nhiều giá trị gia tăng hơn cho doanh nghiệp.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong nền kinh tế số, tại sao việc đầu tư vào hạ tầng CNTT lại được xem là động lực thúc đẩy tăng trưởng năng suất quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó tạo ra thêm việc làm trong lĩnh vực phần cứng."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó giúp tăng tốc độ lưu chuyển thông tin, kết nối thị trường và giảm chi phí giao dịch."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó làm giảm nhu cầu về đào tạo kỹ năng cho nguồn nhân lực."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó đảm bảo mọi doanh nghiệp đều có lợi nhuận bằng nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Hạ tầng CNTT phát triển giúp luồng thông tin thông suốt, kết nối cung - cầu hiệu quả hơn và giảm thiểu các chi phí giao dịch trung gian, đây là nền tảng cốt lõi để nâng cao năng suất tổng thể của một quốc gia.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "70dbbf56-8397-45fe-82a5-d1ce9c7d557c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:23:44.611032Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

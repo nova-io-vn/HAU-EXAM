@@ -34,7 +34,7 @@ class AiJobProcessorTest {
     void setUp() {
         job = AiJob.pending(UUID.randomUUID(), UUID.randomUUID(), null,
                 JobType.QUESTION_GENERATION, "{}", Instant.now());
-        when(jobs.findById(job.id())).thenReturn(Optional.of(job));
+        when(jobs.lockForWorker(job.id())).thenReturn(Optional.of(job));
         when(jobs.save(any())).thenAnswer(invocation -> invocation.getArgument(0));
         when(runtime.current()).thenReturn(new AiRuntimeMetadataPort.RuntimeMetadata("GEMINI", "test-model"));
         service = new AiJobProcessor(jobs, docs, storage, extractor, provider, results, inbox, events,

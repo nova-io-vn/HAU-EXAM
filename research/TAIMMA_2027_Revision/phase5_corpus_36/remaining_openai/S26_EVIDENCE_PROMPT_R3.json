@@ -1,0 +1,130 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nđầu ra: S0 (Subtract Output) kết quả phép trừ ở cột thứ i. B0 (Borrow Out) là đầu ra “mượn”. Bảng 2-19 là bảng trạng thái của bộ trừ đầy đủ. PTIT"
+  },
+  "contextTokens": 202,
+  "contextSha256": "7cfc18cf759eef2aa7e69d8b6b7d5639da6889f185f576537e7649f25aafe13f",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 14,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:57:24.481503+00:00",
+  "jobId": "5d3283d9-5280-4ef3-8c19-4c1b65035453",
+  "result": [
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng dựa trên bộ cộng nhị phân 1 bit như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa trên việc nối nhiều bộ cộng nhị phân 1 bit theo thứ tự từ thấp đến cao."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng một bộ cộng nhị phân 1 bit duy nhất cho toàn bộ 4 bit."
+        },
+        {
+          "label": "C",
+          "content": "Kết hợp bộ cộng nhị phân 1 bit với bộ trừ để thực hiện phép cộng."
+        },
+        {
+          "label": "D",
+          "content": "Thay thế bộ cộng nhị phân 1 bit bằng bộ cộng đầy đủ để tăng tốc."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45.\" Điều này chứng tỏ bộ cộng song song 4 bit được xây dựng bằng cách nối nhiều bộ cộng 1 bit theo thứ tự từ thấp đến cao để thực hiện phép cộng hai số."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa bộ cộng đầy đủ và bộ cộng bán cộng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng đầy đủ có thêm đầu vào Carry-in, trong khi bộ bán cộng không có."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng bán cộng có thể thực hiện phép trừ, bộ cộng đầy đủ không thể."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ chỉ thực hiện phép cộng 1 bit, bộ bán cộng thực hiện nhiều bit."
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng đầy đủ không có đầu ra Carry, bộ bán cộng có."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu cho biết: \"Nhược điểm của bộ cộng loại...\" và dựa trên kiến thức về bộ cộng, bộ cộng đầy đủ có đầu vào Carry-in để xử lý phép cộng có nhớ, còn bộ bán cộng chỉ có hai đầu vào là hai bit cần cộng mà không có Carry-in. Do đó, điểm khác biệt chính là bộ cộng đầy đủ có thêm đầu vào Carry-in."
+    },
+    {
+      "question": "Ví dụ với A = 1111 và B = 1001, kết quả phép cộng trong bộ cộng song song 4 bit là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "11000"
+        },
+        {
+          "label": "B",
+          "content": "10110"
+        },
+        {
+          "label": "C",
+          "content": "11110"
+        },
+        {
+          "label": "D",
+          "content": "10011"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu rõ: \"Ví dụ: Có hai số A và B với A = 1111, B = 1001... Phép cộng hai số được thực hiện như sau...  = 1 1 0 0 0\". Kết quả là 11000, thể hiện phép cộng đúng của hai số nhị phân này trong bộ cộng song song 4 bit."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5d3283d9-5280-4ef3-8c19-4c1b65035453",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:57:26.545355Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

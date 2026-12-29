@@ -1,0 +1,136 @@
+{
+  "source": 32,
+  "sourceSha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+    "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+    "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n22 biểu diễn 3 lớp bảo mật ứng dụng web: Lớp bảo mật mạng (Network), Lớp bảo mật máy chủ (Host) và Lớp bảo mật ứng dụng (Application). Trong đó, lớp bảo mật mạng thực hiện bảo vệ ở vòng ngoài, lớp bảo mật máy chủ thực hiện bảo vệ nền tảng và lớp bảo mật ứng dụng thực hiện bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập. Hình 1.11. Các lớp bảo mật ứng dụng web 1.2.2. Các lớp bảo mật ứng dụng web Lớp bảo mật mạng đảm bảo cung cấp hạ tầng mạng an\n\n23 Lớp bảo mật máy chủ (Host) có nhiệm vụ đảm bảo an toàn cho các thành phần nền tảng trong hệ thống, nhƣ minh họa trên Hình 1.12. Cụ thể, lớp bảo mật máy chủ bao gồm: - Bảo mật hệ điều hành - Bảo mật cơ sở dữ liệu - Bảo mật các phần mềm, dịch vụ trong hệ thống. Lớp bảo mật ứng dụng có trách nhiệm đảm bảo an toàn cho ngƣời dùng và dữ liệu của ngƣời dùng lƣu trong hệ thống ứng dụng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "01412ff4f971f32e53e82c2dbae5d9d896c68c0a97a6e046d4833f31ee0d236d",
+  "passages": [
+    {
+      "id": 4,
+      "page": 23
+    },
+    {
+      "id": 6,
+      "page": 24
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:13:54.175398+00:00",
+  "jobId": "9f7342f1-6955-4b83-a7c6-1a1747b8cb40",
+  "result": [
+    {
+      "question": "Trong mô hình ba lớp bảo mật ứng dụng web, lớp bảo mật máy chủ (Host) chịu trách nhiệm chính cho nhiệm vụ nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bảo vệ hạ tầng mạng ở vòng ngoài."
+        },
+        {
+          "label": "B",
+          "content": "Bảo vệ các thành phần nền tảng của hệ thống bao gồm hệ điều hành, cơ sở dữ liệu và các dịch vụ."
+        },
+        {
+          "label": "C",
+          "content": "Quản lý quyền truy cập trực tiếp của người dùng cuối vào dữ liệu."
+        },
+        {
+          "label": "D",
+          "content": "Kiểm soát lưu lượng mạng giữa các máy chủ trong hệ thống."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Theo tài liệu, lớp bảo mật máy chủ (Host) có nhiệm vụ đảm bảo an toàn cho các thành phần nền tảng, cụ thể bao gồm bảo mật hệ điều hành, cơ sở dữ liệu và các phần mềm, dịch vụ trong hệ thống.",
+      "language": "VI"
+    },
+    {
+      "question": "Trách nhiệm trọng tâm của lớp bảo mật ứng dụng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đảm bảo an toàn cho hạ tầng mạng truyền dẫn."
+        },
+        {
+          "label": "B",
+          "content": "Tối ưu hóa hiệu suất của hệ điều hành."
+        },
+        {
+          "label": "C",
+          "content": "Đảm bảo an toàn cho người dùng và dữ liệu của người dùng lưu trong hệ thống ứng dụng."
+        },
+        {
+          "label": "D",
+          "content": "Cài đặt các bản vá lỗi cho phần mềm máy chủ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Lớp bảo mật ứng dụng tập trung vào việc bảo vệ dữ liệu thông qua kiểm soát quyền truy nhập và đảm bảo an toàn cho người dùng cũng như dữ liệu của họ trong hệ thống.",
+      "language": "VI"
+    },
+    {
+      "question": "Thành phần nào sau đây KHÔNG thuộc phạm vi bảo vệ của lớp bảo mật máy chủ (Host)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ điều hành."
+        },
+        {
+          "label": "B",
+          "content": "Cơ sở dữ liệu."
+        },
+        {
+          "label": "C",
+          "content": "Các dịch vụ trong hệ thống."
+        },
+        {
+          "label": "D",
+          "content": "Hạ tầng mạng vòng ngoài."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216",
+      "explanation": "Hạ tầng mạng vòng ngoài thuộc về phạm vi của 'Lớp bảo mật mạng'. Lớp bảo mật máy chủ chỉ tập trung vào hệ điều hành, cơ sở dữ liệu và các phần mềm, dịch vụ trên máy chủ đó.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "9f7342f1-6955-4b83-a7c6-1a1747b8cb40",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 303003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:13:55.455434Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

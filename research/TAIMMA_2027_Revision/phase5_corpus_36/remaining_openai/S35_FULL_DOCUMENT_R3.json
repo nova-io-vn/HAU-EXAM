@@ -1,0 +1,122 @@
+{
+  "source": 35,
+  "sourceSha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+    "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+    "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:24:44.230964+00:00",
+  "jobId": "49200cf7-4ac9-437e-bd28-74f0aeb7a602",
+  "result": [
+    {
+      "question": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển dựa trên tiêu chí nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa trên loại công cụ tài chính được giao dịch trên thị trường."
+        },
+        {
+          "label": "B",
+          "content": "Dựa trên thời hạn đáo hạn của các khoản vốn lưu chuyển trên thị trường tài chính."
+        },
+        {
+          "label": "C",
+          "content": "Dựa trên quy mô vốn lưu chuyển trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Dựa trên chủ thể tham gia thị trường tài chính."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo chương 2, thị trường tài chính được phân loại theo kỳ hạn vốn lưu chuyển dựa trên thời hạn đáo hạn của các khoản vốn: thị trường tiền tệ là thị trường vốn ngắn hạn (dưới 1 năm), còn thị trường vốn là thị trường vốn trung và dài hạn (trên 1 năm)."
+    },
+    {
+      "question": "Đặc điểm nào sau đây KHÔNG đúng với thị trường tiền tệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường tiền tệ giao dịch các chứng khoán nợ có thời hạn đáo hạn từ một năm trở xuống."
+        },
+        {
+          "label": "B",
+          "content": "Thị trường tiền tệ chủ yếu phục vụ nhu cầu vốn ngắn hạn của các chủ thể kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Thị trường tiền tệ giao dịch chủ yếu các chứng khoán vốn (equity securities)."
+        },
+        {
+          "label": "D",
+          "content": "Thị trường tiền tệ có tính thanh khoản cao và độ rủi ro thấp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường tiền tệ chỉ giao dịch các chứng khoán nợ ngắn hạn, không giao dịch chứng khoán vốn. Chứng khoán vốn được giao dịch trên thị trường vốn, nơi chuyên lưu chuyển vốn trung và dài hạn."
+    },
+    {
+      "question": "Thị trường vốn khác thị trường tiền tệ ở điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thị trường vốn giao dịch các chứng khoán nợ có thời hạn dưới một năm."
+        },
+        {
+          "label": "B",
+          "content": "Thị trường vốn chuyên lưu chuyển các khoản vốn trung và dài hạn và các chứng khoán vốn."
+        },
+        {
+          "label": "C",
+          "content": "Thị trường vốn có độ thanh khoản cao hơn thị trường tiền tệ."
+        },
+        {
+          "label": "D",
+          "content": "Thị trường vốn chỉ dành cho các nhà đầu tư cá nhân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thị trường vốn là nơi giao dịch các chứng khoán nợ dài hạn và chứng khoán vốn (cổ phiếu), chuyên phục vụ nhu cầu vốn đầu tư trung và dài hạn, khác với thị trường tiền tệ chuyên giao dịch các công cụ nợ ngắn hạn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "49200cf7-4ac9-437e-bd28-74f0aeb7a602",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 609967,
+    "contextCharacters": 609967,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 609967
+      }
+    ],
+    "createdAt": "2026-12-28T21:24:55.918188Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

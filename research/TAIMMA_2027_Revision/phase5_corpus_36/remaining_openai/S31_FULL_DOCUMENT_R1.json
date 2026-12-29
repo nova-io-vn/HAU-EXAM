@@ -1,0 +1,122 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:36:18.255991+00:00",
+  "jobId": "b07897a3-1a9f-4bd7-826e-7e4dde86fb02",
+  "result": [
+    {
+      "question": "Khối lượng vận động và cường độ vận động khác nhau như thế nào trong giáo dục thể chất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là tổng số lần vận động, còn cường độ vận động là mức độ căng thẳng chức năng tại một thời điểm."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động là mức độ căng thẳng chức năng tại một thời điểm, còn cường độ vận động là tổng số lần vận động."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động đều là tổng số lần vận động nhưng đo bằng cách khác nhau."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động là mức độ biến đổi sinh lý trong cơ thể, còn cường độ vận động là thời gian vận động."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động được hiểu là tổng số lần vận động hoặc tổng thời gian vận động, phản ánh lượng vận động bên ngoài. Cường độ vận động là mức độ căng thẳng chức năng, mức độ tác động sinh lý sinh hóa tại một thời điểm cụ thể, phản ánh lượng vận động bên trong."
+    },
+    {
+      "question": "Trong quá trình tập luyện, mối quan hệ giữa khối lượng vận động và cường độ vận động được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động và cường độ vận động luôn tăng đồng thời."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động và cường độ vận động có mối quan hệ tỷ lệ nghịch, khi cường độ tăng thì khối lượng giảm."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động không liên quan đến nhau."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động và cường độ vận động luôn bằng nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động và cường độ vận động có mối quan hệ tỷ lệ nghịch: khi cường độ vận động cao thì khối lượng vận động (thời gian hoặc số lần vận động) phải giảm để cơ thể không bị quá tải, ngược lại khi cường độ thấp thì khối lượng có thể tăng."
+    },
+    {
+      "question": "Tại sao trong giáo dục thể chất cần phải điều chỉnh hợp lý giữa khối lượng và cường độ vận động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo lượng vận động bên ngoài luôn lớn hơn lượng vận động bên trong."
+        },
+        {
+          "label": "B",
+          "content": "Để tránh mệt mỏi quá mức và đạt hiệu quả tập luyện tối ưu."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng cường sức mạnh cơ bắp mà không cần nghỉ ngơi."
+        },
+        {
+          "label": "D",
+          "content": "Để giảm thời gian tập luyện xuống mức thấp nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc điều chỉnh hợp lý giữa khối lượng và cường độ vận động giúp tránh tình trạng mệt mỏi quá mức, đảm bảo quá trình hồi phục và thích nghi của cơ thể, từ đó nâng cao hiệu quả tập luyện và phòng tránh chấn thương."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b07897a3-1a9f-4bd7-826e-7e4dde86fb02",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 211389,
+    "contextCharacters": 211389,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 211389
+      }
+    ],
+    "createdAt": "2026-12-28T19:37:05.611748Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

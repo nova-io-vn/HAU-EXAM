@@ -1,0 +1,121 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:18:20.822991+00:00",
+  "jobId": "0fd8dcaf-8154-4ca9-b464-895556ce5467",
+  "result": [
+    {
+      "question": "Độ phức tạp thời gian của thuật toán tìm kiếm tuyến tính (linear search) trong trường hợp xấu nhất là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(1)"
+        },
+        {
+          "label": "B",
+          "content": "O(log n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n)"
+        },
+        {
+          "label": "D",
+          "content": "O(n^2)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Trong tìm kiếm tuyến tính, thuật toán phải duyệt qua từng phần tử của danh sách. Trong trường hợp xấu nhất (phần tử cần tìm nằm ở cuối hoặc không có trong danh sách), thuật toán cần thực hiện n bước, do đó độ phức tạp là O(n).",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một thuật toán có hàm số bước thực hiện là f(n) = 3n^2 + 5n + 2, thì độ phức tạp thời gian theo ký hiệu O lớn là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n^2)"
+        },
+        {
+          "label": "C",
+          "content": "O(5n)"
+        },
+        {
+          "label": "D",
+          "content": "O(n^3)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Khi xác định ký hiệu O lớn, chúng ta chỉ quan tâm đến số hạng có tốc độ tăng trưởng nhanh nhất khi n tiến đến vô cùng và bỏ qua các hệ số hằng số. Ở đây, n^2 là số hạng bậc cao nhất, nên độ phức tạp là O(n^2).",
+      "language": "VI"
+    },
+    {
+      "question": "Phát biểu nào sau đây là đúng về ký hiệu O lớn (Big O notation)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O lớn mô tả thời gian chạy tốt nhất của thuật toán."
+        },
+        {
+          "label": "B",
+          "content": "O lớn mô tả không gian bộ nhớ tối thiểu cần thiết."
+        },
+        {
+          "label": "C",
+          "content": "O lớn cung cấp một giới hạn trên tiệm cận cho thời gian chạy của thuật toán."
+        },
+        {
+          "label": "D",
+          "content": "O lớn luôn biểu diễn chính xác số lượng phép tính thực tế của máy tính."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Ký hiệu O lớn (Big O) được sử dụng trong phân tích thuật toán để mô tả giới hạn trên (upper bound) của thời gian chạy hoặc không gian bộ nhớ của thuật toán khi kích thước đầu vào tăng lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0fd8dcaf-8154-4ca9-b464-895556ce5467",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:21:31.096995Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

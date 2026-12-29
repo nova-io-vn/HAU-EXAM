@@ -1,0 +1,121 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:52:22.583861+00:00",
+  "jobId": "26f3f5c9-17ed-441e-979b-2c918f32c30b",
+  "result": [
+    {
+      "question": "Khi tăng chiều dài cửa sổ (window length) trong phân tích phổ tiếng nói, điều gì sẽ xảy ra đối với độ phân giải trên trục thời gian và tần số?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phân giải thời gian tăng, độ phân giải tần số giảm."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải thời gian giảm, độ phân giải tần số tăng."
+        },
+        {
+          "label": "C",
+          "content": "Cả độ phân giải thời gian và tần số đều tăng."
+        },
+        {
+          "label": "D",
+          "content": "Cả độ phân giải thời gian và tần số đều giảm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Theo nguyên lý bất định trong xử lý tín hiệu, việc tăng chiều dài cửa sổ cho phép thu thập nhiều mẫu hơn, giúp cải thiện độ phân giải tần số (băng thông hẹp hơn) nhưng làm giảm khả năng xác định chính xác thời điểm xảy ra sự kiện trong tín hiệu (giảm độ phân giải thời gian).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong lược đồ phổ (spectrogram), nếu sử dụng cửa sổ quá ngắn, hiện tượng nào sau đây thường xuất hiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các thành phần tần số bị nhòe (smearing)."
+        },
+        {
+          "label": "B",
+          "content": "Độ phân giải tần số rất cao, nhưng khó quan sát các thay đổi nhanh."
+        },
+        {
+          "label": "C",
+          "content": "Độ phân giải thời gian cao nhưng độ phân giải tần số thấp, gây khó khăn trong việc phân biệt các thanh âm (formants)."
+        },
+        {
+          "label": "D",
+          "content": "Tín hiệu bị méo dạng hoàn toàn do lỗi tính toán FFT."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Cửa sổ ngắn giúp theo dõi tốt các thay đổi nhanh của tín hiệu (độ phân giải thời gian cao), tuy nhiên do số lượng mẫu ít, khả năng tách biệt các dải tần số bị hạn chế (độ phân giải tần số thấp), khiến các thanh âm (formants) bị mờ nhạt.",
+      "language": "VI"
+    },
+    {
+      "question": "Việc lựa chọn độ dài cửa sổ phù hợp trong phân tích tiếng nói nhằm mục đích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để làm cho phổ âm thanh luôn phẳng trên toàn dải tần."
+        },
+        {
+          "label": "B",
+          "content": "Để cân bằng giữa sự đánh đổi độ phân giải thời gian và độ phân giải tần số (trade-off)."
+        },
+        {
+          "label": "C",
+          "content": "Để loại bỏ hoàn toàn nhiễu nền trong tín hiệu."
+        },
+        {
+          "label": "D",
+          "content": "Để tăng tốc độ tính toán của thuật toán Fourier nhanh (FFT)."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Không có độ dài cửa sổ tối ưu cho mọi trường hợp. Mục tiêu chính là tìm sự cân bằng (trade-off) phù hợp: nếu cần phân tích pitch (cần độ phân giải tần số cao) hay phân tích chuyển tiếp âm tiết (cần độ phân giải thời gian cao) để chọn độ dài cửa sổ thích hợp.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "26f3f5c9-17ed-441e-979b-2c918f32c30b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:52:22.704161Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

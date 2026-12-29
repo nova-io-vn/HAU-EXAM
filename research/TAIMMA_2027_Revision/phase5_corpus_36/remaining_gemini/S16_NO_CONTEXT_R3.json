@@ -1,0 +1,121 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:53:08.029215+00:00",
+  "jobId": "b545d274-3700-400e-b2f0-b0222c9490bd",
+  "result": [
+    {
+      "question": "Trong kênh phân phối trực tiếp, nhà sản xuất thực hiện hoạt động nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bán hàng thông qua các đại lý bán lẻ"
+        },
+        {
+          "label": "B",
+          "content": "Bán hàng trực tiếp đến người tiêu dùng cuối cùng"
+        },
+        {
+          "label": "C",
+          "content": "Thông qua các nhà bán buôn để tiếp cận thị trường"
+        },
+        {
+          "label": "D",
+          "content": "Sử dụng môi giới trung gian để tìm kiếm khách hàng"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh phân phối trực tiếp là kênh không có sự tham gia của các trung gian thương mại, trong đó nhà sản xuất bán hàng trực tiếp cho người tiêu dùng cuối cùng.",
+      "language": "VI"
+    },
+    {
+      "question": "Ưu điểm chính của việc sử dụng trung gian trong kênh phân phối là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất kiểm soát hoàn toàn giá bán lẻ"
+        },
+        {
+          "label": "B",
+          "content": "Tăng tối đa biên lợi nhuận trên mỗi đơn vị sản phẩm"
+        },
+        {
+          "label": "C",
+          "content": "Tăng hiệu quả tiếp cận thị trường và giảm bớt gánh nặng quản lý cho nhà sản xuất"
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các rủi ro về tồn kho của nhà sản xuất"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Trung gian phân phối giúp nhà sản xuất tiếp cận thị trường rộng lớn hơn, chuyên môn hóa các dịch vụ logistics và giảm bớt các đầu mối giao dịch phức tạp.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nào một doanh nghiệp nên cân nhắc lựa chọn kênh phân phối trực tiếp thay vì kênh gián tiếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi sản phẩm là hàng hóa thông dụng, giá trị thấp và bán đại trà"
+        },
+        {
+          "label": "B",
+          "content": "Khi doanh nghiệp muốn mở rộng thị trường ra toàn quốc trong thời gian ngắn"
+        },
+        {
+          "label": "C",
+          "content": "Khi sản phẩm cần sự tư vấn kỹ thuật chuyên sâu và cần duy trì mối quan hệ chặt chẽ với khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Khi chi phí vận hành hệ thống phân phối của doanh nghiệp quá cao"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+      "explanation": "Kênh trực tiếp thường được ưu tiên khi sản phẩm có tính kỹ thuật cao, cần dịch vụ hỗ trợ đặc thù hoặc khi doanh nghiệp muốn kiểm soát tối đa hình ảnh thương hiệu và trải nghiệm khách hàng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b545d274-3700-400e-b2f0-b0222c9490bd",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:53:08.196207Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

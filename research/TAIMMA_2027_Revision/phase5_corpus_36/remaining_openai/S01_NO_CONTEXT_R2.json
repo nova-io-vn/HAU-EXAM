@@ -1,0 +1,115 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:43:04.764014+00:00",
+  "jobId": "39a9aaa6-88cc-45e5-ab5a-2257d59bf00b",
+  "result": [
+    {
+      "question": "Chiều dài cửa sổ ảnh hưởng như thế nào đến độ phân giải tần số trong lược đồ phổ tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải tần số càng cao."
+        },
+        {
+          "label": "B",
+          "content": "Chiều dài cửa sổ càng dài thì độ phân giải tần số càng thấp."
+        },
+        {
+          "label": "C",
+          "content": "Chiều dài cửa sổ không ảnh hưởng đến độ phân giải tần số."
+        },
+        {
+          "label": "D",
+          "content": "Chiều dài cửa sổ chỉ ảnh hưởng đến biên độ phổ, không ảnh hưởng đến tần số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi chiều dài cửa sổ tăng, cửa sổ chứa nhiều mẫu hơn, giúp phân giải tần số tốt hơn do độ phân giải tần số tỷ lệ nghịch với chiều dài cửa sổ."
+    },
+    {
+      "question": "Nếu chọn cửa sổ quá ngắn trong phân tích phổ tiếng nói, điều gì sẽ xảy ra với lược đồ phổ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lược đồ phổ sẽ có độ phân giải tần số cao và độ phân giải thời gian thấp."
+        },
+        {
+          "label": "B",
+          "content": "Lược đồ phổ sẽ có độ phân giải thời gian cao nhưng độ phân giải tần số thấp."
+        },
+        {
+          "label": "C",
+          "content": "Lược đồ phổ sẽ không bị ảnh hưởng về độ phân giải."
+        },
+        {
+          "label": "D",
+          "content": "Lược đồ phổ sẽ có cả độ phân giải tần số và thời gian cao."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cửa sổ ngắn giúp tăng độ phân giải thời gian nhưng làm giảm độ phân giải tần số, dẫn đến phổ bị mờ về mặt tần số."
+    },
+    {
+      "question": "Tại sao cần cân bằng chiều dài cửa sổ khi phân tích lược đồ phổ tiếng nói?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để đảm bảo phổ có độ phân giải tần số và thời gian phù hợp với mục đích phân tích."
+        },
+        {
+          "label": "B",
+          "content": "Để giảm thiểu nhiễu trong tín hiệu đầu vào."
+        },
+        {
+          "label": "C",
+          "content": "Để tăng cường biên độ tín hiệu trong phổ."
+        },
+        {
+          "label": "D",
+          "content": "Để loại bỏ hoàn toàn các thành phần tạp âm."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chiều dài cửa sổ ảnh hưởng đến độ phân giải tần số và thời gian, do đó cần lựa chọn phù hợp để phân tích chính xác đặc trưng của tín hiệu tiếng nói."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "39a9aaa6-88cc-45e5-ab5a-2257d59bf00b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:44:31.154749Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

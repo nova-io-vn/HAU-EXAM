@@ -1,0 +1,115 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:47:42.059025+00:00",
+  "jobId": "a040b751-4e21-439c-98b0-b38a8c7c5fab",
+  "result": [
+    {
+      "question": "Ứng dụng công nghệ thông tin có ảnh hưởng như thế nào đến năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp tăng năng suất thông qua tự động hóa và cải tiến quy trình sản xuất."
+        },
+        {
+          "label": "B",
+          "content": "Làm giảm năng suất do chi phí đầu tư cao và khó áp dụng."
+        },
+        {
+          "label": "C",
+          "content": "Không ảnh hưởng đến năng suất kinh tế vì chỉ là công cụ hỗ trợ."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ giúp tăng năng suất trong ngành công nghệ thông tin mà thôi."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng công nghệ thông tin giúp tự động hóa các công đoạn sản xuất, cải tiến quy trình làm việc, từ đó nâng cao năng suất lao động và hiệu quả kinh tế."
+    },
+    {
+      "question": "Yếu tố nào sau đây là nguyên nhân chính khiến ứng dụng công nghệ thông tin nâng cao năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng cường khả năng lưu trữ và xử lý thông tin nhanh chóng."
+        },
+        {
+          "label": "B",
+          "content": "Giảm số lượng lao động cần thiết trong mọi ngành nghề."
+        },
+        {
+          "label": "C",
+          "content": "Giảm chi phí nguyên vật liệu đầu vào."
+        },
+        {
+          "label": "D",
+          "content": "Tăng giá bán sản phẩm trên thị trường."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Công nghệ thông tin giúp xử lý và truyền tải thông tin nhanh, chính xác, hỗ trợ ra quyết định kịp thời và hiệu quả, từ đó nâng cao năng suất kinh tế."
+    },
+    {
+      "question": "Trong bối cảnh ứng dụng công nghệ thông tin, doanh nghiệp cần làm gì để tối ưu hóa năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu tư vào đào tạo nhân lực và đổi mới công nghệ phù hợp."
+        },
+        {
+          "label": "B",
+          "content": "Giảm chi phí nhân công bằng cách sa thải nhiều lao động."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung vào quảng cáo mà không cần cải tiến sản phẩm."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ sử dụng công nghệ thông tin trong bộ phận kế toán."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Để tận dụng hiệu quả công nghệ thông tin, doanh nghiệp cần đầu tư đào tạo nhân lực và áp dụng công nghệ phù hợp nhằm nâng cao năng suất và chất lượng sản phẩm."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a040b751-4e21-439c-98b0-b38a8c7c5fab",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:48:31.558311Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

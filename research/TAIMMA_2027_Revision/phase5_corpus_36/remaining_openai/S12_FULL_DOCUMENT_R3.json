@@ -1,0 +1,122 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:50:42.081642+00:00",
+  "jobId": "a5f4e6e0-5b7c-41ff-a8d7-d94f2d88de9d",
+  "result": [
+    {
+      "question": "Theo nội dung bài giảng, bước đầu tiên trong việc lựa chọn ý tưởng kinh doanh là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Liệt kê các ý tưởng kinh doanh theo mức độ quan tâm"
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá các ý tưởng kinh doanh theo tiêu chí đã cho"
+        },
+        {
+          "label": "C",
+          "content": "Lập kế hoạch tài chính cho từng ý tưởng"
+        },
+        {
+          "label": "D",
+          "content": "Tìm kiếm nguồn vốn cho ý tưởng kinh doanh"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Bước đầu tiên trong quy trình lựa chọn ý tưởng kinh doanh là liệt kê các ý tưởng theo mức độ quan tâm của người khởi sự, sắp xếp chúng theo thứ tự ưu tiên để có cơ sở đánh giá và lựa chọn tiếp theo."
+    },
+    {
+      "question": "Tiêu chí nào sau đây KHÔNG phải là tiêu chí đánh giá ý tưởng kinh doanh trong Bảng 1.4?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính hấp dẫn và giá trị với khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Khả năng thâm nhập thị trường"
+        },
+        {
+          "label": "C",
+          "content": "Khả năng huy động vốn từ ngân hàng"
+        },
+        {
+          "label": "D",
+          "content": "Phù hợp với môi trường kinh doanh"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Bảng 1.4 liệt kê các tiêu chí đánh giá ý tưởng kinh doanh gồm: hấp dẫn với khách hàng, tính độc đáo, khả năng thâm nhập thị trường, hiểu biết về ngành, kinh nghiệm, kỹ năng và sự phù hợp với môi trường kinh doanh. Khả năng huy động vốn từ ngân hàng không nằm trong các tiêu chí này."
+    },
+    {
+      "question": "Sau khi đánh giá và cho điểm các ý tưởng kinh doanh, bước tiếp theo trong quy trình lựa chọn là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính tổng số điểm và loại bỏ các ý tưởng không phù hợp"
+        },
+        {
+          "label": "B",
+          "content": "Lập kế hoạch tài chính chi tiết cho từng ý tưởng"
+        },
+        {
+          "label": "C",
+          "content": "Tìm kiếm đối tác đầu tư cho các ý tưởng"
+        },
+        {
+          "label": "D",
+          "content": "Đăng ký bản quyền ý tưởng kinh doanh"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Sau khi đánh giá và cho điểm các ý tưởng, người khởi sự cần tính tổng số điểm và loại bỏ những ý tưởng không phù hợp dựa trên tiêu chuẩn đã đề ra (ví dụ loại bỏ ý tưởng có tổng điểm nhỏ hơn 28 hoặc không đạt điểm 4 ở từng tiêu chí)."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a5f4e6e0-5b7c-41ff-a8d7-d94f2d88de9d",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 239910,
+    "contextCharacters": 239910,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 239910
+      }
+    ],
+    "createdAt": "2026-12-28T20:51:36.113577Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

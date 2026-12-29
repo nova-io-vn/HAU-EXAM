@@ -1,0 +1,136 @@
+{
+  "source": 38,
+  "sourceSha256": "eceb970d425adfdafd11d6f0b8aa81684749844764be3dc7731f1029c7a4bd21",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "358b3454-1b39-4ec5-961d-60a0ad226304",
+    "chapterId": "dd0dfffe-8e81-44f9-8654-3b6b30ce75dc",
+    "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Quá trình kế hoạch hóa nguồn nhân lực. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "446f4f1c-48a4-4a01-9a16-9a54764ec6f7",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n40 CHƢƠNG 3: KẾ HOẠCH HÓA NGUỒN NHÂN LỰC 3.1. Khái quát kế hoạch hoá nguồn nhân lực 3.1.1. Khái niệm Kế hoạch hoá nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực để đáp ứng các nhu cầu đó trong tƣơng lai. Thực chất của kế hoạch hoá nhân lực là quá trình nghiên cứu, xác định nhu cầu nguồn nhân lực, đƣa ra các chính sách và thực hiện các chƣơng trình hoạt động\n\nTrên cơ sở đó xác định số lƣợng lao động thừa thiếu, từ đó có kế hoạch tuyển dụng hoặc thực hiện các biện pháp nhằm cắt giảm nhân lực. 3.2. Quá trình kế hoạch hoá nguồn nhân lực Quá trình kế hoạch hóa nguồn nhân lực cần đƣợc thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lƣợc và chính sách kinh doanh của doanh nghiệp."
+  },
+  "contextTokens": 256,
+  "contextSha256": "0d73a9f65de4d9cbdea0d27d28302e97604bbbf799ad47ca446a9a81aa288141",
+  "passages": [
+    {
+      "id": 1,
+      "page": 48
+    },
+    {
+      "id": 18,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T05:24:14.079756+00:00",
+  "jobId": "bf71bb3d-3f34-45ac-b2f5-92c12fab48be",
+  "result": [
+    {
+      "question": "Theo khái niệm trong quản trị nhân sự, mục đích cốt lõi của quá trình kế hoạch hóa nguồn nhân lực là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào việc cắt giảm nhân sự thừa để tối ưu chi phí."
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá, xác định nhu cầu nhân lực để đáp ứng mục tiêu hoạt động của tổ chức trong tương lai."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung hoàn toàn vào việc đào tạo và phát triển kỹ năng cho nhân viên hiện có."
+        },
+        {
+          "label": "D",
+          "content": "Xây dựng các quy định nội bộ nhằm kiểm soát kỷ luật lao động."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Theo tài liệu, kế hoạch hóa nguồn nhân lực là quá trình đánh giá, xác định nhu cầu về nguồn nhân lực để đáp ứng mục tiêu hoạt động của tổ chức và xây dựng kế hoạch nhân lực nhằm đáp ứng các nhu cầu đó trong tương lai.",
+      "language": "VI"
+    },
+    {
+      "question": "Thực chất của quá trình kế hoạch hóa nguồn nhân lực bao gồm những hoạt động nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nghiên cứu, xác định nhu cầu, đưa ra chính sách và thực hiện các chương trình hoạt động."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ thực hiện việc tuyển dụng nhân sự mới khi có yêu cầu từ các phòng ban."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ tập trung vào việc phân tích các chính sách tiền lương và thưởng của đối thủ cạnh tranh."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các bộ phận không còn đóng góp trực tiếp vào doanh thu."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Tài liệu nêu rõ thực chất của kế hoạch hóa nhân lực là quá trình nghiên cứu, xác định nhu cầu nguồn nhân lực, đưa ra các chính sách và thực hiện các chương trình hoạt động để quản lý nguồn nhân lực hiệu quả.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện quá trình kế hoạch hóa nguồn nhân lực, doanh nghiệp cần chú trọng điều gì để đảm bảo tính hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thực hiện độc lập tách biệt hoàn toàn với chiến lược kinh doanh của doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ cần dựa vào số lượng lao động hiện có mà không cần quan tâm đến chiến lược kinh doanh."
+        },
+        {
+          "label": "C",
+          "content": "Thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện chiến lược, chính sách kinh doanh."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên việc cắt giảm nhân sự trước khi đánh giá nhu cầu chiến lược lâu dài."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "4006f8f2-48b7-49d4-95ac-2d24c15d7080",
+      "explanation": "Theo mục 3.2, quá trình kế hoạch hóa nguồn nhân lực cần được thực hiện trong mối liên hệ mật thiết với quá trình xây dựng và thực hiện các chiến lược và chính sách kinh doanh của doanh nghiệp để đảm bảo sự đồng bộ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bf71bb3d-3f34-45ac-b2f5-92c12fab48be",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 575780,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T05:24:17.537068Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

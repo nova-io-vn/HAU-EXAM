@@ -1,0 +1,136 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "bm25_vi",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+    "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+    "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các loại mô hình kho dữ liệu và vai trò của OLAP. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4ba3e75b-625f-4980-b8cb-e396cff34cc0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\nquản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu trữ và quản lý kho dữ liệu o Bao gồm sự tối ƣu hóa các công việc nền tảng của cơ sở dữ liệu cũng nhƣ các công cụ phụ trợ bổ sung và các dịch vụ o Có khả năng mở rộng lớn hơn - OLAP đa chiều (Multidimensional OLAP) hay còn gọi là MOLAP PTIT"
+  },
+  "contextTokens": 216,
+  "contextSha256": "d44ead641006f16d5bfa7193933a987dff666444ae78c1f8be7bdd86504fe785",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 12,
+      "page": 93
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:20:34.344644+00:00",
+  "jobId": "52435f4c-fc09-4275-a43c-7e04796dbe9c",
+  "result": [
+    {
+      "question": "Loại kho dữ liệu nào sau đây bao gồm một tập hợp các khung nhìn (views) của cơ sở dữ liệu tác nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kho dữ liệu phụ thuộc"
+        },
+        {
+          "label": "B",
+          "content": "Kho dữ liệu ảo"
+        },
+        {
+          "label": "C",
+          "content": "Kho dữ liệu độc lập"
+        },
+        {
+          "label": "D",
+          "content": "MOLAP"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Theo học liệu, kho dữ liệu ảo được định nghĩa là kho dữ liệu bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp, trong đó chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao.",
+      "language": "VI"
+    },
+    {
+      "question": "Kiến trúc ROLAP (Relational OLAP) sử dụng công nghệ nào để lưu trữ và quản lý kho dữ liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ quản trị cơ sở dữ liệu hướng đối tượng"
+        },
+        {
+          "label": "B",
+          "content": "Hệ quản trị cơ sở dữ liệu phân tán"
+        },
+        {
+          "label": "C",
+          "content": "Hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng"
+        },
+        {
+          "label": "D",
+          "content": "Hệ quản trị cơ sở dữ liệu đa chiều chuyên dụng"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "ROLAP sử dụng hệ quản trị cơ sở dữ liệu quan hệ hoặc quan hệ mở rộng để lưu trữ và quản lý kho dữ liệu, đồng thời bao gồm sự tối ưu hóa các công việc nền tảng.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào dưới đây là ưu điểm nổi bật của kiến trúc ROLAP so với các kiến trúc khác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng mở rộng lớn hơn"
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng cấu trúc lưu trữ đa chiều hoàn toàn"
+        },
+        {
+          "label": "C",
+          "content": "Không cần sử dụng công cụ phụ trợ bổ sung"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dựa trên các khung nhìn của cơ sở dữ liệu tác nghiệp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3",
+      "explanation": "Trong các kiến trúc máy chủ cho OLAP, ROLAP được ghi nhận có khả năng mở rộng lớn hơn nhờ tận dụng các hệ quản trị cơ sở dữ liệu quan hệ và các tối ưu hóa nền tảng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "52435f4c-fc09-4275-a43c-7e04796dbe9c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 241887,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:20:36.305472Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

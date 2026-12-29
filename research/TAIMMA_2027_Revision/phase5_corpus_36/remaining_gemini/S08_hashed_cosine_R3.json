@@ -1,0 +1,136 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                               (2.9) 2.4.2. Nghiệm của hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính thuần nhất (2.9) có ít nhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình\n\n50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến"
+  },
+  "contextTokens": 256,
+  "contextSha256": "40240182fe8e2e17331fb6bd1fb642918b56379e32edba5a9bfb795a391c20fd",
+  "passages": [
+    {
+      "id": 12,
+      "page": 50
+    },
+    {
+      "id": 11,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:16:14.481471+00:00",
+  "jobId": "3a4d40e8-1d9d-4493-a8fa-9bab23a45747",
+  "result": [
+    {
+      "question": "Hệ phương trình tuyến tính thuần nhất có dạng AX = 0 luôn có ít nhất một nghiệm, đó là nghiệm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nghiệm có tất cả các thành phần bằng 1."
+        },
+        {
+          "label": "B",
+          "content": "Nghiệm gồm toàn các số 0 (nghiệm tầm thường)."
+        },
+        {
+          "label": "C",
+          "content": "Hệ không bao giờ có nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Nghiệm chỉ có một thành phần khác 0."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Theo lý thuyết về hệ phương trình tuyến tính thuần nhất, vì các vế phải đều bằng 0 nên bộ số (0, 0, ..., 0) luôn thỏa mãn mọi phương trình trong hệ. Nghiệm này được gọi là nghiệm tầm thường.",
+      "language": "VI"
+    },
+    {
+      "question": "Cho hệ phương trình tuyến tính thuần nhất AX = 0 với A là ma trận vuông cấp n. Điều kiện cần và đủ để hệ có nghiệm không tầm thường là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "det(A) khác 0."
+        },
+        {
+          "label": "B",
+          "content": "Hạng của ma trận A bằng n."
+        },
+        {
+          "label": "C",
+          "content": "det(A) bằng 0."
+        },
+        {
+          "label": "D",
+          "content": "Ma trận A không có nghịch đảo."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Đối với hệ phương trình tuyến tính thuần nhất với ma trận vuông, hệ có nghiệm không tầm thường khi và chỉ khi định thức của ma trận hệ số A bằng 0 (tức là ma trận suy biến).",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu hệ phương trình tuyến tính thuần nhất AX = 0 có số ẩn n lớn hơn hạng của ma trận A (r < n), thì hệ có đặc điểm gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ chỉ có nghiệm duy nhất là nghiệm tầm thường."
+        },
+        {
+          "label": "B",
+          "content": "Hệ vô nghiệm."
+        },
+        {
+          "label": "C",
+          "content": "Hệ có vô số nghiệm."
+        },
+        {
+          "label": "D",
+          "content": "Hệ có đúng n nghiệm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Khi số ẩn n lớn hơn hạng r của ma trận A, hệ phương trình tuyến tính thuần nhất luôn có (n - r) ẩn tự do, do đó hệ sẽ có vô số nghiệm (bao gồm cả nghiệm tầm thường và nghiệm không tầm thường).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3a4d40e8-1d9d-4493-a8fa-9bab23a45747",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:16:17.708705Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

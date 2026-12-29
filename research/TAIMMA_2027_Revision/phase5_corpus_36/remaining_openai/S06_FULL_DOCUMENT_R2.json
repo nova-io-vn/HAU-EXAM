@@ -1,0 +1,122 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+    "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+    "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Lựa chọn kênh truyền thông theo tình huống công việc. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "27236838-b357-4151-8507-32da39f2054a"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:52:01.761422+00:00",
+  "jobId": "bb06949f-eecc-41c1-9f3f-e8a29b47c46e",
+  "result": [
+    {
+      "question": "Khi tình huống truyền thông rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương, kênh truyền thông nào là phù hợp nhất để sử dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Họp bàn trực tiếp"
+        },
+        {
+          "label": "B",
+          "content": "Email hoặc báo cáo, bản ghi nhớ, thư từ"
+        },
+        {
+          "label": "C",
+          "content": "Hội nghị, quay phim"
+        },
+        {
+          "label": "D",
+          "content": "Giao tiếp qua điện thoại"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi thông tin rõ ràng và theo thường lệ, kênh truyền thông có tính rõ ràng cao như email, báo cáo, bản ghi nhớ, thư từ là phù hợp nhất vì giúp truyền tải thông tin chính xác, tránh lãng phí thời gian tổ chức họp hay hội nghị không cần thiết."
+    },
+    {
+      "question": "Trong trường hợp giải quyết các vấn đề có tính mơ hồ như nguyên nhân doanh thu giảm, thị phần thu hẹp, phương thức truyền thông nào nên được ưu tiên sử dụng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Gửi email hoặc thư từ"
+        },
+        {
+          "label": "B",
+          "content": "Tổ chức họp bàn, hội nghị để thảo luận trực tiếp"
+        },
+        {
+          "label": "C",
+          "content": "Phát hành báo cáo định kỳ"
+        },
+        {
+          "label": "D",
+          "content": "Thông báo qua bản tin nội bộ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi thông tin có tính mơ hồ, cần trao đổi trực tiếp qua họp bàn, hội nghị để thảo luận, làm rõ vấn đề, tránh hiểu lầm và kéo dài thời gian giải quyết nếu chỉ dùng email hay thư từ."
+    },
+    {
+      "question": "Yếu tố nào dưới đây KHÔNG phải là căn cứ để lựa chọn kênh truyền thông phù hợp theo tình huống công việc?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tính thường lệ của thông tin"
+        },
+        {
+          "label": "B",
+          "content": "Tính mơ hồ của thông tin"
+        },
+        {
+          "label": "C",
+          "content": "Tính phong phú của phương tiện truyền thông"
+        },
+        {
+          "label": "D",
+          "content": "Số lượng nhân viên trong tổ chức"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Việc lựa chọn kênh truyền thông dựa trên tính thường lệ, tính mơ hồ của thông tin và tính phong phú của phương tiện truyền thông để đảm bảo hiệu quả. Số lượng nhân viên không phải là yếu tố trực tiếp quyết định kênh truyền thông phù hợp."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bb06949f-eecc-41c1-9f3f-e8a29b47c46e",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 324835,
+    "contextCharacters": 324835,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 324835
+      }
+    ],
+    "createdAt": "2026-12-28T19:52:03.897525Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

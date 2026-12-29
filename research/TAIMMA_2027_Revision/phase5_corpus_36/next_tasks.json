@@ -1,0 +1,674 @@
+[
+  {
+    "source": {
+      "source": 3,
+      "filename": "Vật lý 3 và thí nghiệm - 2013.pdf",
+      "sha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+      "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+      "size": 4941271,
+      "localFilename": "Vật lý 3 và thí nghiệm - 2013.pdf"
+    },
+    "scope": {
+      "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+      "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62"
+    },
+    "subjectCode": "RAG379-VL3",
+    "topic": "Biên độ, chu kỳ và tần số của dao động điều hòa",
+    "physicalPageReference": 14,
+    "sourceFamily": "physics",
+    "structureStatus": "READY",
+    "structureId": "77889fd6-4c8f-41ca-a9ba-c5bf588b2997"
+  },
+  {
+    "source": {
+      "source": 8,
+      "filename": "Toán cao cấp .pdf",
+      "sha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+      "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+      "size": 3555488,
+      "localFilename": "Toán cao cấp .pdf"
+    },
+    "scope": {
+      "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+      "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6"
+    },
+    "subjectCode": "RAG26-TCC",
+    "topic": "Nghiệm của hệ phương trình tuyến tính thuần nhất",
+    "physicalPageReference": 50,
+    "sourceFamily": "mathematics",
+    "structureStatus": "READY",
+    "structureId": "f8d7245d-d228-4189-941b-402c54aadbea"
+  },
+  {
+    "source": {
+      "source": 11,
+      "filename": "Kinh tế chính trị.pdf",
+      "sha256": "2e331ed57678128019a4d7b2cef856f0a500c28ef1d12a01eb2daf117f402147",
+      "documentId": "a495f318-6b40-4646-be3e-a877fd5c4f88",
+      "size": 3248416,
+      "localFilename": "Kinh tế chính trị.pdf"
+    },
+    "scope": {
+      "subjectId": "a040f07e-9a5d-4961-8a4a-2bbb3cfa5133",
+      "chapterId": "3ba45c3e-bed2-4776-9361-cbe9dd223f76",
+      "topicId": "418a0cb3-fb01-4eed-9461-a988991f0f2e"
+    },
+    "subjectCode": "RAG26-KTCT",
+    "topic": "Giá trị sử dụng và giá trị của hàng hóa",
+    "physicalPageReference": 37,
+    "sourceFamily": "political_economy",
+    "structureStatus": "READY",
+    "structureId": "b44e3de0-c1de-4210-87f7-b5c5c496270b"
+  },
+  {
+    "source": {
+      "source": 7,
+      "filename": "Toán kỹ thuật - 2013.pdf",
+      "sha256": "52e701eb2b323cecb8354c8251576a110f87a8915fdf183aef2f9a18f3862c9f",
+      "documentId": "fe5c3013-4174-4dc4-a4ee-d2457f358a81",
+      "size": 3950239,
+      "localFilename": "Toán kỹ thuật - 2013.pdf"
+    },
+    "scope": {
+      "subjectId": "37ede559-bf23-446c-9679-22cf10f711d7",
+      "chapterId": "6c5b1312-1b14-4019-b624-27eae9824e3a",
+      "topicId": "d5c86bd0-a3b4-4249-ad0d-79e6f177a793"
+    },
+    "subjectCode": "RAG379-TKT",
+    "topic": "Điều kiện hội tụ của phép biến đổi Laplace",
+    "physicalPageReference": 81,
+    "sourceFamily": "mathematics",
+    "structureStatus": "HTTP_500",
+    "structureId": null
+  },
+  {
+    "source": {
+      "source": 12,
+      "filename": "Khởi sự kinh doanh - 2014.pdf",
+      "sha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+      "documentId": "dff45db4-6b73-4bdd-89f4-cd518f4e517c",
+      "size": 2029048,
+      "localFilename": "Khởi sự kinh doanh - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+      "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e"
+    },
+    "subjectCode": "PTIT379-T02",
+    "topic": "Liệt kê và sàng lọc các ý tưởng kinh doanh",
+    "physicalPageReference": 40,
+    "sourceFamily": "business",
+    "structureStatus": "READY",
+    "structureId": "8772b9bc-fff0-459e-aa85-c3b15a0bb677"
+  },
+  {
+    "source": {
+      "source": 14,
+      "filename": "Kế toán tài chính 2 - 2017.pdf",
+      "sha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+      "documentId": "35819d71-8e6d-445a-b453-67005cf9c84e",
+      "size": 3581252,
+      "localFilename": "Kế toán tài chính 2 - 2017.pdf"
+    },
+    "scope": {
+      "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+      "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996"
+    },
+    "subjectCode": "RAG379-KTTC2",
+    "topic": "Tính khấu hao tài sản cố định theo phương pháp đường thẳng",
+    "physicalPageReference": 36,
+    "sourceFamily": "accounting",
+    "structureStatus": "READY",
+    "structureId": "7d172a08-da16-4da0-9700-3f1db2dc141f"
+  },
+  {
+    "source": {
+      "source": 18,
+      "filename": "lịch sử đảng việt nam .pdf",
+      "sha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+      "documentId": "0036030f-d9cc-4cf4-8dac-21d7f58d97e2",
+      "size": 1066535,
+      "localFilename": "lịch sử đảng việt nam .pdf"
+    },
+    "scope": {
+      "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+      "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+      "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0"
+    },
+    "subjectCode": "RAG26-LSD",
+    "topic": "Văn kiện được thông qua tại Hội nghị thành lập Đảng",
+    "physicalPageReference": 29,
+    "sourceFamily": "party_history",
+    "structureStatus": "READY",
+    "structureId": "d5c1691a-4076-4d4d-9b8e-bb14945dcdcf"
+  },
+  {
+    "source": {
+      "source": 20,
+      "filename": "Kinh tế vĩ mô .pdf",
+      "sha256": "07766ca6d23a29a79058e2299273b98d1f22f80923c743d09725dd095a3ab31c",
+      "documentId": "5b316253-dffb-41d5-8442-ddbcd2dcfc54",
+      "size": 8636640,
+      "localFilename": "Kinh tế vĩ mô .pdf"
+    },
+    "scope": {
+      "subjectId": "b3d48f4a-372a-4a13-8a41-a92b51bc865b",
+      "chapterId": "62aa4d50-cdf3-4e47-b971-b60161bbbfed",
+      "topicId": "97113032-a415-495a-8d35-4931a01e2355"
+    },
+    "subjectCode": "RAG26-KTVM",
+    "topic": "Thu nhập cá nhân, thu nhập khả dụng và các chỉ tiêu so sánh quốc tế",
+    "physicalPageReference": 42,
+    "sourceFamily": "macroeconomics",
+    "structureStatus": "READY",
+    "structureId": "2f1b5f54-f100-4973-96a7-2a2c6ad270f4"
+  },
+  {
+    "source": {
+      "source": 23,
+      "filename": "Hệ thống thông tin quản lý.pdf",
+      "sha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+      "documentId": "b9d075ee-7f89-4a63-a60d-5ee9245401a6",
+      "size": 5547310,
+      "localFilename": "Hệ thống thông tin quản lý.pdf"
+    },
+    "scope": {
+      "subjectId": "a9106aed-80c9-4df2-97f1-55a044f6dc22",
+      "chapterId": "733ce332-dfd7-424a-ab2c-fa029e35be27",
+      "topicId": "dd55df12-7e33-4bc1-b8cc-0b90d0024e16"
+    },
+    "subjectCode": "PROD-QAHTTT",
+    "topic": "Phân biệt dữ liệu, thông tin và hệ thống thông tin quản lý",
+    "physicalPageReference": 12,
+    "sourceFamily": "information_systems",
+    "structureStatus": "READY",
+    "structureId": "4746926c-0728-4043-bc8c-4ac00f65d93d"
+  },
+  {
+    "source": {
+      "source": 25,
+      "filename": "Điện tử tương tự - 2013.pdf",
+      "sha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+      "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+      "size": 1554545,
+      "localFilename": "Điện tử tương tự - 2013.pdf"
+    },
+    "scope": {
+      "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+      "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae"
+    },
+    "subjectCode": "PTIT379-T23",
+    "topic": "Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm",
+    "physicalPageReference": 48,
+    "sourceFamily": "electronics",
+    "structureStatus": "READY",
+    "structureId": "adb1f0e9-3148-4151-aef8-208b4d9fd6fe"
+  },
+  {
+    "source": {
+      "source": 35,
+      "filename": "Bài giảng Tài chính tiền tệ - 2019.pdf",
+      "sha256": "84d243dbd1ff8a0d5f3162928ba6ba75ce1707f0cc06a5ed4977daaf0f6696ea",
+      "documentId": "db979c15-5eca-4468-97c9-05aaa2362a73",
+      "size": 8089486,
+      "localFilename": "Bài giảng Tài chính tiền tệ - 2019.pdf"
+    },
+    "scope": {
+      "subjectId": "d758eec7-9251-4102-8731-3fa8afe6ed3f",
+      "chapterId": "972d62bd-4554-4b5a-a9b1-20d5b00325ab",
+      "topicId": "3d50a4f5-b4da-4ee8-b577-896fb10e493a"
+    },
+    "subjectCode": "RAG379-TCTT",
+    "topic": "Phân loại thị trường tài chính theo kỳ hạn của vốn lưu chuyển",
+    "physicalPageReference": 46,
+    "sourceFamily": "finance",
+    "structureStatus": "READY",
+    "structureId": "aa96f9f3-3fa0-4024-b409-17b8408c5005"
+  },
+  {
+    "source": {
+      "source": 1,
+      "filename": "Xử lý tiếng nói - 2014.pdf",
+      "sha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+      "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+      "size": 4072874,
+      "localFilename": "Xử lý tiếng nói - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+      "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68"
+    },
+    "subjectCode": "RAG379-XLTN",
+    "topic": "Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói",
+    "physicalPageReference": 50,
+    "sourceFamily": "speech",
+    "structureStatus": "READY",
+    "structureId": "fbe2cc9f-2001-48b9-97b6-f702b3a8f467"
+  },
+  {
+    "source": {
+      "source": 2,
+      "filename": "Xây dựng các hệ thống nhúng.pdf",
+      "sha256": "37cc395c0cb271990dde404873c1bf80823c386fbf3cdeb71162eaf640f18da9",
+      "documentId": "db4e3b2c-5009-4c1e-9a59-e2e07e2f87e7",
+      "size": 20245940,
+      "localFilename": "Xây dựng các hệ thống nhúng.pdf"
+    },
+    "scope": {
+      "subjectId": "4b9294db-5ae0-4560-a02f-2e8902158acc",
+      "chapterId": "ae687d02-79a5-49aa-8aea-5be73724eeb1",
+      "topicId": "1270e022-aa5f-4a9e-a8d6-7e0fdaeb53ca"
+    },
+    "subjectCode": "RAG379-XDHTN",
+    "topic": "Vai trò bộ nhớ đệm trong hệ thống nhúng",
+    "physicalPageReference": 94,
+    "sourceFamily": "embedded_systems",
+    "structureStatus": "HTTP_500",
+    "structureId": null
+  },
+  {
+    "source": {
+      "source": 4,
+      "filename": "Ứng dụng đa phương tiện trong kinh doanh - 2014.pdf",
+      "sha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+      "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+      "size": 5391125,
+      "localFilename": "Ứng dụng đa phương tiện trong kinh doanh - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+      "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+      "topicId": "0369a508-d853-4f63-b147-7498e5f744b4"
+    },
+    "subjectCode": "RAG379-UDDPT",
+    "topic": "Các thành phần và ứng dụng của đa phương tiện",
+    "physicalPageReference": 11,
+    "sourceFamily": "multimedia",
+    "structureStatus": "READY",
+    "structureId": "f85c17ea-e9e9-4273-9037-02a95bad2fc6"
+  },
+  {
+    "source": {
+      "source": 5,
+      "filename": "Ứng dụng công cụ phân tích dữ liệu - 2017.pdf",
+      "sha256": "f4a2036ca2d116de98af30b1cd1bfcb3a59c1c5ee52a8f3cf682f2fe2a18fe38",
+      "documentId": "f263b470-ada7-40e6-a3bb-0b4c6a399f90",
+      "size": 5745627,
+      "localFilename": "Ứng dụng công cụ phân tích dữ liệu - 2017.pdf"
+    },
+    "scope": {
+      "subjectId": "588023f1-86a0-4938-9c7b-41a2452abb60",
+      "chapterId": "a4751d9f-55b9-4b8f-af5b-016700a8c44c",
+      "topicId": "8619cae6-0e51-45aa-8d13-d638f660ab18"
+    },
+    "subjectCode": "RAG379-PTDL",
+    "topic": "Vai trò của phân tích định lượng trong kinh doanh",
+    "physicalPageReference": 17,
+    "sourceFamily": "analytics",
+    "structureStatus": "READY",
+    "structureId": "743ce761-4fea-4b0e-85fc-ce698975063f"
+  },
+  {
+    "source": {
+      "source": 6,
+      "filename": "Truyền thông nội bộ trong tổ chức - 2017.pdf",
+      "sha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+      "documentId": "27236838-b357-4151-8507-32da39f2054a",
+      "size": 2856526,
+      "localFilename": "Truyền thông nội bộ trong tổ chức - 2017.pdf"
+    },
+    "scope": {
+      "subjectId": "fd62c7f0-f8ec-4ac4-a6a5-8656fb65a1b2",
+      "chapterId": "6e28cc1a-26aa-4de4-8e19-78e7e947a893",
+      "topicId": "5ccf5c63-2d23-4697-b34b-e5019db4e3aa"
+    },
+    "subjectCode": "RAG379-TTNB",
+    "topic": "Lựa chọn kênh truyền thông theo tình huống công việc",
+    "physicalPageReference": 72,
+    "sourceFamily": "communication",
+    "structureStatus": "READY",
+    "structureId": "6a02dddb-94e5-4fd4-bb0b-fb932700192f"
+  },
+  {
+    "source": {
+      "source": 9,
+      "filename": "Thuật toán và ứng dụng.pdf",
+      "sha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+      "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+      "size": 6638404,
+      "localFilename": "Thuật toán và ứng dụng.pdf"
+    },
+    "scope": {
+      "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+      "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47"
+    },
+    "subjectCode": "RAG379-TTUD",
+    "topic": "Độ phức tạp thời gian và ký hiệu O lớn",
+    "physicalPageReference": 11,
+    "sourceFamily": "computer_science",
+    "structureStatus": "READY",
+    "structureId": "cba668f1-201f-4771-ad71-102f1f9ac56e"
+  },
+  {
+    "source": {
+      "source": 10,
+      "filename": "MỐI LIÊN HỆ GIỮA ỨNG DỤNG CÔNG NGHỆ THÔNG TIN VÀ SỰ.pdf",
+      "sha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+      "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+      "size": 1339602,
+      "localFilename": "MỐI LIÊN HỆ GIỮA ỨNG DỤNG CÔNG NGHỆ THÔNG TIN VÀ SỰ.pdf"
+    },
+    "scope": {
+      "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+      "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572"
+    },
+    "subjectCode": "RAG379-CNTTNS",
+    "topic": "Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế",
+    "physicalPageReference": 59,
+    "sourceFamily": "information_systems",
+    "structureStatus": "READY",
+    "structureId": "0103a3e7-05f1-4952-8be1-5624a94c54f7"
+  },
+  {
+    "source": {
+      "source": 13,
+      "filename": "Kho dữ liệu và khai phá dữ liệu - 2014.pdf",
+      "sha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+      "documentId": "4ba3e75b-625f-4980-b8cb-e396cff34cc0",
+      "size": 7123992,
+      "localFilename": "Kho dữ liệu và khai phá dữ liệu - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "7dc785cd-90d3-4614-b532-61b4df21d768",
+      "chapterId": "b8e24211-74f8-46c6-97bf-b6234a7854b3",
+      "topicId": "3eeec555-c54c-43d0-92d9-0a839135eea3"
+    },
+    "subjectCode": "PTIT379-T13",
+    "topic": "Các loại mô hình kho dữ liệu và vai trò của OLAP",
+    "physicalPageReference": 93,
+    "sourceFamily": "data_management",
+    "structureStatus": "READY",
+    "structureId": "c3b402b0-7e86-495f-aae0-db7e3c8144f3"
+  },
+  {
+    "source": {
+      "source": 15,
+      "filename": "Marketing qua phương tiện truyền thông xã hội - 2016.pdf",
+      "sha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+      "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+      "size": 3026950,
+      "localFilename": "Marketing qua phương tiện truyền thông xã hội - 2016.pdf"
+    },
+    "scope": {
+      "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+      "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+      "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd"
+    },
+    "subjectCode": "PTIT379-T04",
+    "topic": "Đặc điểm nhận biết cộng đồng trực tuyến",
+    "physicalPageReference": 46,
+    "sourceFamily": "marketing",
+    "structureStatus": "READY",
+    "structureId": "db587081-e32d-47a3-b91b-3796484ad0a2"
+  },
+  {
+    "source": {
+      "source": 16,
+      "filename": "Marketing công nghiệp - 2015.pdf",
+      "sha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+      "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e",
+      "size": 5296577,
+      "localFilename": "Marketing công nghiệp - 2015.pdf"
+    },
+    "scope": {
+      "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+      "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+      "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2"
+    },
+    "subjectCode": "RAG379-MKTCN",
+    "topic": "Cấu trúc kênh phân phối có hoặc không có trung gian",
+    "physicalPageReference": 138,
+    "sourceFamily": "marketing",
+    "structureStatus": "READY",
+    "structureId": "6cf40a46-3d7f-4a48-9116-55a2fdbd7106"
+  },
+  {
+    "source": {
+      "source": 21,
+      "filename": "Đảm bảo chất lượng phần mềm.pdf",
+      "sha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+      "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+      "size": 7751552,
+      "localFilename": "Đảm bảo chất lượng phần mềm.pdf"
+    },
+    "scope": {
+      "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+      "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0"
+    },
+    "subjectCode": "PTIT379-T24",
+    "topic": "Định nghĩa và mục tiêu của rà soát phần mềm",
+    "physicalPageReference": 44,
+    "sourceFamily": "software_quality",
+    "structureStatus": "READY",
+    "structureId": "15d3b9a2-10ea-4230-bdba-d11f9e3f3394"
+  },
+  {
+    "source": {
+      "source": 22,
+      "filename": "Công nghệ phát thanh truyền hình số - 2014.pdf",
+      "sha256": "587ffa9b1add57bd4d02ce41567eef821dd101e2ec188552f32b86d4304edf92",
+      "documentId": "84207838-b645-42cf-8161-f5bbb796a465",
+      "size": 6789384,
+      "localFilename": "Công nghệ phát thanh truyền hình số - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "5503a794-58fa-4f4b-82ad-8d4ca8db3a1d",
+      "chapterId": "2fe67b88-4fbc-4ed0-9b06-f2be068dfa83",
+      "topicId": "ce788c27-ec76-45db-87ab-38783fbc6af1"
+    },
+    "subjectCode": "RAG379-PTTHS",
+    "topic": "Vai trò của tần số lấy mẫu trong số hóa tín hiệu video",
+    "physicalPageReference": 56,
+    "sourceFamily": "multimedia",
+    "structureStatus": "READY",
+    "structureId": "fce89b17-114c-4d79-91a2-358b22614e30"
+  },
+  {
+    "source": {
+      "source": 26,
+      "filename": "Điện tử số - 2013.pdf",
+      "sha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+      "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+      "size": 3938324,
+      "localFilename": "Điện tử số - 2013.pdf"
+    },
+    "scope": {
+      "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+      "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc"
+    },
+    "subjectCode": "RAG379-DTS",
+    "topic": "So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song",
+    "physicalPageReference": 76,
+    "sourceFamily": "electronics",
+    "structureStatus": "READY",
+    "structureId": "b7a78e93-e22a-45f8-9ea0-ef18170a4b97"
+  },
+  {
+    "source": {
+      "source": 27,
+      "filename": "Đạo đức kinh doanh và văn hóa doanh nghiệp - 2014.pdf",
+      "sha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+      "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+      "size": 3173364,
+      "localFilename": "Đạo đức kinh doanh và văn hóa doanh nghiệp - 2014.pdf"
+    },
+    "scope": {
+      "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+      "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1"
+    },
+    "subjectCode": "RAG379-DDKD",
+    "topic": "Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh",
+    "physicalPageReference": 8,
+    "sourceFamily": "business_ethics",
+    "structureStatus": "READY",
+    "structureId": "8a1ec410-4b4a-401e-85a5-e94e3a6d54a6"
+  },
+  {
+    "source": {
+      "source": 29,
+      "filename": "Bài giảng Hệ thống nhúng - 2019.pdf",
+      "sha256": "9e58e9d15c921bc495544cc88436e0ea94174a741bd8cf36c1615e960ce71f65",
+      "documentId": "c8c4c240-71cd-4a16-893c-d590bfb05d1a",
+      "size": 14991206,
+      "localFilename": "Bài giảng Hệ thống nhúng - 2019.pdf"
+    },
+    "scope": {
+      "subjectId": "61ac2602-e0e8-4914-87d7-c7e1d3b3e363",
+      "chapterId": "92206c7a-e314-4870-8276-104430b6f9fb",
+      "topicId": "6933c114-64a9-4997-b12a-8e2c47afe83a"
+    },
+    "subjectCode": "RAG379-BGHTN",
+    "topic": "Lập lịch theo chu kỳ và kích hoạt tác vụ thời gian thực",
+    "physicalPageReference": 73,
+    "sourceFamily": "embedded_systems",
+    "structureStatus": "READY",
+    "structureId": "00d2e4da-4050-464f-b801-c1c0334ae53c"
+  },
+  {
+    "source": {
+      "source": 30,
+      "filename": "Bài giảng Giao tiếp trong kinh doanh - 2020.pdf",
+      "sha256": "ab3a47acb38a85cdf0651d9a15b61ae75a91db49d6e98672acaa9d5ac947f798",
+      "documentId": "a1e3f5c1-c683-4e3e-8e9b-3f2e4d5054ba",
+      "size": 1761235,
+      "localFilename": "Bài giảng Giao tiếp trong kinh doanh - 2020.pdf"
+    },
+    "scope": {
+      "subjectId": "149d295f-fc8e-4be2-9d8b-50e1185bc463",
+      "chapterId": "87a77c1a-3d0e-4ef1-b689-a73d3c398055",
+      "topicId": "1a93ae9a-f66c-4fa4-8fc0-f5a6c40ebacc"
+    },
+    "subjectCode": "RAG379-GTKD",
+    "topic": "Vai trò của lắng nghe trong giải quyết mâu thuẫn kinh doanh",
+    "physicalPageReference": 46,
+    "sourceFamily": "communication",
+    "structureStatus": "READY",
+    "structureId": "44b0e7a6-96c5-4c84-abb1-49526dd217ce"
+  },
+  {
+    "source": {
+      "source": 31,
+      "filename": "Bài giảng Giáo dục thể chất 1 - 2019.pdf",
+      "sha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+      "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed",
+      "size": 5761791,
+      "localFilename": "Bài giảng Giáo dục thể chất 1 - 2019.pdf"
+    },
+    "scope": {
+      "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+      "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+      "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2"
+    },
+    "subjectCode": "RAG379-GDTC",
+    "topic": "Sự khác nhau giữa khối lượng và cường độ vận động",
+    "physicalPageReference": 14,
+    "sourceFamily": "physical_education",
+    "structureStatus": "READY",
+    "structureId": "7607e6a6-0193-4384-bd95-04e955053ffc"
+  },
+  {
+    "source": {
+      "source": 32,
+      "filename": "An toàn ứng dụng web và cơ sở dữ liệu - 2017.pdf",
+      "sha256": "05c0c64ec283e4632902ea6bc25cda9080925aeff6db3a21aaacc31f0363ab41",
+      "documentId": "03da7497-93c5-4959-8cf7-449545f62372",
+      "size": 7045009,
+      "localFilename": "An toàn ứng dụng web và cơ sở dữ liệu - 2017.pdf"
+    },
+    "scope": {
+      "subjectId": "5a92b73f-1e0d-4df0-90b7-88ee04cc5116",
+      "chapterId": "4c90680f-b26a-426e-9db4-3be4761c3187",
+      "topicId": "022238f7-db1b-416b-8257-9633cb620216"
+    },
+    "subjectCode": "RAG379-ATWEB",
+    "topic": "Trách nhiệm bảo vệ ở lớp máy chủ và lớp ứng dụng",
+    "physicalPageReference": 24,
+    "sourceFamily": "defensive_security",
+    "structureStatus": "READY",
+    "structureId": "d9019a73-9c57-4f28-8537-262511b9650e"
+  },
+  {
+    "source": {
+      "source": 34,
+      "filename": "Bài giảng Thanh toán điện tử - 2019.pdf",
+      "sha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+      "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+      "size": 9590755,
+      "localFilename": "Bài giảng Thanh toán điện tử - 2019.pdf"
+    },
+    "scope": {
+      "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+      "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc"
+    },
+    "subjectCode": "RAG379-TTDT",
+    "topic": "Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán",
+    "physicalPageReference": 30,
+    "sourceFamily": "payment_systems",
+    "structureStatus": "READY",
+    "structureId": "98dce8ea-4dd6-4709-93d9-2ca8a8c4e50b"
+  },
+  {
+    "source": {
+      "source": 17,
+      "filename": "Lịch sử đảng.docx",
+      "sha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+      "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+      "size": 36832,
+      "localFilename": "Lịch sử đảng.docx"
+    },
+    "scope": {
+      "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+      "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793"
+    },
+    "subjectCode": "RAG26-LSDOC",
+    "topic": "Ý nghĩa của Cương lĩnh chính trị đầu tiên",
+    "physicalPageReference": 86,
+    "sourceFamily": "party_history",
+    "structureStatus": "MANUAL_DOCX",
+    "structureId": null
+  },
+  {
+    "source": {
+      "source": 28,
+      "filename": "An toàn hệ điều hành - 2017.pdf",
+      "sha256": "edb3875179fe9f692846c4ec10154c619d290ba5f2cc470ff35eada8e255f065",
+      "documentId": "b7135e32-cc7f-4e39-91e3-fd42a2aed601",
+      "size": 4829674,
+      "localFilename": "An toàn hệ điều hành - 2017.pdf"
+    },
+    "scope": {
+      "subjectId": "83dcea4d-5aaa-4b9c-ae14-e1fd8787a8fb",
+      "chapterId": "10e0b141-4ec3-4594-af33-c9734e8e5776",
+      "topicId": "f4bb0e7d-1416-4bc9-9f58-dffd69dc91a3"
+    },
+    "subjectCode": "RAG379-ATHDH",
+    "topic": "Mục đích của mô hình an toàn trong thiết kế hệ điều hành",
+    "physicalPageReference": 67,
+    "sourceFamily": "defensive_security",
+    "structureStatus": "READY",
+    "structureId": "863388d8-600b-4542-a74c-383e7b17cafd"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "hybrid_rrf60",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 2,
+      "paragraph": 81
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "Lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nSự ra đời của ba tổ chức cộng sản khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản. Tuy nhiên, sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, dẫn tới sự ra đời của Đảng (3/1930).",
+  "contextSha256": "3c435b417d6443202ec122ac656121e03f3214ecd5c5ef7967b0f7fac52af0b2",
+  "contextTokens": 108,
+  "status": "PREPARED"
+}

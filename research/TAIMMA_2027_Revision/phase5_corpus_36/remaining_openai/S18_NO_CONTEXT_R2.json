@@ -1,0 +1,115 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "NO_CONTEXT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:10:44.072123+00:00",
+  "jobId": "c00d4de0-fff6-4569-9880-ce5e086523d4",
+  "result": [
+    {
+      "question": "Văn kiện nào được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam năm 1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luận cương chính trị của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Chương trình hành động của Đảng"
+        },
+        {
+          "label": "C",
+          "content": "Bản Tuyên ngôn Đảng Cộng sản Việt Nam"
+        },
+        {
+          "label": "D",
+          "content": "Điều lệ Đảng Cộng sản Việt Nam"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Tại Hội nghị thành lập Đảng Cộng sản Việt Nam tháng 2 năm 1930, Điều lệ Đảng được thông qua nhằm quy định tổ chức, nguyên tắc hoạt động và nhiệm vụ của Đảng."
+    },
+    {
+      "question": "Mục tiêu chính được nêu trong văn kiện thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giải phóng dân tộc và xây dựng chủ nghĩa xã hội"
+        },
+        {
+          "label": "B",
+          "content": "Phát triển kinh tế tư bản"
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường quan hệ ngoại giao với các nước phương Tây"
+        },
+        {
+          "label": "D",
+          "content": "Bảo vệ chế độ phong kiến"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Văn kiện thông qua tại Hội nghị xác định mục tiêu giải phóng dân tộc khỏi ách thực dân và tiến tới xây dựng chủ nghĩa xã hội ở Việt Nam."
+    },
+    {
+      "question": "Hội nghị thành lập Đảng Cộng sản Việt Nam đã quyết định hợp nhất những tổ chức nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đảng Cộng sản Đông Dương, An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn"
+        },
+        {
+          "label": "B",
+          "content": "Việt Nam Quốc dân Đảng và Đảng Cộng sản Đông Dương"
+        },
+        {
+          "label": "C",
+          "content": "Đảng Dân chủ và Đảng Cộng sản Đông Dương"
+        },
+        {
+          "label": "D",
+          "content": "Đảng Tân Việt và Đảng Cộng sản Đông Dương"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hội nghị đã quyết định hợp nhất ba tổ chức cộng sản lớn là Đảng Cộng sản Đông Dương, An Nam Cộng sản Đảng và Đông Dương Cộng sản Liên đoàn thành Đảng Cộng sản Việt Nam để thống nhất lực lượng cách mạng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c00d4de0-fff6-4569-9880-ce5e086523d4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:11:55.152895Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

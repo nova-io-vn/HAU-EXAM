@@ -1,0 +1,20 @@
+{
+  "source": 40,
+  "sourceSha256": "d2b90e6385641d38580a817663db632d1b9e68d4376cd9be79a0fac37053127a",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 10,
+      "page": 101
+    },
+    {
+      "id": 12,
+      "page": 101
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "1. Phương thức marketing không phân biệt Việc doanh nghiệp xây dựng và thực hiện một chiến lƣợc marketing chung với những biện pháp giống nhau trên toàn bộ thị trƣờng đƣợc gọi là phƣơng thức marketing không phân biệt. Cung cấp cho thị trƣờng một sản phẩm đồng nhất với các hoạt động marketing giống nhau nhƣ bán sản phẩm với cùng một mức giá, cùng hình thức quảng cáo rộng khắp, cùng phƣơng thức khuyến mại... Nội dung của chiến lƣợc khai thác những đặc điểm, chung đồng nhất của thị trƣờng nhằm thu hút số đông khách\n\nquả do có nhiều ngƣời tiêu dùng có nhu cầu khác biệt đã không chấp nhận mua sản phẩm đại trà này. Mức độ cạnh tranh trên thị trƣờng trở nên gay gắt khi các doanh nghiệp đều phát triển các chiến lƣợc không phân biệt nhằm vào số đông khách hàng trên thị trƣờng mà bỏ qua những đoạn có quy mô nhỏ. Doanh nghiệp cũng dễ gặp rủi do khi hoàn cảnh thị trƣờng thay đổi. ",
+  "contextSha256": "448ec941f3cf9146c36667923bd2470de563c3070836198157a962ff717aa027",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

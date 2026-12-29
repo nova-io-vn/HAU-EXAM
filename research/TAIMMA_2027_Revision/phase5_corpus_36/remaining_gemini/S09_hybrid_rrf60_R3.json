@@ -1,0 +1,136 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo độ dài dữ liệu Dưới đây là một số qui tắc xác định O(g(x)): • Nếu một thuật toán có độ phức tạp hằng số thì thời gian thực hiện thuật toán đó không phụ thuộc vào độ dài dữ liệu. • Một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit. • Với P(n) là một đa thức bậc k thì O(P(n))\n\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có"
+  },
+  "contextTokens": 256,
+  "contextSha256": "e5ae1a9c81541c3863feaf537675679592c5b05e3097392f5f1a2c697e522f1b",
+  "passages": [
+    {
+      "id": 20,
+      "page": 13
+    },
+    {
+      "id": 17,
+      "page": 12
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:17:18.138295+00:00",
+  "jobId": "c2f55cf7-a771-40ff-adde-706365da6861",
+  "result": [
+    {
+      "question": "Theo quy tắc xác định độ phức tạp thời gian, nếu một thuật toán có độ phức tạp là một đa thức P(n) bậc k, thì độ phức tạp đó được viết dưới ký hiệu O lớn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(k)"
+        },
+        {
+          "label": "B",
+          "content": "O(n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n^k)"
+        },
+        {
+          "label": "D",
+          "content": "O(k^n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo tài liệu, với P(n) là một đa thức bậc k, độ phức tạp được biểu diễn là O(P(n)), trong đó P(n) tỉ lệ thuận với n^k.",
+      "language": "VI"
+    },
+    {
+      "question": "Giả sử một thuật toán bao gồm các phần thực thi có độ phức tạp lần lượt là O(n) và O(n^2). Theo quy tắc cộng, độ phức tạp tổng quát của thuật toán này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n^2)"
+        },
+        {
+          "label": "C",
+          "content": "O(n^3)"
+        },
+        {
+          "label": "D",
+          "content": "O(2n^2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Nguyên tắc cộng phát biểu rằng độ phức tạp của tổng các hàm là O(max(g1(n), g2(n))). Ở đây max(n, n^2) là n^2, nên kết quả là O(n^2).",
+      "language": "VI"
+    },
+    {
+      "question": "Khi biểu diễn độ phức tạp logarit của f(n) bằng ký hiệu O lớn, quy ước về cơ số của logarit được quy định như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phải ghi rõ cơ số là 2"
+        },
+        {
+          "label": "B",
+          "content": "Phải ghi rõ cơ số là 10"
+        },
+        {
+          "label": "C",
+          "content": "Phải ghi rõ cơ số tự nhiên e"
+        },
+        {
+          "label": "D",
+          "content": "Không cần chỉ rõ cơ số của phép logarit"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo tài liệu, một thuật toán có độ phức tạp logarit của f(n) thì ta viết O(log(n)) mà không cần chỉ rõ cơ số của phép logarit.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "c2f55cf7-a771-40ff-adde-706365da6861",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:17:19.446962Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

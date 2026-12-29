@@ -1,0 +1,130 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có độ phức tạp là O(g(x) thì độ phức tạp của fn(x) là O(gn(x)). Trong đó: fn(x) = f(x).f(x)….f(x). //n lần f(x). gn(x) = g(x).g(x)…g(x).//n lần g(x) Chứng minh. Thật vậy theo giả thiết f(x) là O(g(x)) nên tồn tại hằng số C và k sao cho với mọi x>k thì\n\nđược áp dụng trong khi xác định độ phức tạp thuật toán. Hai nguyên lý cơ bản để giải bài toán đếm là nguyên lý cộng và nguyên lý nhân cũng được"
+  },
+  "contextTokens": 256,
+  "contextSha256": "d3a66aa78660d2a9667af90d30321532cf295ab581379442933033f1b70cb517",
+  "passages": [
+    {
+      "id": 17,
+      "page": 12
+    },
+    {
+      "id": 15,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:55:40.460483+00:00",
+  "jobId": "ea191283-e821-4883-bc11-0b7e1d77f13c",
+  "result": [
+    {
+      "question": "Theo nguyên tắc cộng trong độ phức tạp thời gian, nếu f1(x) có độ phức tạp O(g1(x)) và f2(x) có độ phức tạp O(g2(x)), thì độ phức tạp của f1(x) + f2(x) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(g1(x) + g2(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(max(g1(x), g2(x)))"
+        },
+        {
+          "label": "C",
+          "content": "O(min(g1(x), g2(x)))"
+        },
+        {
+          "label": "D",
+          "content": "O(g1(x) * g2(x))"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc cộng, độ phức tạp của tổng các hàm là độ phức tạp của hàm có độ phức tạp lớn nhất, tức là O(max(g1(x), g2(x))). Điều này giúp đơn giản hóa việc tính toán độ phức tạp khi cộng các thuật toán."
+    },
+    {
+      "question": "Giả sử f(x) có độ phức tạp O(g(x)). Theo nguyên tắc nhân, độ phức tạp của hàm fn(x) = f(x) lặp lại n lần là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n * g(x))"
+        },
+        {
+          "label": "B",
+          "content": "O(g(x)^n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n + g(x))"
+        },
+        {
+          "label": "D",
+          "content": "O(g(x) / n)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc nhân, khi một hàm có độ phức tạp O(g(x)) được lặp lại n lần nhân với nhau, độ phức tạp tổng thể là O(g(x)^n). Đây là kết quả của việc nhân các độ phức tạp lại với nhau."
+    },
+    {
+      "question": "Trong việc xác định độ phức tạp thuật toán, hai nguyên lý cơ bản được sử dụng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nguyên lý cộng và nguyên lý nhân"
+        },
+        {
+          "label": "B",
+          "content": "Nguyên lý chia và nguyên lý trừ"
+        },
+        {
+          "label": "C",
+          "content": "Nguyên lý lặp và nguyên lý đệ quy"
+        },
+        {
+          "label": "D",
+          "content": "Nguyên lý tối ưu và nguyên lý tham lam"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hai nguyên lý cơ bản để xác định độ phức tạp thuật toán là nguyên lý cộng (tính tổng độ phức tạp khi thực hiện tuần tự) và nguyên lý nhân (tính độ phức tạp khi thực hiện lặp hoặc nhân các bước)."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ea191283-e821-4883-bc11-0b7e1d77f13c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:57:07.797854Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

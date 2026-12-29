@@ -1,0 +1,136 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nđầu ra: S0 (Subtract Output) kết quả phép trừ ở cột thứ i. B0 (Borrow Out) là đầu ra “mượn”. Bảng 2-19 là bảng trạng thái của bộ trừ đầy đủ. PTIT"
+  },
+  "contextTokens": 202,
+  "contextSha256": "7cfc18cf759eef2aa7e69d8b6b7d5639da6889f185f576537e7649f25aafe13f",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 14,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:15:02.205849+00:00",
+  "jobId": "2b59e281-fc50-43f1-9575-7654d475e784",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa bộ bán cộng (Half Adder) và bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng thực hiện phép cộng 2 bit, còn bộ cộng đầy đủ thực hiện phép cộng 3 bit."
+        },
+        {
+          "label": "B",
+          "content": "Bộ bán cộng không có đầu vào nhớ (carry-in), trong khi bộ cộng đầy đủ có đầu vào nhớ."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ có tốc độ xử lý nhanh hơn bộ bán cộng."
+        },
+        {
+          "label": "D",
+          "content": "Bộ bán cộng chỉ dùng cổng XOR, bộ cộng đầy đủ chỉ dùng cổng AND."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (Half Adder) chỉ có hai đầu vào (A, B) để cộng hai bit. Bộ cộng đầy đủ (Full Adder) có ba đầu vào bao gồm A, B và C_in (nhớ từ bit thấp hơn), cho phép thực hiện phép cộng liên tiếp trong các bộ cộng song song.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bộ cộng song song 4 bit, giá trị đầu ra của một bộ cộng đầy đủ tại vị trí i phụ thuộc vào những yếu tố nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ phụ thuộc vào hai bit dữ liệu tại vị trí i là Ai và Bi."
+        },
+        {
+          "label": "B",
+          "content": "Phụ thuộc vào Ai, Bi và giá trị nhớ (carry) từ bộ cộng ở vị trí i-1."
+        },
+        {
+          "label": "C",
+          "content": "Phụ thuộc vào tổng của hai số 4 bit A và B ngay lập tức."
+        },
+        {
+          "label": "D",
+          "content": "Phụ thuộc vào các cổng logic ở vị trí i+1."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Trong bộ cộng song song, các bộ cộng đầy đủ được nối tầng. Bit nhớ (carry) từ hàng thấp hơn (i-1) sẽ được đưa vào làm đầu vào của bộ cộng tại hàng hiện tại (i), do đó kết quả phụ thuộc vào Ai, Bi và Ci-1.",
+      "language": "VI"
+    },
+    {
+      "question": "Nhược điểm chính của việc sử dụng bộ cộng song song (như bộ cộng 4 bit nối tầng) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốn quá nhiều linh kiện điện tử."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện cộng các số nhị phân có độ dài khác nhau."
+        },
+        {
+          "label": "C",
+          "content": "Độ trễ truyền lan (propagation delay) tăng lên do bit nhớ phải lan truyền từ bit thấp nhất đến bit cao nhất."
+        },
+        {
+          "label": "D",
+          "content": "Kết quả trả về không chính xác khi cộng các số lớn."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Vì các bộ cộng đầy đủ nối tầng theo kiểu truyền nhớ (ripple carry), bit nhớ của bit cao hơn phải đợi bit nhớ từ bit thấp hơn truyền qua, tạo ra độ trễ lũy kế làm giảm tốc độ thực hiện phép toán.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "2b59e281-fc50-43f1-9575-7654d475e784",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:15:04.144781Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

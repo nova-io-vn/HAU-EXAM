@@ -48,7 +48,7 @@ public class WebSocketConfiguration implements WebSocketMessageBrokerConfigurer 
                     throw new BadCredentialsException("Authenticated STOMP session is required");
                 if (StompCommand.SUBSCRIBE.equals(accessor.getCommand())) {
                     String destination = accessor.getDestination();
-                    boolean safe = "/user/queue/notifications".equals(destination) || "/user/queue/support".equals(destination)
+                    boolean safe = "/user/queue/ai-jobs".equals(destination) || "/user/queue/notifications".equals(destination) || "/user/queue/support".equals(destination)
                             || ("/topic/support/admin".equals(destination) && accessor.getUser() instanceof Authentication auth && auth.getAuthorities().stream().anyMatch(a -> "ROLE_SYSTEM_ADMIN".equals(a.getAuthority())));
                     if (!safe) throw new BadCredentialsException("Unsupported STOMP destination");
                 }

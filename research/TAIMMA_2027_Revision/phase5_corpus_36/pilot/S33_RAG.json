@@ -1,0 +1,127 @@
+{
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "RAG",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0"
+  },
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "status": "COMPLETED",
+  "jobId": "c1b128ca-1f71-4d03-ab96-ffd39e00f794",
+  "trace": {
+    "jobId": "c1b128ca-1f71-4d03-ab96-ffd39e00f794",
+    "contextMode": "RAG",
+    "retrievalMethod": "LOCAL_HASH_COSINE_V1",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 182,
+    "retrievedChunkCount": 2,
+    "sourceCharacters": 364510,
+    "contextCharacters": 4496,
+    "retrievedChunks": [
+      {
+        "index": 13,
+        "score": 0.320986,
+        "characters": 2208
+      },
+      {
+        "index": 169,
+        "score": 0.317703,
+        "characters": 2223
+      }
+    ],
+    "createdAt": "2026-12-28T17:20:14.528304Z"
+  },
+  "questions": [
+    {
+      "question": "Thang đo định danh có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh số các biểu hiện cùng loại của một tiêu thức, không có quan hệ hơn kém giữa các số."
+        },
+        {
+          "label": "B",
+          "content": "Có quan hệ thứ bậc giữa các biểu hiện, nhưng khoảng cách không đều nhau."
+        },
+        {
+          "label": "C",
+          "content": "Có khoảng cách đều nhau giữa các biểu hiện và cho phép thực hiện các phép tính cộng trừ."
+        },
+        {
+          "label": "D",
+          "content": "Có điểm gốc tuyệt đối và cho phép thực hiện các phép tính nhân chia."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh dùng để đánh số các biểu hiện cùng loại của một tiêu thức mà không có quan hệ hơn kém giữa các số, ví dụ như giới tính (nam = 1, nữ = 2). Các phép tính với các số này không có ý nghĩa."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thang đo thứ bậc và thang đo khoảng là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo thứ bậc có quan hệ thứ bậc nhưng khoảng cách giữa các mức không đều nhau, thang đo khoảng có khoảng cách đều nhau."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc cho phép thực hiện các phép tính cộng trừ, thang đo khoảng không cho phép."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc có điểm gốc tuyệt đối, thang đo khoảng không có."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo thứ bậc dùng để đếm tần số, thang đo khoảng dùng để phân loại."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc thể hiện quan hệ hơn kém giữa các biểu hiện nhưng không đảm bảo khoảng cách đều nhau giữa các mức, trong khi thang đo khoảng có khoảng cách đều nhau giữa các biểu hiện, cho phép đánh giá sự khác biệt chính xác hơn."
+    },
+    {
+      "question": "Thang đo tỷ lệ khác thang đo khoảng ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có điểm gốc tuyệt đối (không tuyệt đối), thang đo khoảng không có."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ không có khoảng cách đều nhau, thang đo khoảng có."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo tỷ lệ chỉ dùng để phân loại, thang đo khoảng dùng để đo lường."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ không cho phép thực hiện các phép tính nhân chia, thang đo khoảng cho phép."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ có điểm gốc tuyệt đối (ví dụ như số 0 thực sự có nghĩa là không có đối tượng đo), cho phép thực hiện các phép tính nhân chia, trong khi thang đo khoảng không có điểm gốc tuyệt đối, chỉ cho phép thực hiện các phép tính cộng trừ."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

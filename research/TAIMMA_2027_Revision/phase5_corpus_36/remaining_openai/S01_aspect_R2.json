@@ -1,0 +1,126 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "aspect",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các"
+  },
+  "contextTokens": 165,
+  "contextSha256": "ea936a8f28446d87ee966a00850538a707d2d7ed1ee79d0851993470a439bbff",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:43:04.365515+00:00",
+  "jobId": "619fc5b8-cb77-4003-8ae4-7ff96c844550",
+  "result": [
+    {
+      "question": "Ảnh hưởng chính của việc sử dụng cửa sổ phân tích có chiều dài ngắn (ví dụ 10ms) lên lược đồ phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cải thiện độ phân giải thời gian nhưng giảm độ phân giải tần số."
+        },
+        {
+          "label": "B",
+          "content": "Cải thiện độ phân giải tần số nhưng giảm độ phân giải thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Không ảnh hưởng đến độ phân giải thời gian và tần số."
+        },
+        {
+          "label": "D",
+          "content": "Làm mờ toàn bộ lược đồ phổ, không phân biệt được các thành phần tần số."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi sử dụng cửa sổ phân tích có chiều dài ngắn (khoảng 10ms), lược đồ spectrogram sẽ có độ phân giải thời gian tốt hơn vì cửa sổ ngắn giúp bắt được sự biến đổi nhanh của tín hiệu. Tuy nhiên, điều này làm giảm độ phân giải tần số do cửa sổ ngắn tương ứng với băng thông phổ rộng hơn."
+    },
+    {
+      "question": "Trong lược đồ spectrogram của tín hiệu tiếng nói, việc tăng chiều dài cửa sổ phân tích sẽ dẫn đến điều gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng độ phân giải tần số và giảm độ phân giải thời gian."
+        },
+        {
+          "label": "B",
+          "content": "Tăng độ phân giải thời gian và giảm độ phân giải tần số."
+        },
+        {
+          "label": "C",
+          "content": "Không thay đổi độ phân giải thời gian và tần số."
+        },
+        {
+          "label": "D",
+          "content": "Làm cho lược đồ phổ trở nên nhiễu hơn."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chiều dài cửa sổ phân tích càng dài thì độ phân giải tần số càng cao vì cửa sổ dài tương ứng với băng thông phổ hẹp hơn. Tuy nhiên, điều này làm giảm độ phân giải thời gian vì cửa sổ dài làm mất khả năng bắt kịp sự biến đổi nhanh của tín hiệu."
+    },
+    {
+      "question": "Tại sao trong các khoảng tín hiệu âm hữu thanh, việc chọn chiều dài cửa sổ phân tích xấp xỉ chu kỳ dạng sóng (khoảng 10ms) lại phù hợp khi xây dựng lược đồ spectrogram?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì giúp biểu diễn rõ ràng các đặc trưng tần số ổn định trong tín hiệu âm hữu thanh."
+        },
+        {
+          "label": "B",
+          "content": "Vì làm giảm nhiễu trong tín hiệu âm hữu thanh."
+        },
+        {
+          "label": "C",
+          "content": "Vì tăng độ phân giải thời gian để bắt được sự biến đổi nhanh của tín hiệu vô thanh."
+        },
+        {
+          "label": "D",
+          "content": "Vì giúp tăng tốc độ xử lý tín hiệu mà không ảnh hưởng đến chất lượng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Chiều dài cửa sổ phân tích xấp xỉ chu kỳ dạng sóng trong tín hiệu âm hữu thanh giúp lược đồ spectrogram biểu diễn rõ ràng các đặc trưng tần số ổn định, vì tín hiệu trong khoảng này có tính tuần hoàn. Điều này làm cho các thành phần phổ trở nên rõ nét và dễ phân tích hơn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "619fc5b8-cb77-4003-8ae4-7ff96c844550",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:43:42.451659Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

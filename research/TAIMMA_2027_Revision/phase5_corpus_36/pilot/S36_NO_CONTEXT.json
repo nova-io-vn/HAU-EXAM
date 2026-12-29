@@ -1,0 +1,115 @@
+{
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "status": "COMPLETED",
+  "jobId": "ffddb6dd-2c33-423b-841f-6632baf921cb",
+  "trace": {
+    "jobId": "ffddb6dd-2c33-423b-841f-6632baf921cb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:21:14.134338Z"
+  },
+  "questions": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "First In First Out (FIFO) - Vào trước ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Last In First Out (LIFO) - Vào sau ra trước"
+        },
+        {
+          "label": "C",
+          "content": "First In Last Out (FILO) - Vào trước ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Last In Last Out (LILO) - Vào sau ra sau"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), nghĩa là phần tử được thêm vào cuối cùng sẽ được lấy ra trước tiên."
+    },
+    {
+      "question": "Trong hàng đợi (queue), nguyên tắc FIFO có ý nghĩa gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử vào trước sẽ được lấy ra trước"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử vào sau sẽ được lấy ra trước"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử vào trước sẽ được lấy ra sau"
+        },
+        {
+          "label": "D",
+          "content": "Phần tử vào sau sẽ được lấy ra sau"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out), tức là phần tử được thêm vào đầu tiên sẽ được lấy ra trước tiên."
+    },
+    {
+      "question": "Giả sử bạn có một ngăn xếp chứa các phần tử theo thứ tự thêm vào là 1, 2, 3 (1 vào trước, 3 vào cuối). Phần tử nào sẽ được lấy ra đầu tiên khi thực hiện thao tác pop?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử 1"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử 2"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử 3"
+        },
+        {
+          "label": "D",
+          "content": "Không thể xác định"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo nguyên tắc LIFO của ngăn xếp, phần tử được thêm vào cuối cùng (ở đây là 3) sẽ được lấy ra đầu tiên khi thực hiện thao tác pop."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

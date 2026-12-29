@@ -1,0 +1,48 @@
+{
+  "status": "PRE-RUN_ESTIMATE_NOT_BILLING",
+  "model": "gpt-4.1-mini",
+  "priceScenario": {
+    "inputUsdPerMillion": 0.8,
+    "outputUsdPerMillion": 3.2,
+    "source": "Existing conservative study projection; standard-rate quote must be checked again at execution time.",
+    "cachedInputAssumed": false
+  },
+  "existingBaseBlock": {
+    "tasks": 33,
+    "conditions": 7,
+    "repetitions": 3,
+    "cells": 693,
+    "questionsRequested": 2079,
+    "projectedUsd": 16.0218,
+    "projectionFile": "gpt_budget_projection.json"
+  },
+  "newReplacementSourceInputTokensO200k": {
+    "source37": 86722,
+    "source38": 185522,
+    "source40": 238628,
+    "total": 510872
+  },
+  "additionalOpenAiEstimate": {
+    "replacementSourceCells": 63,
+    "evidencePromptCells": 108,
+    "totalCells": 171,
+    "questionsRequested": 513,
+    "inputTokenAllowance": 2051706,
+    "outputTokenAllowance": 350208,
+    "projectedUsd": 2.762,
+    "method": "For replacement conditions, full-text input is provisioned at 1.25 x 3 repetitions; sparse/dense/hybrid context uses the 256-token cap and prompt reserve. Evidence-prompt cells reserve 256 context tokens plus 768 extra input tokens per call. Output reserve is 2,048 tokens per requested question."
+  },
+  "combinedOpenAiProjection": {
+    "cells": 864,
+    "questionsRequested": 2592,
+    "projectedUsd": 18.7838,
+    "approvedCapUsd": 50,
+    "estimatedHeadroomUsd": 31.2162
+  },
+  "limitations": [
+    "This does not include any previous GPT chatbot or non-study API traffic.",
+    "The production AI job API does not expose verified per-job billing usage in this research ledger.",
+    "Estimate excludes provider retries beyond the currently identified retry policy and must be reconciled with billing after execution.",
+    "Gemini token counts and any paid-tier estimate must be recorded separately; free-tier payment of zero is not evidence of zero token usage."
+  ]
+}

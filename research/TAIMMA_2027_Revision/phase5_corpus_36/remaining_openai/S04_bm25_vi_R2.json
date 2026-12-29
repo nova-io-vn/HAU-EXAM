@@ -1,0 +1,130 @@
+{
+  "source": 4,
+  "sourceSha256": "ccf04a40dac1e45b4647148d5d2880e6731208e398bf31bf341dab10a23717b5",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "3430a36f-9434-4d3d-9d8f-45f04ab95c41",
+    "chapterId": "32eeb266-247e-4d00-b793-817c9801951e",
+    "topicId": "0369a508-d853-4f63-b147-7498e5f744b4",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Các thành phần và ứng dụng của đa phương tiện. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "4fad0a6e-c754-4e91-a8ae-11d62b40d6ae",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ndữ liệu. Ứng dụng Đa phương tiện được sử dụng vào nhiều lĩnh vực khác nhau tùy thuộc vào hoàn cảnh, mục đích và môi trường sử dụng. Tuy nhiên, ứng dụng Đa phương tiện có bốn nhóm ứng dụng chính đó là: ứng dụng Đa phương tiện trong đào tạo, trong kinh doanh, trong gia đình và những địa điểm công cộng. 1.3.1 Đa phương tiện trong đào tạo Đào tạo có lẽ là một lĩnh vực sử dụng và cần đa phương tiện nhiều nhất, ngày nay rất nhiều các trường đã có thể áp dụng những công\n\nthể thiết kế và chạy các trang web. Như vậy trường học trở thành một phần của Internet thông qua việc áp dụng những lợi ích của đa phương tiện đem lại. 1.3.2 Đa phương tiện trong kinh doanh Ứng dụng đa phương tiện trong kinh doanh bao gồm thuyết trình, đào tạo, tiếp thị, quảng cáo, trình diễn sản phẩm, mô phỏng, cơ sở dữ liệu, danh mục, tin nhắn nhanh và kết nối mạng"
+  },
+  "contextTokens": 227,
+  "contextSha256": "32478892431af4306ba799294a2b1a9bb51da5f750c3a61d9ac5b05fff1e3d1c",
+  "passages": [
+    {
+      "id": 15,
+      "page": 11
+    },
+    {
+      "id": 20,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:46:27.664751+00:00",
+  "jobId": "ed754117-eb48-4764-a879-72deefb4ea86",
+  "result": [
+    {
+      "question": "Các thành phần chính của đa phương tiện bao gồm những gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Văn bản, hình ảnh, âm thanh, video"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ văn bản và hình ảnh"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ âm thanh và video"
+        },
+        {
+          "label": "D",
+          "content": "Văn bản, bảng biểu và số liệu"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Đa phương tiện bao gồm nhiều loại dữ liệu khác nhau như văn bản, hình ảnh, âm thanh và video để tạo nên nội dung phong phú và hấp dẫn."
+    },
+    {
+      "question": "Ứng dụng đa phương tiện trong đào tạo có vai trò gì quan trọng nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giúp trình chiếu sản phẩm trong kinh doanh"
+        },
+        {
+          "label": "B",
+          "content": "Tăng cường hiệu quả học tập và tương tác trong lớp học"
+        },
+        {
+          "label": "C",
+          "content": "Quảng cáo và tiếp thị sản phẩm"
+        },
+        {
+          "label": "D",
+          "content": "Giải trí trong gia đình"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Đa phương tiện trong đào tạo giúp tăng cường hiệu quả học tập thông qua việc sử dụng hình ảnh, âm thanh và video, làm cho bài giảng sinh động và dễ hiểu hơn."
+    },
+    {
+      "question": "Nhóm ứng dụng đa phương tiện nào sau đây không thuộc bốn nhóm chính được đề cập trong tài liệu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đa phương tiện trong đào tạo"
+        },
+        {
+          "label": "B",
+          "content": "Đa phương tiện trong kinh doanh"
+        },
+        {
+          "label": "C",
+          "content": "Đa phương tiện trong y tế"
+        },
+        {
+          "label": "D",
+          "content": "Đa phương tiện trong gia đình"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo tài liệu, bốn nhóm ứng dụng chính của đa phương tiện là trong đào tạo, kinh doanh, gia đình và những địa điểm công cộng, không bao gồm y tế."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ed754117-eb48-4764-a879-72deefb4ea86",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 150758,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:47:14.457764Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

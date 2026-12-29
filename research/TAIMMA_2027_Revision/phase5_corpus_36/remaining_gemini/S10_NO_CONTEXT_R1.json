@@ -1,0 +1,121 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:15:15.886228+00:00",
+  "jobId": "3b638c8d-5cc0-4cca-b170-60fd2597787f",
+  "result": [
+    {
+      "question": "Việc áp dụng công nghệ thông tin (CNTT) vào quản lý doanh nghiệp mang lại lợi ích trực tiếp nào đối với năng suất kinh tế?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm tuyệt đối số lượng nhân viên trong mọi phòng ban."
+        },
+        {
+          "label": "B",
+          "content": "Tối ưu hóa quy trình vận hành và rút ngắn thời gian xử lý công việc."
+        },
+        {
+          "label": "C",
+          "content": "Loại bỏ hoàn toàn rủi ro trong đầu tư tài chính."
+        },
+        {
+          "label": "D",
+          "content": "Đảm bảo doanh nghiệp luôn có lãi bất chấp biến động thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Công nghệ thông tin giúp tự động hóa các quy trình thủ công, tăng tốc độ xử lý dữ liệu và cải thiện sự phối hợp giữa các bộ phận, từ đó giúp doanh nghiệp hoàn thành nhiều công việc hơn với nguồn lực ít hơn, tức là làm tăng năng suất kinh tế.",
+      "language": "VI"
+    },
+    {
+      "question": "Yếu tố nào sau đây giải thích rõ nhất mối quan hệ giữa CNTT và sự gia tăng năng suất của người lao động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Công nghệ thông tin giúp người lao động không cần phải suy nghĩ sáng tạo."
+        },
+        {
+          "label": "B",
+          "content": "Công nghệ thông tin cung cấp công cụ giúp truy cập thông tin nhanh chóng và ra quyết định chính xác hơn."
+        },
+        {
+          "label": "C",
+          "content": "Công nghệ thông tin làm cho máy móc làm việc thay thế hoàn toàn con người."
+        },
+        {
+          "label": "D",
+          "content": "Công nghệ thông tin làm giảm nhu cầu đào tạo kỹ năng cho nhân viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Khả năng truy xuất dữ liệu nhanh và các công cụ hỗ trợ ra quyết định (như phần mềm quản lý, phân tích dữ liệu) giúp người lao động làm việc hiệu quả hơn, giảm thiểu sai sót và đưa ra các quyết định kinh doanh tối ưu, góp phần nâng cao năng suất chung.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong bối cảnh kinh tế số, việc ứng dụng CNTT vào thương mại điện tử ảnh hưởng như thế nào đến năng suất kinh tế của quốc gia?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mở rộng thị trường tiêu thụ và giảm chi phí giao dịch trung gian."
+        },
+        {
+          "label": "B",
+          "content": "Gây khó khăn cho việc thu thuế của nhà nước."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ có lợi cho các doanh nghiệp lớn, không giúp ích cho doanh nghiệp nhỏ."
+        },
+        {
+          "label": "D",
+          "content": "Làm giảm tính cạnh tranh giữa các doanh nghiệp trong nước."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Thương mại điện tử dựa trên nền tảng CNTT giúp doanh nghiệp tiếp cận khách hàng toàn cầu dễ dàng hơn, đồng thời cắt giảm chi phí trung gian (như mặt bằng, kho bãi, chi phí phân phối truyền thống), từ đó thúc đẩy hiệu quả kinh tế và năng suất tổng thể.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "3b638c8d-5cc0-4cca-b170-60fd2597787f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:15:15.921194Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,136 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "hybrid_rrf60",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nSự ra đời của ba tổ chức cộng sản khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản. Tuy nhiên, sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, dẫn tới sự ra đời của Đảng (3/1930)."
+  },
+  "contextTokens": 108,
+  "contextSha256": "3c435b417d6443202ec122ac656121e03f3214ecd5c5ef7967b0f7fac52af0b2",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 2,
+      "paragraph": 81
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:08:18.291241+00:00",
+  "jobId": "bdafce50-7c78-4ccd-88dd-5a3ee62ee33c",
+  "result": [
+    {
+      "question": "Điểm mới nổi bật trong Cương lĩnh chính trị đầu tiên của Đảng (đầu năm 1930) đối với sự phát triển của cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định rõ vai trò lãnh đạo duy nhất của giai cấp công nhân."
+        },
+        {
+          "label": "B",
+          "content": "Phản ánh được quy luật khách quan của xã hội Việt Nam."
+        },
+        {
+          "label": "C",
+          "content": "Đề cao tinh thần yêu nước hơn bao giờ hết."
+        },
+        {
+          "label": "D",
+          "content": "Khẳng định cần phải tiến hành cải cách hành chính."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên của Đảng được đánh giá cao vì đây là lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh phản ánh đúng quy luật khách quan của xã hội, đặt nền tảng cho sự phát triển đúng đắn của phong trào cách mạng.",
+      "language": "VI"
+    },
+    {
+      "question": "Sự ra đời của ba tổ chức cộng sản tại Việt Nam năm 1929 khẳng định điều gì về phong trào yêu nước?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phong trào yêu nước đang bị chia rẽ sâu sắc."
+        },
+        {
+          "label": "B",
+          "content": "Sự phát triển về chất của phong trào theo khuynh hướng cách mạng vô sản."
+        },
+        {
+          "label": "C",
+          "content": "Sự thắng thế hoàn toàn của khuynh hướng dân chủ tư sản."
+        },
+        {
+          "label": "D",
+          "content": "Cách mạng Việt Nam đã hoàn toàn giải phóng dân tộc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Sự ra đời của ba tổ chức cộng sản năm 1929 là bước ngoặt quan trọng, khẳng định phong trào yêu nước đã chuyển biến về chất, đi theo con đường cách mạng vô sản thay vì các khuynh hướng cũ.",
+      "language": "VI"
+    },
+    {
+      "question": "Yêu cầu cấp thiết nào đã dẫn đến việc hợp nhất các tổ chức cộng sản thành Đảng Cộng sản Việt Nam vào tháng 3/1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự thiếu thống nhất về tổ chức và phân tán lực lượng trên cả nước."
+        },
+        {
+          "label": "B",
+          "content": "Sự can thiệp mạnh mẽ của thực dân Pháp vào các tổ chức."
+        },
+        {
+          "label": "C",
+          "content": "Yêu cầu phải có nhiều tổ chức cộng sản hoạt động độc lập."
+        },
+        {
+          "label": "D",
+          "content": "Sự khác biệt quá lớn về đường lối giữa ba tổ chức cộng sản."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Mặc dù ba tổ chức cộng sản khẳng định khuynh hướng cách mạng vô sản, nhưng sự phân tán và thiếu thống nhất về tổ chức là hạn chế lớn, đòi hỏi phải hợp nhất thành một tổ chức duy nhất để tập trung lực lượng lãnh đạo cách mạng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bdafce50-7c78-4ccd-88dd-5a3ee62ee33c",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:11:28.558586Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

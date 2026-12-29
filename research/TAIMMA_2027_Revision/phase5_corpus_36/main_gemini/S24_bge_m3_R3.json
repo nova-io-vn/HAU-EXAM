@@ -1,0 +1,134 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "bge_m3",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)\n\n− \u0000 y 3 \u00013 = 0. Do điều kiện c̸ = 0 nên x, y̸ = 0. Vậy ta có hình bao của họ đường cong là đường \u0000 x 2 \u00012 − \u0000 y 3 \u00013 = 0 trừđiểm O (0, 0). 11"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "6331cef822d31e2df67bc0a81dce9ba1aa119455cf2c00bece47423eefe335ce",
+  "contextTokens": 248,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    },
+    {
+      "id": 19,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "bbde1379-6c8e-4925-9412-48ea0f6ceef8",
+  "result": [
+    {
+      "question": "Cho đường cong có phương trình y = x². Độ cong C(M) tại điểm có hoành độ x = 1 là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1/2"
+        },
+        {
+          "label": "B",
+          "content": "2/5√5"
+        },
+        {
+          "label": "C",
+          "content": "1/5√5"
+        },
+        {
+          "label": "D",
+          "content": "2"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Ta có y' = 2x và y'' = 2. Tại x = 1, y'(1) = 2 và y''(1) = 2. Áp dụng công thức C(M) = |y''| / (1 + y'²)^(3/2), ta có C = 2 / (1 + 2²)^(3/2) = 2 / 5^(3/2) = 2 / 5√5.",
+      "language": "VI"
+    },
+    {
+      "question": "Đường cong cho bởi phương trình tham số x = t, y = t³. Độ cong của đường cong tại gốc tọa độ (t = 0) là:",
+      "options": [
+        {
+          "label": "A",
+          "content": "0"
+        },
+        {
+          "label": "B",
+          "content": "1"
+        },
+        {
+          "label": "C",
+          "content": "vô cùng"
+        },
+        {
+          "label": "D",
+          "content": "1/3"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Ta có x' = 1, x'' = 0; y' = 3t², y'' = 6t. Tại t = 0: x' = 1, x'' = 0, y' = 0, y'' = 0. Định thức |x'y'' - x''y'| = |1*0 - 0*0| = 0. Do đó độ cong tại gốc tọa độ bằng 0.",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong y = f(x). Công thức nào sau đây dùng để tính độ cong C(M) tại một điểm M(x, y)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = y'' / (1 + y'²)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |y''| / (1 + y'²)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |y'| / (1 + y''²)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = y'' / (1 + y')³"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo tài liệu tham khảo, đối với đường cong cho bởi phương trình y = f(x), công thức tính độ cong là C(M) = |y''| / (1 + y'²)^(3/2).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bbde1379-6c8e-4925-9412-48ea0f6ceef8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:18:26.732868Z"
+  },
+  "errorCode": null
+}

@@ -1,0 +1,130 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhơn, công nghệ thông tin truyền thông có thể cung cấp cho các trường học nguồn lực, nâng cao chất lượng dạy và học, và nâng cao hiệu quả hành chính và giảng dạy (xem Bảng 6). Bảng 6: Cơ hội và lợi ích thu được từ việc ứng dụng công nghệ thông tin truyền thông trong giáo dục Cơ hội Lợi ích Cơ hội tiếp cận tài liệu học tập chất lượng cao, không phân biệt vị trí Tài liệu học tập ở bất cứ đâu và có thể truy cập bất cứ lúc nào Kết nối người học"
+  },
+  "contextTokens": 231,
+  "contextSha256": "8d22b4f0f5f25ab410c8ec5605fabb26d5d31ca5d6af6f099b2133956f5ef375",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 17,
+      "page": 60
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:47:42.152548+00:00",
+  "jobId": "bd81398a-49d7-4d9a-a2c9-d9b3fec38627",
+  "result": [
+    {
+      "question": "Mối liên hệ trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông (CNTT-TT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu tư vào CNTT-TT không ảnh hưởng đến năng suất kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Đầu tư vào CNTT-TT giúp giảm chi phí giao dịch và tăng năng suất kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào CNTT-TT chỉ làm tăng chi phí mà không cải thiện năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào CNTT-TT chỉ có lợi cho các doanh nghiệp lớn, không ảnh hưởng đến năng suất chung."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Có đủ bằng chứng cho thấy đầu tư vào CNTT-TT giúp các doanh nghiệp giảm chi phí giao dịch và thông tin liên lạc, từ đó nâng cao năng suất kinh tế."
+    },
+    {
+      "question": "Việc ứng dụng công nghệ thông tin truyền thông trong các doanh nghiệp vừa và nhỏ mang lại lợi ích gì cho hoạt động kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ giúp tăng chi phí quản lý hàng tồn kho."
+        },
+        {
+          "label": "B",
+          "content": "Giúp cải tiến thực tiễn kinh doanh, giảm chi phí giao dịch và hỗ trợ quản lý hàng tồn kho."
+        },
+        {
+          "label": "C",
+          "content": "Không ảnh hưởng đến việc tiếp cận thị trường toàn cầu."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ giúp nâng cao chất lượng sản phẩm mà không ảnh hưởng đến chi phí."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ứng dụng CNTT-TT giúp doanh nghiệp vừa và nhỏ cải tiến kinh doanh, giảm chi phí giao dịch, quản lý hàng tồn kho hiệu quả và mở rộng thị trường toàn cầu, từ đó tăng năng suất."
+    },
+    {
+      "question": "Ngoài lĩnh vực kinh tế, công nghệ thông tin truyền thông còn hỗ trợ nâng cao hiệu quả trong lĩnh vực nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ trong sản xuất công nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Trong giáo dục, nâng cao chất lượng dạy và học cũng như hiệu quả hành chính."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ trong lĩnh vực y tế."
+        },
+        {
+          "label": "D",
+          "content": "Không có ảnh hưởng đến các lĩnh vực khác ngoài kinh tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "CNTT-TT cung cấp nguồn lực cho trường học, nâng cao chất lượng dạy và học, đồng thời cải thiện hiệu quả hành chính và giảng dạy, góp phần phát triển giáo dục."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bd81398a-49d7-4d9a-a2c9-d9b3fec38627",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:48:39.729098Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

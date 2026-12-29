@@ -1,0 +1,136 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nđộng nhận thức và trong hành vi của mỗi chủ thể đạo đức. Thông qua sự lựa chọn, đánh giá của các chủ thể đạo đức về những tƣ tƣởng, chuẩn mực đạo đức, trong bản thân họ hình thành niềm tin, lý tƣơng đạo đức và các nguyên tắc, chuẩn mực đạo đức trong quan hệ ứng xử của chính họ. Hoạt động nhận thức đạo đức cũng bao gồm hai trình độ: tình cảm và tƣ tƣởng đạo đức, kinh nghiệm và"
+  },
+  "contextTokens": 256,
+  "contextSha256": "f6574f97f0289fdfb1e692c83fdb63146c210b074021a851e74134939cf46fee",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 20,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:02:40.424210+00:00",
+  "jobId": "b0d4e042-e68e-417c-b9ea-78be686c925f",
+  "result": [
+    {
+      "question": "Trong hoạt động kinh doanh, việc tuân thủ các chuẩn mực đạo đức mang lại vai trò quan trọng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tối đa hóa lợi nhuận trong ngắn hạn bằng mọi giá."
+        },
+        {
+          "label": "B",
+          "content": "Tạo dựng niềm tin và uy tín bền vững với các đối tượng hữu quan."
+        },
+        {
+          "label": "C",
+          "content": "Giảm bớt sự cần thiết của các quy định pháp luật trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các rủi ro phát sinh từ thị trường cạnh tranh."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Đạo đức kinh doanh đóng vai trò nền tảng trong việc xây dựng uy tín và lòng tin. Khi doanh nghiệp hành động dựa trên các chuẩn mực đạo đức, họ tạo dựng được mối quan hệ bền vững với khách hàng, nhân viên và đối tác, từ đó hỗ trợ phát triển kinh doanh bền vững.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo quan điểm về nhận thức đạo đức, niềm tin và lý tưởng đạo đức của mỗi cá nhân trong tổ chức được hình thành như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thông qua việc tuân thủ nghiêm ngặt các quy định của pháp luật hiện hành."
+        },
+        {
+          "label": "B",
+          "content": "Thông qua quá trình nhận thức, đánh giá và lựa chọn các chuẩn mực đạo đức trong quan hệ ứng xử."
+        },
+        {
+          "label": "C",
+          "content": "Thông qua việc sao chép hành vi của lãnh đạo cấp cao trong doanh nghiệp."
+        },
+        {
+          "label": "D",
+          "content": "Thông qua việc đào tạo bắt buộc về kỹ năng mềm tại nơi làm việc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Dựa trên học liệu, niềm tin và lý tưởng đạo đức được hình thành thông qua sự lựa chọn và đánh giá của chủ thể đạo đức đối với các tư tưởng, chuẩn mực đạo đức, từ đó hình thành các nguyên tắc ứng xử của chính họ.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi xem xét các vấn đề đạo đức trong các hoạt động chức năng của doanh nghiệp, yếu tố nào sau đây được coi là một khía cạnh quan trọng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ tập trung vào mối quan hệ với các nhà đầu tư nước ngoài."
+        },
+        {
+          "label": "B",
+          "content": "Tách biệt hoàn toàn trách nhiệm xã hội ra khỏi mục tiêu kinh doanh chính."
+        },
+        {
+          "label": "C",
+          "content": "Cách thức phân tích hành vi đạo đức trong mối quan hệ với các đối tượng hữu quan."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên tối đa hóa quy mô doanh nghiệp hơn là chất lượng đạo đức trong vận hành."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+      "explanation": "Việc xây dựng đạo đức kinh doanh đòi hỏi doanh nghiệp phải chú trọng vào các vấn đề đạo đức trong hoạt động chức năng và đặc biệt là cách ứng xử, phân tích hành vi trong mối quan hệ với các đối tượng hữu quan (khách hàng, nhân viên, đối tác, cộng đồng).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b0d4e042-e68e-417c-b9ea-78be686c925f",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:05:58.152254Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

@@ -1,0 +1,20 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "aspect",
+  "passages": [
+    {
+      "id": 17,
+      "page": 46
+    },
+    {
+      "id": 20,
+      "page": 46
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "phần trong cuộc sống hàng ngày của chúng ta. Một lĩnh vực phổ biến và quen thuộc nhất của phƣơng tiện truyền thông xã hội chính là cộng đồng xã hội- nơi mà sự tham gia một cách tập thể xây dựng và duy trì một trang cộng đồng. Định nghĩa chính xác thế nào là một cộng đồng trực tuyến và đâu không phải là một cộng đồng đó là một nhiệm vụ khó khăn với các nhà nghiên cứu. Có nhiều cách tiếp cậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một\n\nhọ và hiểu sâu sắc những hoạt động trực tuyến của họ bởiý nghĩa, lý do và bản săc. PTIT",
+  "contextSha256": "3d87f92ed9f2388aaa1ed22fd7bc4e22e75fa6536ea206b9016ca45f38e41cf2",
+  "contextTokens": 144,
+  "status": "PREPARED"
+}

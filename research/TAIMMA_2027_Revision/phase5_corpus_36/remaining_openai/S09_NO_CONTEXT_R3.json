@@ -1,0 +1,115 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:46:13.586017+00:00",
+  "jobId": "b558bec4-0a76-44d6-a1f8-956884710bd4",
+  "result": [
+    {
+      "question": "Ký hiệu O lớn (Big O) được sử dụng để biểu diễn điều gì trong phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Độ phức tạp không gian của thuật toán"
+        },
+        {
+          "label": "B",
+          "content": "Độ phức tạp thời gian của thuật toán trong trường hợp xấu nhất"
+        },
+        {
+          "label": "C",
+          "content": "Số lượng bước thực hiện chính xác của thuật toán"
+        },
+        {
+          "label": "D",
+          "content": "Hiệu suất thực thi thuật toán trên phần cứng cụ thể"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ký hiệu O lớn dùng để mô tả độ phức tạp thời gian của thuật toán trong trường hợp xấu nhất, giúp đánh giá hiệu suất khi kích thước đầu vào tăng lên."
+    },
+    {
+      "question": "Thuật toán có độ phức tạp thời gian O(n log n) thường nhanh hơn hay chậm hơn thuật toán O(n²) khi kích thước đầu vào rất lớn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhanh hơn nhiều"
+        },
+        {
+          "label": "B",
+          "content": "Chậm hơn nhiều"
+        },
+        {
+          "label": "C",
+          "content": "Tương đương nhau"
+        },
+        {
+          "label": "D",
+          "content": "Không thể so sánh được"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi kích thước đầu vào rất lớn, thuật toán O(n log n) chạy nhanh hơn nhiều so với O(n²) vì tốc độ tăng của n log n chậm hơn rất nhiều so với n²."
+    },
+    {
+      "question": "Nếu một thuật toán có độ phức tạp thời gian O(2^n), điều này có nghĩa là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian chạy tăng theo hàm mũ của kích thước đầu vào"
+        },
+        {
+          "label": "B",
+          "content": "Thời gian chạy tăng tuyến tính theo kích thước đầu vào"
+        },
+        {
+          "label": "C",
+          "content": "Thời gian chạy không đổi bất kể kích thước đầu vào"
+        },
+        {
+          "label": "D",
+          "content": "Thời gian chạy giảm khi kích thước đầu vào tăng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Độ phức tạp O(2^n) biểu thị thời gian chạy tăng theo hàm mũ của kích thước đầu vào, dẫn đến hiệu suất rất kém khi n lớn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "b558bec4-0a76-44d6-a1f8-956884710bd4",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:46:54.885032Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,130 @@
+{
+  "source": 15,
+  "sourceSha256": "a76c91ee767e9cb2fa6a317b8da61608143b94acae773e5a08127657d4252659",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ac5f9c63-3fc7-4f05-a0f5-a5c6eed75647",
+    "chapterId": "23c64c9b-0d01-4eb5-b7bd-506f7cda40cf",
+    "topicId": "61c0a924-4bdc-4b80-9ac2-306d941145bd",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Đặc điểm nhận biết cộng đồng trực tuyến. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "d0aecb24-c0e7-409f-8bc1-8d95436a2edf",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\ncậntồn tại. Ở đây, chúng tôi gọi cộng đồng trực tuyến để ám chỉ một nhóm ngƣời cùng nhau tham gia với một mục đích cụ thể. Họ đƣợc định hƣớng bởi những chính sách chung của cộng đồng và đƣợc sự trợ giúp từ việc truy cập vào Internet nhằm thực hiện những hoạt động giao tiếp ảo. Theo những nghĩa nhất định thì cộng đồng trực tuyến không khác biết quá nhiều so với những gì chúng ta thấy trong môi trƣờng vậtlý. The Merriam-Webster Dictionary định nghĩa cộng đồng là những cá nhân có sự đồng nhất\n\nChương 1. Nền tảng của marketing qua phương tiện truyền thông xã hội 45 Mọi cộng đồng, dù tồn tại trực tuyến hay trong môi trƣờng vật lý, đều chia sẻ những đặc trƣng quan trọng. Những ngƣời tham gia cộng đồng trải nghiệm những cảm xúc của thành viên, cảm giác đƣợc gần gũi với những ngƣời khác và trong hầu hết trƣờng hợp là những cái mối quan tâm chung trong hoạt động của cộng đồng. Cộng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "81c7014d999443d7bb8ad4856c1357d72237d18fad30ff4b134c3d2896cca101",
+  "passages": [
+    {
+      "id": 18,
+      "page": 46
+    },
+    {
+      "id": 30,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:55:33.054125+00:00",
+  "jobId": "ad218412-43d0-4bcc-8e63-5f8d6b1a2e32",
+  "result": [
+    {
+      "question": "Đặc điểm nào sau đây không phải là đặc điểm nhận biết của cộng đồng trực tuyến?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các thành viên có mục đích chung khi tham gia."
+        },
+        {
+          "label": "B",
+          "content": "Thành viên trải nghiệm cảm giác gần gũi với nhau."
+        },
+        {
+          "label": "C",
+          "content": "Hoạt động hoàn toàn không dựa trên các chính sách chung."
+        },
+        {
+          "label": "D",
+          "content": "Giao tiếp được thực hiện qua môi trường Internet."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến được định hướng bởi những chính sách chung, do đó hoạt động không thể hoàn toàn không dựa trên các chính sách này."
+    },
+    {
+      "question": "Theo định nghĩa, cộng đồng trực tuyến tương tự như cộng đồng trong môi trường vật lý ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có sự đồng nhất giữa các thành viên."
+        },
+        {
+          "label": "B",
+          "content": "Các thành viên đều có những mối quan tâm chung."
+        },
+        {
+          "label": "C",
+          "content": "Không có cảm giác gần gũi hay kết nối giữa các thành viên."
+        },
+        {
+          "label": "D",
+          "content": "Hoạt động giao tiếp chỉ diễn ra trực tiếp, không qua Internet."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cộng đồng trực tuyến và cộng đồng vật lý đều chia sẻ đặc điểm là các thành viên có mối quan tâm chung và cảm giác gần gũi với nhau."
+    },
+    {
+      "question": "Vai trò của Internet trong cộng đồng trực tuyến là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Ngăn cản các thành viên giao tiếp với nhau."
+        },
+        {
+          "label": "B",
+          "content": "Giúp các thành viên thực hiện các hoạt động giao tiếp ảo."
+        },
+        {
+          "label": "C",
+          "content": "Thay thế hoàn toàn các chính sách chung của cộng đồng."
+        },
+        {
+          "label": "D",
+          "content": "Làm giảm sự đồng nhất giữa các thành viên."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Internet là công cụ hỗ trợ giúp các thành viên trong cộng đồng trực tuyến giao tiếp và thực hiện các hoạt động ảo với nhau."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ad218412-43d0-4bcc-8e63-5f8d6b1a2e32",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 291594,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:55:55.361859Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

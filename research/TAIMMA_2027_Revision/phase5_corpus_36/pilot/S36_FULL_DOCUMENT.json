@@ -1,0 +1,122 @@
+{
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "retrievalTopK": 2,
+    "retrievalQuery": "Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "9476dc12-ea6d-428a-b725-86fc7a59965f"
+  },
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "status": "COMPLETED",
+  "jobId": "01871718-2a0c-40cc-a383-47db5da74316",
+  "trace": {
+    "jobId": "01871718-2a0c-40cc-a383-47db5da74316",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 2,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 373626,
+    "contextCharacters": 373626,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 373626
+      }
+    ],
+    "createdAt": "2026-12-28T17:20:55.226358Z"
+  },
+  "questions": [
+    {
+      "question": "Nguyên tắc hoạt động của ngăn xếp (Stack) được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vào trước, ra trước (FIFO)"
+        },
+        {
+          "label": "B",
+          "content": "Vào sau, ra trước (LIFO)"
+        },
+        {
+          "label": "C",
+          "content": "Vào trước, ra sau (FIFO)"
+        },
+        {
+          "label": "D",
+          "content": "Vào sau, ra sau (LIFO)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out), tức là phần tử được đưa vào cuối cùng sẽ được lấy ra trước tiên. Đây là đặc điểm cơ bản giúp ngăn xếp được ứng dụng trong nhiều thuật toán đệ qui và biểu diễn tính toán."
+    },
+    {
+      "question": "Hàng đợi (Queue) khác ngăn xếp (Stack) ở điểm nào trong nguyên tắc xử lý phần tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hàng đợi xử lý theo nguyên tắc LIFO, ngăn xếp theo FIFO"
+        },
+        {
+          "label": "B",
+          "content": "Cả hai đều xử lý theo nguyên tắc LIFO"
+        },
+        {
+          "label": "C",
+          "content": "Hàng đợi xử lý theo nguyên tắc FIFO, ngăn xếp theo LIFO"
+        },
+        {
+          "label": "D",
+          "content": "Cả hai đều xử lý theo nguyên tắc FIFO"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Hàng đợi hoạt động theo nguyên tắc FIFO (First In First Out), tức là phần tử được đưa vào trước sẽ được lấy ra trước. Ngược lại, ngăn xếp hoạt động theo nguyên tắc LIFO (Last In First Out). Sự khác biệt này làm cho hai cấu trúc dữ liệu này phù hợp với các ứng dụng khác nhau."
+    },
+    {
+      "question": "Trong ngăn xếp được biểu diễn bằng mảng, thao tác nào sau đây đúng khi thực hiện push (đưa phần tử vào ngăn xếp)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giảm chỉ số top đi một đơn vị và lưu phần tử vào vị trí top"
+        },
+        {
+          "label": "B",
+          "content": "Tăng chỉ số top lên một đơn vị và lưu phần tử vào vị trí top"
+        },
+        {
+          "label": "C",
+          "content": "Lưu phần tử vào vị trí đầu mảng mà không thay đổi top"
+        },
+        {
+          "label": "D",
+          "content": "Lấy phần tử ở vị trí top ra khỏi ngăn xếp"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khi thực hiện thao tác push trong ngăn xếp biểu diễn bằng mảng, ta tăng chỉ số top lên một đơn vị để trỏ đến vị trí mới và lưu phần tử vào vị trí đó. Đây là cách duy trì nguyên tắc LIFO của ngăn xếp."
+    }
+  ],
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "errorCode": null
+}

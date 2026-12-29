@@ -1,0 +1,130 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "hybrid_rrf60",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7f0ef4b5-61da-48d9-83ae-bddcaa3e8e9e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nLần đầu tiên cách mạng Việt Nam có một bản cương lĩnh chính trị phản ánh quy luật khách quan của xã hội.\n\nSự ra đời của ba tổ chức cộng sản khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản. Tuy nhiên, sự phân tán lực lượng và thiếu thống nhất về tổ chức trên cả nước đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, dẫn tới sự ra đời của Đảng (3/1930)."
+  },
+  "contextTokens": 108,
+  "contextSha256": "3c435b417d6443202ec122ac656121e03f3214ecd5c5ef7967b0f7fac52af0b2",
+  "passages": [
+    {
+      "id": 7,
+      "paragraph": 86
+    },
+    {
+      "id": 2,
+      "paragraph": 81
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:58:59.122172+00:00",
+  "jobId": "720081c2-d28a-4f28-92cb-9e51992b4db9",
+  "result": [
+    {
+      "question": "Ý nghĩa quan trọng nhất của Cương lĩnh chính trị đầu tiên trong cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phản ánh quy luật khách quan của xã hội Việt Nam."
+        },
+        {
+          "label": "B",
+          "content": "Thành lập ba tổ chức cộng sản riêng biệt."
+        },
+        {
+          "label": "C",
+          "content": "Chấm dứt phong trào yêu nước Việt Nam."
+        },
+        {
+          "label": "D",
+          "content": "Tạo ra sự phân tán lực lượng cách mạng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Cương lĩnh chính trị đầu tiên đánh dấu lần đầu tiên cách mạng Việt Nam có một bản cương lĩnh phản ánh quy luật khách quan của xã hội, giúp định hướng rõ ràng cho phong trào cách mạng."
+    },
+    {
+      "question": "Sự ra đời của ba tổ chức cộng sản ở Việt Nam đã thể hiện điều gì về phong trào yêu nước?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phong trào yêu nước bị suy yếu và phân tán."
+        },
+        {
+          "label": "B",
+          "content": "Phát triển về chất theo khuynh hướng cách mạng vô sản."
+        },
+        {
+          "label": "C",
+          "content": "Phong trào yêu nước không có tổ chức."
+        },
+        {
+          "label": "D",
+          "content": "Phong trào yêu nước chỉ tập trung vào đấu tranh dân tộc."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Ba tổ chức cộng sản ra đời khẳng định sự phát triển về chất của phong trào yêu nước Việt Nam theo khuynh hướng cách mạng vô sản, thể hiện bước tiến mới trong cách mạng."
+    },
+    {
+      "question": "Tại sao cần hợp nhất ba tổ chức cộng sản thành một tổ chức duy nhất dẫn đến sự ra đời của Đảng Cộng sản Việt Nam năm 1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tăng cường sự phân tán lực lượng cách mạng."
+        },
+        {
+          "label": "B",
+          "content": "Do thiếu sự thống nhất về tổ chức và phân tán lực lượng trên cả nước."
+        },
+        {
+          "label": "C",
+          "content": "Vì ba tổ chức cộng sản không có mục tiêu chung."
+        },
+        {
+          "label": "D",
+          "content": "Để chấm dứt phong trào cách mạng vô sản."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Sự phân tán lực lượng và thiếu thống nhất về tổ chức đặt ra yêu cầu hợp nhất thành một tổ chức duy nhất, tạo điều kiện cho sự ra đời của Đảng Cộng sản Việt Nam tháng 3 năm 1930."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "720081c2-d28a-4f28-92cb-9e51992b4db9",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 18209,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T20:58:59.123924Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,119 @@
+{
+  "source": 36,
+  "sourceSha256": "36e8ae60d13059ee0183e21d873273335a55c06f0a2530fd01d19b615f824438",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "5d0c8f83-a4fd-4024-970b-1fe1ba850e77",
+    "chapterId": "ab62467f-627d-40b2-bb22-b82c1e4e1c3f",
+    "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nguyên tắc LIFO của ngăn xếp và FIFO của hàng đợi. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "966fde41-808a-4f12-94ed-0c62fe70a46e",
+  "result": [
+    {
+      "question": "Nguyên tắc hoạt động chính của cấu trúc dữ liệu Ngăn xếp (Stack) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "FIFO (First In, First Out)"
+        },
+        {
+          "label": "B",
+          "content": "LIFO (Last In, First Out)"
+        },
+        {
+          "label": "C",
+          "content": "LILO (Last In, Last Out)"
+        },
+        {
+          "label": "D",
+          "content": "Random Access"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Ngăn xếp (Stack) hoạt động theo nguyên tắc LIFO (Last In, First Out), nghĩa là phần tử nào được thêm vào sau cùng sẽ là phần tử được lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện các thao tác trên Hàng đợi (Queue), phần tử nào sẽ được lấy ra đầu tiên?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phần tử vừa mới được thêm vào"
+        },
+        {
+          "label": "B",
+          "content": "Phần tử có giá trị lớn nhất"
+        },
+        {
+          "label": "C",
+          "content": "Phần tử được thêm vào sớm nhất"
+        },
+        {
+          "label": "D",
+          "content": "Phần tử ở vị trí giữa hàng đợi"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Hàng đợi (Queue) tuân theo nguyên tắc FIFO (First In, First Out), do đó phần tử nào vào hàng đợi sớm nhất sẽ là phần tử được phục vụ hoặc lấy ra đầu tiên.",
+      "language": "VI"
+    },
+    {
+      "question": "Ứng dụng nào sau đây sử dụng nguyên tắc LIFO của Ngăn xếp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quản lý hàng đợi in ấn của máy in"
+        },
+        {
+          "label": "B",
+          "content": "Xử lý các lời gọi hàm (Function Call Stack) trong lập trình"
+        },
+        {
+          "label": "C",
+          "content": "Hệ thống xếp hàng chờ mua vé"
+        },
+        {
+          "label": "D",
+          "content": "Bộ đệm bàn phím (Keyboard buffer)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "065bb9f9-5ea3-4bfc-8310-7bd1e08d61de",
+      "explanation": "Trong lập trình, Stack được sử dụng để quản lý các lời gọi hàm vì hàm được gọi sau cùng phải kết thúc trước khi hàm trước đó tiếp tục thực hiện (LIFO). Các lựa chọn A, C, D thường sử dụng nguyên tắc FIFO.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "966fde41-808a-4f12-94ed-0c62fe70a46e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:23:38.823147Z"
+  },
+  "errorCode": null
+}

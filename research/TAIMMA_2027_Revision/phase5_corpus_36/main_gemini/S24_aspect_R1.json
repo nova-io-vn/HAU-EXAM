@@ -1,0 +1,130 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "aspect",
+  "replicate": 1,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "documentId": "8c9afab1-f984-432e-8007-1ae5691c51be",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n1. Các ứng dụng của phép tính vi phân trong hình học phẳng 9 1.2 Độcong của đường cong. 1. Định nghĩa. 2. Các công thức tính độcong của đường cong tại một điểm. • Nếu đường cong cho bởi phương trình y = f (x) thì: C (M) = |y′′| (1 + y′2)3/2 • Nếu đường cong cho bởi phương trình tham số    x = x (t) y = y (t) thì: C (M) = x′ y′ x′′ y′′ (x′2 + y′2)3/2 • Nếu đường cong cho bởi phương trình trong toạđộcực r = r (ϕ)"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "b80a5865d64f24d7d5e5f831496ed7f4fe69bd7bbbe9abcb246a225c5aa75e57",
+  "contextTokens": 170,
+  "passages": [
+    {
+      "id": 9,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "654580d9-51bc-496f-b13b-7f1e394884b0",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng có phương trình $y = f(x)$. Công thức nào sau đây được dùng để tính độ cong $C(M)$ của đường cong tại điểm $M(x, y)$?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |y''| / (1 + y'^2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = |y''| / (1 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |y'| / (1 + y''^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = y'' / (1 + y'^2)^(3/2)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo công thức tính độ cong cho hàm số dạng $y = f(x)$, độ cong được xác định bởi biểu thức $C(M) = \\frac{|y''|}{(1 + y'^2)^{3/2}}$.",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường cong phẳng cho bởi phương trình tham số $x = x(t), y = y(t)$. Độ cong $C(M)$ được tính theo công thức nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "C(M) = (x'y'' + y'x'') / (x'^2 + y'^2)^(3/2)"
+        },
+        {
+          "label": "C",
+          "content": "C(M) = |x'y'' - y'x''| / (x'^2 + y'^2)"
+        },
+        {
+          "label": "D",
+          "content": "C(M) = |x'y' - x''y''| / (x'^2 + y'^2)^(3/2)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Đối với đường cong tham số, độ cong tại một điểm được tính bằng công thức sử dụng định thức của các đạo hàm bậc nhất và bậc hai: $C(M) = \\frac{|x'y'' - y'x''|}{(x'^2 + y'^2)^{3/2}}$.",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "language": "VI"
+    },
+    {
+      "question": "Tại một điểm $M$ trên đường cong, nếu độ cong $C(M) = 0$, điều này có ý nghĩa hình học là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đường cong bị gãy khúc tại M."
+        },
+        {
+          "label": "B",
+          "content": "Đường cong trở thành một đường tròn tại điểm M."
+        },
+        {
+          "label": "C",
+          "content": "Đường cong có dạng đường thẳng tại lân cận điểm M (hoặc điểm uốn)."
+        },
+        {
+          "label": "D",
+          "content": "Đường cong có độ cong cực đại tại M."
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Độ cong $C(M)$ đo lường mức độ 'uốn' của đường cong. Khi $C(M) = 0$, điều đó có nghĩa là tại điểm đó đường cong không bị uốn cong, tức là nó có dạng đường thẳng tại lân cận điểm đó (điểm uốn).",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "654580d9-51bc-496f-b13b-7f1e394884b0",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 149998,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:56:59.200536Z"
+  },
+  "errorCode": null
+}

@@ -1,0 +1,128 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "FULL_DOCUMENT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:15:03.129862+00:00",
+  "jobId": "474bd8a8-3efd-4cb8-ae08-08d3b3226b5b",
+  "result": [
+    {
+      "question": "Dựa trên nội dung giáo trình, mối liên hệ giữa việc đầu tư vào công nghệ thông tin truyền thông (CNTT&TT) và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Không có mối liên hệ rõ ràng giữa đầu tư CNTT&TT và tăng trưởng kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Các quốc gia có mức độ phát triển kinh tế cao thường đi kèm với tỷ lệ thâm nhập CNTT&TT cao."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào CNTT&TT chỉ mang lại lợi ích cho các nước phát triển, không có tác động đến các nước đang phát triển."
+        },
+        {
+          "label": "D",
+          "content": "Đầu tư vào CNTT&TT chỉ giúp tăng chi phí quản lý chứ không cải thiện năng suất kinh tế."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Giáo trình khẳng định rằng CNTT&TT đóng vai trò quan trọng trong thúc đẩy tăng trưởng kinh tế và các quốc gia có mức độ phát triển kinh tế cao thường là những quốc gia có tỷ lệ thâm nhập CNTT&TT cao.",
+      "language": "VI"
+    },
+    {
+      "question": "Theo tài liệu, các doanh nghiệp vừa và nhỏ (SME) đạt được lợi ích gì khi ứng dụng CNTT&TT trong hoạt động kinh doanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng chi phí truyền thông nội bộ và giảm sự tiếp cận với khách hàng toàn cầu."
+        },
+        {
+          "label": "B",
+          "content": "Giảm hiệu quả quản lý hàng tồn kho và tăng lãng phí nguyên liệu."
+        },
+        {
+          "label": "C",
+          "content": "Cải thiện hiệu quả hoạt động nội bộ, giảm chi phí truyền thông và khám phá thị trường mới."
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn nhu cầu về nhân sự quản lý trong doanh nghiệp."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Sử dụng CNTT&TT giúp các doanh nghiệp nhỏ nâng cao hiệu quả nội bộ bằng cách giảm chi phí truyền thông, khám phá thị trường mới, phát triển khách hàng toàn cầu và quản lý hàng tồn kho tốt hơn, từ đó tăng lợi nhuận.",
+      "language": "VI"
+    },
+    {
+      "question": "Đâu là yếu tố then chốt để các doanh nghiệp vừa và nhỏ (SME) có thể tận dụng hiệu quả CNTT&TT nhằm tăng năng suất, theo quan điểm của các nhà hoạch định chính sách?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chính phủ cần ép buộc doanh nghiệp sử dụng công nghệ thay vì để doanh nghiệp tự chọn."
+        },
+        {
+          "label": "B",
+          "content": "Chính phủ cần tạo môi trường thuận lợi thông qua thủ tục đăng ký đơn giản, cung cấp kỹ năng kinh doanh và ưu đãi tài chính."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung đầu tư hoàn toàn vào cơ sở hạ tầng mà không cần quan tâm đến các yêu cầu pháp lý."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ ưu tiên hỗ trợ các doanh nghiệp lớn, không cần hỗ trợ các doanh nghiệp nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+      "explanation": "Để hỗ trợ SME, chính phủ nên tạo môi trường thuận lợi, đơn giản hóa thủ tục pháp lý, cung cấp các kỹ năng kinh doanh, đào tạo tài chính và các ưu đãi về thuế để doanh nghiệp có thể áp dụng công nghệ hiệu quả.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "474bd8a8-3efd-4cb8-ae08-08d3b3226b5b",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 210003,
+    "contextCharacters": 210003,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 210003
+      }
+    ],
+    "createdAt": "2026-12-29T04:15:04.197475Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

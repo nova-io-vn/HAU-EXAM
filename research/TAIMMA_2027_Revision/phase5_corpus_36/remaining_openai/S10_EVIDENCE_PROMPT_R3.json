@@ -1,0 +1,130 @@
+{
+  "source": 10,
+  "sourceSha256": "c20421abda238897c240734162fe649fe88fd7b06eea946eed24579840e9e8cb",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "6014faed-d624-4231-a191-2312320a45a6",
+    "chapterId": "1e44662a-9115-406f-895c-72d546afeaa5",
+    "topicId": "00c51101-4a07-4d58-82e6-b09f3b5a5572",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mối liên hệ giữa ứng dụng công nghệ thông tin và năng suất kinh tế. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "6a39f649-ad7f-4429-8304-4eb96419c834",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n59 • Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế. • Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu, do đó tăng năng suất và\n\nhội. Tuy nhiên, bất bình đẳng xã hội và kinh tế đã tạo ra một tình huống mà đa số trẻ em trên thế giới không được thực hiện quyền cơ bản này. Đối với các"
+  },
+  "contextTokens": 151,
+  "contextSha256": "3acac0861143d22cbd43acb03193f8ca5cf3260c76634d15750f2f10ba3e8390",
+  "passages": [
+    {
+      "id": 11,
+      "page": 59
+    },
+    {
+      "id": 15,
+      "page": 59
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:53:59.475024+00:00",
+  "jobId": "8b42f526-ca54-4599-beca-a44fa65f7299",
+  "result": [
+    {
+      "question": "Mối liên hệ trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế được thể hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đầu tư vào công nghệ thông tin truyền thông không ảnh hưởng đến năng suất kinh tế."
+        },
+        {
+          "label": "B",
+          "content": "Có đủ bằng chứng cho thấy sự kết nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế."
+        },
+        {
+          "label": "C",
+          "content": "Đầu tư vào công nghệ thông tin truyền thông chỉ làm tăng chi phí mà không tăng năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Năng suất kinh tế chỉ phụ thuộc vào lao động và vốn, không liên quan đến công nghệ thông tin."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"Có đủ bằng chứng cho thấy rằng có sự kết nối nối trực tiếp giữa đầu tư vào công nghệ thông tin truyền thông và năng suất kinh tế.\" Điều này chứng minh rằng đầu tư vào công nghệ thông tin truyền thông giúp tăng năng suất kinh tế."
+    },
+    {
+      "question": "Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ giúp cải tiến thực tiễn kinh doanh bằng cách nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tăng chi phí giao dịch và làm chậm quá trình quản lý hàng tồn kho."
+        },
+        {
+          "label": "B",
+          "content": "Giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ quản lý hàng tồn kho và cung cấp truy cập đến thị trường toàn cầu."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ giúp doanh nghiệp quảng cáo sản phẩm mà không ảnh hưởng đến năng suất."
+        },
+        {
+          "label": "D",
+          "content": "Không có tác động đáng kể đến hoạt động kinh doanh của doanh nghiệp vừa và nhỏ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu ghi nhận: \"Việc sử dụng công nghệ thông tin truyền thông của các doanh nghiệp vừa và nhỏ đã được thể hiện tại kết quả trong cải tiến thực tiễn kinh doanh để giúp giảm chi phí giao dịch và thông tin liên lạc, hỗ trợ cho việc quản lý hàng tồn kho, và cung cấp truy cập đến các thị trường toàn cầu.\""
+    },
+    {
+      "question": "Tại sao bất bình đẳng xã hội và kinh tế lại ảnh hưởng đến quyền tiếp cận công nghệ thông tin của trẻ em trên thế giới?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bất bình đẳng xã hội và kinh tế không ảnh hưởng đến quyền tiếp cận công nghệ thông tin."
+        },
+        {
+          "label": "B",
+          "content": "Bất bình đẳng xã hội và kinh tế tạo ra tình huống đa số trẻ em không được thực hiện quyền cơ bản tiếp cận công nghệ thông tin."
+        },
+        {
+          "label": "C",
+          "content": "Trẻ em trên thế giới đều có quyền tiếp cận công nghệ thông tin như nhau."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ những trẻ em ở các nước phát triển mới không được tiếp cận công nghệ thông tin."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Tuy nhiên, bất bình đẳng xã hội và kinh tế đã tạo ra một tình huống mà đa số trẻ em trên thế giới không được thực hiện quyền cơ bản này.\" Điều này cho thấy bất bình đẳng ảnh hưởng trực tiếp đến quyền tiếp cận công nghệ thông tin của trẻ em."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "8b42f526-ca54-4599-beca-a44fa65f7299",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 210003,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:54:00.461535Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

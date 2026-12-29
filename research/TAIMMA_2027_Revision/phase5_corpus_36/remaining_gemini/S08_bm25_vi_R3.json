@@ -1,0 +1,136 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "bm25_vi",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "6a977e36-4a6f-4889-835e-05336ae59fb4",
+    "chapterId": "1b3feeb2-469b-4c3c-a703-f71862754c17",
+    "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Nghiệm của hệ phương trình tuyến tính thuần nhất. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "f3220896-be95-4d3e-8984-bec7c80ec6f8",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình thuần nhất, ta chỉ có hai khả năng :  Hệ có duy nhất một nghiệm (nghiệm gồm toàn số 0) mà ta gọi là nghiệm tầm thường.  Hệ có ít nhất một nghiệm không tầm thường. Khi đó hệ có vô số nghiệm. Để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, ta chỉ cần thực hiện các phép biến đổi trên ma trận các hệ số. Ví dụ 11. Giải hệ phương trình tuyến tính thuần nhất 1\n\nn 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                               (2.9) "
+  },
+  "contextTokens": 256,
+  "contextSha256": "e252a4b7299e77a0fa1ea253ad02cf0eec0bb6a07712bab9e991551170727137",
+  "passages": [
+    {
+      "id": 13,
+      "page": 50
+    },
+    {
+      "id": 12,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:16:01.744398+00:00",
+  "jobId": "822ee491-f4e1-4727-8624-bd44a9c13ddb",
+  "result": [
+    {
+      "question": "Đối với một hệ phương trình tuyến tính thuần nhất, phát biểu nào sau đây là đúng về số lượng nghiệm của hệ?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Hệ phương trình thuần nhất luôn có nghiệm duy nhất là nghiệm tầm thường."
+        },
+        {
+          "label": "B",
+          "content": "Hệ phương trình thuần nhất có thể vô nghiệm."
+        },
+        {
+          "label": "C",
+          "content": "Hệ phương trình thuần nhất luôn có nghiệm tầm thường (nghiệm toàn số 0)."
+        },
+        {
+          "label": "D",
+          "content": "Hệ phương trình thuần nhất chỉ có thể có vô số nghiệm."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Hệ phương trình tuyến tính thuần nhất luôn có ít nhất một nghiệm là nghiệm tầm thường (tất cả các ẩn bằng 0). Do đó hệ này không bao giờ vô nghiệm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi nào thì một hệ phương trình tuyến tính thuần nhất có nghiệm không tầm thường?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi hệ phương trình có số phương trình bằng số ẩn."
+        },
+        {
+          "label": "B",
+          "content": "Khi hệ phương trình có ít nhất một nghiệm khác không, tương ứng với trường hợp hệ có vô số nghiệm."
+        },
+        {
+          "label": "C",
+          "content": "Khi định thức của ma trận hệ số bằng 1."
+        },
+        {
+          "label": "D",
+          "content": "Khi các hệ số tự do của hệ phương trình khác 0."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Theo lý thuyết, hệ phương trình thuần nhất chỉ có hai khả năng: hoặc chỉ có nghiệm tầm thường (nghiệm duy nhất), hoặc có vô số nghiệm (bao gồm các nghiệm không tầm thường).",
+      "language": "VI"
+    },
+    {
+      "question": "Để giải hệ phương trình tuyến tính thuần nhất bằng phương pháp Gauss, chúng ta thực hiện các phép biến đổi trên thành phần nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ trên ma trận cột của các ẩn số."
+        },
+        {
+          "label": "B",
+          "content": "Trên ma trận mở rộng bao gồm cả cột các số hạng tự do."
+        },
+        {
+          "label": "C",
+          "content": "Chỉ trên ma trận các hệ số của hệ phương trình."
+        },
+        {
+          "label": "D",
+          "content": "Trên ma trận nghịch đảo của hệ số."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "6603b7f9-88bc-40b3-892f-5f21c7cb0bf6",
+      "explanation": "Vì trong hệ phương trình thuần nhất, các số hạng tự do đều bằng 0, nên khi thực hiện phương pháp Gauss, ta chỉ cần thực hiện các phép biến đổi sơ cấp trên ma trận các hệ số là đủ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "822ee491-f4e1-4727-8624-bd44a9c13ddb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 307202,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:16:04.811351Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

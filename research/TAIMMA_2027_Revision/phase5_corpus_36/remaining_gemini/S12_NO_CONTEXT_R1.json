@@ -1,0 +1,121 @@
+{
+  "source": 12,
+  "sourceSha256": "d7c9825b3027845c890e9ac4a92c6bd606e6b97c7dd2397bb90d9c14c80492ae",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1c01f3c6-6012-4362-a0ed-e752de724564",
+    "chapterId": "c3370cd4-2d31-40d7-b377-fb83f3404065",
+    "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Liệt kê và sàng lọc các ý tưởng kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:19:30.831327+00:00",
+  "jobId": "33c8514c-1238-421c-bcba-552f8560566a",
+  "result": [
+    {
+      "question": "Trong quá trình liệt kê và sàng lọc ý tưởng kinh doanh, bước nào giúp loại bỏ các ý tưởng không khả thi ngay từ giai đoạn đầu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát triển sản phẩm mẫu"
+        },
+        {
+          "label": "B",
+          "content": "Sàng lọc sơ bộ dựa trên các tiêu chí loại trừ"
+        },
+        {
+          "label": "C",
+          "content": "Lập kế hoạch kinh doanh chi tiết"
+        },
+        {
+          "label": "D",
+          "content": "Tìm kiếm nguồn vốn đầu tư"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Sàng lọc sơ bộ là bước quan trọng để đối chiếu ý tưởng với các tiêu chí như nguồn lực, vốn, pháp lý và mục tiêu cá nhân nhằm loại bỏ những ý tưởng không phù hợp trước khi tốn kém thời gian và chi phí nghiên cứu sâu hơn.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi đánh giá tính khả thi của một ý tưởng kinh doanh, tiêu chí nào sau đây thường được coi là quan trọng nhất để đảm bảo sự tồn tại lâu dài của doanh nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự yêu thích cá nhân của người khởi nghiệp"
+        },
+        {
+          "label": "B",
+          "content": "Mức độ cạnh tranh trên thị trường"
+        },
+        {
+          "label": "C",
+          "content": "Nhu cầu thực tế của khách hàng và tiềm năng tạo lợi nhuận"
+        },
+        {
+          "label": "D",
+          "content": "Địa điểm đặt văn phòng làm việc"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Một ý tưởng dù sáng tạo đến đâu cũng cần có khách hàng sẵn sàng chi trả (nhu cầu) và khả năng tạo ra thặng dư (lợi nhuận) để đảm bảo doanh nghiệp có thể vận hành và phát triển bền vững.",
+      "language": "VI"
+    },
+    {
+      "question": "Kỹ thuật 'Động não' (Brainstorming) trong giai đoạn liệt kê ý tưởng kinh doanh nhằm mục đích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đánh giá chất lượng của các ý tưởng đã có"
+        },
+        {
+          "label": "B",
+          "content": "Hạn chế tối đa các ý tưởng phi thực tế"
+        },
+        {
+          "label": "C",
+          "content": "Tạo ra số lượng ý tưởng tối đa trong thời gian ngắn mà không phán xét"
+        },
+        {
+          "label": "D",
+          "content": "Lựa chọn ngay lập tức ý tưởng tốt nhất để thực hiện"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f0a1d2b7-8c20-4415-b524-e28a560efc2e",
+      "explanation": "Mục tiêu chính của động não là khuyến khích sự sáng tạo bằng cách đưa ra càng nhiều ý tưởng càng tốt mà không bị giới hạn bởi sự phán xét hay sàng lọc, từ đó mới có cơ hội tìm ra những ý tưởng đột phá.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "33c8514c-1238-421c-bcba-552f8560566a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:19:30.850957Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

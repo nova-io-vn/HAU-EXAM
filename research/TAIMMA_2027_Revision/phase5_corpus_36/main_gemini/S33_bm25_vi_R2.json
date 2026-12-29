@@ -1,0 +1,134 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "bm25_vi",
+  "replicate": 2,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu\n\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có"
+  },
+  "status": "COMPLETED",
+  "contextSha256": "63352d64e35bc8d9a27cf784928e2648b66c437aef762d21f869edabca682b49",
+  "contextTokens": 130,
+  "passages": [
+    {
+      "id": 21,
+      "page": 17
+    },
+    {
+      "id": 16,
+      "page": 16
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "jobId": "91f7cfaa-3800-4b4a-9dd7-4d1c64d2d78d",
+  "result": [
+    {
+      "question": "Trong nghiên cứu khoa học, đặc điểm nào sau đây là yếu tố phân biệt quan trọng nhất giữa thang đo tỷ lệ và thang đo khoảng?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khả năng phân loại các đối tượng vào các nhóm riêng biệt."
+        },
+        {
+          "label": "B",
+          "content": "Sự tồn tại của một điểm không (0) tuyệt đối."
+        },
+        {
+          "label": "C",
+          "content": "Khoảng cách giữa các đơn vị đo lường bằng nhau."
+        },
+        {
+          "label": "D",
+          "content": "Khả năng sắp xếp thứ tự các giá trị."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo tỷ lệ được coi là thang đo khoảng có thêm điểm không (0) tuyệt đối. Điểm 0 tuyệt đối này cho phép thực hiện các phép tính nhân, chia và so sánh tỷ lệ giữa các giá trị, điều mà thang đo khoảng không thực hiện được.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi khảo sát mức độ hài lòng của sinh viên theo thang đo Likert 5 điểm (1: Rất không hài lòng, 5: Rất hài lòng), thang đo này thuộc loại nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo tỷ lệ."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo thứ bậc."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo khoảng."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Thang đo Likert (1-5) là thang đo thứ bậc vì nó cung cấp thứ tự về mức độ (từ thấp đến cao), nhưng khoảng cách giữa các mức độ không hoàn toàn bằng nhau và không có ý nghĩa toán học chính xác như thang đo khoảng hoặc tỷ lệ.",
+      "language": "VI"
+    },
+    {
+      "question": "Một biến số đo lường 'Số năm kinh nghiệm làm việc' của nhân viên thuộc loại thang đo nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc."
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ."
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+      "explanation": "Số năm kinh nghiệm có điểm 0 tuyệt đối (nghĩa là chưa có kinh nghiệm) và khoảng cách giữa các năm là bằng nhau. Do đó, nó cho phép so sánh tỷ lệ (ví dụ: người có 4 năm kinh nghiệm làm việc gấp đôi người có 2 năm kinh nghiệm), nên thuộc thang đo tỷ lệ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "91f7cfaa-3800-4b4a-9dd7-4d1c64d2d78d",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:06:59.533519Z"
+  },
+  "errorCode": null
+}

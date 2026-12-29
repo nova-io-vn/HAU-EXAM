@@ -1,0 +1,136 @@
+{
+  "source": 1,
+  "sourceSha256": "6d83656c2a0d4567e26255434ea2aa2a66eec5fb30c2db5202a64f67eea2cd8d",
+  "method": "bge_m3",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "65056d5d-8315-4925-a80c-cc42bf4c6675",
+    "chapterId": "56543873-0042-4ec9-94c8-bb53c5f9ebe9",
+    "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ảnh hưởng chiều dài cửa sổ lên lược đồ phổ tiếng nói. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "ef319d6a-15a2-4793-9af8-faf019719ac1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nCHƢƠNG 2. PHÂN TÍCH TÍN HIỆU TIẾNG NÓI 48 Hình 2.5 Lƣợc đồ spectrogram của tín hiệu tiếng nói \"Should we chase\" Hai lƣợc đồ spectrogram đƣợc xây dựng với các hàm cửa sổ có độ dài khác nhau. Lƣợc đồ spectrogram phía trên là kết quả khi sử dụng cửa sổ có chiều dài 101 mẫu tƣơng ứng với 10ms. Chiều dài của cửa sổ phân tích này xấp xỉ bằng chu kỳ của dạng sóng trong các khoảng tín hiệu âm hữu thanh. Kết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các\n\nKết quả là trong các khoảng tín hiệu âm hữu thanh, spectrogram biểu hiện các vằn định hƣớng thẳng đứng tƣơng ứng với thực tế rằng cửa sổ trƣợt lúc gồm hầu hết các mẫu có biên độ lớn, lúc gồm hầu hết các mẫu có biên độ nhỏ. Nói một cách khác, khi cửa sổ phân tích có độ dài ng"
+  },
+  "contextTokens": 256,
+  "contextSha256": "736f96752b86bed1b767b209c2359f4b471145821dbddd35400bbd12fd243969",
+  "passages": [
+    {
+      "id": 8,
+      "page": 50
+    },
+    {
+      "id": 9,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:53:51.111301+00:00",
+  "jobId": "f0029722-0781-4fe4-84b5-669a81790deb",
+  "result": [
+    {
+      "question": "Khi sử dụng cửa sổ phân tích có chiều dài rất ngắn (ví dụ: xấp xỉ chu kỳ dạng sóng), đặc điểm nào sẽ xuất hiện trên lược đồ spectrogram trong các khoảng âm hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Các dải phổ nằm ngang rõ nét"
+        },
+        {
+          "label": "B",
+          "content": "Các vằn định hướng thẳng đứng"
+        },
+        {
+          "label": "C",
+          "content": "Sự mất hoàn toàn các vạch phổ"
+        },
+        {
+          "label": "D",
+          "content": "Độ phân giải tần số tăng cao bất thường"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Khi cửa sổ phân tích có độ dài xấp xỉ chu kỳ dạng sóng, nó sẽ bao gồm luân phiên các mẫu có biên độ lớn và nhỏ, tạo ra các vằn định hướng thẳng đứng trên spectrogram thay vì thể hiện rõ cấu trúc formant.",
+      "language": "VI"
+    },
+    {
+      "question": "Ảnh hưởng chính của việc tăng chiều dài cửa sổ phân tích trong lược đồ phổ tiếng nói là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cải thiện độ phân giải thời gian và làm giảm độ phân giải tần số"
+        },
+        {
+          "label": "B",
+          "content": "Làm mờ các cấu trúc vằn thẳng đứng và làm rõ các dải tần số (formant)"
+        },
+        {
+          "label": "C",
+          "content": "Không có ảnh hưởng gì đến spectrogram"
+        },
+        {
+          "label": "D",
+          "content": "Loại bỏ hoàn toàn các thành phần nhiễu trong âm vô thanh"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Việc tăng chiều dài cửa sổ phân tích giúp cải thiện độ phân giải tần số (giúp quan sát rõ các formant - dải nằm ngang) nhưng làm giảm độ phân giải thời gian (làm mất đi các chi tiết thay đổi nhanh theo thời gian).",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao cửa sổ ngắn (ví dụ 10ms) lại gây ra hiện tượng vằn thẳng đứng trong tín hiệu âm hữu thanh?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Do cửa sổ không bao phủ đủ số lượng chu kỳ của tín hiệu"
+        },
+        {
+          "label": "B",
+          "content": "Do cửa sổ trượt luân phiên qua các vùng có biên độ lớn và nhỏ trong một chu kỳ"
+        },
+        {
+          "label": "C",
+          "content": "Do sự can nhiễu từ các tần số cao trong âm hữu thanh"
+        },
+        {
+          "label": "D",
+          "content": "Do lỗi lấy mẫu của thiết bị thu âm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "6a894c77-6340-4961-9443-77638baaea68",
+      "explanation": "Khi cửa sổ quá ngắn, mỗi vị trí cửa sổ trượt sẽ chứa một lượng dữ liệu biến thiên lớn về biên độ (lúc thì chứa đỉnh sóng, lúc thì chứa phần giao cắt qua 0), dẫn đến sự biến đổi năng lượng tức thời tạo ra hình ảnh các vằn thẳng đứng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "f0029722-0781-4fe4-84b5-669a81790deb",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 256475,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T08:53:53.097467Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

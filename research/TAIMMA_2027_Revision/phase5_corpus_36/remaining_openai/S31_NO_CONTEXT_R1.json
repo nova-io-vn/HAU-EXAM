@@ -1,0 +1,115 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:36:18.468108+00:00",
+  "jobId": "931f6548-bd1c-4d46-828c-7263c77d8275",
+  "result": [
+    {
+      "question": "Khối lượng vận động được hiểu là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tổng số lần hoặc thời gian thực hiện vận động trong một khoảng thời gian nhất định."
+        },
+        {
+          "label": "B",
+          "content": "Cường độ vận động trong mỗi lần tập luyện."
+        },
+        {
+          "label": "C",
+          "content": "Mức độ khó của bài tập vận động."
+        },
+        {
+          "label": "D",
+          "content": "Thời gian nghỉ giữa các lần vận động."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động là tổng số lần hoặc tổng thời gian thực hiện vận động trong một khoảng thời gian nhất định, phản ánh mức độ vận động tổng thể."
+    },
+    {
+      "question": "Cường độ vận động khác với khối lượng vận động ở điểm nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Cường độ vận động là tổng số lần vận động, còn khối lượng là mức độ khó."
+        },
+        {
+          "label": "B",
+          "content": "Cường độ vận động thể hiện mức độ nặng nhẹ của vận động, còn khối lượng là tổng số lần hoặc thời gian vận động."
+        },
+        {
+          "label": "C",
+          "content": "Cường độ vận động là thời gian nghỉ giữa các lần vận động, còn khối lượng là số lần vận động."
+        },
+        {
+          "label": "D",
+          "content": "Cường độ vận động và khối lượng vận động là giống nhau."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Cường độ vận động phản ánh mức độ nặng nhẹ, khó dễ của bài tập trong mỗi lần vận động, còn khối lượng vận động là tổng số lần hoặc tổng thời gian vận động."
+    },
+    {
+      "question": "Tại sao cần phân biệt rõ khối lượng và cường độ vận động khi lập kế hoạch tập luyện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để xác định thời gian nghỉ hợp lý giữa các bài tập."
+        },
+        {
+          "label": "B",
+          "content": "Để đảm bảo vận động vừa sức, tránh quá tải hoặc không hiệu quả."
+        },
+        {
+          "label": "C",
+          "content": "Để chọn loại bài tập phù hợp với sở thích cá nhân."
+        },
+        {
+          "label": "D",
+          "content": "Để tăng số lần vận động lên tối đa."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Phân biệt khối lượng và cường độ giúp xây dựng kế hoạch tập luyện phù hợp, đảm bảo vận động vừa sức, tránh quá tải gây chấn thương hoặc tập luyện không hiệu quả."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "931f6548-bd1c-4d46-828c-7263c77d8275",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:37:35.663442Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

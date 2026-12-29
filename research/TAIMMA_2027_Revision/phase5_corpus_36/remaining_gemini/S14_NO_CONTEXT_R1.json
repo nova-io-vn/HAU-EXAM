@@ -1,0 +1,121 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:25:43.969790+00:00",
+  "jobId": "30ecf69c-5b77-43b9-98f7-685bbe12fbcc",
+  "result": [
+    {
+      "question": "Công ty A mua một thiết bị sản xuất với nguyên giá 500 triệu đồng. Thời gian sử dụng hữu ích ước tính là 5 năm. Giá trị thanh lý ước tính khi hết hạn sử dụng là 20 triệu đồng. Theo phương pháp đường thẳng, mức khấu hao hàng năm của thiết bị này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "100 triệu đồng/năm"
+        },
+        {
+          "label": "B",
+          "content": "96 triệu đồng/năm"
+        },
+        {
+          "label": "C",
+          "content": "80 triệu đồng/năm"
+        },
+        {
+          "label": "D",
+          "content": "90 triệu đồng/năm"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao hàng năm = (Nguyên giá - Giá trị thanh lý ước tính) / Thời gian sử dụng = (500 - 20) / 5 = 480 / 5 = 96 triệu đồng/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi áp dụng phương pháp khấu hao đường thẳng, yếu tố nào sau đây không thay đổi trong suốt thời gian sử dụng hữu ích của tài sản cố định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giá trị còn lại của tài sản"
+        },
+        {
+          "label": "B",
+          "content": "Mức khấu hao lũy kế"
+        },
+        {
+          "label": "C",
+          "content": "Mức khấu hao hàng năm"
+        },
+        {
+          "label": "D",
+          "content": "Chi phí bảo dưỡng tài sản"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Đặc điểm cơ bản của phương pháp đường thẳng là phân bổ đều nguyên giá tài sản vào chi phí kinh doanh, do đó mức khấu hao hàng năm là cố định trong suốt thời gian sử dụng hữu ích của tài sản.",
+      "language": "VI"
+    },
+    {
+      "question": "Một tài sản cố định có nguyên giá 600 triệu đồng, thời gian sử dụng 10 năm, không có giá trị thanh lý. Sau 3 năm sử dụng, giá trị còn lại trên sổ sách của tài sản là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "420 triệu đồng"
+        },
+        {
+          "label": "B",
+          "content": "180 triệu đồng"
+        },
+        {
+          "label": "C",
+          "content": "60 triệu đồng"
+        },
+        {
+          "label": "D",
+          "content": "540 triệu đồng"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao mỗi năm = 600 / 10 = 60 triệu đồng. Sau 3 năm, khấu hao lũy kế = 60 * 3 = 180 triệu đồng. Giá trị còn lại = Nguyên giá - Khấu hao lũy kế = 600 - 180 = 420 triệu đồng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "30ecf69c-5b77-43b9-98f7-685bbe12fbcc",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:25:44.021439Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

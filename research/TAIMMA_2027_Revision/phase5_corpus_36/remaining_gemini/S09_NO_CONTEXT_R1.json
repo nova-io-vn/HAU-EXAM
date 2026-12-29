@@ -1,0 +1,121 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:14:24.932361+00:00",
+  "jobId": "159d4455-d5b6-454d-9872-ad0841d2301e",
+  "result": [
+    {
+      "question": "Độ phức tạp thời gian của một thuật toán được biểu diễn bằng ký hiệu O lớn (Big O) nhằm mục đích gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định thời gian thực thi chính xác của thuật toán tính bằng giây."
+        },
+        {
+          "label": "B",
+          "content": "Mô tả tốc độ tăng trưởng của thời gian thực thi khi kích thước đầu vào tăng lên."
+        },
+        {
+          "label": "C",
+          "content": "Đo lường lượng bộ nhớ tối đa mà thuật toán cần sử dụng."
+        },
+        {
+          "label": "D",
+          "content": "Xác định số lượng máy tính cần thiết để chạy thuật toán."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Ký hiệu O lớn cung cấp một chặn trên cho tốc độ tăng trưởng của thuật toán, cho phép so sánh hiệu năng của các thuật toán dựa trên cách chúng phản ứng với sự gia tăng của dữ liệu đầu vào, không phụ thuộc vào phần cứng cụ thể.",
+      "language": "VI"
+    },
+    {
+      "question": "Xét một thuật toán có độ phức tạp thời gian là O(n^2). Điều gì sẽ xảy ra nếu kích thước đầu vào n tăng gấp đôi?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thời gian thực thi tăng gấp đôi."
+        },
+        {
+          "label": "B",
+          "content": "Thời gian thực thi tăng gấp bốn lần."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian thực thi không thay đổi."
+        },
+        {
+          "label": "D",
+          "content": "Thời gian thực thi tăng gấp tám lần."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Với độ phức tạp O(n^2), khi n tăng lên gấp đôi (2n), thời gian thực thi sẽ tỉ lệ thuận với (2n)^2 = 4n^2, nghĩa là thời gian thực thi sẽ tăng gấp 4 lần so với ban đầu.",
+      "language": "VI"
+    },
+    {
+      "question": "Độ phức tạp thời gian tốt nhất (best-case) và xấu nhất (worst-case) của thuật toán tìm kiếm tuyến tính (linear search) trên một mảng có n phần tử là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(1) và O(log n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n) và O(n)"
+        },
+        {
+          "label": "C",
+          "content": "O(1) và O(n)"
+        },
+        {
+          "label": "D",
+          "content": "O(log n) và O(n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Trong tìm kiếm tuyến tính, trường hợp tốt nhất xảy ra khi phần tử cần tìm nằm ở vị trí đầu tiên (O(1)). Trường hợp xấu nhất xảy ra khi phần tử cần tìm nằm ở cuối mảng hoặc không có trong mảng, đòi hỏi duyệt qua toàn bộ n phần tử (O(n)).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "159d4455-d5b6-454d-9872-ad0841d2301e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:14:25.028325Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

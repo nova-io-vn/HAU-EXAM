@@ -1,0 +1,137 @@
+{
+  "source": 33,
+  "sourceSha256": "f7cd160b398b9717a4830e70ae256b587067e2a804248c1c49604bb4882e13f9",
+  "method": "hashed_cosine",
+  "replicate": 2,
+  "provider": "OPENAI",
+  "model": "gpt-4.1-mini",
+  "request": {
+    "subjectId": "02061d54-793e-402a-884d-dc1d34e84fc9",
+    "chapterId": "310634c9-5fa5-471b-b8da-1a6facdd0b90",
+    "topicId": "c9467cff-b054-4d97-bd4b-7984f0c31fdb",
+    "documentId": "ecdb5e06-2f7e-45c8-bd19-04de75910ad0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thang đo định danh, thứ bậc, khoảng và tỷ lệ. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhợp khác - Thang đo thứ bậc cũng là thang đo định danh, nhưng giữa các biểu hiện tiêu thức có\n\n5 Sức khỏe 1 2 3 4 5 Làm việc nhóm 1 2 3 4 5 Làm việc độc lập 1 2 3 4 5 - Thang đo tỷ lệ là thang đo khoảng với một điểm không (0) tuyệt đối (điểm gốc) để có thể so sánh được tỷ lệ giữa các trị số đo. Với thang đo loại này, có thể đo lường các biểu hiện của tiêu"
+  },
+  "contextSha256": "d7dd631103d77dba183776715ad2a5b0fbbbef5eeb5f2d7452f714f16fb4384a",
+  "contextTokens": 130,
+  "passages": [
+    {
+      "id": 16,
+      "page": 16
+    },
+    {
+      "id": 21,
+      "page": 17
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T17:51:25.696336+00:00",
+  "jobId": "a6123441-b410-4ff1-95e8-287f9cf76306",
+  "result": [
+    {
+      "question": "Thang đo nào sau đây cho phép phân biệt các nhóm dữ liệu nhưng không thể xác định thứ tự giữa các nhóm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo định danh"
+        },
+        {
+          "label": "B",
+          "content": "Thang đo thứ bậc"
+        },
+        {
+          "label": "C",
+          "content": "Thang đo khoảng"
+        },
+        {
+          "label": "D",
+          "content": "Thang đo tỷ lệ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo định danh chỉ phân biệt các nhóm dữ liệu bằng cách gán nhãn hoặc tên mà không thể xác định thứ tự hay khoảng cách giữa các nhóm. Trong khi đó, thang đo thứ bậc có thể xác định thứ tự giữa các nhóm."
+    },
+    {
+      "question": "Điểm khác biệt chính giữa thang đo khoảng và thang đo tỷ lệ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thang đo tỷ lệ có điểm gốc tuyệt đối (0), thang đo khoảng không có."
+        },
+        {
+          "label": "B",
+          "content": "Thang đo khoảng có điểm gốc tuyệt đối (0), thang đo tỷ lệ không có."
+        },
+        {
+          "label": "C",
+          "content": "Cả hai thang đo đều không có điểm gốc tuyệt đối (0)."
+        },
+        {
+          "label": "D",
+          "content": "Thang đo khoảng và thang đo tỷ lệ đều không thể so sánh tỷ lệ giữa các trị số đo."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo tỷ lệ là thang đo khoảng có điểm gốc tuyệt đối (0) để có thể so sánh tỷ lệ giữa các trị số đo, trong khi thang đo khoảng không có điểm gốc tuyệt đối nên không thể so sánh tỷ lệ."
+    },
+    {
+      "question": "Thang đo thứ bậc có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ phân biệt các nhóm dữ liệu mà không xác định được thứ tự."
+        },
+        {
+          "label": "B",
+          "content": "Có thể xác định thứ tự giữa các nhóm nhưng không xác định được khoảng cách chính xác."
+        },
+        {
+          "label": "C",
+          "content": "Có thể đo lường khoảng cách chính xác giữa các giá trị."
+        },
+        {
+          "label": "D",
+          "content": "Có điểm gốc tuyệt đối (0) để so sánh tỷ lệ giữa các giá trị."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Thang đo thứ bậc cho phép xác định thứ tự giữa các nhóm dữ liệu nhưng không thể xác định khoảng cách chính xác giữa các nhóm. Ví dụ như mức độ hài lòng từ 1 đến 5."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "a6123441-b410-4ff1-95e8-287f9cf76306",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 364510,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T17:51:51.157751Z"
+  },
+  "errorCode": null,
+  "failedAttempts": [
+    {
+      "jobId": "2bb8b5b2-a0dd-49e2-b81e-82872a986e11",
+      "status": "FAILED",
+      "errorCode": "PROVIDER_FAILURE",
+      "submittedAt": "2026-12-28T17:41:55.703173+00:00"
+    }
+  ]
+}

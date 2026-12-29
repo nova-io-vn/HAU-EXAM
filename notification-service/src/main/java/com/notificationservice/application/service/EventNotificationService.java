@@ -74,7 +74,15 @@ public class EventNotificationService implements EventNotificationUseCase {
             inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
             return true;
         }
-        if (type == NotificationType.NEW_USER_REGISTERED || type == NotificationType.QUESTION_SUBMITTED || type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
+        if (type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING
+                || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
+            publishAiProgress(type, payload);
+            if (type == NotificationType.AI_JOB_CREATED || type == NotificationType.AI_JOB_PROCESSING) {
+                inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
+                return true;
+            }
+        }
+        if (type == NotificationType.NEW_USER_REGISTERED || type == NotificationType.QUESTION_SUBMITTED || type == NotificationType.AI_GENERATION_COMPLETED || type == NotificationType.AI_GENERATION_FAILED) {
             fanout(type, payload);
             inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
             return true;
@@ -86,6 +94,22 @@ public class EventNotificationService implements EventNotificationUseCase {
         }
         inbox.record(event.eventId(), event.eventType(), Instant.now(clock));
         return true;
+    }
+
+    private void publishAiProgress(NotificationType type, Map<String,Object> payload) {
+        String jobId = string(payload, "jobId");
+        if (jobId == null) return;
+        Set<UUID> recipients = new LinkedHashSet<>();
+        String owner = string(payload, "requestedBy");
+        if (owner != null) recipients.add(UUID.fromString(owner));
+        if (audience != null) {
+            audience.resolve("SYSTEM_ADMIN", null).forEach(person -> recipients.add(person.userId()));
+            String faculty = string(payload, "facultyId");
+            if (faculty != null) {
+                audience.resolve("SUBJECT_ADMIN", faculty).forEach(person -> recipients.add(person.userId()));
+            }
+        }
+        recipients.forEach(user -> realtime.aiJob(user, type.name(), jobId));
     }
 
     private void fanout(NotificationType type, Map<String,Object> p) {

@@ -1,0 +1,130 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nhàng với kỳ hạn phụ thuộc vào thời hạn hiệu lực của thẻ. - Thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền - Thẻ tín dụng mất phí cao khi rút tiền mặt - Chủ thẻ có thể thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư trong hóa đơn tuy nhiên, phần số dư trả chậm sẽ phải chịu lãi suất và cộng dồn vào hóa đơn tháng tiếp theo. 2.1.3.2 Thẻ ghi nợ ü Khái niệm Thẻ ghi nợ là loại thẻ cho phép\n\nnợ nội địa. Các thẻ nội địa ở Việt Nam đa phần vẫn được làm bằng công nghệ thẻ từ. - Thẻ ghi nợ quốc tế : Là loại thẻ được sử dụng để giao dịch ở nước ngoài, số lượng người sử dụng thẻ ghi nợ quốc tế thì ít hơn. Hiện nay tất cả các thẻ ghi nợ quốc tế ở Việt Nam đều sử dụng công nghệ chip thông minh. ü Đặc điểm của thẻ ghi nợ Chi tiêu tới đâu, khấu trừ tài khoản luôn tới đó Thẻ ghi nợ đơn giản là một tài khoản"
+  },
+  "contextTokens": 251,
+  "contextSha256": "5ba53137b36ad213905d3451199b700fd0f4d716b57b8670ad95a8e1876e3eb2",
+  "passages": [
+    {
+      "id": 24,
+      "page": 31
+    },
+    {
+      "id": 30,
+      "page": 32
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:39:41.947050+00:00",
+  "jobId": "69a5205e-194e-41fa-85f1-f71e45673e9e",
+  "result": [
+    {
+      "question": "Điểm khác biệt chính giữa thẻ tín dụng và thẻ ghi nợ trong thanh toán là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả tiền sau, thẻ ghi nợ chi tiêu dựa trên số dư tài khoản hiện có."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ ghi nợ có thể chi tiêu bằng tất cả các loại tiền, thẻ tín dụng chỉ dùng trong nước."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng không mất phí khi rút tiền mặt, thẻ ghi nợ mất phí cao khi rút tiền."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ ghi nợ cho phép thanh toán toàn bộ số dư phát sinh trong hóa đơn hoặc một phần số dư."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Thẻ tín dụng cho phép người dùng chi tiêu trước và trả tiền sau trong kỳ hạn nhất định, còn thẻ ghi nợ chỉ cho phép chi tiêu trong phạm vi số dư tài khoản hiện có, tức là chi tiêu tới đâu, tiền sẽ được khấu trừ ngay tới đó."
+    },
+    {
+      "question": "Tại sao thẻ tín dụng quốc tế thường mất phí cao khi rút tiền mặt?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì thẻ tín dụng quốc tế có thể chi tiêu bằng tất cả các loại tiền."
+        },
+        {
+          "label": "B",
+          "content": "Vì rút tiền mặt từ thẻ tín dụng là hình thức vay tiền, ngân hàng áp dụng phí và lãi suất cao."
+        },
+        {
+          "label": "C",
+          "content": "Vì thẻ tín dụng quốc tế sử dụng công nghệ chip thông minh."
+        },
+        {
+          "label": "D",
+          "content": "Vì thẻ tín dụng không cho phép thanh toán toàn bộ số dư phát sinh trong hóa đơn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Rút tiền mặt từ thẻ tín dụng thực chất là vay tiền từ ngân hàng, do đó ngân hàng thường áp dụng phí rút tiền mặt cao và lãi suất tính từ ngày rút tiền cho đến khi thanh toán."
+    },
+    {
+      "question": "Chủ thẻ tín dụng có thể thanh toán số dư phát sinh trong hóa đơn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ được thanh toán toàn bộ số dư phát sinh trong hóa đơn."
+        },
+        {
+          "label": "B",
+          "content": "Có thể thanh toán toàn bộ hoặc một phần số dư, phần còn lại sẽ chịu lãi suất và cộng dồn vào hóa đơn tháng sau."
+        },
+        {
+          "label": "C",
+          "content": "Phải thanh toán trước khi sử dụng thẻ để tránh phí phát sinh."
+        },
+        {
+          "label": "D",
+          "content": "Không cần thanh toán số dư phát sinh vì đã được ngân hàng chi trả trước."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chủ thẻ tín dụng có thể thanh toán toàn bộ số dư hoặc một phần số dư trong hóa đơn. Phần số dư chưa thanh toán sẽ bị tính lãi suất và cộng dồn vào hóa đơn tháng tiếp theo."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "69a5205e-194e-41fa-85f1-f71e45673e9e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 258283,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:40:50.732712Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

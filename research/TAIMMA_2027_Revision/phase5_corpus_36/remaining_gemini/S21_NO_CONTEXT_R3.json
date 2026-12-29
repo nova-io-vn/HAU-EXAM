@@ -1,0 +1,121 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:01:34.832372+00:00",
+  "jobId": "342cc06e-bc39-46a6-9856-b9446339c649",
+  "result": [
+    {
+      "question": "Mục tiêu chính của hoạt động rà soát phần mềm (software review) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thay thế hoàn toàn quy trình kiểm thử phần mềm (testing)."
+        },
+        {
+          "label": "B",
+          "content": "Phát hiện sớm các lỗi, khiếm khuyết trong các tài liệu hoặc mã nguồn trước khi chuyển sang giai đoạn tiếp theo."
+        },
+        {
+          "label": "C",
+          "content": "Đo lường năng suất làm việc của lập trình viên thông qua số lượng lỗi tìm được."
+        },
+        {
+          "label": "D",
+          "content": "Chuyển đổi ngôn ngữ lập trình của dự án sang một công nghệ mới hiện đại hơn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát phần mềm tập trung vào việc đánh giá các tài liệu (như yêu cầu, thiết kế) hoặc mã nguồn để tìm ra các lỗi logic, sự thiếu sót hoặc sai lệch so với tiêu chuẩn từ sớm, giúp giảm chi phí sửa chữa về sau.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong quy trình rà soát phần mềm, hoạt động nào sau đây được coi là một phần của quy trình kiểm soát chất lượng (QA)?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chỉ thực hiện khi dự án đã hoàn thành toàn bộ mã nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Đánh giá các tài liệu thiết kế hệ thống và yêu cầu người dùng (SRS)."
+        },
+        {
+          "label": "C",
+          "content": "Tập trung vào việc thực thi mã nguồn trên môi trường thực tế."
+        },
+        {
+          "label": "D",
+          "content": "Ưu tiên việc viết tài liệu hướng dẫn sử dụng cho khách hàng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Rà soát phần mềm không chỉ là kiểm tra mã nguồn (code review) mà còn bao gồm rà soát các tài liệu kỹ thuật như yêu cầu (SRS) và tài liệu thiết kế nhằm đảm bảo chất lượng hệ thống ngay từ giai đoạn đầu (Static Testing).",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao rà soát phần mềm (software review) lại được xem là phương pháp tiết kiệm chi phí trong phát triển phần mềm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nó giúp giảm thời gian cần thiết để viết mã nguồn cho lập trình viên."
+        },
+        {
+          "label": "B",
+          "content": "Nó loại bỏ nhu cầu phải thuê đội ngũ kiểm thử (tester) chuyên nghiệp."
+        },
+        {
+          "label": "C",
+          "content": "Vì việc phát hiện và sửa lỗi trong giai đoạn thiết kế hoặc tài liệu rẻ hơn nhiều so với việc sửa lỗi sau khi đã triển khai."
+        },
+        {
+          "label": "D",
+          "content": "Nó cho phép máy tính tự động sửa lỗi mà không cần sự can thiệp của con người."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+      "explanation": "Chi phí sửa một lỗi bị phát hiện ở giai đoạn sau (như giai đoạn bảo trì hoặc kiểm thử hệ thống) thường cao hơn gấp nhiều lần so với việc phát hiện lỗi đó ngay tại tài liệu thiết kế hoặc mã nguồn nhờ quy trình rà soát.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "342cc06e-bc39-46a6-9856-b9446339c649",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:01:34.982019Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

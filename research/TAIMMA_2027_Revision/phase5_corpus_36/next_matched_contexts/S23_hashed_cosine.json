@@ -1,0 +1,20 @@
+{
+  "source": 23,
+  "sourceSha256": "4d4aae33e210a58184457e91dff753d00699c6ca520a0294322564691cdaefec",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 9,
+      "page": 12
+    },
+    {
+      "id": 4,
+      "page": 11
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "2 CHƯƠNG 1: TỔNG QUAN VỀ HỆ THỐNG THÔNG TIN QUẢN LÝ Mục đích của chương: Sau khi học xong chương này, người học cần đạt được những yêu cầu sau đây: 1. Có hiểu biết cơ bản về các khái niệm: thông tin, dữ liệu, hệ thống thông tin quản lý, các bộ phận cấu thành hệ thống thông tin nói chung và hệ thống thông tin quản lý nói riêng. 2. Có kiến thức về các mức quản lý trong một tổ chức và nhu cầu thông tin hỗ trợ quá trình ra quyết định của mỗi mức.\n\nnghiệp tồn tại, phát triển bền vững và tạo được lợi thế cạnh tranh trên thị trường. Hệ thống thông tin quản lý là một công cụ đắc lực giúp các doanh nghiệp trong các nghiệp vụ, hoạt động kinh doanh, hỗ trợ việc ra quyết định của doanh nghiệp và hỗ trợ cải thiện khả năng cạnh tranh cho doanh nghiệp. Với tầm quan trọng của nó, việc trang bị những kiến thức cơ bản và toàn diện về hệ thống thông tin quản lý cho sinh viên ngành Quản trị kinh doanh trường Đại học Kinh tế -",
+  "contextSha256": "bef36a7d99bd8c6caccd2a63f272d9c2d104f2dbee64d3db9fa6854cdc3e9c04",
+  "contextTokens": 252,
+  "status": "PREPARED"
+}

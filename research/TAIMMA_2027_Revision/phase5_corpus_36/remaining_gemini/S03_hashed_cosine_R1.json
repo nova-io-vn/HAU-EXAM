@@ -1,0 +1,136 @@
+{
+  "source": 3,
+  "sourceSha256": "b7bd9e9281e60115d2fad57f67ce3aa0dbf68d6bf1d38cf6f0d2341ab4fcb3d0",
+  "method": "hashed_cosine",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "f2b219af-fba9-45d3-adb8-2cafc365725f",
+    "chapterId": "6457486d-be9c-4b9e-ad1a-ee6cfaae5d27",
+    "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Biên độ, chu kỳ và tần số của dao động điều hòa. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b9b15b66-45b1-489d-ad19-b2a4d0966c03",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nPha của dao động:      t 0 - Pha ban đầu của dao động:  - Tần số của dao động: 0 0 0 1 2 T      - Tần số góc của dao động: 0  - Chu kỳ của dao động: 0 0 0 1 2 T      Hình 1-2 - Vận tốc của dao động:   0 0 0 v ' sin x A t       - Gia tốc của dao động:   2 0 0 0 v'\n\nthấy dƣới đây sóng điện từ lan truyền trong chân không là một kiểu sóng ngang, còn sóng âm trong không khí là một kiểu sóng dọc. Những dao động điển hình trong vật lý đó là dao động cơ, dao động điện từ với sự lan truyền dao động sẽ cho sóng cơ và sóng điện từ. Sau đây"
+  },
+  "contextTokens": 256,
+  "contextSha256": "13634fc0fd919f4ff8b94964593c03276aee4811db228e28185e91876bd8c905",
+  "passages": [
+    {
+      "id": 7,
+      "page": 14
+    },
+    {
+      "id": 3,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T18:27:44.518341+00:00",
+  "jobId": "362de576-21f5-40d7-9987-8692673b4b54",
+  "result": [
+    {
+      "question": "Một vật dao động điều hòa với phương trình x = Acos(ωt + φ). Công thức nào sau đây dùng để tính chu kỳ T của dao động?",
+      "options": [
+        {
+          "label": "A",
+          "content": "T = 2πω"
+        },
+        {
+          "label": "B",
+          "content": "T = 1/ω"
+        },
+        {
+          "label": "C",
+          "content": "T = 2π/ω"
+        },
+        {
+          "label": "D",
+          "content": "T = ω/2π"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Theo công thức liên hệ giữa chu kỳ và tần số góc trong dao động điều hòa, chu kỳ T được xác định bằng biểu thức T = 2π/ω.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa tần số (ν) và tần số góc (ω) của một vật dao động điều hòa được biểu diễn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "ω = 2πν"
+        },
+        {
+          "label": "B",
+          "content": "ν = 2πω"
+        },
+        {
+          "label": "C",
+          "content": "ω = πν"
+        },
+        {
+          "label": "D",
+          "content": "ν = 1/(2πω)"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Tần số góc ω và tần số ν liên hệ với nhau qua công thức ω = 2πν hay ν = ω/(2π).",
+      "language": "VI"
+    },
+    {
+      "question": "Trong phương trình dao động điều hòa x = Acos(ωt + φ), đại lượng (ωt + φ) được gọi là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tần số góc"
+        },
+        {
+          "label": "B",
+          "content": "Pha ban đầu"
+        },
+        {
+          "label": "C",
+          "content": "Pha của dao động"
+        },
+        {
+          "label": "D",
+          "content": "Biên độ dao động"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "069c14e3-a038-4b8f-8828-1a120682dc62",
+      "explanation": "Trong phương trình li độ x = Acos(ωt + φ), đại lượng (ωt + φ) tại thời điểm t được gọi là pha của dao động tại thời điểm đó, còn φ là pha ban đầu.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "362de576-21f5-40d7-9987-8692673b4b54",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 517632,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:28:04.395371Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

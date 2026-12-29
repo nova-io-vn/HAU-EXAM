@@ -1,0 +1,122 @@
+{
+  "source": 16,
+  "sourceSha256": "8562b69040dd711be81a500805be862b59c3c00a3f8967539447e9be0317cd59",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "182b5940-19cb-4b3a-82d4-c56077bfd624",
+    "chapterId": "d563651c-9d1a-4392-a3d3-5a5c8f1b8e35",
+    "topicId": "bd0ea83e-1b81-4c21-9a1a-096fb330ded2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Cấu trúc kênh phân phối có hoặc không có trung gian. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3b1161ab-b481-428f-bd1d-72adbeae4a3e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:07:29.980530+00:00",
+  "jobId": "816d43b2-4b26-4c18-953e-b29f24a93e33",
+  "result": [
+    {
+      "question": "Cấu trúc kênh phân phối nào sau đây là kênh phân phối trực tiếp trong thị trường công nghiệp?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nhà sản xuất – Nhà phân phối – Khách hàng"
+        },
+        {
+          "label": "B",
+          "content": "Nhà sản xuất – Đại diện nhà sản xuất – Khách hàng"
+        },
+        {
+          "label": "C",
+          "content": "Nhà sản xuất – Chi nhánh bán hàng – Khách hàng"
+        },
+        {
+          "label": "D",
+          "content": "Nhà sản xuất – Khách hàng"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "explanation": "Kênh phân phối trực tiếp là kênh mà nhà sản xuất bán hàng trực tiếp cho khách hàng mà không qua trung gian nào. Trong các lựa chọn trên, chỉ có kênh Nhà sản xuất – Khách hàng là kênh trực tiếp, các kênh còn lại đều có trung gian như nhà phân phối, đại diện nhà sản xuất hay chi nhánh bán hàng."
+    },
+    {
+      "question": "Trong thị trường công nghiệp, nhà phân phối công nghiệp có vai trò gì trong hệ thống kênh phân phối?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Là người trung gian độc lập, sở hữu hàng hóa và dự trữ kho ngoài công ty"
+        },
+        {
+          "label": "B",
+          "content": "Là người bán hàng trực tiếp của nhà sản xuất, không sở hữu hàng hóa"
+        },
+        {
+          "label": "C",
+          "content": "Là người tiêu dùng cuối cùng của sản phẩm công nghiệp"
+        },
+        {
+          "label": "D",
+          "content": "Là người chỉ thực hiện quảng cáo sản phẩm công nghiệp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Nhà phân phối công nghiệp là người trung gian độc lập, sở hữu hàng hóa đã mua và dự trữ kho ngoài công ty để bán lại cho các nhà phân phối khác, khách hàng sản xuất thiết bị gốc hoặc khách hàng sử dụng. Họ không phải là người bán hàng trực tiếp của nhà sản xuất hay người tiêu dùng cuối cùng."
+    },
+    {
+      "question": "Lựa chọn kênh phân phối trong thị trường công nghiệp cần căn cứ vào yếu tố nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mức độ kiểm soát kênh, chi phí vận hành, khả năng phục vụ khách hàng và mục tiêu kênh"
+        },
+        {
+          "label": "B",
+          "content": "Chỉ dựa vào chi phí vận chuyển thấp nhất"
+        },
+        {
+          "label": "C",
+          "content": "Chỉ dựa vào số lượng nhà phân phối hiện có"
+        },
+        {
+          "label": "D",
+          "content": "Chỉ dựa vào việc sử dụng kênh trực tiếp hay gián tiếp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lựa chọn kênh phân phối trong thị trường công nghiệp cần cân nhắc nhiều yếu tố như mức độ kiểm soát kênh, chi phí vận hành, khả năng phục vụ khách hàng, mức độ bán hàng, dịch vụ kỹ thuật, và mục tiêu của kênh phân phối. Không thể chỉ dựa vào một yếu tố đơn lẻ như chi phí vận chuyển hay số lượng nhà phân phối."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "816d43b2-4b26-4c18-953e-b29f24a93e33",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 517235,
+    "contextCharacters": 517235,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 517235
+      }
+    ],
+    "createdAt": "2026-12-28T20:08:00.903020Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

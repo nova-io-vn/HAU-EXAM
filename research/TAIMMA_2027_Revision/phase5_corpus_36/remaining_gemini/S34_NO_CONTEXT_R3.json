@@ -1,0 +1,121 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:31:46.594923+00:00",
+  "jobId": "ca902fd5-5e88-4780-93cd-001af9638e78",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất giữa thẻ tín dụng (credit card) và thẻ ghi nợ (debit card) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng dùng để rút tiền mặt, thẻ ghi nợ dùng để mua sắm."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng sử dụng tiền vay của ngân hàng, thẻ ghi nợ sử dụng tiền có sẵn trong tài khoản."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng chỉ được dùng trong nước, thẻ ghi nợ được dùng quốc tế."
+        },
+        {
+          "label": "D",
+          "content": "Thẻ tín dụng không mất phí duy trì, thẻ ghi nợ mất phí hàng tháng."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng hoạt động theo cơ chế chi tiêu trước, trả tiền sau dựa trên hạn mức ngân hàng cấp. Trong khi đó, thẻ ghi nợ gắn liền với tài khoản thanh toán và chỉ có thể chi tiêu trong phạm vi số dư thực có.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thực hiện giao dịch bằng thẻ tín dụng, việc không thanh toán đủ dư nợ vào cuối kỳ sao kê sẽ dẫn đến hậu quả gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Số dư trong tài khoản thanh toán cá nhân bị trừ tự động."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng sẽ bị khóa ngay lập tức và không thể mở lại."
+        },
+        {
+          "label": "C",
+          "content": "Chủ thẻ phải chịu lãi suất trả chậm trên số tiền chưa thanh toán."
+        },
+        {
+          "label": "D",
+          "content": "Ngân hàng sẽ tự động hủy thẻ và yêu cầu đóng phí phạt đóng tài khoản."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ tín dụng có thời gian miễn lãi (thường từ 45-55 ngày). Nếu chủ thẻ không thanh toán đầy đủ dư nợ sau thời gian này, ngân hàng sẽ áp dụng mức lãi suất tính trên dư nợ còn lại.",
+      "language": "VI"
+    },
+    {
+      "question": "Người dùng nên ưu tiên sử dụng thẻ ghi nợ thay vì thẻ tín dụng trong trường hợp nào dưới đây để quản lý tài chính cá nhân hiệu quả?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khi muốn tận dụng ưu đãi tích điểm và giảm giá từ các đối tác ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Khi muốn chi tiêu trong tầm kiểm soát và tránh nguy cơ nợ nần vượt khả năng chi trả."
+        },
+        {
+          "label": "C",
+          "content": "Khi cần thực hiện các giao dịch đặt cọc khách sạn hoặc thuê xe quốc tế."
+        },
+        {
+          "label": "D",
+          "content": "Khi muốn xây dựng lịch sử tín dụng tốt để vay vốn ngân hàng sau này."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Thẻ ghi nợ giúp người dùng chỉ chi tiêu trong giới hạn số tiền hiện có, từ đó giúp kiểm soát ngân sách tốt hơn và không phát sinh nợ xấu hay lãi suất vay mượn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "ca902fd5-5e88-4780-93cd-001af9638e78",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:31:46.850145Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

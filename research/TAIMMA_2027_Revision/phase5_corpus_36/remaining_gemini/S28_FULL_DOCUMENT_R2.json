@@ -1,0 +1,128 @@
+{
+  "source": 28,
+  "sourceSha256": "edb3875179fe9f692846c4ec10154c619d290ba5f2cc470ff35eada8e255f065",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "83dcea4d-5aaa-4b9c-ae14-e1fd8787a8fb",
+    "chapterId": "10e0b141-4ec3-4594-af33-c9734e8e5776",
+    "topicId": "f4bb0e7d-1416-4bc9-9f58-dffd69dc91a3",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Mục đích của mô hình an toàn trong thiết kế hệ điều hành. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "b7135e32-cc7f-4e39-91e3-fd42a2aed601"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T08:07:53.146033+00:00",
+  "jobId": "edd81967-f82a-4fb2-924c-f2100abed61a",
+  "result": [
+    {
+      "question": "Mục đích chính của việc xây dựng mô hình an toàn trong thiết kế hệ điều hành là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Để tối ưu hóa hiệu năng xử lý của các tiến trình trong hệ thống."
+        },
+        {
+          "label": "B",
+          "content": "Để biểu diễn các yêu cầu an toàn của hệ thống một cách chính xác, rõ ràng và có thể kiểm chứng được."
+        },
+        {
+          "label": "C",
+          "content": "Để tự động loại bỏ tất cả các lỗi lập trình trong nhân hệ điều hành."
+        },
+        {
+          "label": "D",
+          "content": "Để thay thế hoàn toàn việc kiểm thử phần mềm thủ công."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f4bb0e7d-1416-4bc9-9f58-dffd69dc91a3",
+      "explanation": "Mô hình an toàn đóng vai trò then chốt trong việc ánh xạ các mục tiêu chính sách an toàn trừu tượng thành các luật cụ thể có thể biểu diễn bằng toán học hoặc logic, giúp đảm bảo hệ thống tuân thủ các nguyên tắc an ninh ngay từ giai đoạn thiết kế và có thể kiểm chứng được.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao mô hình an toàn lại được xem là 'căn bản' (foundational) trong kiến trúc an toàn?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó bắt buộc mọi phần cứng phải được chế tạo lại từ đầu."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó chỉ tập trung vào việc quản lý giao diện đồ họa người dùng."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó xử lý các thuộc tính an toàn thiết yếu mà không gây hạn chế bất hợp lý lên các chức năng khác của hệ thống."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó giúp hệ điều hành chạy nhanh hơn trên các kiến trúc x86."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "f4bb0e7d-1416-4bc9-9f58-dffd69dc91a3",
+      "explanation": "Đặc trưng 'căn bản' của mô hình an toàn đảm bảo rằng các thuộc tính an toàn được thực thi mà không làm mất đi tính khả dụng hoặc gây cản trở quá mức đến các hoạt động chức năng bình thường của hệ điều hành.",
+      "language": "VI"
+    },
+    {
+      "question": "Mối quan hệ giữa mô hình an toàn và các đặc tả chính tắc (formal specifications) trong quá trình phát triển hệ thống là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Mô hình an toàn là kết quả cuối cùng, còn đặc tả là công cụ để viết mã nguồn."
+        },
+        {
+          "label": "B",
+          "content": "Đặc tả chính tắc cung cấp cơ sở toán học để chứng minh sự tương ứng giữa việc triển khai thực tế và mô hình an toàn đã đề ra."
+        },
+        {
+          "label": "C",
+          "content": "Hai khái niệm này hoàn toàn độc lập và không có mối liên hệ nào với nhau."
+        },
+        {
+          "label": "D",
+          "content": "Đặc tả chính tắc chỉ được sử dụng khi hệ thống đã hoàn thiện và đi vào vận hành."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "f4bb0e7d-1416-4bc9-9f58-dffd69dc91a3",
+      "explanation": "Trong phát triển hệ thống an toàn cao, các đặc tả chính tắc đóng vai trò cầu nối, cung cấp độ chính xác cao hơn so với mô tả chức năng thông thường, cho phép thực hiện các chứng minh toán học để đảm bảo triển khai của hệ thống khớp với mô hình an toàn đã chọn.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "edd81967-f82a-4fb2-924c-f2100abed61a",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 214572,
+    "contextCharacters": 214572,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 214572
+      }
+    ],
+    "createdAt": "2026-12-29T08:07:55.450349Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

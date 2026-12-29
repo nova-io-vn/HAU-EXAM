@@ -1,0 +1,121 @@
+{
+  "source": 17,
+  "sourceSha256": "3de5987850ae8e741d79b7c7950d2686a131f081b40806091b77f5392fbf44d9",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "de14bb57-d2be-4ac0-803c-c45ebb75a960",
+    "chapterId": "6d418051-2d8e-4a2b-9f68-c0ff1d2c3d38",
+    "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Ý nghĩa của Cương lĩnh chính trị đầu tiên. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:57:06.910353+00:00",
+  "jobId": "73dd30db-2841-4264-a1b9-2cf2a0d58a1b",
+  "result": [
+    {
+      "question": "Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930) xác định nhiệm vụ chiến lược của cách mạng Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chống phong kiến để giành ruộng đất cho dân cày."
+        },
+        {
+          "label": "B",
+          "content": "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản."
+        },
+        {
+          "label": "C",
+          "content": "Chống đế quốc để giành độc lập dân tộc."
+        },
+        {
+          "label": "D",
+          "content": "Đánh đổ đế quốc Pháp và tay sai phong kiến."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh chính trị đầu tiên xác định đường lối chiến lược của cách mạng Việt Nam là tiến hành 'tư sản dân quyền cách mạng và thổ địa cách mạng' (thường gọi là cách mạng dân tộc dân chủ nhân dân) nhằm tiến lên xã hội cộng sản.",
+      "language": "VI"
+    },
+    {
+      "question": "Trong Cương lĩnh chính trị đầu tiên của Đảng, lực lượng lãnh đạo cách mạng được xác định là ai?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Giai cấp nông dân."
+        },
+        {
+          "label": "B",
+          "content": "Tầng lớp trí thức yêu nước."
+        },
+        {
+          "label": "C",
+          "content": "Đảng Cộng sản Việt Nam - đội tiên phong của giai cấp vô sản."
+        },
+        {
+          "label": "D",
+          "content": "Liên minh công - nông - trí thức."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Cương lĩnh khẳng định vai trò lãnh đạo tuyệt đối của Đảng Cộng sản Việt Nam, đây là đội tiên phong của giai cấp vô sản, có nhiệm vụ tổ chức và dẫn dắt quần chúng nhân dân làm cách mạng.",
+      "language": "VI"
+    },
+    {
+      "question": "Tại sao Cương lĩnh chính trị đầu tiên được coi là một văn kiện có tính sáng tạo và độc lập của Nguyễn Ái Quốc?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Vì nó đặt nhiệm vụ giải phóng dân tộc lên hàng đầu so với các vấn đề khác."
+        },
+        {
+          "label": "B",
+          "content": "Vì nó giải quyết thành công mối quan hệ giữa vấn đề dân tộc và giai cấp, đặt độc lập dân tộc là mục tiêu cốt lõi."
+        },
+        {
+          "label": "C",
+          "content": "Vì nó chỉ tập trung vào việc đánh đổ giai cấp địa chủ phong kiến."
+        },
+        {
+          "label": "D",
+          "content": "Vì nó xác định cách mạng Việt Nam là một bộ phận của cách mạng thế giới."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b0b43a6-96b9-4c0d-ae52-f730dbba7793",
+      "explanation": "Điểm sáng tạo của Cương lĩnh là kết hợp đúng đắn vấn đề dân tộc và giai cấp. Cương lĩnh đặt nhiệm vụ giành độc lập dân tộc làm mục tiêu hàng đầu, làm tiền đề để thực hiện các nhiệm vụ khác của cách mạng.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "73dd30db-2841-4264-a1b9-2cf2a0d58a1b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:57:07.019610Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

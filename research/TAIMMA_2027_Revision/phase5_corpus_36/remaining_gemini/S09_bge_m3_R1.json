@@ -1,0 +1,136 @@
+{
+  "source": 9,
+  "sourceSha256": "f236cc3ab3a9499d5959b56591349b9d2ce2a53f0931d838057a24575bb26eac",
+  "method": "bge_m3",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "c60f989d-e7b3-456d-aa7f-4f2dc28a3396",
+    "chapterId": "ff4f59fc-fe2f-4ccf-adfa-95558812e035",
+    "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ phức tạp thời gian và ký hiệu O lớn. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "7d413199-82f8-4fc9-aa20-5504d9b6ce42",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 9 Tổng quát. Nếu độ phức tạp của f1(x), f2(x),.., fm(x) lần lượt là O(g1(x)), O(g2(x)),.., O(gn(x)) thì độ phức tạp của f1(x) + f2(x) + ..+fm(x) là O(max(g1(x), g2(x),..,gm(x)). Nguyên tắc nhân: Nếu f(x) có độ phức tạp là O(g(x) thì độ phức tạp của fn(x) là O(gn(x)). Trong đó: fn(x) = f(x).f(x)….f(x). //n lần f(x). gn(x) = g(x).g(x)…g(x).//n lần g(x) Chứng minh. Thật vậy theo giả thiết f(x) là O(g(x)) nên tồn tại hằng số C và k sao cho với mọi x>k thì\n\nChương 1: Giới thiệu chung về thuật toán và ứng dụng Nguyễn Duy Phương 10 Hình 1.1. Độ tăng của các hàm theo"
+  },
+  "contextTokens": 256,
+  "contextSha256": "91b2e0c2b50f1327d6abce768263cc4e2b05bc55259381db782f81582689f0fa",
+  "passages": [
+    {
+      "id": 17,
+      "page": 12
+    },
+    {
+      "id": 20,
+      "page": 13
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:13:33.932851+00:00",
+  "jobId": "d71f032e-b6ff-45af-8660-27934662bb4e",
+  "result": [
+    {
+      "question": "Dựa trên quy tắc cộng độ phức tạp, nếu một thuật toán bao gồm hai đoạn mã tuần tự có độ phức tạp lần lượt là O(n) và O(n²), thì độ phức tạp tổng thể của thuật toán là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(n²)"
+        },
+        {
+          "label": "C",
+          "content": "O(n³)"
+        },
+        {
+          "label": "D",
+          "content": "O(2n²)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo quy tắc cộng cho độ phức tạp thời gian: O(f(n) + g(n)) = O(max(f(n), g(n))). Trong trường hợp này, max(n, n²) là n². Do đó, độ phức tạp tổng thể là O(n²).",
+      "language": "VI"
+    },
+    {
+      "question": "Nếu một hàm f(x) có độ phức tạp là O(n), thì theo nguyên tắc nhân, độ phức tạp của hàm f(x) nhân với chính nó (f(x) * f(x)) là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "O(n)"
+        },
+        {
+          "label": "B",
+          "content": "O(2n)"
+        },
+        {
+          "label": "C",
+          "content": "O(n²)"
+        },
+        {
+          "label": "D",
+          "content": "O(n^n)"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Theo nguyên tắc nhân: Nếu f(x) là O(g(x)), thì f(x) nhân với chính nó (n lần) sẽ có độ phức tạp là O(g(x) nhân với chính nó n lần). Ở đây n*n = n², nên kết quả là O(n²).",
+      "language": "VI"
+    },
+    {
+      "question": "Ký hiệu O lớn (Big O) thường được sử dụng để làm gì khi phân tích thuật toán?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định thời gian chạy chính xác tính bằng giây của thuật toán."
+        },
+        {
+          "label": "B",
+          "content": "Mô tả giới hạn trên của tốc độ tăng trưởng của hàm độ phức tạp thời gian."
+        },
+        {
+          "label": "C",
+          "content": "Đo lường lượng bộ nhớ RAM tối thiểu cần thiết để cài đặt thuật toán."
+        },
+        {
+          "label": "D",
+          "content": "Tính toán số lượng phép toán tối thiểu cần thiết trong trường hợp tốt nhất."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "42e484b0-9984-4d50-aab9-2d390086bd47",
+      "explanation": "Ký hiệu O lớn được dùng để đánh giá tốc độ tăng trưởng của thuật toán khi dữ liệu đầu vào (n) tiến tới vô cùng, thường được hiểu là giới hạn trên của độ phức tạp thời gian.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d71f032e-b6ff-45af-8660-27934662bb4e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 287566,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:13:35.016278Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

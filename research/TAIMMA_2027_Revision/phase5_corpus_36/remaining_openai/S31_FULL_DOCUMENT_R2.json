@@ -1,0 +1,122 @@
+{
+  "source": 31,
+  "sourceSha256": "263a37246597c39e3be8786cc0199763d0e62a14e8ff648bc6c11e778b81aa87",
+  "method": "FULL_DOCUMENT",
+  "replicate": 2,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "971f6f04-81f2-4ec3-a26b-6cd50134db28",
+    "chapterId": "f165541a-5124-40a3-ae82-e48cb4fbc359",
+    "topicId": "d3972004-db72-494a-a63d-0b1a2d4324d2",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Sự khác nhau giữa khối lượng và cường độ vận động. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "8de3c239-1010-443a-9a7d-c83e6fae62ed"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T20:30:27.476237+00:00",
+  "jobId": "6cbcbc9f-b17a-4e25-a450-b90d29c9252c",
+  "result": [
+    {
+      "question": "Khối lượng vận động và cường độ vận động khác nhau như thế nào trong giáo dục thể chất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng vận động là tổng số lần vận động, còn cường độ vận động là mức độ căng thẳng chức năng tại mỗi thời điểm."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động là mức độ căng thẳng chức năng tại mỗi thời điểm, còn cường độ vận động là tổng số lần vận động."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động đều chỉ mức độ tiêu hao năng lượng trong vận động."
+        },
+        {
+          "label": "D",
+          "content": "Khối lượng vận động là thời gian nghỉ giữa các lần vận động, còn cường độ vận động là tổng số lần vận động."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động được hiểu là tổng số lần vận động hoặc tổng thời gian vận động trong bài tập, còn cường độ vận động là mức độ căng thẳng chức năng, tức là mức độ tác động của bài tập vào cơ thể tại từng thời điểm cụ thể."
+    },
+    {
+      "question": "Trong quá trình tập luyện, mối quan hệ giữa khối lượng vận động và cường độ vận động được mô tả như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Khối lượng và cường độ vận động luôn tăng đồng thời."
+        },
+        {
+          "label": "B",
+          "content": "Khối lượng vận động tối đa chỉ có thể thực hiện với cường độ thấp, và cường độ tối đa chỉ kéo dài được thời gian ngắn."
+        },
+        {
+          "label": "C",
+          "content": "Khối lượng vận động và cường độ vận động không liên quan đến nhau."
+        },
+        {
+          "label": "D",
+          "content": "Cường độ vận động càng cao thì khối lượng vận động càng lớn."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Khối lượng vận động và cường độ vận động có mối quan hệ tỷ lệ nghịch: cường độ vận động tối đa chỉ có thể duy trì trong thời gian ngắn, còn khối lượng vận động tối đa chỉ có thể thực hiện với cường độ thấp."
+    },
+    {
+      "question": "Lượng vận động bên trong và lượng vận động bên ngoài khác nhau như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Lượng vận động bên trong là mức độ biến đổi sinh lý sinh hóa trong cơ thể, còn lượng vận động bên ngoài là các thông số vận động như thời gian, độ dài, trọng lượng."
+        },
+        {
+          "label": "B",
+          "content": "Lượng vận động bên trong là tổng số lần vận động, còn lượng vận động bên ngoài là mức độ căng thẳng chức năng."
+        },
+        {
+          "label": "C",
+          "content": "Lượng vận động bên trong và bên ngoài đều là các thông số vận động bên ngoài cơ thể."
+        },
+        {
+          "label": "D",
+          "content": "Lượng vận động bên trong là mức độ tiêu hao năng lượng, còn lượng vận động bên ngoài là mức độ biến đổi sinh lý."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Lượng vận động bên trong đề cập đến các biến đổi sinh lý, sinh hóa bên trong cơ thể khi thực hiện bài tập, còn lượng vận động bên ngoài là các thông số đo lường được như thời gian, số lần lặp lại, độ dài vận động."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6cbcbc9f-b17a-4e25-a450-b90d29c9252c",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 211389,
+    "contextCharacters": 211389,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 211389
+      }
+    ],
+    "createdAt": "2026-12-28T20:30:38.996031Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

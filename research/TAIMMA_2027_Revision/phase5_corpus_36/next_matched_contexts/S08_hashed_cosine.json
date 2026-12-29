@@ -1,0 +1,20 @@
+{
+  "source": 8,
+  "sourceSha256": "97b3ba4edf70b892fac7c2d9a3156080c7a7280cb03876b5115dc691055f628b",
+  "method": "hashed_cosine",
+  "passages": [
+    {
+      "id": 12,
+      "page": 50
+    },
+    {
+      "id": 11,
+      "page": 50
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "n 21 1 22 2 2n n m1 1 m2 2 mn n a x a x a x 0 a x a x a x 0 a x a x a x 0                               (2.9) 2.4.2. Nghiệm của hệ phương trình tuyến tính thuần nhất Hệ phương trình tuyến tính thuần nhất (2.9) có ít nhất một nghiệm gồm toàn các số 0. Do đó, đối với hệ phương trình\n\n50 Ta lại có    rank A Min 3,2 2   suy ra  rank A 2  mà ma trận A là ma trận vuông cấp 3 nên  det A 0.  2.4. Hệ phương trình tuyến",
+  "contextSha256": "40240182fe8e2e17331fb6bd1fb642918b56379e32edba5a9bfb795a391c20fd",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

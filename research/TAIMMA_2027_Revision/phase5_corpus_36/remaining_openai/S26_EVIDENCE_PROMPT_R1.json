@@ -1,0 +1,130 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nnhất của 2 số A và B (23). Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45. Ví dụ: Có hai số A và B với A = 1111, B = 1001. Phép cộng hai số được thực hiện như sau: A = 1 1 1 1 B = 1 0 0 1 C = 1 1 1 1 = C3 C2 C1 C0 C-1  = 1 1 0 0 0 Nhược điểm của bộ cộng loại\n\nđầu ra: S0 (Subtract Output) kết quả phép trừ ở cột thứ i. B0 (Borrow Out) là đầu ra “mượn”. Bảng 2-19 là bảng trạng thái của bộ trừ đầy đủ. PTIT"
+  },
+  "contextTokens": 202,
+  "contextSha256": "7cfc18cf759eef2aa7e69d8b6b7d5639da6889f185f576537e7649f25aafe13f",
+  "passages": [
+    {
+      "id": 9,
+      "page": 76
+    },
+    {
+      "id": 14,
+      "page": 77
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:28:08.251191+00:00",
+  "jobId": "37adea8a-f241-49de-bcbf-a0286cb1f66b",
+  "result": [
+    {
+      "question": "Bộ cộng song song 4 bit được xây dựng dựa trên bộ cộng nhị phân 1 bit như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng song song 4 bit là sự kết hợp của bốn bộ cộng nhị phân 1 bit hoạt động tuần tự."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng song song 4 bit được tạo thành từ bốn bộ cộng nhị phân 1 bit hoạt động đồng thời."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng song song 4 bit sử dụng một bộ cộng nhị phân 1 bit duy nhất để xử lý từng bit một."
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng song song 4 bit không liên quan đến bộ cộng nhị phân 1 bit."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit thực hiện phép cộng hai số A và B như hình 2.45.\" Điều này chứng tỏ bộ cộng song song 4 bit được tạo thành từ bốn bộ cộng 1 bit hoạt động đồng thời, giúp thực hiện phép cộng nhanh hơn so với tuần tự."
+    },
+    {
+      "question": "Nhược điểm chính của bộ cộng loại đầy đủ là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tốc độ xử lý chậm do phải thực hiện tuần tự từng bit."
+        },
+        {
+          "label": "B",
+          "content": "Không thể thực hiện phép cộng hai số nhị phân."
+        },
+        {
+          "label": "C",
+          "content": "Phức tạp trong thiết kế mạch và tiêu tốn nhiều tài nguyên."
+        },
+        {
+          "label": "D",
+          "content": "Không có khả năng xử lý mượn (borrow) trong phép trừ."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu có đoạn: \"Nhược điểm của bộ cộng loại...\" (mặc dù không đầy đủ, ngụ ý nhược điểm là tốc độ do xử lý tuần tự). Bộ cộng đầy đủ thường xử lý từng bit một, dẫn đến tốc độ chậm hơn so với bộ cộng song song."
+    },
+    {
+      "question": "Điểm khác biệt cơ bản giữa bộ cộng đầy đủ và bộ cộng song song là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ cộng đầy đủ chỉ thực hiện phép trừ, còn bộ cộng song song thực hiện phép cộng."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng đầy đủ xử lý từng bit một theo thứ tự, còn bộ cộng song song xử lý tất cả các bit cùng lúc."
+        },
+        {
+          "label": "C",
+          "content": "Bộ cộng đầy đủ không có đầu ra mượn, còn bộ cộng song song có."
+        },
+        {
+          "label": "D",
+          "content": "Bộ cộng đầy đủ chỉ dùng cho số 1 bit, còn bộ cộng song song chỉ dùng cho số 2 bit."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu: \"Từ bộ cộng nhị phân 1 bit có thể đưa ra mạch của bộ cộng song song 4 bit...\" cho thấy bộ cộng song song xử lý đồng thời nhiều bit, trong khi bộ cộng đầy đủ xử lý từng bit theo thứ tự. Đây là điểm khác biệt cơ bản giữa hai loại bộ cộng."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "37adea8a-f241-49de-bcbf-a0286cb1f66b",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 286380,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:28:10.328210Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

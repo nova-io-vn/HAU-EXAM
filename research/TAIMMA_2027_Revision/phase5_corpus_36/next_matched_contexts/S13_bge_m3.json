@@ -1,0 +1,20 @@
+{
+  "source": 13,
+  "sourceSha256": "21e1a144e7b9c2e27ab03976a191eec29eb166a5c92ccef056ad83de15aba392",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 11,
+      "page": 93
+    },
+    {
+      "id": 10,
+      "page": 93
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "nghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc với kho dữ liệu - Kho dữ liệu ảo: o Bao gồm một tập hợp các khung nhìn của cơ sở dữ liệu tác nghiệp o Chỉ một số khung nhìn có khả năng tổng hợp dữ liệu lên mức cao. Các kiến trúc của máy chủ cho việc xử lý phân tích trực tuyến (OLAP) - OLAP quan hệ (Relational OLAP) hay còn gọi là ROLAP o Dùng hệ quản trị cơ sở dữ liệu quan hệ hoặc quản hệ mở rộng để lƣu\n\n92 Ba loại mô hình kho dữ liệu - Kho dữ liệu doanh nghiệp (Enterprise warehouse): Thu thập tất cả thông tin về chủ thể bao trùm toàn bộ tổ chức. - Kho dữ liệu con theo chủ đề (Data mart): Một tập hợp con dữ liệu của toàn doanh nghiệp có giá trị cho một nhóm ngƣời sử dụng cụ thể. Phạm vi của nó có giới hạn cho một nhóm ngƣời sử dụng đƣợc lựa chọn trƣớc, ví dụ nhƣ quảng cáo doanh nghiệp o Có hai loại kho dữ liệu chủ đề: Độc lập và phụ thuộc",
+  "contextSha256": "bb6c65ce331701c52b8d9f7da7d1602857d058797f5b143d705de00816fcf76c",
+  "contextTokens": 255,
+  "status": "PREPARED"
+}

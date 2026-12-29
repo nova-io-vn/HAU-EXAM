@@ -1,0 +1,130 @@
+{
+  "source": 27,
+  "sourceSha256": "2e124b2e7462b1097effcb0760e1cb55f6348e110299f412490f8fd559a453c5",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "14fb1d51-c20e-4ca4-b1cf-9a875f2d75a0",
+    "chapterId": "107045e1-f4b7-4e61-b015-e323f2ef2882",
+    "topicId": "5d78f181-f879-4bd2-9337-3e395ced72d1",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Chuẩn mực đạo đức và vai trò của chúng trong kinh doanh. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "85f39c6e-3d22-4420-acea-1a8a6790bdc1",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nchung về đạo đức kinh doanh: trình bày các khái niệm về đạo đức, đạo đức kinh doanh, các nguyên tắc và chuẩn mực của đạo đức kinh doanh, nguồn gốc của các vấn đề đạo đức kinh doanh, trách nhiệm xã hội và vai trò của đạo đức kinh doanh. Chương 2 – Xây dựng đạo đức kinh doanh: đề cập đến các vấn đề đạo đức kinh doanh trong các hoạt động chức năng và trong mối quan hệ với các đối tƣợng hữu quan, cách thức phân tích hành vi đạo đức kinh doanh và xây dựng\n\nxử phù hợp với các chuẩn mực đạo đức đó. Mặt khác, dựa vào dƣ luận xã hội, họ tự điều chỉnh hành vi và điều chỉnh ngay cả những chuẩn mực đạo đức cá nhân khi nhận thấy nó sai lệch với chuẩn mực xã hội. Giá trị đạo đức trong trƣờng hợp này đƣợc xác định phụ thuộc vào sự nhạy cảm, sự cầu thị của chủ thể trong việc tu dƣỡng, rèn luyện đạo đức cho phù hợp với tƣ tƣởng,"
+  },
+  "contextTokens": 256,
+  "contextSha256": "c5b21fdcd72c5a9382824b592dd2b3534acd4155e7f5c750aecdfdc8c33a8132",
+  "passages": [
+    {
+      "id": 4,
+      "page": 6
+    },
+    {
+      "id": 18,
+      "page": 8
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T06:28:33.124377+00:00",
+  "jobId": "0e5024d1-1113-426c-8c8e-f62d82b00994",
+  "result": [
+    {
+      "question": "Chuẩn mực đạo đức trong kinh doanh có vai trò gì quan trọng nhất?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Đảm bảo lợi nhuận tối đa cho doanh nghiệp."
+        },
+        {
+          "label": "B",
+          "content": "Hướng dẫn hành vi của doanh nghiệp phù hợp với giá trị xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Tăng cường cạnh tranh không lành mạnh trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Giúp doanh nghiệp tránh các quy định pháp luật."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Chuẩn mực đạo đức kinh doanh \"hướng dẫn hành vi của doanh nghiệp phù hợp với giá trị xã hội\". Điều này thể hiện vai trò quan trọng của chuẩn mực trong việc điều chỉnh hành vi, giúp doanh nghiệp hoạt động có trách nhiệm và bền vững."
+    },
+    {
+      "question": "Theo học liệu, nguồn gốc của các vấn đề đạo đức kinh doanh thường bắt nguồn từ đâu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Sự mâu thuẫn giữa lợi ích cá nhân và lợi ích xã hội."
+        },
+        {
+          "label": "B",
+          "content": "Chỉ do thiếu kiến thức pháp luật."
+        },
+        {
+          "label": "C",
+          "content": "Do sự cạnh tranh gay gắt trên thị trường."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ do lỗi kỹ thuật trong sản xuất."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Học liệu nêu rõ \"nguồn gốc của các vấn đề đạo đức kinh doanh là sự mâu thuẫn giữa lợi ích cá nhân và lợi ích xã hội\". Đây là nguyên nhân chính dẫn đến các hành vi không phù hợp với chuẩn mực đạo đức."
+    },
+    {
+      "question": "Trong xây dựng đạo đức kinh doanh, việc tự điều chỉnh hành vi dựa trên đâu là yếu tố then chốt?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Dựa vào quy định pháp luật nghiêm ngặt."
+        },
+        {
+          "label": "B",
+          "content": "Dựa vào dƣ luận xã hội và chuẩn mực xã hội."
+        },
+        {
+          "label": "C",
+          "content": "Dựa vào lợi ích kinh tế trước mắt."
+        },
+        {
+          "label": "D",
+          "content": "Dựa vào sự cạnh tranh thị trường."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo học liệu, \"dựa vào dƣ luận xã hội, họ tự điều chỉnh hành vi và điều chỉnh ngay cả những chuẩn mực đạo đức cá nhân khi nhận thấy nó sai lệch với chuẩn mực xã hội\". Điều này nhấn mạnh vai trò của chuẩn mực xã hội trong xây dựng đạo đức kinh doanh."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0e5024d1-1113-426c-8c8e-f62d82b00994",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 533478,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T06:28:35.916960Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

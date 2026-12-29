@@ -1,0 +1,130 @@
+{
+  "source": 21,
+  "sourceSha256": "148c5c434b5a9fbba0819a40b03959bf33ca4ce0982529358fbf276299723369",
+  "method": "hashed_cosine",
+  "replicate": 3,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "ddd46c1b-2046-486d-b7be-997653bb4fb2",
+    "chapterId": "2cf2ec93-1e7d-4d41-9eed-05d972908c9a",
+    "topicId": "d6ee37ec-b2e3-44db-b4b7-a0664f89a7b0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Định nghĩa và mục tiêu của rà soát phần mềm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "3d10689c-4f3c-4b50-b3d7-f8bd32664ed3",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\nVolume test: Volume test thực hiện kiểm thử phần mềm khi kích thước dữ liệu phần mềm lớn để kiểm tra hiệu năng của phần mềm. Thông thường, khi phát triển phần mềm và test chức năng, ta chỉ dùng một lượng dữ liệu nhỏ. Tuy nhiên, khi sử dụng phần mềm trong thực tế, dữ liệu sẽ được thêm dần và trở lên lớn hơn rất nhiều. Hiệu năng của phần mềm thường bị giảm trong tình huống này, đặc biệt là với các chức năng xuất báo cáo hay khi các file dữ liệu và bảng chính được\n\n44 Chương 3: Các hoạt động rà soát 3.1 Mục tiêu của rà soát 3.1.1 Định nghĩa Định nghĩa của IEEE (1990), quá trình rà soát là: “Một quá trình hoặc một cuộc họp mà trong đó một sản phẩm công việc hoặc một tập các sản phẩm công việc được đưa ra tới toàn thể cá nhân tham gia vào dự án, các giám đốc, người dùng, khách hàng và các bên quan tâm đến dự án nhằm lấy ý kiến phê bình và phê chuẩn” Một số phương pháp dùng để xem xét lại tài liệu: - Xem"
+  },
+  "contextTokens": 248,
+  "contextSha256": "c6475fbd2511de3a8b4d94c0704d1d117a1987ad66a259cc7c66f80515e432b4",
+  "passages": [
+    {
+      "id": 2,
+      "page": 42
+    },
+    {
+      "id": 13,
+      "page": 44
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T21:03:30.456726+00:00",
+  "jobId": "08c15dcd-3a0b-4db2-9e04-f03aceccd8e8",
+  "result": [
+    {
+      "question": "Theo định nghĩa của IEEE (1990), rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Quá trình kiểm thử phần mềm bằng cách chạy thử các chức năng."
+        },
+        {
+          "label": "B",
+          "content": "Một quá trình hoặc cuộc họp đưa sản phẩm công việc tới các bên liên quan để lấy ý kiến phê bình và phê chuẩn."
+        },
+        {
+          "label": "C",
+          "content": "Việc phân tích mã nguồn để tìm lỗi bảo mật."
+        },
+        {
+          "label": "D",
+          "content": "Quá trình tự động hóa kiểm thử phần mềm bằng công cụ."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Theo định nghĩa của IEEE (1990), rà soát là một quá trình hoặc cuộc họp trong đó sản phẩm công việc được đưa tới toàn thể cá nhân tham gia dự án, giám đốc, người dùng, khách hàng và các bên liên quan nhằm lấy ý kiến phê bình và phê chuẩn."
+    },
+    {
+      "question": "Mục tiêu chính của hoạt động rà soát phần mềm là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phát hiện và sửa lỗi phần mềm thông qua chạy thử chức năng."
+        },
+        {
+          "label": "B",
+          "content": "Thu thập ý kiến phản hồi từ các bên liên quan để cải thiện chất lượng sản phẩm."
+        },
+        {
+          "label": "C",
+          "content": "Tăng tốc độ xử lý của phần mềm khi dữ liệu lớn."
+        },
+        {
+          "label": "D",
+          "content": "Tự động hóa quá trình kiểm thử phần mềm."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Mục tiêu của rà soát là lấy ý kiến phê bình và phê chuẩn từ các bên liên quan nhằm cải thiện chất lượng sản phẩm công việc trước khi chuyển sang giai đoạn tiếp theo."
+    },
+    {
+      "question": "Trong bối cảnh rà soát phần mềm, \"Volume test\" được hiểu như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kiểm thử phần mềm với lượng dữ liệu lớn để đánh giá hiệu năng khi dữ liệu tăng lên."
+        },
+        {
+          "label": "B",
+          "content": "Kiểm thử phần mềm bằng cách chạy thử các chức năng cơ bản với dữ liệu nhỏ."
+        },
+        {
+          "label": "C",
+          "content": "Kiểm thử tự động bằng công cụ để phát hiện lỗi nhanh."
+        },
+        {
+          "label": "D",
+          "content": "Kiểm thử bảo mật để phát hiện các lỗ hổng."
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Volume test là kiểm thử phần mềm khi kích thước dữ liệu lớn nhằm kiểm tra hiệu năng của phần mềm trong thực tế khi dữ liệu tăng lên, đặc biệt với các chức năng như xuất báo cáo hoặc xử lý bảng dữ liệu lớn."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "08c15dcd-3a0b-4db2-9e04-f03aceccd8e8",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 319082,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T21:04:17.531974Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,119 @@
+{
+  "source": 24,
+  "sourceSha256": "a75d21509e7d5c930f49b44b7d14e471255504ee7b83826555ecc5e3cf9e271f",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "provider": "GEMINI",
+  "model": "gemini-3.1-flash-lite",
+  "request": {
+    "subjectId": "15581d8b-d94c-4a3d-9ccb-9d0e865f39c1",
+    "chapterId": "8aaa732a-41c3-4b32-96b3-4ced826feb3e",
+    "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Độ cong của đường cong phẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "jobId": "d0d5d5ab-c22d-497d-8e7e-f6d1d53fbb4a",
+  "result": [
+    {
+      "question": "Cho đường cong phẳng có phương trình $y = f(x)$. Công thức nào sau đây được dùng để tính độ cong $k$ của đường cong tại một điểm?",
+      "options": [
+        {
+          "label": "A",
+          "content": "k = |f''(x)| / (1 + (f'(x))^2)^(3/2)"
+        },
+        {
+          "label": "B",
+          "content": "k = f''(x) / (1 + (f'(x))^2)"
+        },
+        {
+          "label": "C",
+          "content": "k = |f'(x)| / (1 + (f''(x))^2)^(3/2)"
+        },
+        {
+          "label": "D",
+          "content": "k = 1 / |f''(x)|"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Theo công thức tính độ cong của đồ thị hàm số y = f(x), độ cong k được xác định bởi biểu thức k = |f''(x)| / (1 + (f'(x))^2)^(3/2).",
+      "language": "VI"
+    },
+    {
+      "question": "Độ cong của một đường thẳng bất kỳ bằng bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bằng 1"
+        },
+        {
+          "label": "B",
+          "content": "Bằng 0"
+        },
+        {
+          "label": "C",
+          "content": "Bằng vô cùng"
+        },
+        {
+          "label": "D",
+          "content": "Phụ thuộc vào hệ số góc"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Độ cong đo lường mức độ thay đổi hướng của tiếp tuyến. Vì đường thẳng có tiếp tuyến không thay đổi hướng (đạo hàm bậc hai bằng 0), nên độ cong của nó bằng 0.",
+      "language": "VI"
+    },
+    {
+      "question": "Cho đường tròn có bán kính R. Độ cong k của đường tròn này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "k = R"
+        },
+        {
+          "label": "B",
+          "content": "k = 2πR"
+        },
+        {
+          "label": "C",
+          "content": "k = 1/R"
+        },
+        {
+          "label": "D",
+          "content": "k = πR^2"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "78f872ca-2ec8-4bf7-bf78-279cc7264f7e",
+      "explanation": "Độ cong của đường tròn là nghịch đảo của bán kính đường tròn đó, tức là k = 1/R. Bán kính càng lớn thì đường tròn càng 'phẳng' và độ cong càng nhỏ.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "d0d5d5ab-c22d-497d-8e7e-f6d1d53fbb4a",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T18:18:19.383268Z"
+  },
+  "errorCode": null
+}

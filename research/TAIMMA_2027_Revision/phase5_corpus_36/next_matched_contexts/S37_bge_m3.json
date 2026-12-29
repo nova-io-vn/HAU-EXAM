@@ -1,0 +1,20 @@
+{
+  "source": 37,
+  "sourceSha256": "6c17df3672ed29694c7d580516f6331ce0aa9b87524c60dd63ae62e0f2d02489",
+  "method": "bge_m3",
+  "passages": [
+    {
+      "id": 20,
+      "page": 14
+    },
+    {
+      "id": 19,
+      "page": 14
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "thiết kế hệ thống VLSI là một chu trình lặp, cả ngay trong một bước thiết kế và giữa các bước thiết kế khác nhau. Toàn bộ chu trình thiết kế có thể được xem như các biến đổi (transformation) của các biểu điễn (representation) trong các bước khác nhau. Trong mỗi bước, một biểu diễn mới của hệ thống được tạo ra và được phân tích. Biểu diễn này được nâng cấp liên tục để thỏa mãn các chỉ tiêu kỹ thuật hệ thống. Chẳng hạn, một layout được nâng cấp và cải thiện liên tục sao cho nó\n\ncác nhóm khác nhau có thể không ở trong cùng một pha (mức) trong quá trình thiết kế. Nói một cách khác, trong khi một nhóm đang ở giai đoạn thiết kế lô-gic, thì nhóm khác có thể đã hoàn thành xong giai đoạn thiết kế vật lý. Điều này tạo ra một vấn đề khó khăn cho các công cụ thiết kế mức độ chip vì chúng phải làm việc với các dữ liệu không đầy đủ ở cùng một mức độ. Chu trình thiết kế hệ thống VLSI là một chu trình lặp, cả ngay trong một bước",
+  "contextSha256": "e4aa08fc47cc8dcf6f79cb071a69f6907795eb53b7c3753987615f7e7adb8aef",
+  "contextTokens": 243,
+  "status": "PREPARED"
+}

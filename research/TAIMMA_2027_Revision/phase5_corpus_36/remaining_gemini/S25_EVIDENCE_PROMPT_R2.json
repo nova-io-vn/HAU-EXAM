@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "EVIDENCE_PROMPT",
+  "replicate": 2,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình. Trong lời giải mỗi câu, trích nguyên văn một câu ngắn từ học liệu chứng minh đáp án và giải thích mối liên hệ.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R "
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bef602358c5d63674b063e6ba2ca46f721cbb168d6adbd62862da01fbc00e6f",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 7,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T07:53:25.021681+00:00",
+  "jobId": "36325e26-ba6f-47cb-ac82-21cc5b5c5519",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo dùng bộ KĐTT lý tưởng, công thức xác định hệ số khuếch đại điện áp (K) được biểu diễn như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = R_ht / R_1"
+        },
+        {
+          "label": "B",
+          "content": "K = -R_ht / R_1"
+        },
+        {
+          "label": "C",
+          "content": "K = 1 + (R_ht / R_1)"
+        },
+        {
+          "label": "D",
+          "content": "K = -(R_1 / R_ht)"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa vào phương trình cân bằng dòng điện tại nút N: I1 + Iht = 0, ta rút ra được U_ra/U_vào = -R_ht/R_1. Học liệu đã chỉ rõ: \"Ud 1 ht R K R = - \". Dấu âm thể hiện đặc tính đảo pha của tín hiệu đầu ra so với đầu vào trong mạch khuếch đại này.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ số nén đồng pha (G) được định nghĩa như thế nào trong lý thuyết về bộ KĐTT?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G = K_đp / K_o"
+        },
+        {
+          "label": "B",
+          "content": "G = K_o * K_đp"
+        },
+        {
+          "label": "C",
+          "content": "G = K_o / K_đp"
+        },
+        {
+          "label": "D",
+          "content": "G = K_o - K_đp"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Hệ số nén đồng pha dùng để đánh giá độ lý tưởng của bộ KĐTT. Học liệu ghi: \"Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K = (2-2)\". Giá trị G càng lớn thì bộ KĐTT càng gần với lý tưởng.",
+      "language": "VI"
+    },
+    {
+      "question": "Giá trị thường gặp của hệ số nén đồng pha (G) đối với một bộ KĐTT thực tế là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "1 đến 10"
+        },
+        {
+          "label": "B",
+          "content": "10 đến 100"
+        },
+        {
+          "label": "C",
+          "content": "10^3 đến 10^5"
+        },
+        {
+          "label": "D",
+          "content": "10^6 đến 10^8"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo tài liệu kỹ thuật, các bộ KĐTT thương mại thường có hệ số nén đồng pha rất lớn để giảm thiểu sai số. Học liệu khẳng định: \"Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 10^3 đến 10^5\".",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "36325e26-ba6f-47cb-ac82-21cc5b5c5519",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T07:53:26.130554Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

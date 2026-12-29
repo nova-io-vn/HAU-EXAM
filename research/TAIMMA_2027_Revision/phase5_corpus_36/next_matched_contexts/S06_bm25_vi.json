@@ -1,0 +1,20 @@
+{
+  "source": 6,
+  "sourceSha256": "9b7b77a940790eeb20ced2dcab7a13e5a60c491aa0085c6cb0a29c41622365fd",
+  "method": "bm25_vi",
+  "passages": [
+    {
+      "id": 14,
+      "page": 72
+    },
+    {
+      "id": 13,
+      "page": 71
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "context": "72 Hình 2.5: Mức độ linh hoạt và rõ ràng xét trên phƣơng tiện và tình huống truyền thông Nguồn: McShane S.L. (2005), Organizational Behavior, p.333 Thông qua mô hính này, người làm truyền thông có thể xác đinh một cách cơ bản kênh truyền thông nào là tốt nhất theo từng trường hợp. Ví dụ, khi tình huống rõ ràng và theo thường lệ như quy định làm việc, phương thức đánh giá khen thưởng, hệ thống tính lương....thí nên sử dụng kênh truyền thông có tình rõ ràng cao như báo cáo, bản ghi nhớ, thư từ. Nếu\n\nkênh truyền thông nào cho phù hợp. Các câu hỏi thường đặt ra: Nên nói trực tiếp hay viết thư? Nói qua điện thoại hay gửi báo cáo? Câu trả lời là tuỳ theo tình huống truyền thông và thông tin mình muốn truyền đi có đặc điểm như thế nào?Thông thường chúng ta sẽ phân tích thông tin dựa trên các yếu tố: - Tình thường lệ của thông tin. - Tình mơ hồ của thông tin - Tính phong phú của phương tiện truyền",
+  "contextSha256": "d527d457cd77d8eef5e7b756063dcd18a9672449d2375fd4793470c79141980c",
+  "contextTokens": 256,
+  "status": "PREPARED"
+}

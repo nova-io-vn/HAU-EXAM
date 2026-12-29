@@ -1,0 +1,128 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "cb77b3cb-6340-4477-8c32-bdd458bc527e"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:13:33.422262+00:00",
+  "jobId": "bdf4966c-c713-4840-b214-7d2887e3b246",
+  "result": [
+    {
+      "question": "Sự khác biệt cơ bản nhất về chức năng giữa bộ bán cộng (Half Adder - HA) và bộ cộng đầy đủ (Full Adder - FA) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có thể cộng hai bit và một bit nhớ từ hàng trước, còn bộ cộng đầy đủ chỉ cộng hai bit."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng đầy đủ có khả năng nhận tín hiệu nhớ đầu vào từ hàng thấp hơn, còn bộ bán cộng thì không."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng có ba đầu vào, còn bộ cộng đầy đủ chỉ có hai đầu vào."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt về chức năng, chúng chỉ khác nhau về số lượng cổng logic."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (HA) chỉ thực hiện cộng hai bit nhị phân (A và B) tạo ra tổng (S) và nhớ (C). Trong khi đó, bộ cộng đầy đủ (FA) có thêm đầu vào nhớ (Ci) từ hàng thấp hơn chuyển sang, giúp thực hiện phép cộng đầy đủ cho các vị trí bit trong một số nhị phân nhiều bit.",
+      "language": "VI"
+    },
+    {
+      "question": "Để thiết kế một bộ cộng song song 4 bit từ các bộ cộng toàn phần (Full Adder), người ta thực hiện như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Nối song song đầu vào của 4 bộ cộng toàn phần để chúng cùng xử lý một lúc."
+        },
+        {
+          "label": "B",
+          "content": "Mắc nối tiếp 4 bộ cộng toàn phần sao cho đầu ra nhớ (Carry Out) của bộ trước là đầu vào nhớ (Carry In) của bộ sau."
+        },
+        {
+          "label": "C",
+          "content": "Sử dụng 4 bộ cộng toàn phần mắc song song và một bộ giải mã để hiển thị kết quả."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ cần dùng 1 bộ cộng toàn phần và các bộ ghi dịch."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng song song 4 bit được xây dựng bằng cách kết nối 4 bộ cộng toàn phần (FA) theo kiểu tầng (nối tiếp). Đầu ra nhớ của bộ cộng bit thấp sẽ chuyển sang đầu vào nhớ của bộ cộng bit cao hơn kế tiếp để đảm bảo quá trình truyền nhớ trong phép cộng số nhị phân.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi thiết kế mạch cộng song song, nhược điểm chính của việc sử dụng bộ cộng song song 4 bit tiêu chuẩn (Ripple Carry Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Số lượng cổng logic quá lớn."
+        },
+        {
+          "label": "B",
+          "content": "Tiêu thụ năng lượng quá thấp."
+        },
+        {
+          "label": "C",
+          "content": "Thời gian trễ truyền tín hiệu nhớ tăng lên theo số bit (phụ thuộc vào bộ cộng trước đó)."
+        },
+        {
+          "label": "D",
+          "content": "Không thể thực hiện phép cộng số nhị phân nhiều hơn 4 bit."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Trong bộ cộng song song tiêu chuẩn, tín hiệu nhớ phải truyền qua các bộ cộng FA từ thấp đến cao. Điều này tạo ra độ trễ lũy tích (trễ truyền đạt), làm giảm tốc độ tính toán, đặc biệt khi số lượng bit cần cộng tăng lên. Để khắc phục, người ta dùng các kỹ thuật như 'nhìn trước bit nhớ' (Carry look ahead).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "bdf4966c-c713-4840-b214-7d2887e3b246",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 286380,
+    "contextCharacters": 286380,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 286380
+      }
+    ],
+    "createdAt": "2026-12-29T10:13:35.313062Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

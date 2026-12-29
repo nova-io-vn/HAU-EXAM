@@ -1,0 +1,49 @@
+{
+  "main_gpt_baselines": {
+    "statuses": {
+      "COMPLETED": 18
+    },
+    "jobs": 18,
+    "requested": 54,
+    "returned": 54,
+    "methods": {}
+  },
+  "matched_context_pilot": {
+    "statuses": {
+      "COMPLETED": 15
+    },
+    "jobs": 15,
+    "requested": 45,
+    "returned": 45,
+    "methods": {
+      "aspect": 3,
+      "bge_m3": 3,
+      "bm25_vi": 3,
+      "hashed_cosine": 3,
+      "hybrid_rrf60": 3
+    }
+  },
+  "main_gpt_matched": {
+    "statuses": {
+      "COMPLETED": 9,
+      "FAILED": 36
+    },
+    "jobs": 45,
+    "requested": 135,
+    "returned": 27,
+    "methods": {
+      "aspect": 2,
+      "bge_m3": 2,
+      "bm25_vi": 2,
+      "hashed_cosine": 1,
+      "hybrid_rrf60": 2
+    }
+  },
+  "main_gemini": {
+    "statuses": {},
+    "jobs": 0,
+    "requested": 0,
+    "returned": 0,
+    "methods": {}
+  }
+}

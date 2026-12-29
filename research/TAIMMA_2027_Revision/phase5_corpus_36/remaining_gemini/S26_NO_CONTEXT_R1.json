@@ -1,0 +1,121 @@
+{
+  "source": 26,
+  "sourceSha256": "cf05c9c2d873a7a02a89d1757667e7664bd80925c6e8c6365260b85c0a79b5a5",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "25273e57-f3b8-4107-8653-566406a26552",
+    "chapterId": "c7ccb41c-3eb9-479e-a97c-b39767ffc541",
+    "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về So sánh bộ bán cộng, bộ cộng đầy đủ và bộ cộng song song. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T04:57:18.603102+00:00",
+  "jobId": "0777d160-2fcc-49f1-bacc-745441184423",
+  "result": [
+    {
+      "question": "Sự khác biệt cơ bản giữa bộ bán cộng (Half Adder) và bộ cộng đầy đủ (Full Adder) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Bộ bán cộng có 3 đầu vào, còn bộ cộng đầy đủ chỉ có 2 đầu vào."
+        },
+        {
+          "label": "B",
+          "content": "Bộ cộng đầy đủ có khả năng xử lý thêm tín hiệu nhớ từ hàng thấp hơn (Carry-in)."
+        },
+        {
+          "label": "C",
+          "content": "Bộ bán cộng được dùng để cộng các số nhị phân nhiều bit, còn bộ cộng đầy đủ chỉ dùng cho 1 bit."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt về chức năng, chỉ khác nhau về số lượng cổng logic."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ bán cộng (Half Adder) chỉ cộng 2 bit đơn lẻ, trong khi bộ cộng đầy đủ (Full Adder) có thêm đầu vào Carry-in, cho phép nó cộng giá trị nhớ từ các phép tính trước đó, rất quan trọng để xây dựng bộ cộng nhiều bit.",
+      "language": "VI"
+    },
+    {
+      "question": "Để thực hiện phép cộng hai số nhị phân n-bit, người ta thường kết hợp các bộ cộng đầy đủ như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kết nối song song các bộ bán cộng."
+        },
+        {
+          "label": "B",
+          "content": "Sử dụng duy nhất một bộ cộng đầy đủ duy nhất."
+        },
+        {
+          "label": "C",
+          "content": "Kết nối nối tiếp (cascade) các bộ cộng đầy đủ để tạo thành bộ cộng gợn sóng (Ripple Carry Adder)."
+        },
+        {
+          "label": "D",
+          "content": "Kết nối theo cấu trúc hình sao."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Bộ cộng song song (thường là dạng Ripple Carry Adder) được tạo thành bằng cách kết nối đầu ra Carry-out của bộ cộng đầy đủ ở bit thấp hơn vào đầu vào Carry-in của bộ cộng đầy đủ ở bit kế tiếp.",
+      "language": "VI"
+    },
+    {
+      "question": "Nhược điểm chính của bộ cộng song song kiểu 'Ripple Carry' là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Tiêu thụ quá ít năng lượng."
+        },
+        {
+          "label": "B",
+          "content": "Tốc độ bị giới hạn do tín hiệu nhớ (Carry) phải lan truyền tuần tự qua từng tầng bộ cộng."
+        },
+        {
+          "label": "C",
+          "content": "Yêu cầu số lượng bộ cộng đầy đủ quá ít so với nhu cầu thực tế."
+        },
+        {
+          "label": "D",
+          "content": "Không thể thực hiện được phép cộng nhị phân."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "7b79de29-c6df-442f-aff4-6828ecf234cc",
+      "explanation": "Trong bộ cộng Ripple Carry, bit nhớ phải được tính toán xong ở vị trí thấp mới có thể chuyển sang vị trí cao, tạo ra độ trễ lan truyền tỷ lệ thuận với số lượng bit, làm giảm tốc độ xử lý khi số lượng bit tăng lên.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "0777d160-2fcc-49f1-bacc-745441184423",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T04:57:18.624022Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

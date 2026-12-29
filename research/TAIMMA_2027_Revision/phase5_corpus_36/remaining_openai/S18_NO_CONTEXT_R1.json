@@ -1,0 +1,115 @@
+{
+  "source": 18,
+  "sourceSha256": "808e72cf4a770512b67406ce1b1cf99ca65d7c720118872284beeacfb1bebf91",
+  "method": "NO_CONTEXT",
+  "replicate": 1,
+  "model": "gpt-4.1-mini",
+  "provider": "OPENAI",
+  "request": {
+    "subjectId": "965c63d1-5554-43cd-8e5c-bff9a70feea0",
+    "chapterId": "58770928-8d55-4756-839f-1d79dbf7c252",
+    "topicId": "7fe7a151-4536-4c5e-b22c-36eba821e6d0",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Văn kiện được thông qua tại Hội nghị thành lập Đảng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-28T19:17:04.062049+00:00",
+  "jobId": "6c1d9eab-fa2b-4b6e-b6f5-ea0832bcf17e",
+  "result": [
+    {
+      "question": "Văn kiện nào được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam năm 1930?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luận cương chính trị của Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Chương trình hành động của Đảng"
+        },
+        {
+          "label": "C",
+          "content": "Bản Điều lệ Đảng"
+        },
+        {
+          "label": "D",
+          "content": "Tuyên ngôn Đảng Cộng sản Việt Nam"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "explanation": "Tại Hội nghị thành lập Đảng Cộng sản Việt Nam năm 1930, Bản Điều lệ Đảng được thông qua nhằm quy định tổ chức, nguyên tắc hoạt động và nhiệm vụ của Đảng."
+    },
+    {
+      "question": "Mục đích chính của văn kiện được thông qua tại Hội nghị thành lập Đảng Cộng sản Việt Nam là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Xác định đường lối cách mạng và tổ chức Đảng"
+        },
+        {
+          "label": "B",
+          "content": "Kêu gọi nhân dân tham gia kháng chiến chống Pháp"
+        },
+        {
+          "label": "C",
+          "content": "Tuyên bố độc lập của Việt Nam"
+        },
+        {
+          "label": "D",
+          "content": "Phân tích tình hình kinh tế xã hội Việt Nam"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "explanation": "Văn kiện được thông qua nhằm xác định rõ đường lối cách mạng và tổ chức Đảng, làm cơ sở cho hoạt động cách mạng của Đảng Cộng sản Việt Nam."
+    },
+    {
+      "question": "Ai là người chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam và góp phần quan trọng trong việc soạn thảo văn kiện?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Phan Bội Châu"
+        },
+        {
+          "label": "B",
+          "content": "Nguyễn Ái Quốc (Hồ Chí Minh)"
+        },
+        {
+          "label": "C",
+          "content": "Trần Phú"
+        },
+        {
+          "label": "D",
+          "content": "Lê Hồng Phong"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "explanation": "Nguyễn Ái Quốc (Hồ Chí Minh) là người chủ trì Hội nghị và đóng vai trò quan trọng trong việc soạn thảo các văn kiện nền tảng của Đảng Cộng sản Việt Nam."
+    }
+  ],
+  "generationTrace": {
+    "jobId": "6c1d9eab-fa2b-4b6e-b6f5-ea0832bcf17e",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "OPENAI",
+    "model": "gpt-4.1-mini",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-28T19:17:43.997054Z"
+  },
+  "errorCode": null,
+  "actualModel": "gpt-4.1-mini"
+}

@@ -1,0 +1,121 @@
+{
+  "source": 14,
+  "sourceSha256": "1a57856526eb93a2950ef924b84520cf717d1f6fff6fa25042a5a58117908458",
+  "method": "NO_CONTEXT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d5d11ec0-a6ca-47db-a8bb-2de059109eda",
+    "chapterId": "ffabf11a-ab0c-4f5e-8f67-46eaa032058a",
+    "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Tính khấu hao tài sản cố định theo phương pháp đường thẳng. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình."
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T09:43:49.576747+00:00",
+  "jobId": "5f86d1c2-14b1-484e-8c83-15d808987652",
+  "result": [
+    {
+      "question": "Một doanh nghiệp mua một thiết bị sản xuất với nguyên giá 500.000.000 VNĐ. Thời gian sử dụng hữu ích dự kiến là 5 năm. Nếu áp dụng phương pháp khấu hao đường thẳng, mức khấu hao hàng năm của thiết bị này là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "80.000.000 VNĐ"
+        },
+        {
+          "label": "B",
+          "content": "100.000.000 VNĐ"
+        },
+        {
+          "label": "C",
+          "content": "125.000.000 VNĐ"
+        },
+        {
+          "label": "D",
+          "content": "50.000.000 VNĐ"
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Theo phương pháp khấu hao đường thẳng: Mức khấu hao hàng năm = Nguyên giá / Thời gian sử dụng hữu ích = 500.000.000 / 5 = 100.000.000 VNĐ/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi tính khấu hao tài sản cố định theo phương pháp đường thẳng, nếu tài sản có giá trị thanh lý ước tính là 20.000.000 VNĐ, nguyên giá 220.000.000 VNĐ và thời gian sử dụng 4 năm, mức khấu hao hàng năm là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "50.000.000 VNĐ"
+        },
+        {
+          "label": "B",
+          "content": "55.000.000 VNĐ"
+        },
+        {
+          "label": "C",
+          "content": "60.000.000 VNĐ"
+        },
+        {
+          "label": "D",
+          "content": "45.000.000 VNĐ"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Mức khấu hao hàng năm = (Nguyên giá - Giá trị thanh lý ước tính) / Thời gian sử dụng = (220.000.000 - 20.000.000) / 4 = 200.000.000 / 4 = 50.000.000 VNĐ/năm.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây là đúng nhất khi áp dụng phương pháp khấu hao đường thẳng cho tài sản cố định?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Chi phí khấu hao tăng dần qua các năm sử dụng."
+        },
+        {
+          "label": "B",
+          "content": "Chi phí khấu hao giảm dần qua các năm sử dụng."
+        },
+        {
+          "label": "C",
+          "content": "Chi phí khấu hao được phân bổ đều cho các năm trong suốt thời gian sử dụng hữu ích của tài sản."
+        },
+        {
+          "label": "D",
+          "content": "Chi phí khấu hao phụ thuộc hoàn toàn vào sản lượng thực tế sản xuất ra."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "b19ba5d4-f845-49e9-9f61-8e2445071996",
+      "explanation": "Phương pháp khấu hao đường thẳng là phương pháp mà mức khấu hao tài sản cố định tính vào chi phí sản xuất kinh doanh của doanh nghiệp là như nhau trong suốt thời gian sử dụng hữu ích của tài sản.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "5f86d1c2-14b1-484e-8c83-15d808987652",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 0,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T09:43:49.713540Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

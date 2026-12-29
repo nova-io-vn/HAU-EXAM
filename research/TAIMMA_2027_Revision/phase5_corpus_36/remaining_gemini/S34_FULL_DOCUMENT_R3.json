@@ -1,0 +1,128 @@
+{
+  "source": 34,
+  "sourceSha256": "d8b0845078aef15906d76466397f10c09c550c85e1c511db0d9428d73c1c329d",
+  "method": "FULL_DOCUMENT",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "1eb58b9f-1382-493c-9cab-fcbae1f5a63e",
+    "chapterId": "dab64507-704f-4115-9892-8a4d67b73735",
+    "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "FULL_DOCUMENT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Phân biệt thẻ tín dụng và thẻ ghi nợ trong thanh toán. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "abc33174-65fb-4ee7-bc4f-6c5f04705712"
+  },
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:32:00.718279+00:00",
+  "jobId": "4c97d13b-d445-4ffc-88c8-f4dabca0ac62",
+  "result": [
+    {
+      "question": "Điểm khác biệt cơ bản nhất về bản chất nguồn tiền giữa thẻ tín dụng (credit card) và thẻ ghi nợ (debit card) là gì?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ tín dụng sử dụng tiền từ tài khoản thanh toán, thẻ ghi nợ sử dụng hạn mức vay của ngân hàng."
+        },
+        {
+          "label": "B",
+          "content": "Thẻ tín dụng cho phép chi tiêu trước trả tiền sau dựa trên hạn mức vay, thẻ ghi nợ chi tiêu trực tiếp từ số dư tài khoản tiền gửi."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng chỉ có thể rút tiền mặt, thẻ ghi nợ chỉ có thể thanh toán hóa đơn."
+        },
+        {
+          "label": "D",
+          "content": "Không có sự khác biệt về nguồn tiền, chỉ khác nhau về thương hiệu phát hành."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Theo bài giảng, thẻ tín dụng là thẻ cho phép chi tiêu trước, trả tiền sau trong hạn mức tín dụng được cấp. Ngược lại, thẻ ghi nợ cho phép chủ thẻ chi tiêu trực tiếp dựa trên số dư hiện có trong tài khoản tiền gửi của họ tại ngân hàng.",
+      "language": "VI"
+    },
+    {
+      "question": "Khi so sánh về phí rút tiền mặt giữa thẻ tín dụng và thẻ ghi nợ, nhận định nào dưới đây là chính xác?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Thẻ ghi nợ thường có phí rút tiền mặt cao hơn thẻ tín dụng."
+        },
+        {
+          "label": "B",
+          "content": "Cả hai loại thẻ đều miễn phí rút tiền mặt hoàn toàn tại mọi thời điểm."
+        },
+        {
+          "label": "C",
+          "content": "Thẻ tín dụng thường mất phí rút tiền mặt khá cao, trong khi thẻ ghi nợ thường không mất phí hoặc phí rất thấp."
+        },
+        {
+          "label": "D",
+          "content": "Phí rút tiền mặt phụ thuộc hoàn toàn vào thiết kế của thẻ, không phụ thuộc vào loại thẻ."
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Bài giảng nêu rõ sự khác biệt giữa hai loại thẻ: thẻ tín dụng phải trả phí rút tiền mặt cao vì bản chất là tiền vay từ ngân hàng, còn thẻ ghi nợ sử dụng tiền trong tài khoản của chính chủ thẻ nên phí rút tiền thấp hơn hoặc bằng 0.",
+      "language": "VI"
+    },
+    {
+      "question": "Đặc điểm nào sau đây là ưu điểm nổi bật của thẻ tín dụng trong thanh toán điện tử?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Luôn luôn được hưởng lãi suất không kỳ hạn trên số dư tài khoản."
+        },
+        {
+          "label": "B",
+          "content": "Chủ thẻ có thể được hưởng thời hạn không tính lãi (thường từ 45-55 ngày) nếu thanh toán dư nợ đúng hạn."
+        },
+        {
+          "label": "C",
+          "content": "Bắt buộc phải ký quỹ tài sản thế chấp mỗi khi thực hiện một giao dịch thanh toán trực tuyến."
+        },
+        {
+          "label": "D",
+          "content": "Chỉ có thể sử dụng tại các máy POS, không thể dùng trên môi trường thương mại điện tử."
+        }
+      ],
+      "correctAnswer": "B",
+      "difficulty": "MEDIUM",
+      "topicId": "bfa6500d-4624-4f8c-ac42-e0c9598068cc",
+      "explanation": "Một trong những đặc trưng của thẻ tín dụng được nhắc đến là chủ thẻ không phải trả lãi nếu thanh toán đầy đủ dư nợ trong thời hạn được ngân hàng quy định (thường là 45 hoặc 55 ngày tùy hạng thẻ).",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "4c97d13b-d445-4ffc-88c8-f4dabca0ac62",
+    "contextMode": "FULL_DOCUMENT",
+    "retrievalMethod": "FULL_DOCUMENT",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 1,
+    "retrievedChunkCount": 1,
+    "sourceCharacters": 258283,
+    "contextCharacters": 258283,
+    "retrievedChunks": [
+      {
+        "index": 0,
+        "score": 1.0,
+        "characters": 258283
+      }
+    ],
+    "createdAt": "2026-12-29T10:32:02.438108Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}

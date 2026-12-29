@@ -1,0 +1,136 @@
+{
+  "source": 25,
+  "sourceSha256": "31977b195e0a9cfb08f9d2f6c256e840d915a9d244a974120a1cb00c225514b8",
+  "method": "aspect",
+  "replicate": 3,
+  "model": "gemini-3.1-flash-lite",
+  "provider": "GEMINI",
+  "request": {
+    "subjectId": "d44bc728-ae7c-4f52-9f25-d59c372be956",
+    "chapterId": "407cf526-4e3b-4b92-8b10-10bf1418968f",
+    "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+    "count": 3,
+    "difficulty": "MEDIUM",
+    "language": "VI",
+    "includeImages": false,
+    "imageMode": "NONE",
+    "contextMode": "NO_CONTEXT",
+    "description": "Soạn ba câu hỏi trắc nghiệm về Hệ số khuếch đại của mạch khuếch đại đảo dùng hồi tiếp âm. Mỗi câu có bốn phương án, một đáp án đúng và giải thích. Kiểm tra khả năng hiểu và vận dụng ở mức trung bình.",
+    "documentId": "e0c89118-2f5d-4447-bb44-2b8f6ce59fb0",
+    "additionalRequirements": "Dữ liệu tham chiếu từ học liệu:\n47 Hình 2-4. Mạch khuếch đại đảo Iht I1 Kđp gọi là hệ số khuếch đại đồng pha. Nếu lý tưởng thì Kđp = 0. Để đánh giá bộ KĐTT thực tế với lý tưởng người ta đưa ra hệ số nén đồng pha: 0 dp K G K  (2-2) Giá trị này càng lớn thì bộ KĐTT càng gần với lý tưởng, thường G = 103  105. 2.2. Các mạch khuếch đại 2.2.1. Mạch khuếch đại đảo Coi bộ KĐTT là lý tưởng nên: Tại nút N ta có: I1 + Iht = 0 Ta lại có:\n\n48 1 1 1 V N V U U U I R R    r N r ht ht ht U U U I R R    Hay: 1 1 0 V ht r r V ht U R U U U R R R      Ud 1 ht R K R "
+  },
+  "contextTokens": 256,
+  "contextSha256": "4bef602358c5d63674b063e6ba2ca46f721cbb168d6adbd62862da01fbc00e6f",
+  "passages": [
+    {
+      "id": 5,
+      "page": 47
+    },
+    {
+      "id": 7,
+      "page": 48
+    }
+  ],
+  "modelRevision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "status": "COMPLETED",
+  "submittedAt": "2026-12-29T10:08:57.973704+00:00",
+  "jobId": "46dd0b46-d1cd-4a76-9c8d-f1d1904b31cc",
+  "result": [
+    {
+      "question": "Trong mạch khuếch đại đảo sử dụng bộ khuếch đại thuật toán (Op-Amp) lý tưởng, hệ số khuếch đại điện áp (K) được xác định bởi công thức nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "content": "K = R1 / Rht"
+        },
+        {
+          "label": "B",
+          "content": "K = - (R1 / Rht)"
+        },
+        {
+          "label": "C",
+          "content": "K = - (Rht / R1)"
+        },
+        {
+          "label": "D",
+          "content": "K = Rht / R1"
+        }
+      ],
+      "correctAnswer": "C",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Dựa vào công thức mạch khuếch đại đảo lý tưởng: tại nút N, dòng điện I1 + Iht = 0, dẫn đến kết quả hệ số khuếch đại K = U_ra / U_vào = - (Rht / R1). Dấu trừ thể hiện tính chất đảo pha của mạch.",
+      "language": "VI"
+    },
+    {
+      "question": "Hệ số nén đồng pha (G) trong bộ khuếch đại thuật toán được định nghĩa như thế nào?",
+      "options": [
+        {
+          "label": "A",
+          "content": "G = K / Kdp"
+        },
+        {
+          "label": "B",
+          "content": "G = Kdp / K"
+        },
+        {
+          "label": "C",
+          "content": "G = K * Kdp"
+        },
+        {
+          "label": "D",
+          "content": "G = K + Kdp"
+        }
+      ],
+      "correctAnswer": "A",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Theo tài liệu, hệ số nén đồng pha được tính bằng công thức G = K / Kdp, trong đó K là hệ số khuếch đại và Kdp là hệ số khuếch đại đồng pha. Giá trị G càng lớn thì bộ khuếch đại thuật toán càng gần với lý tưởng.",
+      "language": "VI"
+    },
+    {
+      "question": "Đối với một bộ khuếch đại thuật toán lý tưởng, giá trị của hệ số khuếch đại đồng pha (Kdp) là bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "content": "Kdp = 1"
+        },
+        {
+          "label": "B",
+          "content": "Kdp = vô cùng"
+        },
+        {
+          "label": "C",
+          "content": "Kdp = 10^3 đến 10^5"
+        },
+        {
+          "label": "D",
+          "content": "Kdp = 0"
+        }
+      ],
+      "correctAnswer": "D",
+      "difficulty": "MEDIUM",
+      "topicId": "e900e91a-8aa2-44ee-87f5-5ac993dec2ae",
+      "explanation": "Trong lý thuyết về bộ khuếch đại thuật toán, nếu bộ khuếch đại là lý tưởng thì hệ số khuếch đại đồng pha Kdp = 0, giúp triệt tiêu các tín hiệu nhiễu đồng pha.",
+      "language": "VI"
+    }
+  ],
+  "generationTrace": {
+    "jobId": "46dd0b46-d1cd-4a76-9c8d-f1d1904b31cc",
+    "contextMode": "NO_CONTEXT",
+    "retrievalMethod": "NONE",
+    "provider": "GEMINI",
+    "model": "gemini-3.1-flash-lite",
+    "chunkSize": 500,
+    "chunkOverlap": 80,
+    "topK": 3,
+    "totalChunks": 0,
+    "retrievedChunkCount": 0,
+    "sourceCharacters": 207604,
+    "contextCharacters": 0,
+    "retrievedChunks": [],
+    "createdAt": "2026-12-29T10:12:10.505664Z"
+  },
+  "errorCode": null,
+  "actualModel": "gemini-3.1-flash-lite"
+}
